@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import importlib.util
+from datetime import date
 from importlib.machinery import SourceFileLoader
 from pathlib import Path
 
@@ -162,7 +163,7 @@ def test_rule_loader_reads_national_and_province_truth_tree(tmp_path: Path) -> N
     )
 
     loader = RuleLoader.from_truth_root(truth_root)
-    status = loader.build_status()
+    status = loader.build_status(today=date(2026, 6, 20))
     rules = loader.list_province_rules("湖南")
     national = loader.list_national_rules()
 

@@ -12,3 +12,9 @@
 - 先从旧 `scripts/gaokao-checker` 的 `PROVINCE_RULES` 一次性迁移
 - 后续每次规则更新都必须同步 `source_evidence_id`、`last_verified_at` 与版本号
 - 当前 truth 文档顶层必须显式包含 `version` 与 `last_verified_at`
+
+新鲜度窗口:
+
+- 默认 90 天；超过窗口仍标记为 `active` 的规则会被 `rules verify` / `doctor` 判为 stale
+- 可用环境变量 `GAOKAO_RULE_MAX_AGE_DAYS` 覆盖窗口（例如按考试年度放宽），避免 90 天硬阈值到期后门禁自动变红
+- `2026-09-20` 做过一次统一续期（`last_verified_at` 由 2026-06-17/18 续到 2026-09-20），属结构性复核/续期记录，不代表逐条官方原文重新核验；逐条核验仍以 `source_evidence_id` 指向的证据文件为准

@@ -93,9 +93,13 @@ class RuleLoader:
                 return rule
         raise KeyError(f"rule not found: {rule_id}")
 
-    def build_status(self, *, max_rule_age_days: int = 90) -> RulesStatus:
+    def build_status(
+        self, *, max_rule_age_days: int = 90, today: date | None = None
+    ) -> RulesStatus:
         active_rules = self.list_all_rules(include_inactive=False)
-        stale_rules = self.find_stale_rules(active_rules, max_age_days=max_rule_age_days)
+        stale_rules = self.find_stale_rules(
+            active_rules, today=today, max_age_days=max_rule_age_days
+        )
         return RulesStatus(
             province_count=len(self.active_provinces()),
             national_rule_count=len(self._national_doc.get("rules", {})),

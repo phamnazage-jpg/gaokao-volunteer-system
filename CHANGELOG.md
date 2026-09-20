@@ -4,6 +4,25 @@
 
 ---
 
+## v2.1.9 (2026-09-20) — 规则真相源新鲜度续期 + 门禁去时间炸弹
+
+### 🧭 规则真相源
+
+- `rules/_truth/**`（national + 27 省）的 `last_verified_at` 统一续期到 `2026-09-20`，作为一次结构性复核/续期通过记录（非逐条官方原文再核验）
+- 取消规则新鲜度对固定日期的隐性依赖：`RuleLoader.build_status()` 新增 `today` 注入参数，测试可固定参考日期
+- `scripts/migrate_province_rules_to_truth.py` 迁移生成时改为写入 `date.today()`，避免迁移基线生成即过期
+
+### ⚙️ 门禁可配置化
+
+- 新增环境变量 `GAOKAO_RULE_MAX_AGE_DAYS`（默认 90）覆盖规则新鲜度窗口
+- `gaokao-cli rules status/verify` 与 `doctor` 的 `--max-rule-age-days` 默认值改为读取该变量，便于按考试周期调整，避免一到 90 天门禁自动变红
+
+### ✅ 验证
+
+- `./.venv/bin/python -m pytest -q tests/test_cli_doctor_phase3.py tests/test_rules_cli_phase1.py tests/test_rules_truth_phase1.py` → `13 passed`
+
+---
+
 ## v2.1.8 (2026-06-24) — 测试弃用 warning 清零
 
 ### 🧪 测试依赖

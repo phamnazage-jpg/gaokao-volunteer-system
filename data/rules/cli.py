@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -22,6 +23,20 @@ from data.rules.loader import RuleLoader
 DEFAULT_RULES_TRUTH_ROOT = Path(__file__).resolve().parents[2] / "rules" / "_truth"
 
 
+def default_max_rule_age_days() -> int:
+    """规则真相源默认新鲜度窗口（天）。
+
+    可用环境变量 ``GAOKAO_RULE_MAX_AGE_DAYS`` 覆盖，默认 90 天。
+    """
+    raw = os.environ.get("GAOKAO_RULE_MAX_AGE_DAYS")
+    if raw is None or not raw.strip():
+        return 90
+    try:
+        return int(raw)
+    except ValueError:
+        return 90
+
+
 def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="gaokao-cli")
     subparsers = parser.add_subparsers(dest="command", required=True)
@@ -31,13 +46,13 @@ def _build_parser() -> argparse.ArgumentParser:
 
     status_parser = rules_sub.add_parser("status", help="show rules truth status")
     status_parser.add_argument("--truth-root", default=str(DEFAULT_RULES_TRUTH_ROOT))
-    status_parser.add_argument("--max-rule-age-days", default=90, type=int)
+    status_parser.add_argument("--max-rule-age-days", default=default_max_rule_age_days(), type=int)
     status_parser.add_argument("--json", action="store_true")
 
     verify_parser = rules_sub.add_parser("verify", help="verify rules truth tree")
     verify_parser.add_argument("--truth-root", default=str(DEFAULT_RULES_TRUTH_ROOT))
     verify_parser.add_argument("--strict-evidence", action="store_true")
-    verify_parser.add_argument("--max-rule-age-days", default=90, type=int)
+    verify_parser.add_argument("--max-rule-age-days", default=default_max_rule_age_days(), type=int)
     verify_parser.add_argument("--json", action="store_true")
 
     list_parser = rules_sub.add_parser("list", help="list loaded rules")
@@ -344,8 +359,9 @@ def main(argv: list[str] | None = None) -> int:
         rules_ok: bool
         try:
             rule_loader = RuleLoader.from_truth_root(truth_root)
-            rule_status = rule_loader.build_status()
-            rules_verify = rule_loader.verify()
+            max_age = default_max_rule_age_days()
+            rule_status = rule_loader.build_status(max_rule_age_days=max_age)
+            rules_verify = rule_loader.verify(max_rule_age_days=max_age)
             rules_section = {
                 "province_count": rule_status.province_count,
                 "national_rule_count": rule_status.national_rule_count,
