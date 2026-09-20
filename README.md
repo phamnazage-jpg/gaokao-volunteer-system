@@ -6,18 +6,19 @@
 
 > 一套面向人工服务运营的高考志愿填报系统：管理后台、订单/分享/渠道同步、AI 审核链路已成形；用户端 Web 自助闭环仍在推进中。
 >
-> 当前真相源（2026-07-05 Review Remediation 三件套）：
-> - `docs/CURRENT_STATE.md`（本入口）
-> - `docs/ACTIVE_REMEDIATION_2026-07-05_REVIEW.md`（当前仍有效问题）
-> - `docs/ACTIVE_EXECUTION_BOARD_2026-07-05_REVIEW_REMEDIATION.md`（分步实施任务清单）
-> - `reports/REVIEW_REPORT_2026-07-05_COMPREHENSIVE_PROJECT_REVIEW.md`（本轮 Review 输入真相）
-> - `docs/plans/2026-07-05-review-remediation-systemic-fix-plan.md`（系统修复方案）
+> ⚠️ 架构真相（2026-07-08 起）：后端渲染的公开 HTML 前端已整体删除。`/`、`/pricing`、`/checkout/*`、`/privacy`、`/service-terms`、`/portal/*`、`/pay/*` 等 GET 页面现返回 404；FastAPI 只保留 `/health`、`/docs`、`/api/*` 与后台 `/admin/*`、`/dashboard`。**用户端前端真相是 `apps/web`（React/Vite）**，本地 Gitea 占用 3000 时建议跑 `127.0.0.1:3001`。详见 `docs/LEGACY_BACKEND_FRONTEND_REMOVAL_2026-07-08.md`。
+>
+> 当前真相源：
+> - `docs/CURRENT_STATE.md`（当前入口）
+> - `docs/LEGACY_BACKEND_FRONTEND_REMOVAL_2026-07-08.md`（架构决策）
+> - `reports/REVIEW_REPORT_2026-07-07_SYSTEMIC_REVIEW.md`（最近一轮本地门禁 Review）
+> - `rules/_truth/README.md`（规则真相源与新鲜度窗口）
 >
 > 历史归档报告：`docs/archive/2026-06-historical-snapshots/FINAL_COMPLETION_REPORT_2026-06-13.md`
-> 6/13~6/26 期间的所有 review / closeout / active board 已降级为历史快照，仅作审计参考，不再代表当前状态。
+> 6/13~7/7 期间的所有 review / closeout / active board 已降级为历史快照，仅作审计参考，不再代表当前状态。
 >
 > 当前项目定位：人工服务运营增强系统；用户端 Web 自助闭环仅为本地 MVP/目标态，不是完整用户端 Web 自助产品。
-> 当前状态：2026-07-07 二次严格 Review 发现后端 mypy / 前端 i18n / Playwright E2E 三项门禁回归未闭环，正在按 `docs/plans/2026-07-07-review-remediation-execution-plan-v2.md` 系统修复；线上真实支付/域名/真实流量 acceptance 仍未完成。
+> 当前状态（2026-09-20 复核）：后端 `scripts/dev-verify.sh` 通过；前端 typecheck/lint/test/build 通过；E2E chromium/firefox 通过、webkit 因宿主缺系统库阻塞；线上真实支付/域名/真实流量 acceptance 仍未完成，不得宣称生产级完成。
 
 ## 📋 项目简介
 
@@ -35,6 +36,9 @@
 gaokao-volunteer-system/
 ├── README.md                 # 本文件（项目说明）
 ├── CHANGELOG.md              # 变更日志
+│
+├── apps/web/                 # 用户端前端（React + Vite，前端真相源）
+├── admin/                    # FastAPI 后端：/api、/admin、/health、/s/{code} 等
 │
 ├── docs/                     # 文档
 │   ├── versions/             # 版本历史
@@ -100,6 +104,17 @@ gaokao-volunteer-system/
 - **gaokao-poster**：从报告 JSON + 短码生成分享海报（PNG/JPG）
 
 ## 🚀 快速开始
+
+### 用户端前端（React/Vite）
+
+```bash
+pnpm install --frozen-lockfile
+pnpm --filter @gaokao/web dev        # 默认 :3000；本地 Gitea 占用时改 3001
+# 另开终端启动 API 后端
+python -m admin.app --port 8000
+```
+
+> 后端已不再渲染用户端公开页（2026-07-08 起）；用户端只走 `apps/web`，后端只提供 `/api/*` 与后台 `/admin/*`。
 
 ### 在Hermes对话中使用（推荐）
 

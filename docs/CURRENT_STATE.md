@@ -1,38 +1,37 @@
 # CURRENT_STATE
 
-最后更新: 2026-07-06T12:02:53+08:00
-当前 HEAD: `fced452f3c94ea708981b57ea20cdcca132425d9`
+最后更新: 2026-09-20
+当前 HEAD: `3c6d17ad1af765d41cded3408a0a58e3e6651c0a`（2026-07-08 `refactor(frontend): remove legacy backend-rendered public pages`）
 
-状态词: `本地核心门禁通过 / 浏览器视觉验收阻塞（vision provider key expired）/ 线上真实 acceptance 待执行`
+状态词: `后端本地门禁通过 / 前端基础门禁通过 / E2E webkit 环境阻塞 / 线上真实 acceptance 待执行`
 
-当前真实状态:
+2026-09-20 复核（当前真相）:
 
-- Review remediation Phase 0~5 已完成并三远端同步。
-- Phase 6 本地核心门禁已通过，证据报告：`reports/PHASE6_LOCAL_GATE_EVIDENCE_2026-07-07.md`。
-- Phase 6 core gates fresh evidence：`dev-verify` 1386 passed / 3 skipped；frontend typecheck/lint/test/build 通过；Playwright E2E all projects 90 passed；Docker poster build 通过；compose prod config 无 mock payment provider。
-- 本地运行态 smoke：使用 `.venv/bin/python` + env file secrets 启动 admin app，`/health.settings_valid=true`，核心公开页与后台登录页 HTTP 200。
-- 浏览器 snapshot 已覆盖 `/`, `/pricing`, `/admin/login`；但 `browser_vision` / `vision_analyze` 均因 provider `Key expired` 失败，所以视觉质量验收仍为 BLOCKED，不得宣称视觉验收 PASS。
+- 关键架构变更（2026-07-08, `3c6d17a`）：后端渲染的公开 HTML 前端已整体删除；`/`、`/pricing`、`/checkout/*`、`/privacy`、`/service-terms`、`/portal/*`、`/pay/*`、`/s/*` 等 GET 页面现返回 404，FastAPI 只保留 `/health`、`/api/*` 与后台 `/admin/*`。
+- 用户端前端真相：`apps/web`（React/Vite）。本地 Gitea 占用 3000 时建议跑 `127.0.0.1:3001`。详见 `docs/LEGACY_BACKEND_FRONTEND_REMOVAL_2026-07-08.md`。
+- 后端：`GAOKAO_SKIP_INSTALL=1 bash scripts/dev-verify.sh` exit=0（pytest + coverage + ruff + mypy 全绿）。
+- 规则真相源：`rules/_truth/**` 的 `last_verified_at` 已续期到 2026-09-20；新鲜度窗口新增环境变量 `GAOKAO_RULE_MAX_AGE_DAYS`（默认 90）；`RuleLoader.build_status()` 支持 `today` 注入；迁移脚本改为写入生成当日，避免基线生成即过期。
+- 前端：`pnpm typecheck` / `lint` / `test`（329 passed）/ `build` 全绿；E2E `--project=chromium` 30 passed、`--project=firefox` 30 passed；`--project=webkit` 30 failed，阻塞原因为宿主缺系统库（`libgstreamer-plugins-bad1.0-0` / `libflite1` / `libavif16` / `libwoff1`），非应用缺陷。
+- 已知非阻断回归：`dev-verify` 内 business main chain smoke（`scripts/score_range_fullchain_100_e2e.py`）因 7/8 删除公开页而 `review_start_pass=0/12`，脚本标记 non-blocking；需按新前端路由重写或退役。
 - 仍不能宣称生产级完成；线上真实支付/域名/真实用户流量 acceptance 仍未执行。
 
 真相源优先级:
 
 1. `docs/CURRENT_STATE.md`（本文件，当前入口）
-2. `docs/ACTIVE_EXECUTION_BOARD_2026-07-05_REVIEW_REMEDIATION.md`（当前分步骤实施任务清单）
-3. `docs/ACTIVE_REMEDIATION_2026-07-05_REVIEW.md`（当前仍有效问题清单）
-4. `docs/plans/2026-07-05-review-remediation-systemic-fix-plan.md`（完整修复定义与系统方案）
-5. `reports/REVIEW_REPORT_2026-07-05_COMPREHENSIVE_PROJECT_REVIEW.md`（本轮 Review 输入真相）
-6. `docs/FRONTEND_GATE_RUNBOOK_2026-07-05.md`（前端本地门禁 runbook）
-7. `reports/T5_02_VISUAL_USER_FLOW_ACCEPTANCE_2026-07-06.md`（T5-02 浏览器验收报告）
+2. `docs/LEGACY_BACKEND_FRONTEND_REMOVAL_2026-07-08.md`（7/8 架构决策）
+3. `reports/REVIEW_REPORT_2026-07-07_SYSTEMIC_REVIEW.md`（最近一轮本地门禁 Review）
+4. `rules/_truth/README.md`（规则真相源与新鲜度窗口）
 
 禁止提前声称:
 
 - 禁止声称项目整体生产级完成。
 - 禁止声称线上真实支付/域名/真实用户流量 acceptance 已完成。
+- 禁止声称后端渲染公开页仍可用（已于 2026-07-08 删除）。
 
 历史说明:
 
-- 下方 6/13~6/26 内容保留为历史审计轨迹，不再代表当前 HEAD 的完成状态。
-- 若下方历史段落与本文件顶部冲突，以顶部当前真相源优先级和 2026-07-05 Review Remediation 文档为准。
+- 下方 6/13~7/7 内容保留为历史审计轨迹，不再代表当前 HEAD 的完成状态。
+- 若下方历史段落与本文件顶部冲突，以顶部当前真相源为准。
 
 ---
 
