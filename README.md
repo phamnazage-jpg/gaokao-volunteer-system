@@ -18,7 +18,7 @@
 > 6/13~7/7 期间的所有 review / closeout / active board 已降级为历史快照，仅作审计参考，不再代表当前状态。
 >
 > 当前项目定位：人工服务运营增强系统；用户端 Web 自助闭环仅为本地 MVP/目标态，不是完整用户端 Web 自助产品。
-> 当前状态（2026-09-20 复核）：后端 `scripts/dev-verify.sh` 通过；前端 typecheck/lint/test/build 通过；E2E chromium/firefox 通过、webkit 因宿主缺系统库阻塞；线上真实支付/域名/真实流量 acceptance 仍未完成，不得宣称生产级完成。
+> 当前状态（2026-09-20 复核）：后端 `scripts/dev-verify.sh` 通过；前端 typecheck/lint/test/build 通过；E2E 全 5 项目 120 passed / 0 failed；线上真实支付/域名/真实流量 acceptance 仍未完成，不得宣称生产级完成。
 
 ## 📋 项目简介
 

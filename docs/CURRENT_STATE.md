@@ -3,7 +3,7 @@
 最后更新: 2026-09-20
 当前 HEAD: `3c6d17ad1af765d41cded3408a0a58e3e6651c0a`（2026-07-08 `refactor(frontend): remove legacy backend-rendered public pages`）
 
-状态词: `后端本地门禁通过 / 前端基础门禁通过 / E2E webkit 环境阻塞 / 线上真实 acceptance 待执行`
+状态词: `后端本地门禁通过 / 前端门禁全绿（E2E 5 项目 120 passed）/ 线上真实 acceptance 待执行`
 
 2026-09-20 复核（当前真相）:
 
@@ -11,7 +11,7 @@
 - 用户端前端真相：`apps/web`（React/Vite）。本地 Gitea 占用 3000 时建议跑 `127.0.0.1:3001`。详见 `docs/LEGACY_BACKEND_FRONTEND_REMOVAL_2026-07-08.md`。
 - 后端：`GAOKAO_SKIP_INSTALL=1 bash scripts/dev-verify.sh` exit=0（pytest + coverage + ruff + mypy 全绿）。
 - 规则真相源：`rules/_truth/**` 的 `last_verified_at` 已续期到 2026-09-20；新鲜度窗口新增环境变量 `GAOKAO_RULE_MAX_AGE_DAYS`（默认 90）；`RuleLoader.build_status()` 支持 `today` 注入；迁移脚本改为写入生成当日，避免基线生成即过期。
-- 前端：`pnpm typecheck` / `lint` / `test`（329 passed）/ `build` 全绿；E2E `--project=chromium` 30 passed、`--project=firefox` 30 passed；`--project=webkit` 30 failed，阻塞原因为宿主缺系统库（`libgstreamer-plugins-bad1.0-0` / `libflite1` / `libavif16` / `libwoff1`），非应用缺陷。
+- 前端：`pnpm typecheck` / `lint` / `test`（329 passed）/ `build` 全绿；E2E 全 5 项目 `120 passed / 4 skipped / 0 failed`（webkit 依赖已由 apt 补齐：`libgstreamer-plugins-bad1.0-0` / `libflite1` / `libavif16` / `libwoff1`）。
 - 已知非阻断回归：`dev-verify` 内 business main chain smoke（`scripts/score_range_fullchain_100_e2e.py`）因 7/8 删除公开页而 `review_start_pass=0/12`，脚本标记 non-blocking；需按新前端路由重写或退役。
 - 仍不能宣称生产级完成；线上真实支付/域名/真实用户流量 acceptance 仍未执行。
 
