@@ -16,6 +16,7 @@
   - `apps/web/e2e/real-backend-smoke.spec.ts` 断言陈旧（期望后端旧页面 `<h1>高考志愿…>`，实际 `apps/web` 渲染“升学助手”），`GAOKAO_E2E_REAL_BACKEND=1` 下必失败；默认被 `test.skip` 跳过，CI 不拦截。
   - `scripts/score_range_fullchain_100_e2e.py`（dev-verify 内 business main chain smoke）因 7/8 删除公开页而 `review_start_pass=0/12`，被标记 non-blocking。
   - 两者都需按新前端路由重写或退役。
+- 第二轮 Review（2026-09-21，报告 `reports/REVIEW_REPORT_2026-09-21_COMPREHENSIVE_E2E_AND_PRODUCTION_READINESS.md` §8）新增 **Critical 2 项**（`audit run` 对 山西/内蒙古/陕西/宁夏 抛 KeyError 崩溃且 rules 27 省 ≠ crowd_db 31 省；`data/share/tests` 74 个测试因自研断言器不 raise 而 fail-open）与多项 High（core=100% 取巧、crowd_db high 标签无官方来源校验、LLM 覆盖门禁假阴性、`/api/*` 业务接口无鉴权、前端 401 无全局处理/登出不清 QueryCache）。**均未修复。**
 - 仍不能宣称生产级完成；线上真实支付/域名/真实用户流量 acceptance 仍未执行。
 
 真相源优先级:

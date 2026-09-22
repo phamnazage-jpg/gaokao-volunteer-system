@@ -176,4 +176,104 @@ curl -s -o /dev/null -w '%{http_code}' -X POST http://127.0.0.1:8010/api/consult
 
 ---
 
-**总评：代码工程基本面良好（门禁全绿、覆盖率 88.66%、无 Critical、测试可信度优于多数同类项目），但安全边界、依赖卫生、真实验收与运维闭环存在明确缺口，距离“高标准生产上线”仍有 B1–B11 待闭环。**
+---
+
+## 8. 第二轮验证与补充（2026-09-21/22）
+
+> 方法：对第一轮结论逐条复现；对未覆盖领域（业务与数据正确性、前端深度、测试质量）做独立代码级审查并实测复现关键结论。
+
+### 8.1 第一轮结论复核结果
+
+| 第一轮结论 | 复核 | 证据 |
+|---|---|---|
+| H1 `/api/*` 业务接口无鉴权 | **确认** | 无 token：`GET /api/consultations` 200、`GET /api/plans` 200、`POST /api/consultations` 200；`POST` 其余端点 422（可达但缺 body），非 401 |
+| H2 退款闭环缺失 | 确认（代码级） | `payments/service.py:339-365` 无调用方，provider 无 refund |
+| H3 intake PII 明文 | **确认** | `intake_store.py:85-105` 直接 `json.dumps`，无 encrypt |
+| H4 上传先读入内存 | 确认（代码级） | `web_public.py:548-556` |
+| H5 依赖 CVE | **确认并扩展** | pip-audit 30 条；`pnpm audit` = **1 critical + 34 high + 12 moderate + 4 low**（critical 为 dev-only vitest；运行时高危仅 `react-router` RSC 模式，本应用未用） |
+| H6 real-backend smoke 失败 | **确认** | 实测 1 failed（断言期望旧 `<h1>`，实际“升学助手”） |
+| H7 Lighthouse 门禁不可用 | 确认（agent 源码核对） | action 无 `serverUrl/url` 输入 |
+| B608 SQL 全部误报 | **确认** | 列名来自白名单常量，值走 `?` 参数化 |
+| preview 继承 server.proxy（real-backend 能打后端） | 确认 | Vite 源码 `preview.proxy ?? server.proxy` |
+
+### 8.2 新增 Critical（均已实测复现）
+
+**C1 · `audit run` 对 4 个省直接崩溃（KeyError），且 rules/crowd_db 省份口径不一致**
+- 实测：`rules/_truth/province/` 仅 **27** 个文件，缺 山西/内蒙古/陕西/宁夏；`data.rules.cli audit run --province 山西` 抛 `KeyError: '山西'`（`data/rules/loader.py:72` `self._province_docs[province]`），未捕获 → CLI 崩溃。
+- 而 `data/crowd_db/` 有 **31** 省（含上述 4 省）。后果：这 4 省在 crowd_db 被标 high 却无任何规则支撑；审计/CLI 对其完全不可用。
+- 建议：统一两套数据源口径；loader 对缺失省份返回显式错误码而非 `KeyError`。
+
+### 8.3 新增 High（均已实测复现）
+
+**C2 · `data/share/tests` 74 个测试在 pytest 下 fail-open（断言永不失败）**
+- 实测：`data/share/tests/test_permission.py:73-80` 的 `_eq/_truthy` 只累加 `_FAIL`、**不 raise**；仓库唯一 conftest（`conftest.py` → `admin.tests.conftest`）无 `_FAIL` 校验钩子。实测 `_eq(1,2)` 后 `_FAIL=1` 但无异常 → `pytest` 仍报 `43 passed`。
+- 影响：`test_permission.py`(43) + `test_short_link.py`(31) 共 74/1277 ≈ 5.8% 用例失去判定力。
+- 建议：改用标准 `assert`，或加 pytest hook 在 `_FAIL>0` 时 fail。
+
+**C3 · `core=100%` 覆盖率取巧**
+- 实测 `python scripts/check_coverage_gate.py coverage.xml` → `overall=81.67%, core=100.00%`；`CORE_FILES`（`scripts/check_coverage_gate.py:19-22`）仅 2 个 **非主链路** skill 脚本（合计 189 行）。主链路最大模块 `admin/routes/web_public.py`（776 stmts）仅 **57.6%** 且不在 core。
+- 建议：把 `admin/routes/*`、`data/payments/*`、`admin/auth.py` 纳入 core；覆盖率按 subprocess 合并（当前大量 CLI 测试走子进程，`data/rules/cli.py` 被记为 0%）。
+
+**C4 · crowd_db「31 省全 high」的 high 门槛不校验官方来源**
+- 实测：31 个省级 JSON **`source_type` 全部为 `manual_summary`**（无一 `official_release`）；而 `data/crowd_db/SCHEMA.md:190-198` 要求 high 须“省级官方入口完成年度复核”。`_compute_quality_level` 只看 confidence/段数/条数，不看来源。
+- 部分省（如青海）`score_distribution` 字段存在但 `benchmarks=[]`、`score_line_at_600=0`（空壳）。
+- 建议：high 门槛显式要求 `official_release` 或可核验复核证据；否则降级标签。
+
+**C5 · LLM 覆盖门禁假阴性：prompt 承诺的路径无数据**
+- 实测 `special_programs.json` 中 `military_academy`/`police_academy`/`navigation`/`sino_foreign` 的 `program_schools` 均为 **0 所**；`find_matching_schools('湖南',580,'military_academy')` 返回 `[]`。
+- `scripts/check_llm_domain_data_coverage.py:40` 用中文字串包含匹配，靠“军校（本科提前批）”这一名称即通过，无法发现空数据组。
+- 建议：门禁改为校验每个 program_type 的实际 school 数 > 0，而非关键词出现。
+
+**C6 · 审计引擎 `checks_executed` 硬编码，“省份规则”实际只查 1 项**
+- `audit_engine.py:54` 恒定返回 `["province_rules","majors_catalog"]`（即使 `majors_loader=None`）；`_validate_province_rules:58-81` 只比较 `max_volunteers`，且规则缺失时静默 `return []`。
+- 建议：`checks_executed` 动态反映真实执行项；缺失规则输出 warning。
+
+### 8.4 前端新增发现（apps/web）
+
+- **F-H1（High）无全局 401 处理**：`src/lib/api-client.ts:65-72` token 过期时静默返回无 Authorization，不清 store、不跳登录；`RequireAuth.tsx:31-38` 仅在依赖变化时校验 → 过期后 UI 仍显示“已登录”，请求全匿名，无法自恢复。
+- **F-H2（High）登出不清 QueryCache**：`main.tsx:25,37` 持久化到 localStorage（`maxAge` 4h）；`AdminLayout.tsx:32-35` 登出只 `logout()`，全仓无 `queryClient.clear()`/`persister.removeClient()` → 后台订单 PII 残留共享设备。
+- **F-H3（High）recharts 预加载到入口**：`dist/index.html` 对 `chart-vendor` 做 `modulepreload`（105KB gzip），公开访客也下载；`DashboardPage`/`ShareLinkDetailPage` 为静态 import。
+- **F-H4（High）错误文案仅 zh-CN**：`src/lib/error-messages.ts:1` 硬取 `packages/i18n/zh-CN/errors.json`，en-US 用户看中文。
+- **F-M（Medium）**：ShareDialog/Modal 无焦点陷阱与 Escape 关闭（`ShareDialog.tsx:16-33`）；`PlanDetailPage.tsx:36-50` 只渲染数量、不渲染志愿项（功能未完成）；`PortalPage.tsx:122` `/portal/full` 死链；`useChatMutations.ts:74` 绕过 apiClient；`DataQueryForm.tsx:91-157` 无业务校验；`PlansPage.tsx:32` 用原生 `<a>` 破坏 SPA。
+- **已核实无问题**：zh/en 各 750 键对齐；无硬编码中文残留；Markdown 有 `rehype-sanitize`；登出会清 token（残留的是 QueryCache，非 token）。
+
+### 8.5 测试与门禁新增发现
+
+- `check_repo_artifacts.py` **零调用方**（死门禁）；`check_contract_quartet.py` 无脚本级测试覆盖。
+- Chromatic `exitZeroOnChanges: true` 且依赖 secret → 视觉回归**永不失败**、通常直接跳过；`web-ci.yml` 仅 `apps/web/**` 变更触发 → **后端变更不触发任何前端 E2E**；前端 `pnpm test` 无覆盖率门禁。
+- crowd_db 三个档位阈值测试因真实数据“只有 high”而**永久 skip**，门槛断言从不执行。
+- 后端 3 skipped 中 `test_smtp_sender.py` 在 Python 3.12（CI 矩阵含）会再 skip，跨解释器跳过数漂移。
+- `dev-verify.sh:153` help 文案称跳过“8 tests”，实际数组仅 1 条（陈旧）。
+
+### 8.6 数据正确性的正面结论（第一轮未覆盖）
+
+- 抽查 11 省 `rules/_truth` 的 `max_volunteers/mode/batch` 与 2026 官方一致（含福建/吉林/新疆/西藏的年度变化），`official_url` 均指向真实省级考试院，**未发现编造/占位值**。
+- `majors_catalog/latest.json` 与 `2024.json` 一致（快照别名），但目录仅 **13 个专业**（已声明的 MVP 子集），且 school 级目录不参与审计 → `audit run` 对多数真实专业会误报。
+
+### 8.7 其它新增
+
+- `.git/config` 内嵌 gitea 与 tksea 的明文凭据（本地文件，未提交，但落盘暴露）。
+- 3 处测试硬编码 `REPO_ROOT/.venv/bin/python`，脱离 dev-verify 流程直接跑会失败。
+- `rules/_evidence/**` 正文“下次复核时间”多为 2026-07-15/20（已过期），但 `verify` 只比较 `last_verified_at` → **本次续期掩盖了证据复核计划过期**。
+
+---
+
+## 9. 更新后的优先级
+
+**P0（阻断）**
+1. C1 修复 `audit` 对缺失省份崩溃 + 统一 rules/crowd_db 省份口径。
+2. C2 修复 share 74 个 fail-open 测试。
+3. 第一轮 H1（API 鉴权）、H4（上传限额）、H2（退款）、H5（依赖升级）。
+
+**P1**
+4. C3 覆盖 core 定义 + C4 crowd_db high 门槛 + C5 LLM 覆盖门禁 + C6 checks_executed。
+5. 前端 F-H1（401 处理）、F-H2（登出清缓存）、F-H3（拆包）。
+6. 门禁加固：check_repo_artifacts 接入、Chromatic 结果可失败、后端变更触发 E2E、前端覆盖率门禁。
+
+**P2**
+7. 前端 a11y 焦点陷阱、PlanDetail 渲染、死链、chat-stream 走 apiClient。
+8. 清理 `.git/config` 凭据、ignored 产物、陈旧 help 文案。
+
+---
+
+**总评（更新）：本地默认门禁全绿且规则数值正确性良好，但第二轮验证发现 **2 项 Critical（audit 崩溃/省份口径不一致、share 测试 fail-open）** 与多项 High（覆盖率取巧、数据标签无证据、LLM 门禁假阴性、前端鉴权失效与 PII 缓存残留）。安全边界、依赖卫生、真实验收与运维闭环缺口依旧。**当前不可上线**，需先闭环 P0 列表。**
