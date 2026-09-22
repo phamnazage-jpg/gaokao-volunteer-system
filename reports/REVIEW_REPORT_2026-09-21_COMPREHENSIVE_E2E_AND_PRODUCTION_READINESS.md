@@ -277,3 +277,23 @@ curl -s -o /dev/null -w '%{http_code}' -X POST http://127.0.0.1:8010/api/consult
 ---
 
 **总评（更新）：本地默认门禁全绿且规则数值正确性良好，但第二轮验证发现 **2 项 Critical（audit 崩溃/省份口径不一致、share 测试 fail-open）** 与多项 High（覆盖率取巧、数据标签无证据、LLM 门禁假阴性、前端鉴权失效与 PII 缓存残留）。安全边界、依赖卫生、真实验收与运维闭环缺口依旧。**当前不可上线**，需先闭环 P0 列表。**
+
+---
+
+## 10. P0 修复回写（2026-09-22）
+
+| 项 | 状态 | 修复内容 | 证据 |
+|---|---|---|---|
+| C1 audit 崩溃 | **已修** | `RuleLoader.list_province_rules` 抛 `UnsupportedProvinceError`（含 supported 列表）；`rules list` / `audit run` CLI 返回 `UNSUPPORTED_PROVINCE` 干净错误、无 traceback；新增回归测试 `tests/test_rules_unsupported_province.py` | `387b548` |
+| C2 share 测试 fail-open | **已修** | `test_short_link.py` / `test_permission.py` 的 `_eq/_truthy/_raises` 改为真正 `assert`；74 个测试在真实断言下仍全过（确认此前无隐藏失败） | `e9cf02f` |
+| H1 API 鉴权/DoS | **部分** | 匿名用户接口保留（本应用为匿名用户端，盲目加 admin 鉴权会打断产品）；对 5 个 `app.state` 内存 store 加 `_BoundedStore` FIFO 上限（默认 2000，`GAOKAO_REACT_STORE_MAX_ENTRIES` 可调）。**按用户/会话的数据隔离仍为设计项，未做。** | `9be2629` |
+| H2 退款一致性 | **已修（本地层）** | 订单流转到 `refunded` 改经 `_transition_to_refunded`：同连接内同步 payment→refunded（幂等）；支付非 paid 拒绝；无支付手工单仅本地流转并标记 `manual_no_payment`。**真实渠道退款 API 仍未接入（需凭据/排期）。** | `10ef3f7` |
+| H4 上传内存 | **已修** | 附件读取改为 `file.file.read(max_bytes + 1)`，超限立即 413，不再整文件入内存 | `cb5038c` |
+| H5 依赖 CVE | **已修（Python）** | 升级 PyJWT 2.13.0 / cryptography 50.0.0 / weasyprint 70.0 / pillow 12.3.0 / anyio 4.15.1 / httpx2 2.13.0 / httpcore2 2.13.0 / msgpack 1.2.2；`constraints.txt` 与 requirements 同步；**`pip-audit` 对项目环境：No known vulnerabilities found** | `6b3307f` |
+| H5 依赖 CVE（前端） | **未修（P1）** | `pnpm audit` 仍 1 critical（dev vitest）+ 34 high（多为 vite/esbuild/postcss 等构建链）；运行时仅 react-router RSC 公告（本应用未用 RSC） | — |
+
+**验证**：`GAOKAO_SKIP_INSTALL=1 bash scripts/dev-verify.sh` → **exit 0**，`1278 passed / 3 skipped`，`coverage gate overall=81.58% / core=100%`，ruff/mypy 通过。
+
+**未纳入本次 P0（保留为 P1/P2）**：C3（core 覆盖定义）、C4（crowd_db high 门槛）、C5（LLM 覆盖门禁）、C6（checks_executed）、前端 F-H1/H2/H3/H4、H6（real-backend smoke）、H7（Lighthouse）、B1–B11 上线阻断项。
+
+**仍不得声称**：完整 API 鉴权/用户级隔离、真实渠道退款、生产级完成、线上 acceptance 完成。

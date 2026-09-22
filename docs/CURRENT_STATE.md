@@ -16,7 +16,9 @@
   - `apps/web/e2e/real-backend-smoke.spec.ts` 断言陈旧（期望后端旧页面 `<h1>高考志愿…>`，实际 `apps/web` 渲染“升学助手”），`GAOKAO_E2E_REAL_BACKEND=1` 下必失败；默认被 `test.skip` 跳过，CI 不拦截。
   - `scripts/score_range_fullchain_100_e2e.py`（dev-verify 内 business main chain smoke）因 7/8 删除公开页而 `review_start_pass=0/12`，被标记 non-blocking。
   - 两者都需按新前端路由重写或退役。
-- 第二轮 Review（2026-09-21，报告 `reports/REVIEW_REPORT_2026-09-21_COMPREHENSIVE_E2E_AND_PRODUCTION_READINESS.md` §8）新增 **Critical 2 项**（`audit run` 对 山西/内蒙古/陕西/宁夏 抛 KeyError 崩溃且 rules 27 省 ≠ crowd_db 31 省；`data/share/tests` 74 个测试因自研断言器不 raise 而 fail-open）与多项 High（core=100% 取巧、crowd_db high 标签无官方来源校验、LLM 覆盖门禁假阴性、`/api/*` 业务接口无鉴权、前端 401 无全局处理/登出不清 QueryCache）。**均未修复。**
+- 第二轮 Review（2026-09-21，报告 `reports/REVIEW_REPORT_2026-09-21_COMPREHENSIVE_E2E_AND_PRODUCTION_READINESS.md`）新增 **Critical 2 项**（`audit run` 对 山西/内蒙古/陕西/宁夏 抛 KeyError 崩溃且 rules 27 省 ≠ crowd_db 31 省；`data/share/tests` 74 个测试因自研断言器不 raise 而 fail-open）与多项 High（core=100% 取巧、crowd_db high 标签无官方来源校验、LLM 覆盖门禁假阴性、`/api/*` 业务接口无鉴权、前端 401 无全局处理/登出不清 QueryCache）。
+- P0 修复回写（2026-09-22，报告 §10）：C1（省份优雅报错+回归测试）、C2（fail-open 测试改为真 raise）、H2（退款同步 payment 状态）、H4（上传按上限读取）、H5（Python 依赖升级，`pip-audit` 清零）**已修复**；H1 仅做内存 store 上限（用户级隔离仍为待办）；前端 `pnpm audit`（1 critical dev + 34 high）未处理。`dev-verify` 现 **1278 passed / 3 skipped**、coverage gate 通过。
+- **仍未修复**：H1 用户级数据隔离、C3 core 覆盖定义、C4 crowd_db high 门槛、C5 LLM 覆盖门禁、C6 checks_executed、前端 F-H1/H2/H3/H4、H6 real-backend smoke、H7 Lighthouse、B1–B11 上线阻断项。
 - 仍不能宣称生产级完成；线上真实支付/域名/真实用户流量 acceptance 仍未执行。
 
 真相源优先级:
