@@ -3,11 +3,11 @@
 
 fastapi==0.133.1
 uvicorn==0.41.0
-PyJWT==2.10.1
+PyJWT>=2.13,<3.0
 pydantic==2.13.4
-cryptography>=43,<46
+cryptography>=50,<51
 Jinja2>=3.1,<4.0
-weasyprint>=66,<67
+weasyprint>=70,<71
 cairocffi>=1.7,<2.0
 python-multipart>=0.0.20,<1.0
 PyYAML>=6.0,<7.0
