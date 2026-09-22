@@ -9,6 +9,21 @@ import yaml  # type: ignore[import-untyped]
 from .models import LoadedRule, RulesStatus
 
 
+class UnsupportedProvinceError(ValueError):
+    """省份不在规则真相源覆盖范围内。
+
+    `rules/_truth/province/` 目前只覆盖 27 个省；对山西/内蒙古/陕西/宁夏等
+    未覆盖省份，调用方应得到显式错误而不是 `KeyError` 崩溃。
+    """
+
+    def __init__(self, province: str, supported: list[str]) -> None:
+        self.province = province
+        self.supported = supported
+        super().__init__(
+            f"省份 '{province}' 暂无省级规则数据；当前支持: {'、'.join(supported)}"
+        )
+
+
 PROVINCE_SLUGS = {
     "安徽": "anhui",
     "北京": "beijing",
@@ -69,7 +84,9 @@ class RuleLoader:
         return self._convert_rules(self._national_doc, scope="national", province=None)
 
     def list_province_rules(self, province: str) -> list[LoadedRule]:
-        doc = self._province_docs[province]
+        doc = self._province_docs.get(province)
+        if doc is None:
+            raise UnsupportedProvinceError(province, self.active_provinces())
         return self._convert_rules(doc, scope="province", province=province)
 
     def active_provinces(self) -> list[str]:

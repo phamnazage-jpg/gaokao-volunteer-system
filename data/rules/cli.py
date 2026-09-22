@@ -17,7 +17,7 @@ from data.majors_catalog.cli import (
 )
 from data.majors_catalog.loader import MajorsCatalogLoader
 from data.rules.audit_engine import AuditEngine
-from data.rules.loader import RuleLoader
+from data.rules.loader import RuleLoader, UnsupportedProvinceError
 
 
 DEFAULT_RULES_TRUTH_ROOT = Path(__file__).resolve().parents[2] / "rules" / "_truth"
@@ -186,6 +186,16 @@ def _serialize_rule(rule) -> dict[str, object]:
     }
 
 
+def _unsupported_province_payload(exc: UnsupportedProvinceError) -> dict[str, object]:
+    return {
+        "ok": False,
+        "error": "UNSUPPORTED_PROVINCE",
+        "province": exc.province,
+        "supported_provinces": exc.supported,
+        "message": str(exc),
+    }
+
+
 def main(argv: list[str] | None = None) -> int:
     # `order` / `share` / `payment` / `channel` / `delivery` / `retention`
     # / `backup` are pure delegation markers. Handle them before argparse
@@ -287,7 +297,10 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "rules" and args.rules_command == "list":
         loader = RuleLoader.from_truth_root(Path(args.truth_root))
         if args.province:
-            rules = loader.list_province_rules(args.province)
+            try:
+                rules = loader.list_province_rules(args.province)
+            except UnsupportedProvinceError as exc:
+                return _emit(_unsupported_province_payload(exc), args.json)
         else:
             rules = loader.list_all_rules(include_inactive=args.include_inactive)
         if not args.include_inactive:
@@ -346,9 +359,12 @@ def main(argv: list[str] | None = None) -> int:
         truth_loader = RuleLoader.from_truth_root(Path(args.truth_root))
         majors_loader = MajorsCatalogLoader.from_catalog_root(Path(args.catalog_root))
         plan = json.loads(Path(args.plan).read_text(encoding="utf-8"))
-        payload = AuditEngine(truth_loader, majors_loader=majors_loader).audit_plan(
-            args.province, plan
-        )
+        try:
+            payload = AuditEngine(truth_loader, majors_loader=majors_loader).audit_plan(
+                args.province, plan
+            )
+        except UnsupportedProvinceError as exc:
+            return _emit(_unsupported_province_payload(exc), args.json)
         return _emit(payload, args.json)
 
     if args.command == "doctor":
