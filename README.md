@@ -6,7 +6,7 @@
 
 > 一套面向人工服务运营的高考志愿填报系统：管理后台、订单/分享/渠道同步、AI 审核链路已成形；用户端 Web 自助闭环仍在推进中。
 >
-> ⚠️ 架构真相（2026-07-08 起）：后端渲染的公开 HTML 前端已整体删除。`/`、`/pricing`、`/checkout/*`、`/privacy`、`/service-terms`、`/portal/*`、`/pay/*` 等 GET 页面现返回 404；FastAPI 只保留 `/health`、`/docs`、`/api/*` 与后台 `/admin/*`、`/dashboard`。**用户端前端真相是 `apps/web`（React/Vite）**，本地 Gitea 占用 3000 时建议跑 `127.0.0.1:3001`。详见 `docs/LEGACY_BACKEND_FRONTEND_REMOVAL_2026-07-08.md`。
+> ⚠️ 架构真相（2026-07-08 起）：后端渲染的公开 HTML 前端已整体删除。`/`、`/pricing`、`/checkout/*`、`/privacy`、`/service-terms`、`/portal/*`、`/pay/*` 等 GET 页面现返回 404；FastAPI 只保留 `/health`、`/docs`、`/openapi.json`、`/api/*`、后台 `/admin/login`、`/admin/*`、`/dashboard`，以及公开分享页 `GET /s/{code}`。**用户端前端真相是 `apps/web`（React/Vite）**，本地 Gitea 占用 3000 时建议跑 `127.0.0.1:3001`。详见 `docs/LEGACY_BACKEND_FRONTEND_REMOVAL_2026-07-08.md`。
 >
 > 当前真相源：
 > - `docs/CURRENT_STATE.md`（当前入口）
@@ -18,7 +18,7 @@
 > 6/13~7/7 期间的所有 review / closeout / active board 已降级为历史快照，仅作审计参考，不再代表当前状态。
 >
 > 当前项目定位：人工服务运营增强系统；用户端 Web 自助闭环仅为本地 MVP/目标态，不是完整用户端 Web 自助产品。
-> 当前状态（2026-09-20 复核）：后端 `scripts/dev-verify.sh` 通过；前端 typecheck/lint/test/build 通过；E2E 全 5 项目 120 passed / 0 failed；线上真实支付/域名/真实流量 acceptance 仍未完成，不得宣称生产级完成。
+> 当前状态（2026-09-20 复核）：后端 `scripts/dev-verify.sh` 通过；前端 typecheck/lint/test/build 通过；Playwright 默认 E2E 全 4 项目（chromium/webkit/firefox/mobile-chrome）120 passed / 4 skipped / 0 failed；real-backend smoke 断言陈旧、默认被跳过（详见 `docs/CURRENT_STATE.md`）；线上真实支付/域名/真实流量 acceptance 仍未完成，不得宣称生产级完成。
 
 ## 📋 项目简介
 
@@ -317,7 +317,7 @@ T6.1 阶段 `/api/stats/orders` 为占位端点（`_stub=True`）。T6.2 接入�
 | ---- | ---------------------- | ---- | ------------------------------------------- |
 | GET  | `/api/stats/dashboard` | JWT  | 一站式仪表盘 payload（汇总 + 分布 + 趋势）  |
 | GET  | `/api/stats/orders`    | JWT  | 订单维度统计（沿用 T6.1 stub 字段名）       |
-| GET  | `/dashboard`           | 公开 | 极简仪表盘页面（登录后拉取 dashboard JSON） |
+| GET  | `/dashboard`           | admin JWT | 极简仪表盘页面（未登录跳转/401） |
 
 **配置**
 
@@ -475,4 +475,4 @@ T6.4 在已有 `data/orders` DAO 与状态机之上补齐管理后台写路径�
 ---
 
 **生成时间**：2026年6月11日  
-**当前版本**：v2.0
+**当前版本**：v2.1.9
