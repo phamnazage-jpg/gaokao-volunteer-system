@@ -546,7 +546,11 @@ def upload_order_attachment(
                 detail=f"too many attachments: max {settings.portal_upload_max_files}",
             )
         for file in files:
-            raw = file.file.read()
+            # 先按上限 +1 字节读取，超限立即 413，避免把整个大文件读进内存。
+            max_bytes = settings.portal_upload_max_bytes
+            raw = file.file.read(max_bytes + 1)
+            if len(raw) > max_bytes:
+                raise HTTPException(status_code=413, detail="attachment too large")
             attachment = _store_portal_attachment(
                 order_id=order.id,
                 upload_name=file.filename or "upload.bin",
