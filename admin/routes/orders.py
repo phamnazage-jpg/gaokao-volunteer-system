@@ -40,6 +40,7 @@ from data.orders.deletion_service import (
 from data.orders.intake_store import IntakeStore
 from data.orders.models import Order, generate_order_id, utc_now_iso
 from data.orders.state_machine import InvalidStateTransition, next_states
+from data.payments.dao import PaymentDAO
 
 
 def _parse_iso_utc(raw: Optional[str]) -> Optional[datetime]:
@@ -702,6 +703,44 @@ def create_dev_seed_order(
     }
 
 
+def _transition_to_refunded(
+    dao: OrdersDAO, order_id: str, *, actor: str, reason: str
+) -> Order:
+    """订单退款时同步 payments 状态，避免 order=refunded / payment=paid 不一致。
+
+    - 有 paid 支付：同一连接内把 payment 置 refunded 并流转订单（幂等）。
+    - 支付已 refunded：幂等补齐订单状态。
+    - 支付非 paid：拒绝（409 语义），要求先处理渠道退款。
+    - 无支付记录（手工单）：仅本地流转，reason 标记 manual_no_payment。
+
+    注意：当前未调用真实渠道退款 API，渠道资金退回仍需人工处理。
+    """
+    payments = PaymentDAO.from_connection(dao.conn)
+    payment = payments.get_by_order(order_id)
+    if payment is None:
+        return dao.transition_status(
+            order_id, "refunded", actor=actor, reason=f"{reason}:manual_no_payment"
+        )
+    if payment.status == "refunded":
+        order = dao.get(order_id)
+        if order.status != "refunded":
+            order = dao.transition_status(
+                order_id, "refunded", actor=actor, reason=f"{reason}:idempotent"
+            )
+        return order
+    if payment.status != "paid":
+        raise BusinessError(
+            DATA_VALIDATION_FAILED,
+            detail={
+                "reason": "payment is not refundable",
+                "payment_status": payment.status,
+            },
+        )
+    with dao.transaction():
+        payments.update_status(payment.id, status="refunded", refund_reason=reason)
+        return dao.transition_status(order_id, "refunded", actor=actor, reason=reason)
+
+
 @router.patch(
     "/{order_id}",
     response_model=OrderMutationResponse,
@@ -769,12 +808,20 @@ def patch_order(
                                 "required_intake_status": "submitted",
                             },
                         )
-                order = dao.transition_status(
-                    order_id,
-                    payload.to_status,
-                    actor=current_user.username,
-                    reason=payload.reason or f"admin_transition:{payload.to_status}",
-                )
+                if payload.to_status == "refunded":
+                    order = _transition_to_refunded(
+                        dao,
+                        order_id,
+                        actor=current_user.username,
+                        reason=payload.reason or "admin_transition:refunded",
+                    )
+                else:
+                    order = dao.transition_status(
+                        order_id,
+                        payload.to_status,
+                        actor=current_user.username,
+                        reason=payload.reason or f"admin_transition:{payload.to_status}",
+                    )
             except OrderNotFound as exc:
                 raise _business_error_for_lookup(order_id) from exc
             except InvalidStateTransition as exc:

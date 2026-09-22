@@ -435,6 +435,28 @@ def test_patch_refund_flow_appends_history(client, auth_headers, settings):
     assert body["available_next_statuses"] == []
 
 
+def test_patch_refund_syncs_payment_status(client, auth_headers, settings):
+    """订单退款必须同步 payments 状态，避免 order=refunded / payment=paid 不一致。"""
+    from admin.tests.order_test_helpers import _mark_paid
+    from data.payments.dao import PaymentDAO
+
+    created = _seed_order(settings, id="GKO-20260612-REFUND-SYNC")
+    _mark_paid(settings, created)
+
+    resp = client.patch(
+        f"/api/orders/{created.id}",
+        headers=auth_headers,
+        json={"to_status": "refunded", "reason": "manual_refund"},
+    )
+
+    assert resp.status_code == 200, resp.text
+    assert resp.json()["order"]["status"] == "refunded"
+    with OrdersDAO.connect(settings.orders_db_path) as dao:
+        payment = PaymentDAO.from_connection(dao.conn).get_by_order(created.id)
+    assert payment is not None
+    assert payment.status == "refunded"
+
+
 def test_patch_invalid_transition_returns_conflict(client, auth_headers, settings):
     created = _seed_order(settings, id="GKO-20260612-CONFLICT")
 
