@@ -8,6 +8,7 @@ from FastAPI OpenAPI instead of drifting as hand-written client code.
 from __future__ import annotations
 
 import base64
+import os
 import secrets
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -22,6 +23,29 @@ from admin.config import Settings, get_settings_dep
 from admin.db import AdminUser
 from data.majors_catalog.loader import MajorsCatalogLoader
 from data.share.short_link import ShortLinkService, build_url
+
+
+_STORE_MAX_ENTRIES = int(os.environ.get("GAOKAO_REACT_STORE_MAX_ENTRIES", "2000"))
+
+
+class _BoundedStore(dict):
+    """容量受限的内存 store，防止匿名写入导致进程内存无限增长。
+
+    超过上限时按插入顺序淘汰最早条目（FIFO）。
+
+    注意：这是匿名 MVP 的 DoS 缓解；按用户/会话的数据隔离仍是后续设计项。
+    """
+
+    def __init__(self, max_size: int | None = None) -> None:
+        super().__init__()
+        self._max_size = max_size if max_size is not None else _STORE_MAX_ENTRIES
+
+    def __setitem__(self, key: object, value: object) -> None:
+        if key not in self and len(self) >= self._max_size:
+            oldest = next(iter(self), None)
+            if oldest is not None:
+                super().__delitem__(oldest)
+        super().__setitem__(key, value)
 
 
 router = APIRouter(prefix="/api", tags=["react-sprint3"])
@@ -417,7 +441,7 @@ _ONE_PIXEL_PNG = base64.b64decode(
 def _consultation_store(request: Request) -> dict[str, ConsultationDetailResponse]:
     store = getattr(request.app.state, "react_consultations", None)
     if not isinstance(store, dict):
-        store = {}
+        store = _BoundedStore()
         request.app.state.react_consultations = store
     return store
 
@@ -466,7 +490,7 @@ def _sample_plan(plan_id: str = "plan-001") -> PlanResponse:
 def _audit_store(request: Request) -> dict[str, AuditResponse]:
     store = getattr(request.app.state, "react_audits", None)
     if not isinstance(store, dict):
-        store = {}
+        store = _BoundedStore()
         request.app.state.react_audits = store
     return store
 
@@ -514,7 +538,7 @@ def _share_trend(stats: dict[str, Any] | None) -> list[AdminShareLinkTrendPoint]
 def _plan_store(request: Request) -> dict[str, PlanResponse]:
     store = getattr(request.app.state, "react_plans", None)
     if not isinstance(store, dict):
-        store = {}
+        store = _BoundedStore()
         request.app.state.react_plans = store
     return store
 
@@ -711,7 +735,7 @@ def _now_iso() -> str:
 def _review_store(request: Request) -> dict[str, ReviewStatusResponse]:
     store = getattr(request.app.state, "react_sprint3_reviews", None)
     if not isinstance(store, dict):
-        store = {}
+        store = _BoundedStore()
         request.app.state.react_sprint3_reviews = store
     return store
 
@@ -719,7 +743,7 @@ def _review_store(request: Request) -> dict[str, ReviewStatusResponse]:
 def _poster_store(request: Request) -> dict[str, PosterStatusResponse]:
     store = getattr(request.app.state, "react_sprint4_posters", None)
     if not isinstance(store, dict):
-        store = {}
+        store = _BoundedStore()
         request.app.state.react_sprint4_posters = store
     return store
 
