@@ -71,21 +71,16 @@ _ERRORS: list = []
 
 
 def _eq(actual, expected, msg=""):
-    global _PASS, _FAIL
-    if actual == expected:
-        _PASS += 1
-    else:
-        _FAIL += 1
-        _ERRORS.append(f"FAIL: {msg or 'eq'}: {actual!r} != {expected!r}")
+    # 必须 raise：否则 pytest 下断言失败仍然显示通过（fail-open）。
+    global _PASS
+    assert actual == expected, f"{msg or 'eq'}: {actual!r} != {expected!r}"
+    _PASS += 1
 
 
 def _truthy(v, msg):
-    global _PASS, _FAIL
-    if v:
-        _PASS += 1
-    else:
-        _FAIL += 1
-        _ERRORS.append(f"FAIL: {msg}: {v!r}")
+    global _PASS
+    assert v, f"{msg}: {v!r}"
+    _PASS += 1
 
 
 def _has(d, key, msg):

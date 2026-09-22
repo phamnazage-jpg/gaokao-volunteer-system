@@ -73,36 +73,28 @@ _ERRORS: list = []
 
 
 def _eq(a, b, msg=""):
-    global _PASS, _FAIL
-    if a == b:
-        _PASS += 1
-    else:
-        _FAIL += 1
-        _ERRORS.append(f"FAIL: {msg or 'equality'}: {a!r} != {b!r}")
+    # 必须 raise：否则 pytest 下断言失败仍然显示通过（fail-open）。
+    global _PASS
+    assert a == b, f"{msg or 'equality'}: {a!r} != {b!r}"
+    _PASS += 1
 
 
 def _truthy(v, msg):
-    global _PASS, _FAIL
-    if v:
-        _PASS += 1
-    else:
-        _FAIL += 1
-        _ERRORS.append(f"FAIL: {msg}: {v!r}")
+    global _PASS
+    assert v, f"{msg}: {v!r}"
+    _PASS += 1
 
 
 def _raises(fn, exc_type, msg):
-    global _PASS, _FAIL
+    global _PASS
     try:
         fn()
     except exc_type:
         _PASS += 1
         return
     except Exception as e:
-        _FAIL += 1
-        _ERRORS.append(f"FAIL: {msg}: expected {exc_type}, got {type(e).__name__}: {e}")
-        return
-    _FAIL += 1
-    _ERRORS.append(f"FAIL: {msg}: no exception raised")
+        raise AssertionError(f"{msg}: expected {exc_type}, got {type(e).__name__}: {e}") from e
+    raise AssertionError(f"{msg}: no exception raised")
 
 
 # ---------------------------------------------------------------------------
