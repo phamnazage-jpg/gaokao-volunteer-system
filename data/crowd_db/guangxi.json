@@ -1558,5 +1558,16 @@
         "bachelor_score_line": 398
       }
     }
+  },
+  "official_evidence": {
+    "publisher": "广西壮族自治区招生考试院",
+    "url": "https://www.gxeea.cn/2026yfyd/index.html",
+    "doc_title": "2026年广西普通高考一分一档查询（含录取控制分数线）",
+    "fetched_at": "2026-09-22",
+    "verified_by": "agent:opencode",
+    "fields_verified": [
+      "bachelor_score_line",
+      "score_line_at_600"
+    ]
   }
 }
