@@ -18,5 +18,16 @@ export default defineConfig({
     css: false,
     include: ['src/**/*.{test,spec}.{ts,tsx}'],
     exclude: ['**/node_modules/**', '**/dist/**', '**/e2e/**'],
+    coverage: {
+      provider: 'v8',
+      reporter: ['text-summary'],
+      // 覆盖率门禁（ratchet）：略低于当前水位，防止回退；随覆盖率提升逐步上调。
+      thresholds: {
+        statements: 84,
+        branches: 80,
+        functions: 80,
+        lines: 84,
+      },
+    },
   },
 });

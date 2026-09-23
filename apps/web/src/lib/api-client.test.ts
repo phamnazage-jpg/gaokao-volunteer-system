@@ -152,4 +152,25 @@ describe('apiClient error handling', () => {
     const headers = calls[0][1].headers as Record<string, string>;
     expect(headers.Authorization).toBeUndefined();
   });
+
+  it('clears the admin session when the backend returns 401', async () => {
+    useUserStore.getState().setAdminSession({
+      username: 'admin',
+      accessToken: 'jwt-token',
+      tokenType: 'bearer',
+      expiresIn: 3600,
+    });
+    const fetchMock = vi.fn().mockResolvedValue(
+      new Response(JSON.stringify({ code: 'E01202', message: 'invalid token' }), {
+        status: 401,
+        headers: { 'Content-Type': 'application/json' },
+      }),
+    );
+    vi.stubGlobal('fetch', fetchMock);
+
+    await expect(apiClient.get('/admin/orders', z.object({ ok: z.boolean() }))).rejects.toBeInstanceOf(HttpError);
+
+    expect(useUserStore.getState().isLoggedIn).toBe(false);
+    expect(useUserStore.getState().token).toBeNull();
+  });
 });

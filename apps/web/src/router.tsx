@@ -18,17 +18,13 @@ import { AboutPage } from './pages/AboutPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 import { PortalPage } from './pages/PortalPage';
 import { AdminLoginPage } from './pages/admin/LoginPage';
-import { AdminDashboardPage } from './pages/admin/DashboardPage';
 import { ForbiddenPage } from './pages/admin/ForbiddenPage';
 import { AdminOrdersPage } from './pages/admin/OrdersPage';
 import { AdminOrderDetailPage } from './pages/admin/OrderDetailPage';
 import { AdminCasesPage } from './pages/admin/CasesPage';
 import { AdminCaseDetailPage } from './pages/admin/CaseDetailPage';
-import { AdminShareLinkDetailPage } from './pages/admin/ShareLinkDetailPage';
 import { AdminShareLinksPage } from './pages/admin/ShareLinksPage';
 import { AdminPostersPage } from './pages/admin/PostersPage';
-import { AdminScoreLinesPage } from './pages/admin/ScoreLinesPage';
-import { AdminRankEstimatorPage } from './pages/admin/RankEstimatorPage';
 import { AdminMajorsPage } from './pages/admin/MajorsPage';
 import { AdminSchoolsPage } from './pages/admin/SchoolsPage';
 import { AdminErrorPage } from './pages/admin/ErrorPage';
@@ -41,6 +37,11 @@ const ShareDialogPage = lazy(() => import('./pages/ShareDialogPage').then((m) =>
 const DataQueryPage = lazy(() => import('./pages/DataQueryPage').then((m) => ({ default: m.DataQueryPage })));
 const ReviewPage = lazy(() => import('./pages/ReviewPage').then((m) => ({ default: m.ReviewPage })));
 const PosterPreviewPage = lazy(() => import('./pages/PosterPreviewPage').then((m) => ({ default: m.PosterPreviewPage })));
+// 图表页（recharts / chart-vendor）改为懒加载，避免公开入口预加载 100KB+ 图表库。
+const AdminDashboardPage = lazy(() => import('./pages/admin/DashboardPage').then((m) => ({ default: m.AdminDashboardPage })));
+const AdminShareLinkDetailPage = lazy(() => import('./pages/admin/ShareLinkDetailPage').then((m) => ({ default: m.AdminShareLinkDetailPage })));
+const AdminScoreLinesPage = lazy(() => import('./pages/admin/ScoreLinesPage').then((m) => ({ default: m.AdminScoreLinesPage })));
+const AdminRankEstimatorPage = lazy(() => import('./pages/admin/RankEstimatorPage').then((m) => ({ default: m.AdminRankEstimatorPage })));
 
 const routes: RouteObject[] = [
   {

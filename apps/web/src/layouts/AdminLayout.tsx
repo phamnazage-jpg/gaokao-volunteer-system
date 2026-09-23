@@ -2,10 +2,12 @@ import { Suspense } from 'react';
 import { ErrorBoundary } from 'react-error-boundary';
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { FormattedMessage, useIntl } from 'react-intl';
+import { useQueryClient } from '@tanstack/react-query';
 import { BarChart3, Database, FileText, Home, Link2, LogOut, School, ShieldCheck, TrendingUp, Users } from 'lucide-react';
 import { LocaleSwitcher } from '@/components/shared/LocaleSwitcher';
 import { RouteFallback } from '@/components/shared/RouteFallback';
 import { ThemeToggle } from '@/components/shared/ThemeToggle';
+import { clearPersistedQueryCache } from '@/lib/query-client';
 import { AdminErrorPage } from '@/pages/admin/ErrorPage';
 import { useUserStore } from '@/stores/user';
 
@@ -28,8 +30,11 @@ export function AdminLayout() {
   const navigate = useNavigate();
   const userName = useUserStore((state) => state.name);
   const logout = useUserStore((state) => state.logout);
+  const queryClient = useQueryClient();
 
   const handleLogout = (): void => {
+    queryClient.clear();
+    clearPersistedQueryCache();
     logout();
     void navigate('/admin/login', { replace: true });
   };

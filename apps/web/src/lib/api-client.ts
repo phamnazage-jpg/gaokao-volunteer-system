@@ -64,7 +64,12 @@ function isWriteMethod(method: RequestOptions<unknown>['method']): boolean {
 
 function getActiveAuthorizationHeader(): string | undefined {
   const { token, tokenType, tokenExpiresAt } = useUserStore.getState();
-  if (!token || !tokenExpiresAt || tokenExpiresAt <= Date.now()) {
+  if (!token || !tokenExpiresAt) {
+    return undefined;
+  }
+  if (tokenExpiresAt <= Date.now()) {
+    // 令牌已过期：清会话，让 RequireAuth 重定向到登录页，避免页面假装仍已登录。
+    useUserStore.getState().logout();
     return undefined;
   }
   const scheme = (tokenType ?? 'bearer').toLowerCase() === 'bearer' ? 'Bearer' : tokenType;
@@ -131,6 +136,10 @@ async function request<TResponse, TBody = unknown>(
   const res = await fetch(`${BASE_URL}${path}`, init);
 
   if (!res.ok) {
+    if (res.status === 401) {
+      // 会话失效/被吊销：清空本地会话，触发全局重定向到登录页。
+      useUserStore.getState().logout();
+    }
     let errorBody: { code?: string; message?: string; details?: unknown } = {};
     try {
       errorBody = (await res.json()) as { code?: string; message?: string; details?: unknown };

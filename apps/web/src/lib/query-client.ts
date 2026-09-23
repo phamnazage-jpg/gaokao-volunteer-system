@@ -27,3 +27,11 @@ export function createLocalStoragePersister(storage: Storage) {
     key: `gaokao-query-cache::${queryPersistenceBuster}`,
   });
 }
+
+/** 移除 localStorage 中持久化的 QueryCache（登出时调用，避免后台 PII 残留）。 */
+export function clearPersistedQueryCache(): void {
+  if (typeof window === 'undefined') {
+    return;
+  }
+  window.localStorage.removeItem(`gaokao-query-cache::${queryPersistenceBuster}`);
+}

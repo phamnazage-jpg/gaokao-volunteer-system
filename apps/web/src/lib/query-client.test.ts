@@ -2,6 +2,7 @@ import { describe, expect, it, beforeEach } from 'vitest';
 import { persistQueryClientRestore, persistQueryClientSave } from '@tanstack/react-query-persist-client';
 import {
   QUERY_CACHE_MAX_AGE_MS,
+  clearPersistedQueryCache,
   createAppQueryClient,
   createLocalStoragePersister,
   queryPersistenceBuster,
@@ -34,8 +35,7 @@ describe('query persistence config', () => {
     expect(persister.removeClient).toEqual(expect.any(Function));
   });
 
-  it('restores cached queries for five existing modules after a refresh', async () => {
-    const sourceClient = createAppQueryClient();
+  it('restores cached queries for five existing modules after a refresh', async () => {    const sourceClient = createAppQueryClient();
     const persister = createLocalStoragePersister(window.localStorage);
 
     const cachedQueries = [
@@ -67,5 +67,23 @@ describe('query persistence config', () => {
     for (const [key, value] of cachedQueries) {
       expect(restoredClient.getQueryData(key)).toEqual(value);
     }
+  });
+
+  it('clears the persisted query cache (logout hygiene)', async () => {
+    const client = createAppQueryClient();
+    const persister = createLocalStoragePersister(window.localStorage);
+    client.setQueryData(planKeys.list(), { plans: [{ id: 'plan-1', title: '方案' }], total: 1 });
+    await persistQueryClientSave({
+      queryClient: client,
+      persister,
+      buster: queryPersistenceBuster,
+    });
+
+    const storageKey = `gaokao-query-cache::${queryPersistenceBuster}`;
+    expect(window.localStorage.getItem(storageKey)).not.toBeNull();
+
+    clearPersistedQueryCache();
+
+    expect(window.localStorage.getItem(storageKey)).toBeNull();
   });
 });

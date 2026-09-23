@@ -55,7 +55,6 @@ export default defineConfig({
           'state-vendor': ['zustand'],
           'form-vendor': ['react-hook-form', '@hookform/resolvers', 'zod'],
           'markdown-vendor': ['react-markdown', 'rehype-sanitize', 'remark-gfm'],
-          'chart-vendor': ['recharts'],
           'qrcode-vendor': ['qrcode.react'],
           'icons-vendor': ['lucide-react'],
         },
