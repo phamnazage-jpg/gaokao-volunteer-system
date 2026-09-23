@@ -45,14 +45,22 @@ class AuditEngine:
         issues: list[dict[str, object]] = []
         snapshot = self.get_province_snapshot(province)
         issues.extend(self._validate_province_rules(snapshot, plan))
+        # 动态反映真实执行的检查，避免把未执行的 majors_catalog 也报成已执行。
+        executed: list[str] = ["province_rules"]
+        not_executed: list[str] = ["crowd_risk", "overall_score"]
         if self._majors_loader is not None:
             issues.extend(self._validate_majors(plan))
+            executed.append("majors_catalog")
+        else:
+            not_executed.append("majors_catalog")
         return {
             "province": province,
             "overall_pass": not issues,
             "issues": issues,
-            "checks_executed": ["province_rules", "majors_catalog"],
-            "checks_not_executed": ["crowd_risk", "overall_score"],
+            "checks_executed": executed,
+            "checks_not_executed": sorted(not_executed),
+            # 省份规则目前仅实现 max_volunteers 一项校验，显式声明避免误导。
+            "province_rules_evaluated": ["max_volunteers"],
         }
 
     def _validate_province_rules(
