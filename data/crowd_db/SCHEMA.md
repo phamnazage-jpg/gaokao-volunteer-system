@@ -232,8 +232,8 @@
 }
 ```
 
-**当前状态（2026-09-22）**：31 省均无结构化 `official_evidence` → 全部 `manual`，
-故只能表述为「A级（数据充分），待官方复核」。
+**当前状态（2026-09-22）**：湖南已补结构化 `official_evidence`（分数线/600+人数）→ `cross_checked`；
+其余 30 省无证据 → `manual`。故对外表述为「A级（数据充分）」，仅湖南为「部分官方核验」。
 
 一致性门禁：`scripts/check_crowd_db_official_evidence.py`（`dev-verify` 执行）——
 声明 `official_release` 却无完整证据的省份会 FAIL，防止"静默升级"。

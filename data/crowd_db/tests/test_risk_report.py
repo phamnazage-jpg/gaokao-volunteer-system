@@ -176,9 +176,9 @@ def test_risk_dict_includes_provenance_fields():
     assert r["quality_level"] == "high"
     # C4 方案 C：high 只表示"数据充分"，不等于官方核验
     assert r["quality_label"] == "A级（数据充分）"
-    # D1 试点：湖南 score URL 为 m.163.com（非官方），且无结构化证据 → 仍待官方复核
-    assert r["verification_level"] == "manual"
-    assert r["verification_label"] == "待官方复核"
+    # D1 试点：湖南已补结构化 official_evidence（分数线/600+人数）→ 部分官方核验
+    assert r["verification_level"] == "cross_checked"
+    assert r["verification_label"] == "部分官方核验"
 
 
 def test_compute_verification_level_mapping():

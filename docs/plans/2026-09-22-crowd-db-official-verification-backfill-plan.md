@@ -115,6 +115,18 @@ source_type in {official_cross_checked,cross_checked,...} -> cross_checked (交�
 - 31 省普查：多数 `score_distribution.source_url` 为省考试院官方域名，但至少 7 省使用非官方聚合站
   （`gk100.com` ×4、`163.com` ×3、`eol.cn`、`sina.com.cn` 等）。
 - 结论：**`source_type` 声明不可作为核验依据**。`verification_level` 已改为以结构化
-  `official_evidence` 为准，当前 31 省全 `manual`。
+  `official_evidence` 为准；D1 后湖南 `cross_checked`，其余 30 省 `manual`。
 - D1 首批需处理：把非官方 `score_distribution.source_url` 换为省考试院官方链接，并补
   `official_evidence`。
+
+### D1 湖南试点结果（2026-09-22，已完成）
+- 官方来源核实：`https://www.hunan.gov.cn/hnszf/hnyw/zwdt/202606/t20260626_34013590.html`
+  （湖南省人民政府门户网站，2026-06-26）载明：历史本科 446、物理本科 400、专科 200；
+  600+ 历史 2139、物理 18876 —— 与 `hunan.json` 的 `bachelor_score_line` /
+  `score_line_at_600` 完全一致。
+- 变更：修正湖南 `score_distribution.source_url`（m.163.com → 官方 gov 页）；
+  新增顶层 `official_evidence`（`verified_by: agent:opencode`，
+  `fields_verified: [bachelor_score_line, score_line_at_600]`）。
+- 结果：湖南 `verification_level=cross_checked`（推荐项仍人工，故非 official）；
+  `verification_counts = {manual: 30, cross_checked: 1}`。
+- 下一步 D2：按同法补高密度省（每省需真实抓取官方页并核对数值）。
