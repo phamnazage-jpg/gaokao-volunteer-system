@@ -102,6 +102,20 @@ def test_coverage_gate_ignores_docs_and_admin_tests_in_ratio(tmp_path):
             <line number=\"10\" hits=\"0\"/>
           </lines>
         </class>
+        <class name=\"AdminRoutes\" filename=\"admin/routes/orders.py\" line-rate=\"0.70\">
+          <lines>
+            <line number=\"1\" hits=\"1\"/>
+            <line number=\"2\" hits=\"1\"/>
+            <line number=\"3\" hits=\"1\"/>
+            <line number=\"4\" hits=\"1\"/>
+            <line number=\"5\" hits=\"1\"/>
+            <line number=\"6\" hits=\"1\"/>
+            <line number=\"7\" hits=\"1\"/>
+            <line number=\"8\" hits=\"0\"/>
+            <line number=\"9\" hits=\"0\"/>
+            <line number=\"10\" hits=\"0\"/>
+          </lines>
+        </class>
         <class name=\"SpecChecker\" filename=\"gaokao-spec-checker/scripts/spec_checker_v2.py\" line-rate=\"1.0\">
           <lines>
             <line number=\"1\" hits=\"1\"/>

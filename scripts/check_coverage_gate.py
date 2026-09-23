@@ -5,6 +5,11 @@ Single source of truth for the coverage gate.
 CI workflow, dev-verify, and codecov all read this file (or
 the same OVERALL_MIN / CORE_MIN constants) so the gate no
 longer diverges across surfaces.
+
+包含三档：
+- overall（全局下限）
+- core（既有 100% 口径，保持不变）
+- critical（主链路模块的防回退 ratchet：admin routes / payments / orders / auth）
 """
 
 from __future__ import annotations
@@ -24,6 +29,11 @@ CORE_FILE_KEYS = tuple(
     path.removeprefix("skills/")
     for path in CORE_FILES
 )
+# 主链路 critical 覆盖率 ratchet 下限（低于当前水位，只防回退；不改变 core 口径）。
+# coverage.xml 的 filename 是相对各 --cov 根的路径，故用 routes/ payments/ orders/ + auth.py。
+CRITICAL_MIN = 0.81
+CRITICAL_PATH_PREFIXES = ("routes/", "payments/", "orders/")
+CRITICAL_EXACT = ("auth.py",)
 IGNORED_PATH_PREFIXES = (
     "tests/",
     "admin/tests/",
@@ -60,6 +70,22 @@ def _should_ignore(filename: str) -> bool:
 
 def _line_count(cls: ET.Element) -> int:
     return len(cls.findall("./lines/line"))
+
+
+def _is_critical(filename: str) -> bool:
+    normalized = _normalize_path(filename)
+    if _should_ignore(normalized):
+        return False
+    # 兼容两种覆盖率路径写法：真实 coverage.xml 用 `routes/...`，
+    # 部分测试夹具用 `admin/routes/...`。
+    candidates = (normalized, normalized.removeprefix("admin/"))
+    if any(candidate in CRITICAL_EXACT for candidate in candidates):
+        return True
+    return any(
+        candidate.startswith(prefix)
+        for candidate in candidates
+        for prefix in CRITICAL_PATH_PREFIXES
+    )
 
 
 def main(argv: list[str]) -> int:
@@ -109,6 +135,23 @@ def main(argv: list[str]) -> int:
 
     core = core_covered_lines / core_lines if core_lines else 0.0
 
+    critical_classes = [
+        cls
+        for cls in application_classes
+        if _is_critical(cls.attrib.get("filename", ""))
+    ]
+    if not critical_classes:
+        print(
+            "coverage gate failed: no critical-path coverage entries found",
+            file=sys.stderr,
+        )
+        return 2
+    critical_lines = sum(_line_count(cls) for cls in critical_classes)
+    critical_covered_lines = sum(
+        float(cls.attrib["line-rate"]) * _line_count(cls) for cls in critical_classes
+    )
+    critical = critical_covered_lines / critical_lines if critical_lines else 0.0
+
     failures: list[str] = []
     if overall < OVERALL_MIN:
         failures.append(
@@ -118,10 +161,15 @@ def main(argv: list[str]) -> int:
         failures.append(
             f"core coverage {_format_percent(core)} < required {_format_percent(CORE_MIN)}"
         )
+    if critical < CRITICAL_MIN:
+        failures.append(
+            f"critical coverage {_format_percent(critical)} < ratchet {_format_percent(CRITICAL_MIN)}"
+        )
 
     print(
         "coverage gate summary: "
-        f"overall={_format_percent(overall)}, core={_format_percent(core)}"
+        f"overall={_format_percent(overall)}, core={_format_percent(core)}, "
+        f"critical={_format_percent(critical)}"
     )
     if failures:
         print("coverage gate failed:", file=sys.stderr)

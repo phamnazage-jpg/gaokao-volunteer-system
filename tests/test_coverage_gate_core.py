@@ -274,3 +274,69 @@ def test_dev_verify_and_ci_use_the_same_threshold_as_gate():
     assert re.search(r"target:\s*100%", codecov) is not None
     assert "skills/gaokao-spec-checker/.*" in codecov
     assert "skills/gaokao-college-advisor/.*" in codecov
+
+
+# ---------------------------------------------------------------------------
+# critical 覆盖率 ratchet：主链路模块防回退（不改 core=100% 口径）
+# ---------------------------------------------------------------------------
+
+
+def _load_gate_module() -> ModuleType:
+    return _load_module("coverage_gate_under_test", GATE_SCRIPT)
+
+
+def _write_coverage_xml(tmp_path: Path, classes: dict[str, tuple[str, int]]) -> Path:
+    core_files = [
+        "skills/gaokao-spec-checker/scripts/spec_checker_v2.py",
+        "skills/gaokao-college-advisor/scripts/gaokao_visual_report.py",
+    ]
+    entries = {name: (rate, lines) for name, (rate, lines) in classes.items()}
+    for core in core_files:
+        entries.setdefault(core, ("1.0", 20))
+    body = ['<?xml version="1.0" ?><coverage><packages><package name="p"><classes>']
+    for name, (rate, n_lines) in entries.items():
+        lines = "".join(f'<line number="{i + 1}" hits="1"/>' for i in range(n_lines))
+        body.append(
+            f'<class filename="{name}" line-rate="{rate}"><lines>{lines}</lines></class>'
+        )
+    body.append("</classes></package></packages></coverage>")
+    path = tmp_path / "coverage.xml"
+    path.write_text("".join(body), encoding="utf-8")
+    return path
+
+
+def test_critical_ratchet_constant_and_classifier():
+    gate = _load_gate_module()
+
+    assert 0.0 < gate.CRITICAL_MIN < gate.CORE_MIN
+    assert gate.CRITICAL_MIN <= gate.OVERALL_MIN + 0.05
+
+    assert gate._is_critical("routes/orders.py")
+    assert gate._is_critical("payments/service.py")
+    assert gate._is_critical("orders/dao.py")
+    assert gate._is_critical("auth.py")
+    # 测试 / 非主链路不应计入 critical
+    assert not gate._is_critical("orders/tests/test_dao.py")
+    assert not gate._is_critical("tests/test_routes.py")
+    assert not gate._is_critical("skills/gaokao-spec-checker/scripts/spec_checker_v2.py")
+
+
+def test_critical_ratchet_passes_above_floor(tmp_path: Path):
+    gate = _load_gate_module()
+    coverage = _write_coverage_xml(
+        tmp_path,
+        {"routes/orders.py": ("0.95", 100), "orders/dao.py": ("0.90", 100), "auth.py": ("0.90", 50)},
+    )
+
+    assert gate.main(["gate", str(coverage)]) == 0
+
+
+def test_critical_ratchet_fails_below_floor(tmp_path: Path):
+    gate = _load_gate_module()
+    coverage = _write_coverage_xml(
+        tmp_path,
+        {"routes/orders.py": ("0.40", 100), "orders/dao.py": ("0.40", 100), "auth.py": ("0.40", 50)},
+    )
+
+    assert gate.main(["gate", str(coverage)]) == 1
+

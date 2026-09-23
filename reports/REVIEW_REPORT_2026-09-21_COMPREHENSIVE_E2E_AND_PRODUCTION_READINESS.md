@@ -318,3 +318,18 @@ curl -s -o /dev/null -w '%{http_code}' -X POST http://127.0.0.1:8010/api/consult
 **验证**：`bash scripts/dev-verify.sh` → exit 0，`1279 passed / 3 skipped`，coverage gate 通过，ruff/mypy 通过；前端 `typecheck`/`lint`/`test:coverage`（331 tests，覆盖率阈值通过）/`build` 全绿。
 
 **仍不得声称**：完整 API 鉴权/用户级隔离（H1）、真实渠道退款、完整 core 覆盖口径、生产级完成、线上 acceptance 完成。
+
+---
+
+## 12. C3 完成 / C4 评估（2026-09-22）
+
+### C3 critical 覆盖率 ratchet —— 已实施
+- `scripts/check_coverage_gate.py` 新增 `CRITICAL_MIN = 0.81`、`CRITICAL_PATH_PREFIXES = ("routes/","payments/","orders/")`、`CRITICAL_EXACT = ("auth.py",)`，对主链路模块计算聚合覆盖率并做防回退检查；不清空/不改动既有 `core=100%` 口径。
+- 门禁输出升级为 `overall / core / critical` 三档；实测 `critical=83.16%`。
+- 新增回归测试：常量与分类器、above-floor 通过、below-floor 失败；并兼容 `admin/` 前缀夹具。
+- 验证：`dev-verify` exit 0，`1282 passed / 3 skipped`。
+
+### C4 crowd_db high 降级影响 —— 已评估，待决策
+- 详见 `reports/CROWD_DB_HIGH_DOWNGRADE_IMPACT_2026-09-22.md`。
+- 结论：31 省 `source_type` 全为 `manual_summary`；若 high 门槛加 `official_release`，**31 省全部降为 usable**，需改 ~8 个测试 + 6 处文档。
+- 推荐 **方案 C（双轴：quality_level 统计丰富度 + verification_level 官方核验）**；次选 A（仅澄清文案）；从严选 B。**未改任何数据，等拍板。**
