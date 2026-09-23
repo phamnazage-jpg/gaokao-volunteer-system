@@ -176,26 +176,44 @@ def test_risk_dict_includes_provenance_fields():
     assert r["quality_level"] == "high"
     # C4 方案 C：high 只表示"数据充分"，不等于官方核验
     assert r["quality_label"] == "A级（数据充分）"
-    assert r["verification_level"] == "manual"
-    assert r["verification_label"] == "待官方复核"
+    # 湖南 score_distribution 为官方 release、推荐项为 manual → 部分官方核验
+    assert r["verification_level"] == "cross_checked"
+    assert r["verification_label"] == "部分官方核验"
 
 
 def test_compute_verification_level_mapping():
-    from data.crowd_db.risk_report import _compute_verification_level
+    from data.crowd_db.risk_report import (
+        _compute_verification_level,
+        official_evidence_problems,
+    )
 
+    complete_evidence = {
+        "publisher": "湖南省教育考试院",
+        "url": "https://jyt.hunan.gov.cn/2026",
+        "doc_title": "2026年招生规定",
+        "fetched_at": "2026-09-22",
+        "verified_by": "reviewer",
+        "fields_verified": ["score_distribution"],
+    }
+    assert _compute_verification_level(
+        {"source_type": "official_release", "official_evidence": complete_evidence}
+    ) == ("official", "官方核验")
+    # 声明 official 但无证据 → 降为 partial
     assert _compute_verification_level({"source_type": "official_release"}) == (
-        "official",
-        "官方核验",
-    )
-    assert _compute_verification_level({"source_type": "cross_checked"}) == (
         "cross_checked",
-        "交叉核验",
+        "部分官方核验",
     )
+    assert _compute_verification_level(
+        {"source_type": "manual_summary", "score_distribution": {"source_type": "official_release"}}
+    ) == ("cross_checked", "部分官方核验")
     assert _compute_verification_level({"source_type": "manual_summary"}) == (
         "manual",
         "待官方复核",
     )
     assert _compute_verification_level({}) == ("unknown", "未知")
+
+    assert official_evidence_problems(complete_evidence) == []
+    assert official_evidence_problems({"url": "ftp://x"}) != []
 
 
 def test_alternatives_remapped_to_school_field():

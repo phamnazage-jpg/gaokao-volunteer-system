@@ -47,15 +47,14 @@ def _build_match(
     *,
     province: str,
     provenance: dict[str, Any],
+    province_data: dict[str, Any],
     score_range: dict[str, Any],
     recommendation: dict[str, Any],
 ) -> dict[str, Any]:
     score_bounds = score_range.get("range") or [None, None]
     normalized = _normalize_source_type(str(provenance.get("source_type") or "derived"))
     quality_level, quality_label = _normalize_quality(provenance.get("confidence"))
-    verification_level, verification_label = _compute_verification_level(
-        {"source_type": provenance.get("source_type")}
-    )
+    verification_level, verification_label = _compute_verification_level(province_data)
     quality_display = (
         f"{quality_label}，{verification_label}"
         if quality_level == "high"
@@ -119,6 +118,7 @@ def find_school_traces(
                     _build_match(
                         province=province,
                         provenance=provenance,
+                        province_data=data,
                         score_range=score_range,
                         recommendation=recommendation,
                     )

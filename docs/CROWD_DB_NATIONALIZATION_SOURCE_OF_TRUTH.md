@@ -10,7 +10,7 @@
 > 历史上"31 省全部 high"被表述为高置信，但 31 省 `source_type` 全为 `manual_summary`，
 > 并无官方核验证据。现拆为两个正交维度：
 > - `quality_level`：统计丰富度（high/usable/low/skeleton），当前 31 省全 high。
-> - `verification_level`：官方核验（official/cross_checked/manual/unknown），当前 31 省全 manual。
+> - `verification_level`：官方核验（official/cross_checked/manual/unknown），当前 31 省全 `cross_checked`（score_distribution 官方 + 推荐项人工）。
 > 因此**不得**再称"31 省高置信"；应称「31 省数据充分（A级），官方核验待补」。
 > 详见 `data/crowd_db/SCHEMA.md` §6.4/§6.6。
 

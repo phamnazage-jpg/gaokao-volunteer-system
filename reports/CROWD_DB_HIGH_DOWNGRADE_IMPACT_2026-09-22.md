@@ -118,3 +118,9 @@ source_type 分布: {'manual_summary': 31}   # 无 official_release
   逐省补官方证据，把 `verification_level` 由 manual 升为 official/cross_checked。
 
 > 未改动任何省份 JSON 数据；31 省仍为 high + manual。
+
+### 6.1 更新（2026-09-22，D0 落地后）
+- `verification_level` 改为证据感知后，当前 31 省实测为 **`cross_checked`（部分官方核验）**：
+  `score_distribution` 为 `official_release`，推荐项为 `manual_summary`。
+- 对外表述：**「A级（数据充分），部分官方核验」**；仅当推荐项也官方化且补全 `official_evidence` 后才可称"官方核验/高置信"。
+- D0 门禁 `scripts/check_crowd_db_official_evidence.py` 已接入 `dev-verify`。

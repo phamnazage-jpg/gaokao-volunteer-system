@@ -116,6 +116,9 @@ run_checks() {
   log "crowd_db quality summary (防漂移监控)"
   python -m data.crowd_db.quality_summary --human
 
+  log "crowd_db official evidence gate (D0)"
+  python scripts/check_crowd_db_official_evidence.py
+
   # P1-7/P1-8: 100-case smoke 作为独立验证步骤，失败不阻断核心门禁
   # 但必须明确输出 PASS/FAIL 状态，不能只 warning
   log "running 100-case smoke e2e (business main chain)"

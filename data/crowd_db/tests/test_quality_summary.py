@@ -29,8 +29,8 @@ def test_build_quality_summary_returns_expected_shape():
     )
     hunan = next(p for p in summary["provinces"] if p["province"] == "湖南")
     assert hunan["quality_level"] == "high"
-    # C4 方案 C：当前湖南为人工整理来源，官方核验待补（D 计划完成后需更新此断言）。
-    assert hunan["verification_level"] == "manual"
+    # C4 方案 C：湖南 score_distribution 官方 + 推荐项人工 → 部分官方核验。
+    assert hunan["verification_level"] == "cross_checked"
 
 
 def test_quality_summary_cli_human_output(capsys):

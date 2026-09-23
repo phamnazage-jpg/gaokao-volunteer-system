@@ -208,16 +208,34 @@
 
 ### 6.6 verification_level（官方核验，与 quality_level 正交）
 
-判定逻辑位于 `data/crowd_db/risk_report.py::_compute_verification_level`，由 `source_type` 推导：
+判定逻辑位于 `data/crowd_db/risk_report.py::_compute_verification_level`，由
+`source_type` + `official_evidence` + `score_distribution.source_type` + `trusted_sources` 推导：
 
-| verification_level | source_type | 含义 | 对外表述 |
+| verification_level | 判定 | 含义 | 对外表述 |
 |---|---|---|---|
-| `official` | `official_release` | 省级官方发布/入口 | 可称"官方核验/高置信" |
-| `cross_checked` | `official_cross_checked` / `cross_checked` / `cross_verified` | 多官方源交叉核验 | "交叉核验" |
-| `manual` | 其它非空（如 `manual_summary`） | 人工整理（含 LLM 平台汇总） | "待官方复核" |
-| `unknown` | 空 | 无来源 | "未知" |
+| `official` | 顶层 `source_type=official_release` **且** `official_evidence` 完整 | 全量官方且带结构化证据 | 可称"官方核验/高置信" |
+| `cross_checked` | 部分字段官方（如 `score_distribution=official_release`）或存在 `province_official` 信任源，或声明官方但证据待补 | 官方+人工混合 / 部分官方 | "部分官方核验" |
+| `manual` | 仅人工整理（如 `manual_summary`） | 无官方来源 | "待官方复核" |
+| `unknown` | 无 `source_type` | 无来源 | "未知" |
 
-**当前状态（2026-09-22）**：31 省全部为 `manual`，故只能表述为「A级（数据充分），待官方复核」。
+`official_evidence` 结构（顶层字段）：
+
+```json
+{
+  "publisher": "省级考试院名称",
+  "url": "https://...",
+  "doc_title": "文件标题",
+  "fetched_at": "YYYY-MM-DD",
+  "verified_by": "负责人",
+  "fields_verified": ["score_distribution"]
+}
+```
+
+**当前状态（2026-09-22）**：31 省 `score_distribution` 为官方 release、推荐项为人工 →
+全部 `cross_checked`，故只能表述为「A级（数据充分），部分官方核验」。
+
+一致性门禁：`scripts/check_crowd_db_official_evidence.py`（`dev-verify` 执行）——
+声明 `official_release` 却无完整证据的省份会 FAIL，防止"静默升级"。
 
 后续补录计划：`docs/plans/2026-09-22-crowd-db-official-verification-backfill-plan.md`。
 

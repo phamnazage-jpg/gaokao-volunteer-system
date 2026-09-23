@@ -177,28 +177,75 @@ def _compute_quality_level(metadata: Optional[Dict[str, Any]]) -> tuple[str, str
 _OFFICIAL_SOURCE_TYPES = {"official_release"}
 _CROSS_CHECKED_SOURCE_TYPES = {"official_cross_checked", "cross_checked", "cross_verified"}
 
+_OFFICIAL_EVIDENCE_REQUIRED_FIELDS = (
+    "publisher",
+    "url",
+    "doc_title",
+    "fetched_at",
+    "verified_by",
+    "fields_verified",
+)
+
+
+def official_evidence_problems(evidence: Any) -> list[str]:
+    """校验 official_evidence 结构；返回问题列表（空表示完整）。"""
+    if not isinstance(evidence, dict):
+        return ["official_evidence 缺失或不是对象"]
+    problems: list[str] = []
+    for field in _OFFICIAL_EVIDENCE_REQUIRED_FIELDS:
+        value = evidence.get(field)
+        if value in (None, "", [], {}):
+            problems.append(f"official_evidence.{field} 缺失")
+    url = evidence.get("url")
+    if isinstance(url, str) and url and not url.startswith(("http://", "https://")):
+        problems.append("official_evidence.url 必须是 http(s) 链接")
+    fields = evidence.get("fields_verified")
+    if fields is not None and not isinstance(fields, list):
+        problems.append("official_evidence.fields_verified 必须是数组")
+    return problems
+
 
 def _compute_verification_level(
-    metadata: Optional[Dict[str, Any]],
+    data: Optional[Dict[str, Any]],
 ) -> tuple[str, str]:
-    """由 source_type 推导官方核验层级。
+    """由 source_type + official_evidence + score_distribution/trusted_sources 推导核验层级。
 
     Returns:
         (verification_level, verification_label)
-        - official: 省级官方发布/入口
-        - cross_checked: 多源交叉核验
-        - manual: 人工整理（含 LLM 平台汇总）
+        - official: 省级官方发布且带结构化证据
+        - cross_checked: 部分字段官方（如 score_distribution）+ 其它人工，或声明官方但证据待补
+        - manual: 纯人工整理（含 LLM 平台汇总）
         - unknown: 无来源
     """
-    if not metadata:
+    if not data:
         return "unknown", "未知"
+
     raw_source_type = str(
-        metadata.get("raw_source_type") or metadata.get("source_type") or ""
+        data.get("raw_source_type") or data.get("source_type") or ""
     ).strip()
-    if raw_source_type in _OFFICIAL_SOURCE_TYPES:
+    evidence = data.get("official_evidence")
+    evidence_complete = isinstance(evidence, dict) and not official_evidence_problems(evidence)
+
+    score_dist = data.get("score_distribution")
+    score_dist = score_dist if isinstance(score_dist, dict) else {}
+    score_dist_source = str(score_dist.get("source_type") or "").strip()
+
+    trusted = data.get("trusted_sources")
+    has_official_trusted = isinstance(trusted, list) and any(
+        isinstance(item, dict) and "official" in str(item.get("kind") or "").lower()
+        for item in trusted
+    )
+
+    if raw_source_type in _OFFICIAL_SOURCE_TYPES and evidence_complete:
         return "official", "官方核验"
-    if raw_source_type in _CROSS_CHECKED_SOURCE_TYPES:
-        return "cross_checked", "交叉核验"
+    if (
+        raw_source_type in _OFFICIAL_SOURCE_TYPES
+        or raw_source_type in _CROSS_CHECKED_SOURCE_TYPES
+        or score_dist_source in _OFFICIAL_SOURCE_TYPES
+        or has_official_trusted
+        or evidence
+    ):
+        return "cross_checked", "部分官方核验"
     if raw_source_type:
         return "manual", "待官方复核"
     return "unknown", "未知"
@@ -222,7 +269,9 @@ def _normalize_provenance(
     # 使用综合判定；优先用 full_data（含 score_ranges），否则退到 metadata
     quality_data = full_data or metadata
     quality_level, quality_label = _compute_quality_level(quality_data)
-    verification_level, verification_label = _compute_verification_level(metadata)
+    verification_level, verification_label = _compute_verification_level(
+        full_data or metadata
+    )
     quality_display = (
         f"{quality_label}，{verification_label}"
         if quality_level == "high"

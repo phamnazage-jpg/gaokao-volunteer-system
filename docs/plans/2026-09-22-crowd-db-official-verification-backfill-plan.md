@@ -11,8 +11,8 @@
 ## 1. 现状（2026-09-22）
 
 - 31 省 `quality_level` 全为 `high`（即统计丰富度达标）。
-- 31 省 `verification_level` 全为 `manual`（`source_type=manual_summary`，来源多为
-  LLM 平台/公开推荐汇总）。
+- 31 省 `verification_level` 全为 `cross_checked`：`score_distribution` 为 `official_release`
+  （官方分数线/一分一段），但推荐项为 `manual_summary`（LLM 平台/公开推荐汇总）。
 - 因此当前对外只能表述为「A级（数据充分），待官方复核」，**不得**称"高置信"。
 
 `verification_level` 推导规则（已实施，见 `data/crowd_db/risk_report.py`）：
@@ -89,3 +89,23 @@ source_type in {official_cross_checked,cross_checked,...} -> cross_checked (交�
 1. D 计划启动时间与负责人？
 2. 是否接受直辖市/自治区在官方入口不足时使用 `cross_checked`（多官方源交叉）？
 3. `official_evidence` 字段命名与存放位置（省份 JSON 顶层还是 metadata 子对象）？
+
+---
+
+## 7. 执行回写（2026-09-22）
+
+### D0 已完成
+- 落地 `official_evidence` schema（顶层字段，见 `data/crowd_db/SCHEMA.md` §6.6）。
+- 新增一致性门禁 `scripts/check_crowd_db_official_evidence.py`：声明 `official_release`
+  却无完整证据的省份 FAIL；并提供 `verification_counts` 分布。已接入 `dev-verify`。
+- `verification_level` 改为**证据感知**（`_compute_verification_level`）：
+  综合 `source_type` + `official_evidence` + `score_distribution.source_type` + `trusted_sources`。
+- 基线实测：`verification_counts = {'cross_checked': 31}`，一致性问题 0。
+- 新增测试 `tests/test_crowd_db_official_evidence.py`（4 例）。
+
+### D1（湖南试点）待办与前提
+- 现状：湖南 `score_distribution=official_release` + 推荐项 `manual_summary` → `cross_checked`。
+- 要升到 `official` 需满足：顶层 `source_type=official_release` **且** 推荐项也来自可核验官方来源，
+  再补完整 `official_evidence`。**仅补 score_distribution 的 URL 不足以 official。**
+- 可选近期动作：为 31 省逐省补 `official_evidence`（至少覆盖 `score_distribution`），
+  使证据结构化、可审计——但 `verification_level` 仍需推荐项官方化后才会变 `official`。
