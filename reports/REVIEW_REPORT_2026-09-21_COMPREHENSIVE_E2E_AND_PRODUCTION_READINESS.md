@@ -297,3 +297,24 @@ curl -s -o /dev/null -w '%{http_code}' -X POST http://127.0.0.1:8010/api/consult
 **未纳入本次 P0（保留为 P1/P2）**：C3（core 覆盖定义）、C4（crowd_db high 门槛）、C5（LLM 覆盖门禁）、C6（checks_executed）、前端 F-H1/H2/H3/H4、H6（real-backend smoke）、H7（Lighthouse）、B1–B11 上线阻断项。
 
 **仍不得声称**：完整 API 鉴权/用户级隔离、真实渠道退款、生产级完成、线上 acceptance 完成。
+
+---
+
+## 11. P1 修复回写（2026-09-22）
+
+| 项 | 状态 | 修复内容 | 证据 |
+|---|---|---|---|
+| F-H1 前端 401/过期 | **已修** | `api-client`：token 过期即 `logout()`；响应 401 时清 admin 会话，RequireAuth 自动重定向；新增测试 | `68ea720` |
+| F-H2 登出残留缓存 | **已修** | 新增 `clearPersistedQueryCache()`；`AdminLayout` 登出执行 `queryClient.clear()` + 移除 localStorage 持久化；新增测试 | `68ea720` |
+| F-H3 图表库入口预加载 | **已修** | Dashboard/ShareLinkDetail/ScoreLines/RankEstimator 改懒加载；移除 `chart-vendor` manualChunk（改由自动共享 chunk 动态加载），入口不再 `modulepreload` recharts | `68ea720` |
+| C6 checks_executed 硬编码 | **已修** | `audit_engine.audit_plan` 动态返回真实执行项；新增 `province_rules_evaluated: ["max_volunteers"]` 显式声明范围 | `9ab7174` |
+| C5 LLM 覆盖门禁假阴性 | **已修** | 门禁改为按 `program_schools` 真实条目数校验；`military_academy` 等空数据须显式豁免并给出原因；新增"未豁免空数据必须失败"回归测试 | `1fbdb97` |
+| P1-6 门禁加固（部分） | **部分** | CI 增加 `check_repo_artifacts.py` 步骤；前端 `vitest` 增加覆盖率阈值并在 CI 用 `test:coverage` 执行。**未做**：后端变更触发前端 E2E 的路径过滤、Chromatic 结果可失败化 | `7bccc7c` |
+| C3 core 覆盖定义 | **未修（需决策）** | core=100% 仍取自 2 个非主链路 skill 脚本；改为核心模块需下调 `CORE_MIN`（会触碰 `test_coverage_gate_core.py`/codecov 口径），属策略变更 | — |
+| C4 crowd_db high 门槛 | **未修（需决策）** | 31 省 `source_type` 全为 `manual_summary`；收紧 high 门槛会把全部 31 省降级，影响数据契约与多份文档，需产品/内容确认 | — |
+| F-H4 错误文案双语 | **未修** | 仍仅 zh-CN | — |
+| H6 real-backend smoke / H7 Lighthouse | **未修** | 见 §3-H6/H7 | — |
+
+**验证**：`bash scripts/dev-verify.sh` → exit 0，`1279 passed / 3 skipped`，coverage gate 通过，ruff/mypy 通过；前端 `typecheck`/`lint`/`test:coverage`（331 tests，覆盖率阈值通过）/`build` 全绿。
+
+**仍不得声称**：完整 API 鉴权/用户级隔离（H1）、真实渠道退款、完整 core 覆盖口径、生产级完成、线上 acceptance 完成。
