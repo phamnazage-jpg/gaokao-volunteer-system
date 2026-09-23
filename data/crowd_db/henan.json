@@ -1536,7 +1536,7 @@
   "quality_note": "2026 官方分数线已接入（新高考模式）：本科历史类459/物理类419，特殊类型历史类534/物理类513",
   "score_distribution": {
     "data_year": 2026,
-    "source_url": "https://finance.sina.com.cn/jjxw/2026-06-25/doc-inieqnch2619892.shtml",
+    "source_url": "https://www.henan.gov.cn/2026/06-25/3368880.html",
     "source_type": "official_release",
     "last_updated": "2026-06-25",
     "subjects": {
@@ -1567,5 +1567,16 @@
         "bachelor_score_line": 459
       }
     }
+  },
+  "official_evidence": {
+    "publisher": "河南省教育考试院（河南省人民政府门户发布）",
+    "url": "https://www.henan.gov.cn/2026/06-25/3368880.html",
+    "doc_title": "2026年河南省普通高校招生录取控制分数线",
+    "fetched_at": "2026-09-22",
+    "verified_by": "agent:opencode",
+    "fields_verified": [
+      "bachelor_score_line",
+      "score_line_at_600"
+    ]
   }
 }
