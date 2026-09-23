@@ -183,11 +183,11 @@
 - `score_ranges >= 6` 个分数段
 - `recommendations >= 24` 条
 - `alternatives >= 24` 条
-- 至少 1 个省级官方来源入口完成年度复核
+- （官方核验是独立维度，见 §6.6 `verification_level`）
 
 用途：普通省份的基础反扎堆分析、用户侧展示"中等信任"标签
 
-### 6.4 high（高置信）
+### 6.4 high（数据充分）
 
 必须**同时满足**：
 - `confidence >= 0.80`
@@ -195,15 +195,31 @@
 - `recommendations >= 40` 条
 - `alternatives >= 60` 条
 - 覆盖高/中/低**至少三层分数带**（而非只覆盖头部段）
-- 省级官方入口已完成年度复核
+- （官方核验是独立维度，见 §6.6 `verification_level`）
 
-用途：核心省份的反扎堆强结论、用户侧展示"高信任"标签
+用途：核心省份的反扎堆强结论、用户侧展示"数据充分"标签
+> 注：`high` 只表示**统计丰富度**达标，**不等于**官方核验；不得据此对外称"高置信"。
 
 ### 6.5 防静默升级
 
 判定逻辑位于 `data/crowd_db/risk_report.py::_compute_quality_level`。
 
 **禁止**仅修改 confidence 值就升级 quality_level；必须同时补齐 score_ranges / recommendations / alternatives。
+
+### 6.6 verification_level（官方核验，与 quality_level 正交）
+
+判定逻辑位于 `data/crowd_db/risk_report.py::_compute_verification_level`，由 `source_type` 推导：
+
+| verification_level | source_type | 含义 | 对外表述 |
+|---|---|---|---|
+| `official` | `official_release` | 省级官方发布/入口 | 可称"官方核验/高置信" |
+| `cross_checked` | `official_cross_checked` / `cross_checked` / `cross_verified` | 多官方源交叉核验 | "交叉核验" |
+| `manual` | 其它非空（如 `manual_summary`） | 人工整理（含 LLM 平台汇总） | "待官方复核" |
+| `unknown` | 空 | 无来源 | "未知" |
+
+**当前状态（2026-09-22）**：31 省全部为 `manual`，故只能表述为「A级（数据充分），待官方复核」。
+
+后续补录计划：`docs/plans/2026-09-22-crowd-db-official-verification-backfill-plan.md`。
 
 ## 7. 当前覆盖范围与全国化边界
 

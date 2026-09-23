@@ -8,7 +8,7 @@ import sys
 from typing import Any, Iterable, Optional
 
 from .loader import CrowdDBLoader
-from .risk_report import SOURCE_TYPE_DISPLAY_META
+from .risk_report import SOURCE_TYPE_DISPLAY_META, _compute_verification_level
 
 
 DEFAULT_DATA_YEAR_LABEL = "未知年份"
@@ -37,7 +37,7 @@ def _normalize_quality(confidence: Any) -> tuple[str, str]:
     except (TypeError, ValueError):
         return ("unknown", "未知")
     if numeric >= 0.8:
-        return ("high", "A级（高置信）")
+        return ("high", "A级（数据充分）")
     if numeric >= 0.5:
         return ("usable", "B级（可用）")
     return ("skeleton", "C级（骨架）")
@@ -53,6 +53,14 @@ def _build_match(
     score_bounds = score_range.get("range") or [None, None]
     normalized = _normalize_source_type(str(provenance.get("source_type") or "derived"))
     quality_level, quality_label = _normalize_quality(provenance.get("confidence"))
+    verification_level, verification_label = _compute_verification_level(
+        {"source_type": provenance.get("source_type")}
+    )
+    quality_display = (
+        f"{quality_label}，{verification_label}"
+        if quality_level == "high"
+        else quality_label
+    )
     return {
         "province": province,
         "school": recommendation.get("name", ""),
@@ -73,6 +81,9 @@ def _build_match(
         "confidence": provenance.get("confidence"),
         "quality_level": quality_level,
         "quality_label": quality_label,
+        "quality_display": quality_display,
+        "verification_level": verification_level,
+        "verification_label": verification_label,
         "last_updated": provenance.get("last_updated", ""),
     }
 
@@ -153,7 +164,10 @@ def _emit_human(payload: dict[str, Any]) -> None:
         print(f"source: {match['source']}")
         print(f"source_url: {match['source_url']}")
         print(f"confidence: {match['confidence']}")
-        print(f"quality_level: {match['quality_level']} ({match['quality_label']})")
+        print(
+            f"quality_level: {match['quality_level']} "
+            f"({match.get('quality_display', match['quality_label'])})"
+        )
         print(f"last_updated: {match['last_updated']}")
 
 

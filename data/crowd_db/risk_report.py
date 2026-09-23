@@ -155,7 +155,9 @@ def _compute_quality_level(metadata: Optional[Dict[str, Any]]) -> tuple[str, str
         and alts >= 60
         and len(bands) >= 3
     ):
-        return "high", "A级（高置信）"
+        # 注：high 只表示"统计丰富度达标"，不代表官方核验；官方核验由
+        # verification_level 单独表达（见 _compute_verification_level）。
+        return "high", "A级（数据充分）"
 
     # usable 门槛（plan §4.2）
     if confidence >= 0.65 and len(score_ranges) >= 6 and recs >= 24 and alts >= 24:
@@ -167,6 +169,39 @@ def _compute_quality_level(metadata: Optional[Dict[str, Any]]) -> tuple[str, str
 
     # skeleton（plan §4.1）
     return "skeleton", "C级（骨架）"
+
+
+# 官方核验层级（与 quality_level 正交）。
+# C4 方案 C：quality_level 表达"统计丰富度"，verification_level 表达"来源是否官方核验"，
+# 只有 verification_level == official 时才可对外称"高置信"。
+_OFFICIAL_SOURCE_TYPES = {"official_release"}
+_CROSS_CHECKED_SOURCE_TYPES = {"official_cross_checked", "cross_checked", "cross_verified"}
+
+
+def _compute_verification_level(
+    metadata: Optional[Dict[str, Any]],
+) -> tuple[str, str]:
+    """由 source_type 推导官方核验层级。
+
+    Returns:
+        (verification_level, verification_label)
+        - official: 省级官方发布/入口
+        - cross_checked: 多源交叉核验
+        - manual: 人工整理（含 LLM 平台汇总）
+        - unknown: 无来源
+    """
+    if not metadata:
+        return "unknown", "未知"
+    raw_source_type = str(
+        metadata.get("raw_source_type") or metadata.get("source_type") or ""
+    ).strip()
+    if raw_source_type in _OFFICIAL_SOURCE_TYPES:
+        return "official", "官方核验"
+    if raw_source_type in _CROSS_CHECKED_SOURCE_TYPES:
+        return "cross_checked", "交叉核验"
+    if raw_source_type:
+        return "manual", "待官方复核"
+    return "unknown", "未知"
 
 
 def _normalize_provenance(
@@ -187,6 +222,12 @@ def _normalize_provenance(
     # 使用综合判定；优先用 full_data（含 score_ranges），否则退到 metadata
     quality_data = full_data or metadata
     quality_level, quality_label = _compute_quality_level(quality_data)
+    verification_level, verification_label = _compute_verification_level(metadata)
+    quality_display = (
+        f"{quality_label}，{verification_label}"
+        if quality_level == "high"
+        else quality_label
+    )
 
     confidence = metadata.get("confidence")
     try:
@@ -210,6 +251,9 @@ def _normalize_provenance(
         "confidence": confidence,
         "quality_level": quality_level,
         "quality_label": quality_label,
+        "quality_display": quality_display,
+        "verification_level": verification_level,
+        "verification_label": verification_label,
         "last_updated": metadata.get("last_updated", ""),
         "data_year": data_year,
     }

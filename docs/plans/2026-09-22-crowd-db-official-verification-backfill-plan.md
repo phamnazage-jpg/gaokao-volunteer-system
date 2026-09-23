@@ -1,0 +1,91 @@
+# crowd_db 官方核验数据补录计划（D 计划）
+
+> 状态：计划（未执行）
+> 制定时间：2026-09-22
+> 前置：C4 方案 C（双轴：`quality_level` 统计丰富度 + `verification_level` 官方核验）已实施。
+> 目标：通过可核验的官方来源，把 `verification_level` 从 `manual` 逐省升级为
+> `official`（或多源 `cross_checked`），使"高置信"表述有真实证据支撑。
+
+---
+
+## 1. 现状（2026-09-22）
+
+- 31 省 `quality_level` 全为 `high`（即统计丰富度达标）。
+- 31 省 `verification_level` 全为 `manual`（`source_type=manual_summary`，来源多为
+  LLM 平台/公开推荐汇总）。
+- 因此当前对外只能表述为「A级（数据充分），待官方复核」，**不得**称"高置信"。
+
+`verification_level` 推导规则（已实施，见 `data/crowd_db/risk_report.py`）：
+
+```text
+source_type == official_release                         -> official      (官方核验)
+source_type in {official_cross_checked,cross_checked,...} -> cross_checked (交叉核验)
+其它非空 source_type                                     -> manual        (待官方复核)
+无 source_type                                           -> unknown
+```
+
+---
+
+## 2. 补录定义：什么才算「官方核验」
+
+一个省份达到 `official` 需同时满足：
+
+1. `source_type` 改为 `official_release`；
+2. JSON 内新增结构化证据字段（临时命名）：
+
+```json
+"official_evidence": {
+  "publisher": "湖南省教育考试院",
+  "url": "https://.../2026-...",
+  "doc_title": "2026年普通高校招生...",
+  "fetched_at": "2026-09-22",
+  "verified_by": "<负责人>",
+  "fields_verified": ["score_distribution", "recommendations"]
+}
+```
+
+3. 证据 URL 可公开访问且为省级考试院 / 阳光高考等官方入口；
+4. 证据覆盖的核心字段（分数段 / 位次 / 投档规则）与数据一致。
+
+> 严禁：把未核验数据标为 `official`；`quality_note` 里"已完成官方复核"这类文字
+> 若无结构证据，一律视为未核验。
+
+---
+
+## 3. 分期与交付
+
+| 阶段 | 范围 | 产出 | 验收 |
+|---|---|---|---|
+| D0 模板与门禁 | 全省 | `official_evidence` schema + `scripts/check_crowd_db_official_evidence.py`（校验字段完整、URL 非空、verified_by 非空） | 脚本对缺失证据的省报 FAIL |
+| D1 试点 | 湖南 | 湖南 `source_type=official_release` + 证据 | `quality_summary` 湖南 `verification_level=official` |
+| D2 高密度省 | 广东/山东/河北/江苏/浙江/河南/四川/湖北/福建/安徽 | 逐省证据 | `by_verification_level.official >= 10` |
+| D3 其余省 | 剩余 20 省 | 逐省证据 | `official >= 27`（直辖市/自治区视官方入口可得性可降为 `cross_checked`） |
+| D4 门禁收紧 | 全部 | CI 增加证据门禁；文档口径切换 | 文档"高置信"仅用于 `official` 省 |
+
+---
+
+## 4. 验收与回归
+
+- `python -m data.crowd_db.quality_summary --human` 的 `verification_counts` 随阶段增长。
+- 新增/更新测试：`data/crowd_db/tests/test_verification_level.py`
+  - 证据完整 → `official`；缺 URL/verified_by → 保持 `manual`；
+  - `by_verification_level` 与文档口径一致。
+- 文档回写：`docs/CROWD_DB_NATIONALIZATION_SOURCE_OF_TRUTH.md`、`data/crowd_db/SCHEMA.md`、
+  `docs/CURRENT_STATE.md`。
+
+---
+
+## 5. 风险与边界
+
+- **时效**：2026 高考季已结束，官方页面可能归档；需尽快抓取并留档快照。
+- **人力**：31 省逐省核实成本高，建议按省份优先级分批，未完成的省保持 `manual`。
+- **不做假**：任何"补录"都必须有可核验 URL；无法核验的省宁可长期停留 `manual`。
+- **口径**：`quality_level`（统计）与 `verification_level`（核验）永远正交，不得互相代替。
+
+---
+
+## 6. 待确认
+
+1. D 计划启动时间与负责人？
+2. 是否接受直辖市/自治区在官方入口不足时使用 `cross_checked`（多官方源交叉）？
+3. `official_evidence` 字段命名与存放位置（省份 JSON 顶层还是 metadata 子对象）？

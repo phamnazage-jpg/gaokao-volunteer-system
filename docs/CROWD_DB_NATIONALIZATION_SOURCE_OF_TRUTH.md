@@ -1,9 +1,18 @@
 # CROWD_DB_NATIONALIZATION_SOURCE_OF_TRUTH
 
-最后更新: 2026-06-25
-状态词: 全国 31 省高信任建设完成（Phase 0 + Batch 1 + Stage 1-4 全部完成，31 省 100% 达 high）
+最后更新: 2026-09-22
+状态词: 全国 31 省 `quality_level` 全部 high（统计丰富度）；但 `verification_level` 全部 manual（待官方复核）
 上游真相源: `docs/CURRENT_STATE.md`
 详细设计: `docs/plans/2026-06-23-national-high-trust-crowd-db-plan.md`
+官方核验补录计划: `docs/plans/2026-09-22-crowd-db-official-verification-backfill-plan.md`
+
+> ⚠️ 2026-09-22 双轴修正（C4 方案 C）：
+> 历史上"31 省全部 high"被表述为高置信，但 31 省 `source_type` 全为 `manual_summary`，
+> 并无官方核验证据。现拆为两个正交维度：
+> - `quality_level`：统计丰富度（high/usable/low/skeleton），当前 31 省全 high。
+> - `verification_level`：官方核验（official/cross_checked/manual/unknown），当前 31 省全 manual。
+> 因此**不得**再称"31 省高置信"；应称「31 省数据充分（A级），官方核验待补」。
+> 详见 `data/crowd_db/SCHEMA.md` §6.4/§6.6。
 
 ## 1. 当前真实状态（live 基线）
 

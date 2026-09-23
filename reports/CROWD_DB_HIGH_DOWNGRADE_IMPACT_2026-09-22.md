@@ -100,3 +100,21 @@ source_type 分布: {'manual_summary': 31}   # 无 official_release
 4. 是否需要同步改 `SCHEMA.md` 的 high 定义与 `CROWD_DB_NATIONALIZATION_SOURCE_OF_TRUTH.md` 的口径？
 
 > 本评估未改动任何数据/代码；确定方案后再实施。
+
+---
+
+## 6. 决策回写（2026-09-22）
+
+**已采用方案 C**（双轴），并安排 D 计划补数据：
+
+- 实施：
+  - `quality_level` 判定不变（31 省仍 high）；`high` 标签由「A级（高置信）」改为「A级（数据充分）」。
+  - 新增 `verification_level` / `verification_label` / `quality_display`，由 `source_type` 推导
+    （`data/crowd_db/risk_report.py::_compute_verification_level`）。
+  - `quality_summary` 增加 `by_verification_level`；trace CLI 输出改为 `quality_display`。
+  - 当前实测：`verification_counts: manual=31`；对外表述为「A级（数据充分），待官方复核」。
+  - 文档口径更新：`data/crowd_db/SCHEMA.md` §6.4/§6.6、`docs/CROWD_DB_NATIONALIZATION_SOURCE_OF_TRUTH.md`。
+- 后续：**D 计划** = `docs/plans/2026-09-22-crowd-db-official-verification-backfill-plan.md`
+  逐省补官方证据，把 `verification_level` 由 manual 升为 official/cross_checked。
+
+> 未改动任何省份 JSON 数据；31 省仍为 high + manual。

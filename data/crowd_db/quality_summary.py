@@ -22,6 +22,9 @@ def build_quality_summary(loader: CrowdDBLoader | None = None) -> dict[str, Any]
             "confidence": normalized["confidence"],
             "quality_level": normalized["quality_level"],
             "quality_label": normalized["quality_label"],
+            "quality_display": normalized["quality_display"],
+            "verification_level": normalized["verification_level"],
+            "verification_label": normalized["verification_label"],
             "data_year": normalized["data_year"],
             "source_type": normalized["source_type"],
         })
@@ -34,9 +37,17 @@ def build_quality_summary(loader: CrowdDBLoader | None = None) -> dict[str, Any]
         "skeleton": counts.get("skeleton", 0),
         "unknown": counts.get("unknown", 0),
     }
+    verification_counts = Counter(item["verification_level"] for item in provinces)
+    by_verification_level = {
+        "official": verification_counts.get("official", 0),
+        "cross_checked": verification_counts.get("cross_checked", 0),
+        "manual": verification_counts.get("manual", 0),
+        "unknown": verification_counts.get("unknown", 0),
+    }
     return {
         "total_provinces": len(provinces),
         "by_quality_level": by_quality_level,
+        "by_verification_level": by_verification_level,
         "provinces": provinces,
     }
 
@@ -46,10 +57,14 @@ def _emit_human(summary: dict[str, Any]) -> None:
     print("quality_counts:")
     for level, count in sorted(summary["by_quality_level"].items()):
         print(f"  - {level}: {count}")
+    print("verification_counts:")
+    for level, count in sorted(summary["by_verification_level"].items()):
+        print(f"  - {level}: {count}")
     print("provinces:")
     for item in summary["provinces"]:
         print(
-            f"  - {item['province']}: {item['quality_level']} ({item['quality_label']}), confidence={item['confidence']}, year={item['data_year']}"
+            f"  - {item['province']}: {item['quality_level']} ({item['quality_display']}), "
+            f"confidence={item['confidence']}, year={item['data_year']}"
         )
 
 

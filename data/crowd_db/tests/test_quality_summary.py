@@ -18,11 +18,19 @@ def test_build_quality_summary_returns_expected_shape():
         "confidence",
         "quality_level",
         "quality_label",
+        "quality_display",
+        "verification_level",
+        "verification_label",
         "data_year",
         "source_type",
     })
+    assert set(summary["by_verification_level"]).issuperset(
+        {"official", "cross_checked", "manual", "unknown"}
+    )
     hunan = next(p for p in summary["provinces"] if p["province"] == "湖南")
     assert hunan["quality_level"] == "high"
+    # C4 方案 C：当前湖南为人工整理来源，官方核验待补（D 计划完成后需更新此断言）。
+    assert hunan["verification_level"] == "manual"
 
 
 def test_quality_summary_cli_human_output(capsys):

@@ -158,6 +158,9 @@ def test_risk_dict_includes_provenance_fields():
         "confidence",
         "quality_level",
         "quality_label",
+        "quality_display",
+        "verification_level",
+        "verification_label",
         "last_updated",
         "data_year",
     ):
@@ -171,7 +174,28 @@ def test_risk_dict_includes_provenance_fields():
     assert r["data_year"] in (2025, 2026)  # 过渡期：湖南已切到 2026
     assert 0 <= r["confidence"] <= 1
     assert r["quality_level"] == "high"
-    assert r["quality_label"] == "A级（高置信）"
+    # C4 方案 C：high 只表示"数据充分"，不等于官方核验
+    assert r["quality_label"] == "A级（数据充分）"
+    assert r["verification_level"] == "manual"
+    assert r["verification_label"] == "待官方复核"
+
+
+def test_compute_verification_level_mapping():
+    from data.crowd_db.risk_report import _compute_verification_level
+
+    assert _compute_verification_level({"source_type": "official_release"}) == (
+        "official",
+        "官方核验",
+    )
+    assert _compute_verification_level({"source_type": "cross_checked"}) == (
+        "cross_checked",
+        "交叉核验",
+    )
+    assert _compute_verification_level({"source_type": "manual_summary"}) == (
+        "manual",
+        "待官方复核",
+    )
+    assert _compute_verification_level({}) == ("unknown", "未知")
 
 
 def test_alternatives_remapped_to_school_field():
