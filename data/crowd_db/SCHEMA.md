@@ -208,15 +208,16 @@
 
 ### 6.6 verification_level（官方核验，与 quality_level 正交）
 
-判定逻辑位于 `data/crowd_db/risk_report.py::_compute_verification_level`，由
-`source_type` + `official_evidence` + `score_distribution.source_type` + `trusted_sources` 推导：
+判定逻辑位于 `data/crowd_db/risk_report.py::_compute_verification_level`，**以结构化
+`official_evidence` 为准；`source_type` 声明不算数**（D1 试点发现部分省
+`score_distribution.source_type=official_release` 却指向 163/gk100 等聚合站）：
 
-| verification_level | 判定 | 含义 | 对外表述 |
-|---|---|---|---|
-| `official` | 顶层 `source_type=official_release` **且** `official_evidence` 完整 | 全量官方且带结构化证据 | 可称"官方核验/高置信" |
-| `cross_checked` | 部分字段官方（如 `score_distribution=official_release`）或存在 `province_official` 信任源，或声明官方但证据待补 | 官方+人工混合 / 部分官方 | "部分官方核验" |
-| `manual` | 仅人工整理（如 `manual_summary`） | 无官方来源 | "待官方复核" |
-| `unknown` | 无 `source_type` | 无来源 | "未知" |
+| verification_level | 判定 | 对外表述 |
+|---|---|---|
+| `official` | `official_evidence` 完整 **且** 顶层 `source_type=official_release` | "官方核验/高置信" |
+| `cross_checked` | `official_evidence` 完整但仅覆盖部分字段 | "部分官方核验" |
+| `manual` | 尚无结构化证据（含仅凭 `source_type` 声明者） | "待官方复核" |
+| `unknown` | 无 `source_type` | "未知" |
 
 `official_evidence` 结构（顶层字段）：
 
@@ -231,8 +232,8 @@
 }
 ```
 
-**当前状态（2026-09-22）**：31 省 `score_distribution` 为官方 release、推荐项为人工 →
-全部 `cross_checked`，故只能表述为「A级（数据充分），部分官方核验」。
+**当前状态（2026-09-22）**：31 省均无结构化 `official_evidence` → 全部 `manual`，
+故只能表述为「A级（数据充分），待官方复核」。
 
 一致性门禁：`scripts/check_crowd_db_official_evidence.py`（`dev-verify` 执行）——
 声明 `official_release` 却无完整证据的省份会 FAIL，防止"静默升级"。

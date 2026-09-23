@@ -176,9 +176,9 @@ def test_risk_dict_includes_provenance_fields():
     assert r["quality_level"] == "high"
     # C4 方案 C：high 只表示"数据充分"，不等于官方核验
     assert r["quality_label"] == "A级（数据充分）"
-    # 湖南 score_distribution 为官方 release、推荐项为 manual → 部分官方核验
-    assert r["verification_level"] == "cross_checked"
-    assert r["verification_label"] == "部分官方核验"
+    # D1 试点：湖南 score URL 为 m.163.com（非官方），且无结构化证据 → 仍待官方复核
+    assert r["verification_level"] == "manual"
+    assert r["verification_label"] == "待官方复核"
 
 
 def test_compute_verification_level_mapping():
@@ -195,16 +195,18 @@ def test_compute_verification_level_mapping():
         "verified_by": "reviewer",
         "fields_verified": ["score_distribution"],
     }
+    # 顶层 official_release + 完整证据 → official
     assert _compute_verification_level(
         {"source_type": "official_release", "official_evidence": complete_evidence}
     ) == ("official", "官方核验")
-    # 声明 official 但无证据 → 降为 partial
+    # 仅声明 official 但无证据 → manual（声明不算数）
     assert _compute_verification_level({"source_type": "official_release"}) == (
-        "cross_checked",
-        "部分官方核验",
+        "manual",
+        "待官方复核",
     )
+    # 有完整证据但顶层非 official → 部分官方
     assert _compute_verification_level(
-        {"source_type": "manual_summary", "score_distribution": {"source_type": "official_release"}}
+        {"source_type": "manual_summary", "official_evidence": complete_evidence}
     ) == ("cross_checked", "部分官方核验")
     assert _compute_verification_level({"source_type": "manual_summary"}) == (
         "manual",

@@ -27,8 +27,8 @@ def test_gate_passes_on_real_data():
     module = _load_module()
     counts, problems = module.check(module.DEFAULT_ROOT)
     assert problems == []
-    # 当前 31 省为部分官方核验（score_distribution 官方 + 推荐项人工）
-    assert counts.get("cross_checked", 0) >= 1
+    # 当前 31 省均无结构化 official_evidence → 待官方复核
+    assert counts.get("manual", 0) >= 1
 
 
 def test_gate_flags_official_claim_without_evidence(tmp_path: Path):
@@ -37,7 +37,7 @@ def test_gate_flags_official_claim_without_evidence(tmp_path: Path):
 
     counts, problems = module.check(tmp_path)
 
-    assert counts == {"cross_checked": 1}
+    assert counts == {"manual": 1}
     assert any("official_evidence" in p for p in problems)
 
 

@@ -208,13 +208,17 @@ def official_evidence_problems(evidence: Any) -> list[str]:
 def _compute_verification_level(
     data: Optional[Dict[str, Any]],
 ) -> tuple[str, str]:
-    """由 source_type + official_evidence + score_distribution/trusted_sources 推导核验层级。
+    """由 official_evidence 推导核验层级（证据优先，声明不算数）。
+
+    D1 试点发现：部分省份 `score_distribution.source_type=official_release`
+    但与 `source_url` 指向新闻/聚合站（如 163/gk100）矛盾。因此**不**以
+    `source_type` 或 `trusted_sources` 作为核验依据，必须凭结构化 `official_evidence`。
 
     Returns:
         (verification_level, verification_label)
-        - official: 省级官方发布且带结构化证据
-        - cross_checked: 部分字段官方（如 score_distribution）+ 其它人工，或声明官方但证据待补
-        - manual: 纯人工整理（含 LLM 平台汇总）
+        - official: `official_evidence` 完整且顶层 `source_type=official_release`
+        - cross_checked: `official_evidence` 完整但仅覆盖部分字段
+        - manual: 尚无结构化证据（含仅凭 source_type 声明者）
         - unknown: 无来源
     """
     if not data:
@@ -226,25 +230,9 @@ def _compute_verification_level(
     evidence = data.get("official_evidence")
     evidence_complete = isinstance(evidence, dict) and not official_evidence_problems(evidence)
 
-    score_dist = data.get("score_distribution")
-    score_dist = score_dist if isinstance(score_dist, dict) else {}
-    score_dist_source = str(score_dist.get("source_type") or "").strip()
-
-    trusted = data.get("trusted_sources")
-    has_official_trusted = isinstance(trusted, list) and any(
-        isinstance(item, dict) and "official" in str(item.get("kind") or "").lower()
-        for item in trusted
-    )
-
-    if raw_source_type in _OFFICIAL_SOURCE_TYPES and evidence_complete:
+    if evidence_complete and raw_source_type in _OFFICIAL_SOURCE_TYPES:
         return "official", "官方核验"
-    if (
-        raw_source_type in _OFFICIAL_SOURCE_TYPES
-        or raw_source_type in _CROSS_CHECKED_SOURCE_TYPES
-        or score_dist_source in _OFFICIAL_SOURCE_TYPES
-        or has_official_trusted
-        or evidence
-    ):
+    if evidence_complete:
         return "cross_checked", "部分官方核验"
     if raw_source_type:
         return "manual", "待官方复核"

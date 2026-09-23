@@ -109,3 +109,12 @@ source_type in {official_cross_checked,cross_checked,...} -> cross_checked (交�
   再补完整 `official_evidence`。**仅补 score_distribution 的 URL 不足以 official。**
 - 可选近期动作：为 31 省逐省补 `official_evidence`（至少覆盖 `score_distribution`），
   使证据结构化、可审计——但 `verification_level` 仍需推荐项官方化后才会变 `official`。
+
+### D1 试点发现（2026-09-22）
+- 湖南 `score_distribution.source_type=official_release`，但 `source_url=https://m.163.com/...`（聚合站，非官方）。
+- 31 省普查：多数 `score_distribution.source_url` 为省考试院官方域名，但至少 7 省使用非官方聚合站
+  （`gk100.com` ×4、`163.com` ×3、`eol.cn`、`sina.com.cn` 等）。
+- 结论：**`source_type` 声明不可作为核验依据**。`verification_level` 已改为以结构化
+  `official_evidence` 为准，当前 31 省全 `manual`。
+- D1 首批需处理：把非官方 `score_distribution.source_url` 换为省考试院官方链接，并补
+  `official_evidence`。
