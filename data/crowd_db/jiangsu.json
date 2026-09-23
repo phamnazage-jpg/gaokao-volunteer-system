@@ -3033,7 +3033,7 @@
   "quality_note": "2026 官方分数线已接入：本科历史类484/物理类456，特控历史类532/物理类513",
   "score_distribution": {
     "data_year": 2026,
-    "source_url": "https://www.gk100.com/read_26298486.htm",
+    "source_url": "https://www.jseea.cn/webfile/index/index_zkxx/2026-06-24/7475450259783553024.html",
     "source_type": "official_release",
     "last_updated": "2026-06-25",
     "subjects": {
@@ -3072,5 +3072,19 @@
         "bachelor_score_line": 484
       }
     }
+  },
+  "official_evidence": {
+    "publisher": "江苏省教育考试院",
+    "url": "https://www.jseea.cn/webfile/index/index_zkxx/2026-06-24/7475450259783553024.html",
+    "doc_title": "江苏省2026年普通高校招生第一阶段录取控制分数线",
+    "fetched_at": "2026-09-22",
+    "verified_by": "agent:opencode",
+    "fields_verified": [
+      "bachelor_score_line",
+      "score_line_at_600"
+    ],
+    "supporting_urls": [
+      "https://www.jseea.cn/webfile/index/index_zkxx/2026-06-24/7475494421979467776.html"
+    ]
   }
 }
