@@ -42,8 +42,8 @@ jobs:
       - name: ESLint (G1 gate - 0 warning)
         run: pnpm lint
 
-      - name: Vitest (单元测试)
-        run: pnpm test
+      - name: Vitest (单元测试 + 覆盖率门禁)
+        run: pnpm --filter @gaokao/web test:coverage
 
       - name: Build
         run: pnpm build

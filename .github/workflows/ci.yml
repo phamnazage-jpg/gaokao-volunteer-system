@@ -66,6 +66,10 @@ jobs:
         run: |
           PYTHON_BIN=python bash scripts/dev-verify.sh
 
+      - name: Repo artifact governance
+        # 防测试/运行副产物（test-results/、.db-shm/.db-wal、.turbo/cache）混入交付
+        run: python scripts/check_repo_artifacts.py
+
       - name: Run PDF runtime smoke
         run: |
           python -m pytest -q tests/test_pdf_runtime_smoke.py
