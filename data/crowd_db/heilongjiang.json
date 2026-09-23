@@ -1551,7 +1551,7 @@
   "quality_note": "高置信人工整理推荐（基于黑龙江现有院校池 + 2025 招生章程复核）；黑龙江省招生考试院官方入口已完成 2025 年度复核。",
   "score_distribution": {
     "data_year": 2026,
-    "source_url": "https://www.163.com/dy/article/L07K0TVL05538QLM.html",
+    "source_url": "https://www.hlj.gov.cn/hlj/c107857/202606/c00_31952483.shtml",
     "source_type": "official_release",
     "last_updated": "2026-06-25",
     "subjects": {
@@ -1662,5 +1662,19 @@
         "bachelor_score_line": 385
       }
     }
+  },
+  "official_evidence": {
+    "publisher": "黑龙江省招生考试委员会办公室（黑龙江省人民政府门户发布）",
+    "url": "https://www.hlj.gov.cn/hlj/c107857/202606/c00_31952483.shtml",
+    "doc_title": "2026年黑龙江省普通高校招生录取控制分数线发布公告",
+    "fetched_at": "2026-09-22",
+    "verified_by": "agent:opencode",
+    "fields_verified": [
+      "bachelor_score_line",
+      "score_line_at_600"
+    ],
+    "supporting_urls": [
+      "https://www.hlj.gov.cn/hlj/c107857/202606/c00_31952482.shtml"
+    ]
   }
 }
