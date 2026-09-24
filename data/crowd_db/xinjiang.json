@@ -1470,7 +1470,7 @@
   "quality_note": "高置信人工整理推荐（基于新疆现有院校池 + 2025 招生章程复核）；新疆教育考试院官方入口与 2025 最低投档控制分数线公告已完成复核，当前未检索到公开一分一段表。",
   "score_distribution": {
     "data_year": 2025,
-    "source_url": "https://www.xjzk.gov.cn/c/2025-06-25/494441.shtml",
+    "source_url": "https://www.xjzk.gov.cn/c/2026-06-24/495382.shtml",
     "source_type": "official_release",
     "last_updated": "2026-06-26",
     "subjects": {
@@ -1478,7 +1478,7 @@
         "benchmarks": [],
         "score_line_at_600": 0,
         "total_above_bachelor_line": 0,
-        "bachelor_score_line": 421
+        "bachelor_score_line": 468
       },
       "历史": {
         "benchmarks": [],
@@ -1487,5 +1487,16 @@
         "bachelor_score_line": 451
       }
     }
+  },
+  "official_evidence": {
+    "publisher": "新疆维吾尔自治区教育考试院",
+    "url": "https://www.xjzk.gov.cn/c/2026-06-24/495382.shtml",
+    "doc_title": "新疆2026年普通高校招生各批次最低投档控制分数线",
+    "fetched_at": "2026-09-22",
+    "verified_by": "agent:opencode",
+    "fields_verified": [
+      "bachelor_score_line"
+    ],
+    "note": "新疆2026仍文理分科（无物理/历史），'物理/历史'键实对应理科/文科本科一批；已订正理科一本468/文科一本451。"
   }
 }
