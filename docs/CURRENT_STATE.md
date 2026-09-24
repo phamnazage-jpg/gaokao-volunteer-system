@@ -11,7 +11,7 @@
 - 用户端前端真相：`apps/web`（React/Vite）。本地 Gitea 占用 3000 时建议跑 `127.0.0.1:3001`。详见 `docs/LEGACY_BACKEND_FRONTEND_REMOVAL_2026-07-08.md`。
 - 后端：`GAOKAO_SKIP_INSTALL=1 bash scripts/dev-verify.sh` exit=0（pytest + coverage + ruff + mypy 全绿）。
 - 规则真相源：`rules/_truth/**` 的 `last_verified_at` 已续期到 2026-09-20；新鲜度窗口新增环境变量 `GAOKAO_RULE_MAX_AGE_DAYS`（默认 90）；`RuleLoader.build_status()` 支持 `today` 注入；迁移脚本改为写入生成当日，避免基线生成即过期。
-- crowd_db 双轴口径（2026-09-22，C4 方案 C）：`quality_level`（统计丰富度，31 省仍 high）与 `verification_level`（官方核验：以结构化 `official_evidence` 为准；D2 后 31 省均 `cross_checked`）正交；`high` 标签改为「A级（数据充分）」，未达 `official` 前**不得**称"高置信"。D1 试点发现部分省 score URL 指向 163/gk100 等聚合站，详见 D 计划。补数据计划见 `docs/plans/2026-09-22-crowd-db-official-verification-backfill-plan.md`。
+- crowd_db 双轴口径（2026-09-22，C4 方案 C）：`quality_level`（统计丰富度，31 省仍 high）与 `verification_level`（官方核验：以结构化 `official_evidence` 为准；D2/D3 后 31 省均 `cross_checked`，推荐项无法官方化）正交；`high` 标签改为「A级（数据充分）」，未达 `official` 前**不得**称"高置信"。D1 试点发现部分省 score URL 指向 163/gk100 等聚合站，详见 D 计划。补数据计划见 `docs/plans/2026-09-22-crowd-db-official-verification-backfill-plan.md`。
 - 前端：`pnpm typecheck` / `lint` / `test`（329 passed）/ `build` 全绿；Playwright 默认 E2E 全 4 项目（chromium/webkit/firefox/mobile-chrome）`120 passed / 4 skipped / 0 failed`（webkit 依赖已由 apt 补齐：`libgstreamer-plugins-bad1.0-0` / `libflite1` / `libavif16` / `libwoff1`）。
 - 已知失效门禁（2026-09-21 实测）：
   - `apps/web/e2e/real-backend-smoke.spec.ts` 断言陈旧（期望后端旧页面 `<h1>高考志愿…>`，实际 `apps/web` 渲染“升学助手”），`GAOKAO_E2E_REAL_BACKEND=1` 下必失败；默认被 `test.skip` 跳过，CI 不拦截。

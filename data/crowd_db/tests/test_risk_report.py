@@ -195,9 +195,14 @@ def test_compute_verification_level_mapping():
         "verified_by": "reviewer",
         "fields_verified": ["score_distribution"],
     }
-    # 顶层 official_release + 完整证据 → official
+    # D3：仅覆盖 score_distribution 的证据不足以 official（推荐项无法官方化）→ 部分官方
     assert _compute_verification_level(
         {"source_type": "official_release", "official_evidence": complete_evidence}
+    ) == ("cross_checked", "部分官方核验")
+    # 仅当证据覆盖推荐项时才可能 official（当前现实不可达）
+    rec_evidence = dict(complete_evidence, fields_verified=["score_distribution", "score_ranges"])
+    assert _compute_verification_level(
+        {"source_type": "official_release", "official_evidence": rec_evidence}
     ) == ("official", "官方核验")
     # 仅声明 official 但无证据 → manual（声明不算数）
     assert _compute_verification_level({"source_type": "official_release"}) == (

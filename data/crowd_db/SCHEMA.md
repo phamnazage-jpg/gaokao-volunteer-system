@@ -214,7 +214,7 @@
 
 | verification_level | 判定 | 对外表述 |
 |---|---|---|
-| `official` | `official_evidence` 完整 **且** 顶层 `source_type=official_release` | "官方核验/高置信" |
+| `official` | `official_evidence` 完整 **且** 顶层 `source_type=official_release` **且** 证据覆盖推荐项 | "官方核验/高置信" |
 | `cross_checked` | `official_evidence` 完整但仅覆盖部分字段 | "部分官方核验" |
 | `manual` | 尚无结构化证据（含仅凭 `source_type` 声明者） | "待官方复核" |
 | `unknown` | 无 `source_type` | "未知" |
@@ -236,7 +236,10 @@
 → 全部 `cross_checked`。推荐项仍人工，故未达 `official`；对外表述为「A级（数据充分），部分官方核验」。
 
 一致性门禁：`scripts/check_crowd_db_official_evidence.py`（`dev-verify` 执行）——
-声明 `official_release` 却无完整证据的省份会 FAIL，防止"静默升级"。
+声明 `official_release` 却无完整证据、或证据未覆盖推荐项的省份会 FAIL，防止"静默升级"。
+
+> D3 结论：推荐项来自 LLM 平台公开推荐汇总，**官方无法核验**，故 `official` 当前现实不可达；
+> 详见 `reports/CROWD_DB_D3_RECOMMENDATION_OFFICIALIZATION_FEASIBILITY_2026-09-22.md`。
 
 后续补录计划：`docs/plans/2026-09-22-crowd-db-official-verification-backfill-plan.md`。
 

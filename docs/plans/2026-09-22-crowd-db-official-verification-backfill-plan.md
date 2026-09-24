@@ -140,3 +140,14 @@ source_type in {official_cross_checked,cross_checked,...} -> cross_checked (交�
 - 部分 600+ 来自官方图片/PDF 转录，已在 note 注明（河北标 ≈）。
 - 状态：`verification_counts = {cross_checked: 31}`；门禁通过。
 - 遗留（D3+）：推荐项仍 `manual_summary`，故未达 `official`；3+3/文理省的 subject 键模型需另立计划重构。
+
+### D3 推荐项官方化可行性（2026-09-22，已评估）
+- 结论：**不可行**。推荐项 `score_ranges/recommendations` 来源为 LLM 平台公开推荐汇总，
+  官方考试院不发布"推荐院校/扎堆热度"，无官方来源可锚定。
+- 已落地守卫（不是把推荐项标官方）：
+  - `official` 判定要求 `official_evidence.fields_verified` 覆盖推荐项
+    （`evidence_covers_recommendations`）。
+  - 门禁新增：声明 `official_release` 但未覆盖推荐项 → FAIL。
+- 结果：31 省维持 `cross_checked`（分数线官方；推荐为公开讨论估计）。
+- 报告：`reports/CROWD_DB_D3_RECOMMENDATION_OFFICIALIZATION_FEASIBILITY_2026-09-22.md`。
+- 后续可选：P3 产品侧"非官方估计"免责（可立即做）；P1 接入官方投档/录取数据反推竞争度（需立项）。

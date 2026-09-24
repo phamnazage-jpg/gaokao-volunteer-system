@@ -186,6 +186,23 @@ _OFFICIAL_EVIDENCE_REQUIRED_FIELDS = (
     "fields_verified",
 )
 
+# 推荐项（score_ranges/recommendations）来自 LLM 平台公开推荐汇总，
+# 官方考试院不发布"推荐院校/扎堆热度"，因此无法官方化。
+_RECOMMENDATION_FIELD_TOKENS = ("score_ranges", "recommendations")
+
+
+def evidence_covers_recommendations(evidence: Any) -> bool:
+    """判断 official_evidence 是否覆盖了推荐项（score_ranges/recommendations）。"""
+    if not isinstance(evidence, dict):
+        return False
+    fields = evidence.get("fields_verified")
+    if not isinstance(fields, list):
+        return False
+    return any(
+        any(token in str(field) for token in _RECOMMENDATION_FIELD_TOKENS)
+        for field in fields
+    )
+
 
 def official_evidence_problems(evidence: Any) -> list[str]:
     """校验 official_evidence 结构；返回问题列表（空表示完整）。"""
@@ -229,8 +246,10 @@ def _compute_verification_level(
     ).strip()
     evidence = data.get("official_evidence")
     evidence_complete = isinstance(evidence, dict) and not official_evidence_problems(evidence)
+    covers_recommendations = evidence_covers_recommendations(evidence)
 
-    if evidence_complete and raw_source_type in _OFFICIAL_SOURCE_TYPES:
+    # official 要求：顶层官方发布 + 完整证据 + 推荐项也官方核验（当前不可达）。
+    if evidence_complete and raw_source_type in _OFFICIAL_SOURCE_TYPES and covers_recommendations:
         return "official", "官方核验"
     if evidence_complete:
         return "cross_checked", "部分官方核验"

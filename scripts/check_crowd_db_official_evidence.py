@@ -24,6 +24,7 @@ if str(REPO_ROOT) not in sys.path:
 
 from data.crowd_db.risk_report import (  # noqa: E402
     _compute_verification_level,
+    evidence_covers_recommendations,
     official_evidence_problems,
 )
 
@@ -47,6 +48,11 @@ def check(root: Path) -> tuple[dict[str, int], list[str]]:
         if claims_official and not isinstance(evidence, dict):
             problems.append(
                 f"{path.name}: source_type=official_release 但缺少 official_evidence"
+            )
+        elif claims_official and not evidence_covers_recommendations(evidence):
+            problems.append(
+                f"{path.name}: source_type=official_release 但证据未覆盖推荐项"
+                "（推荐项无法官方化，不能标 official）"
             )
         if evidence is not None:
             evidence_issues = official_evidence_problems(evidence)

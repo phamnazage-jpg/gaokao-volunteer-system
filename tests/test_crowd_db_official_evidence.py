@@ -73,7 +73,7 @@ def test_gate_passes_with_complete_evidence(tmp_path: Path):
                 "doc_title": "2026 招生规定",
                 "fetched_at": "2026-09-22",
                 "verified_by": "reviewer",
-                "fields_verified": ["score_distribution"],
+                "fields_verified": ["score_distribution", "score_ranges"],
             },
         },
     )
@@ -83,3 +83,29 @@ def test_gate_passes_with_complete_evidence(tmp_path: Path):
     assert problems == []
     assert counts == {"official": 1}
     assert module.main(["--root", str(tmp_path)]) == 0
+
+
+def test_gate_flags_official_without_recommendation_coverage(tmp_path: Path):
+    """D3：声明 official_release 但证据只覆盖 score_distribution（推荐项未覆盖）必须 FAIL。"""
+    module = _load_module()
+    _write_province(
+        tmp_path,
+        "某省",
+        {
+            "province": "某省",
+            "source_type": "official_release",
+            "official_evidence": {
+                "publisher": "某省教育考试院",
+                "url": "https://example.gov.cn/2026",
+                "doc_title": "2026 招生规定",
+                "fetched_at": "2026-09-22",
+                "verified_by": "reviewer",
+                "fields_verified": ["score_distribution"],
+            },
+        },
+    )
+
+    counts, problems = module.check(tmp_path)
+
+    assert counts == {"cross_checked": 1}
+    assert any("推荐项" in p for p in problems)
