@@ -1466,7 +1466,7 @@
   "quality_note": "高置信人工整理推荐（基于安徽现有院校池 + 2025 招生章程复核）；安徽省教育招生考试院官方入口已完成 2025 年度复核。",
   "score_distribution": {
     "data_year": 2026,
-    "source_url": "https://www.ahzsks.cn/",
+    "source_url": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202606/20260625/2293847624.html",
     "source_type": "official_release",
     "last_updated": "2026-06-25",
     "subjects": {
@@ -1474,14 +1474,26 @@
         "benchmarks": [],
         "score_line_at_600": 0,
         "total_above_bachelor_line": 0,
-        "bachelor_score_line": 441
+        "bachelor_score_line": 451
       },
       "历史": {
         "benchmarks": [],
-        "score_line_at_600": 0,
+        "score_line_at_600": 3121,
         "total_above_bachelor_line": 0,
-        "bachelor_score_line": 451
+        "bachelor_score_line": 490
       }
     }
+  },
+  "official_evidence": {
+    "publisher": "安徽省教育招生考试院",
+    "url": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202606/20260625/2293847624.html",
+    "doc_title": "安徽省2026年普通高校招生录取控制分数线（教育部阳光高考转载）",
+    "fetched_at": "2026-09-22",
+    "verified_by": "agent:opencode",
+    "fields_verified": [
+      "bachelor_score_line",
+      "score_line_at_600"
+    ],
+    "note": "本科线以官方公告为准；物理官方仅公布650+6190，故物理600+保持0；历史600+=3121。"
   }
 }
