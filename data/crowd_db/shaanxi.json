@@ -1538,22 +1538,37 @@
   "quality_note": "高置信人工整理推荐（基于陕西现有院校池 + 2025 招生章程复核）；陕西省教育考试院官方入口已完成 2025 年度复核。",
   "score_distribution": {
     "data_year": 2026,
-    "source_url": "https://www.sneac.com/",
+    "source_url": "https://jyt.shaanxi.gov.cn/index/dtyw/202606/t20260625_3650467.html",
     "source_type": "official_release",
     "last_updated": "2026-06-25",
     "subjects": {
       "物理": {
         "benchmarks": [],
-        "score_line_at_600": 0,
+        "score_line_at_600": 14174,
         "total_above_bachelor_line": 0,
-        "bachelor_score_line": 421
+        "bachelor_score_line": 376
       },
       "历史": {
         "benchmarks": [],
         "score_line_at_600": 0,
         "total_above_bachelor_line": 0,
-        "bachelor_score_line": 439
+        "bachelor_score_line": 385
       }
     }
+  },
+  "official_evidence": {
+    "publisher": "陕西省教育考试院（陕西省教育厅）",
+    "url": "https://jyt.shaanxi.gov.cn/index/dtyw/202606/t20260625_3650467.html",
+    "doc_title": "陕西省2026年普通高等学校招生录取最低控制分数线公布",
+    "fetched_at": "2026-09-22",
+    "verified_by": "agent:opencode",
+    "fields_verified": [
+      "bachelor_score_line",
+      "score_line_at_600"
+    ],
+    "note": "原421/439与官方376/385不符，已订正；物理600+官方一分段=14174，历史600+未取得。",
+    "supporting_urls": [
+      "https://www.sneac.com/info/1019/18782.htm"
+    ]
   }
 }
