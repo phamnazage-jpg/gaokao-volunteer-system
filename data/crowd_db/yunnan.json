@@ -1478,14 +1478,25 @@
         "benchmarks": [],
         "score_line_at_600": 0,
         "total_above_bachelor_line": 0,
-        "bachelor_score_line": 415
+        "bachelor_score_line": 435
       },
       "历史": {
         "benchmarks": [],
         "score_line_at_600": 0,
         "total_above_bachelor_line": 0,
-        "bachelor_score_line": 440
+        "bachelor_score_line": 465
       }
     }
+  },
+  "official_evidence": {
+    "publisher": "云南省招生考试院",
+    "url": "https://www.ynzs.cn/",
+    "doc_title": "云南省2026年普通高校招生录取最低控制分数线",
+    "fetched_at": "2026-09-22",
+    "verified_by": "agent:opencode",
+    "fields_verified": [
+      "bachelor_score_line"
+    ],
+    "note": "原415/440与官方435/465不符，已订正；600+官方以图片一分一段发布，未采集。"
   }
 }
