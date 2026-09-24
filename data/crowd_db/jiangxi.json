@@ -1466,7 +1466,7 @@
   "quality_note": "高置信人工整理推荐（基于江西现有院校池 + 2025 招生章程复核）；江西省教育考试院官方入口已完成 2025 年度复核。",
   "score_distribution": {
     "data_year": 2026,
-    "source_url": "https://www.jxeea.cn/",
+    "source_url": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202606/20260625/2293847174.html",
     "source_type": "official_release",
     "last_updated": "2026-06-25",
     "subjects": {
@@ -1474,14 +1474,25 @@
         "benchmarks": [],
         "score_line_at_600": 0,
         "total_above_bachelor_line": 0,
-        "bachelor_score_line": 421
+        "bachelor_score_line": 412
       },
       "历史": {
         "benchmarks": [],
         "score_line_at_600": 0,
         "total_above_bachelor_line": 0,
-        "bachelor_score_line": 439
+        "bachelor_score_line": 479
       }
     }
+  },
+  "official_evidence": {
+    "publisher": "江西省教育考试院",
+    "url": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202606/20260625/2293847174.html",
+    "doc_title": "江西省2026年普通高校招生各类各批次录取控制分数线揭晓（阳光高考转载）",
+    "fetched_at": "2026-09-22",
+    "verified_by": "agent:opencode",
+    "fields_verified": [
+      "bachelor_score_line"
+    ],
+    "note": "原有421/439与官方412/479不符，已按官方订正；600+官方以PDF发布，保持未采集。"
   }
 }
