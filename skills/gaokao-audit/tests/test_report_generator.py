@@ -95,6 +95,7 @@ def test_render_html_renders_template_payload(
     assert "湖南 578分 物理+化学+生物" in html
     assert "长沙理工大学" in html
     assert "免责声明" in html
+    assert "非官方发布" in html
     assert "{{" not in html
 
 

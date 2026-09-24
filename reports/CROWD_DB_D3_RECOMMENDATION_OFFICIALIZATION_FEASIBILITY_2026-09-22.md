@@ -70,3 +70,20 @@
 
 1. 是否采纳 **P3 文案**（在产品/报告中对推荐项加"非官方估计"免责）？
 2. **P1（官方投档/录取数据接入）** 是否立项？这是让推荐项具备可核验性的唯一根本路径。
+
+---
+
+## 7. P3 免责文案已落地（2026-09-22）
+
+- 新增常量 `data/crowd_db/risk_report.py::RECOMMENDATION_DISCLAIMER`：
+  「推荐/扎堆提示基于公开讨论（大厂 AI 平台）自动汇总的估计，非官方发布，仅供参考；
+  最终填报请以各省教育考试院官方信息为准。」
+- 输出点接入：
+  - `render_risk_table()`（CLI/纯文本）追加免责声明
+  - `AuditService.build_report_payload()` 增加 `crowd_risk_disclaimer` 字段
+  - `skills/gaokao-audit/templates/audit_report.html` 扎堆风险区块新增免责段落；
+    「审核方法说明」标注扎堆风险为"非官方发布，仅为估计"
+- 测试：`test_risk_report.py` 与 `test_report_generator.py` 新增断言。
+- 验证：`dev-verify` exit 0（1289 passed）。
+
+P1（官方投档/录取数据反推竞争度）仍待立项。

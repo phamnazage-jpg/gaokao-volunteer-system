@@ -199,6 +199,7 @@
     <div class="section warning">
       <h2>🟡 扎堆风险（建议关注）</h2>
       <p>本部分基于 <code>data/crowd_db/&lt;省份&gt;.json</code> 的大厂AI推荐频次统计。frequency 越高表示越多大厂AI 推荐同一院校，扎堆概率越大。</p>
+      <p class="disclaimer">⚠️ {{ crowd_risk_disclaimer or '推荐/扎堆提示基于公开讨论自动汇总的估计，非官方发布，仅供参考；最终填报请以各省教育考试院官方信息为准。' }}</p>
       <table>
         <tr>
           <th>院校</th>
@@ -270,7 +271,7 @@
       <h2>📋 审核方法说明</h2>
       <ul>
         <li><strong>政策合规</strong>：基于 <code>skills/gaokao-spec-checker/scripts/spec_checker.py</code> 的 regex 规则库（已支持 27 省 2026 年最新政策）</li>
-        <li><strong>扎堆风险</strong>：基于 <code>data/crowd_db/&lt;省份&gt;.json</code> 的大厂AI推荐频次统计</li>
+        <li><strong>扎堆风险</strong>：基于 <code>data/crowd_db/&lt;省份&gt;.json</code> 的大厂AI推荐频次统计（<strong>非官方发布，仅为估计</strong>）</li>
         <li><strong>数据溯源</strong>：人工核对所有"录取概率"、"分数线"等关键数据是否标注来源</li>
         <li><strong>改进建议</strong>：基于冲稳保比例、选科-专业组匹配、备选院校完整度等通用检查</li>
       </ul>

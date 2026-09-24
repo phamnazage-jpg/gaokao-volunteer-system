@@ -9,6 +9,8 @@ from .checker_integration import CheckerIntegration
 from .crowd_detector import CrowdDetector, CrowdRisk
 from .plan_parser import ParsedPlan, PlanParser
 
+from data.crowd_db.risk_report import RECOMMENDATION_DISCLAIMER
+
 _ALLOWED_FORMATS = {"text", "pdf_text", "screenshot_ocr"}
 
 
@@ -120,6 +122,7 @@ class AuditService:
         payload["candidate_info"] = self._build_candidate_info(result)
         payload["audit_time"] = audit_time
         payload["report_id"] = report_id
+        payload["crowd_risk_disclaimer"] = RECOMMENDATION_DISCLAIMER
         payload["fatal_count"] = len(result.policy_errors)
         payload["warning_count"] = (
             len(result.policy_serious_warnings)

@@ -47,6 +47,12 @@ PUBLIC_SOURCE_TYPE_DISPLAY_META: Dict[str, Dict[str, str]] = {
     "estimated": {"icon": "📊", "label": "估算", "category": "estimated"},
 }
 
+# P3：推荐/扎堆提示来自 LLM 平台公开推荐汇总，非官方发布，须向外明示。
+RECOMMENDATION_DISCLAIMER = (
+    "推荐/扎堆提示基于公开讨论（大厂 AI 平台）自动汇总的估计，非官方发布，仅供参考；"
+    "最终填报请以各省教育考试院官方信息为准。"
+)
+
 
 class _LoaderProtocol(Protocol):
     """loader 必须提供的方法（duck-typing，避免对 CrowdDBLoader 强依赖）。"""
@@ -457,6 +463,8 @@ def render_risk_table(crowd_risks: Iterable[Dict[str, Any]]) -> str:
                 school = a.get("school", "")
                 score = a.get("score", "")
                 lines.append(f"      └ 替代: {school}（{score} 分）")
+    lines.append("")
+    lines.append(f"注：{RECOMMENDATION_DISCLAIMER}")
     return "\n".join(lines)
 
 

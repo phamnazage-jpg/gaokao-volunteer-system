@@ -392,3 +392,25 @@ def test_risk_level_meta_consistency():
         assert "emoji" in meta and "label" in meta and "zh" in meta
         assert len(meta["emoji"]) > 0
         assert len(meta["label"]) > 0
+
+
+def test_render_risk_table_includes_recommendation_disclaimer():
+    from data.crowd_db.risk_report import RECOMMENDATION_DISCLAIMER, render_risk_table
+
+    risks = [
+        {
+            "school": "某大学",
+            "major": "某专业",
+            "frequency": 2,
+            "predicted_increase": 5,
+            "platforms": ["千问", "元宝"],
+            "risk_emoji": "🟡",
+            "alternatives": [],
+        }
+    ]
+
+    out = render_risk_table(risks)
+
+    assert RECOMMENDATION_DISCLAIMER
+    assert "非官方发布" in out
+    assert RECOMMENDATION_DISCLAIMER in out
