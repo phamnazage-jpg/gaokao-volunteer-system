@@ -1517,7 +1517,7 @@
   "quality_note": "高置信人工整理推荐（基于重庆现有院校池 + 2025 招生章程复核）；重庆市教育考试院官方入口已完成 2025 年度复核。",
   "score_distribution": {
     "data_year": 2026,
-    "source_url": "https://www.gk100.com/read_35916764.htm",
+    "source_url": "https://www.cq.gov.cn/zwgk/zfxxgkzl/fdzdgknr/zdmsxx/jy/jy_ssqk/202606/t20260625_15775283.html",
     "source_type": "official_release",
     "last_updated": "2026-06-25",
     "subjects": {
@@ -1546,10 +1546,22 @@
       },
       "历史": {
         "benchmarks": [],
-        "score_line_at_600": 0,
+        "score_line_at_600": 2120,
         "total_above_bachelor_line": 0,
         "bachelor_score_line": 415
       }
     }
+  },
+  "official_evidence": {
+    "publisher": "重庆市教育考试院（重庆市人民政府门户发布）",
+    "url": "https://www.cq.gov.cn/zwgk/zfxxgkzl/fdzdgknr/zdmsxx/jy/jy_ssqk/202606/t20260625_15775283.html",
+    "doc_title": "重庆市2026年普通高校招生录取最低控制分数线公布",
+    "fetched_at": "2026-09-22",
+    "verified_by": "agent:opencode",
+    "fields_verified": [
+      "bachelor_score_line",
+      "score_line_at_600"
+    ],
+    "note": "本科线与物理600+官方核实；历史600+=2120（原未采集，已补）。原source_url为gk100，已改官方。"
   }
 }
