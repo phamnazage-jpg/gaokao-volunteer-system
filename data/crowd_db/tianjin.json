@@ -1510,7 +1510,7 @@
     "subjects": {
       "物理": {
         "benchmarks": [],
-        "score_line_at_600": 0,
+        "score_line_at_600": 10077,
         "total_above_bachelor_line": 0,
         "bachelor_score_line": 458
       },
@@ -1521,5 +1521,17 @@
         "bachelor_score_line": 0
       }
     }
+  },
+  "official_evidence": {
+    "publisher": "天津市教育招生考试院",
+    "url": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202606/20260624/2293845980.html",
+    "doc_title": "天津：2026年高考总成绩分数段统计情况（阳光高考转载）",
+    "fetched_at": "2026-09-22",
+    "verified_by": "agent:opencode",
+    "fields_verified": [
+      "bachelor_score_line",
+      "score_line_at_600"
+    ],
+    "note": "天津为3+3不分文理；本科线458；600+累计10077。subject键未重构，仅标注。"
   }
 }
