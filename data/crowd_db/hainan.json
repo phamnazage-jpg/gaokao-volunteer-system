@@ -1585,7 +1585,7 @@
   "quality_note": "高置信人工整理推荐（基于海南现有院校池 + 2025 招生章程复核）；海南省考试局官方入口已完成 2025 年度复核。",
   "score_distribution": {
     "data_year": 2026,
-    "source_url": "https://ea.hainan.gov.cn/",
+    "source_url": "https://ea.hainan.gov.cn/ywdt/ptgkyjszsb/202606/t20260625_4099246.html",
     "source_type": "official_release",
     "last_updated": "2026-06-25",
     "subjects": {
@@ -1593,14 +1593,25 @@
         "benchmarks": [],
         "score_line_at_600": 0,
         "total_above_bachelor_line": 0,
-        "bachelor_score_line": 400
+        "bachelor_score_line": 479
       },
       "历史": {
         "benchmarks": [],
         "score_line_at_600": 0,
         "total_above_bachelor_line": 0,
-        "bachelor_score_line": 410
+        "bachelor_score_line": 479
       }
     }
+  },
+  "official_evidence": {
+    "publisher": "海南省考试局",
+    "url": "https://ea.hainan.gov.cn/ywdt/ptgkyjszsb/202606/t20260625_4099246.html",
+    "doc_title": "2026年海南省普通高校招生本科各批次录取最低控制分数线公告",
+    "fetched_at": "2026-09-22",
+    "verified_by": "agent:opencode",
+    "fields_verified": [
+      "bachelor_score_line"
+    ],
+    "note": "海南为3+3综合改革且为标准分，无物理/历史分科；本科批综合线479。subject键未重构，仅标注。"
   }
 }
