@@ -1544,7 +1544,7 @@
     "subjects": {
       "物理": {
         "benchmarks": [],
-        "score_line_at_600": 0,
+        "score_line_at_600": 12682,
         "total_above_bachelor_line": 0,
         "bachelor_score_line": 429
       },
@@ -1555,5 +1555,17 @@
         "bachelor_score_line": 0
       }
     }
+  },
+  "official_evidence": {
+    "publisher": "北京教育考试院",
+    "url": "https://bjksb.bjeea.cn/html/gkgz/tzgg/2026/0624/88239.html",
+    "doc_title": "北京市2026年普通高等学校招生录取最低控制分数线",
+    "fetched_at": "2026-09-22",
+    "verified_by": "agent:opencode",
+    "fields_verified": [
+      "bachelor_score_line",
+      "score_line_at_600"
+    ],
+    "note": "北京为3+3不分文理；本科线429；600+为一分一段累计12682。subject键未重构，仅标注。"
   }
 }
