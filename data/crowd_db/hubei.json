@@ -1725,7 +1725,7 @@
   "quality_note": "高置信人工整理推荐（基于湖北现有院校池 + 2025 招生章程复核）；湖北省教育考试院官方入口已完成 2025 年度复核。",
   "score_distribution": {
     "data_year": 2026,
-    "source_url": "https://www.hbea.edu.cn/",
+    "source_url": "https://www.hbea.edu.cn/html/2026-06/15961.html",
     "source_type": "official_release",
     "last_updated": "2026-06-25",
     "subjects": {
@@ -1733,14 +1733,25 @@
         "benchmarks": [],
         "score_line_at_600": 0,
         "total_above_bachelor_line": 0,
-        "bachelor_score_line": 425
+        "bachelor_score_line": 435
       },
       "历史": {
         "benchmarks": [],
         "score_line_at_600": 0,
         "total_above_bachelor_line": 0,
-        "bachelor_score_line": 432
+        "bachelor_score_line": 443
       }
     }
+  },
+  "official_evidence": {
+    "publisher": "湖北省教育考试院",
+    "url": "https://www.hbea.edu.cn/html/2026-06/15961.html",
+    "doc_title": "省教育厅关于湖北省2026年普通高校招生录取控制分数线的通知",
+    "fetched_at": "2026-09-22",
+    "verified_by": "agent:opencode",
+    "fields_verified": [
+      "bachelor_score_line"
+    ],
+    "note": "官方仅公布600+合计26883（未分首选科目），故600+记录保持0不订正。"
   }
 }
