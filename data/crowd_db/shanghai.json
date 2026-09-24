@@ -1470,7 +1470,7 @@
   "quality_note": "高置信人工整理推荐（基于上海现有院校池 + 2025 招生章程复核）；上海市教育考试院官方入口已完成 2025 年度复核。",
   "score_distribution": {
     "data_year": 2026,
-    "source_url": "https://www.gk100.com/read_41290074.htm",
+    "source_url": "https://www.shmeea.edu.cn/page/02200/20260623/20376.html",
     "source_type": "official_release",
     "last_updated": "2026-06-25",
     "subjects": {
@@ -1504,5 +1504,17 @@
         "bachelor_score_line": 403
       }
     }
+  },
+  "official_evidence": {
+    "publisher": "上海市教育考试院",
+    "url": "https://www.shmeea.edu.cn/page/02200/20260623/20376.html",
+    "doc_title": "上海市2026年普通高校招生本科阶段录取控制分数线确定",
+    "fetched_at": "2026-09-22",
+    "verified_by": "agent:opencode",
+    "fields_verified": [
+      "bachelor_score_line",
+      "score_line_at_600"
+    ],
+    "note": "上海为3+3不分文理；本科线403；600+为分布表累计626。原source_url为gk100聚合站，已改官方。"
   }
 }
