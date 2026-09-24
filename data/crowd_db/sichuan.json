@@ -1485,5 +1485,16 @@
         "bachelor_score_line": 455
       }
     }
+  },
+  "official_evidence": {
+    "publisher": "四川省教育考试院",
+    "url": "https://www.sceea.cn/Html/202606/Newsdetail_4853.html",
+    "doc_title": "四川省2026年普通高校招生录取控制分数线",
+    "fetched_at": "2026-09-22",
+    "verified_by": "agent:opencode",
+    "fields_verified": [
+      "bachelor_score_line"
+    ],
+    "note": "本科线与官方一致；600+官方以图片一分一段发布，未采集。"
   }
 }
