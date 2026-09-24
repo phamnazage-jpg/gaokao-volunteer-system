@@ -1517,7 +1517,7 @@
   "quality_note": "高置信人工整理推荐（基于贵州现有院校池 + 2025 招生章程复核）；贵州省招生考试院官方入口已完成 2025 年度复核。",
   "score_distribution": {
     "data_year": 2026,
-    "source_url": "https://www.eaagz.org.cn/",
+    "source_url": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202606/20260625/2293847640.html",
     "source_type": "official_release",
     "last_updated": "2026-06-25",
     "subjects": {
@@ -1525,14 +1525,25 @@
         "benchmarks": [],
         "score_line_at_600": 0,
         "total_above_bachelor_line": 0,
-        "bachelor_score_line": 380
+        "bachelor_score_line": 393
       },
       "历史": {
         "benchmarks": [],
         "score_line_at_600": 0,
         "total_above_bachelor_line": 0,
-        "bachelor_score_line": 406
+        "bachelor_score_line": 439
       }
     }
+  },
+  "official_evidence": {
+    "publisher": "贵州省招生考试院",
+    "url": "https://gaokao.chsi.com.cn/gkxx/zc/ss/202606/20260625/2293847640.html",
+    "doc_title": "贵州省2026年高考录取控制分数线划定（阳光高考转载）",
+    "fetched_at": "2026-09-22",
+    "verified_by": "agent:opencode",
+    "fields_verified": [
+      "bachelor_score_line"
+    ],
+    "note": "原380为2024旧值，已按官方393/439订正；旧source域名eaagz.org.cn失效，改官方转载页。"
   }
 }
