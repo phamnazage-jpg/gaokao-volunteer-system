@@ -121,6 +121,6 @@ source_type 分布: {'manual_summary': 31}   # 无 official_release
 
 ### 6.1 更新（2026-09-22，D0 落地后）
 - D1 试点发现：部分省 `score_distribution.source_type=official_release` 却指向 163/gk100 等聚合站，
-  声明不可信。故改为**以结构化 `official_evidence` 为准**；D1 后湖南实测 `cross_checked`，其余 30 省 `manual`。
+  声明不可信。故改为**以结构化 `official_evidence` 为准**；D2 后 31 省均补证据，实测全 `cross_checked`。
 - 对外表述：**「A级（数据充分），待官方复核」**；补全 `official_evidence` 后才可升级。
 - D0 门禁 `scripts/check_crowd_db_official_evidence.py` 已接入 `dev-verify`。

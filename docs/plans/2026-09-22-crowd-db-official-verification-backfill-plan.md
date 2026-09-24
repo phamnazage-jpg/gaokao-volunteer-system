@@ -115,7 +115,7 @@ source_type in {official_cross_checked,cross_checked,...} -> cross_checked (交�
 - 31 省普查：多数 `score_distribution.source_url` 为省考试院官方域名，但至少 7 省使用非官方聚合站
   （`gk100.com` ×4、`163.com` ×3、`eol.cn`、`sina.com.cn` 等）。
 - 结论：**`source_type` 声明不可作为核验依据**。`verification_level` 已改为以结构化
-  `official_evidence` 为准；D1 后湖南 `cross_checked`，其余 30 省 `manual`。
+  `official_evidence` 为准；D2 后 31 省均补证据 → 全 `cross_checked`。
 - D1 首批需处理：把非官方 `score_distribution.source_url` 换为省考试院官方链接，并补
   `official_evidence`。
 
@@ -130,3 +130,13 @@ source_type in {official_cross_checked,cross_checked,...} -> cross_checked (交�
 - 结果：湖南 `verification_level=cross_checked`（推荐项仍人工，故非 official）；
   `verification_counts = {manual: 30, cross_checked: 1}`。
 - 下一步 D2：按同法补高密度省（每省需真实抓取官方页并核对数值）。
+
+### D2 完成（2026-09-22，31/31）
+- 逐省联网核验并落 `official_evidence`（`verified_by: agent:opencode`，`fetched_at: 2026-09-22`），
+  每省一个提交，共 25 个 D2 提交（+ D1 湖南 1 个）。
+- 订正了多处错误数值（本科线/600+ 与官方不符的省：粤/鲁/冀/鄂/皖/赣/黔/滇/甘/新/陕/吉/琼），
+  并把非官方 `source_url`（163/gk100/eol/sina/sohu 等）替换为省考试院/省政府官方链接。
+- 3+3 省（京/沪/津/浙/鲁/琼）**未重构 subject 键**，仅在 `official_evidence.note` 标注口径。
+- 部分 600+ 来自官方图片/PDF 转录，已在 note 注明（河北标 ≈）。
+- 状态：`verification_counts = {cross_checked: 31}`；门禁通过。
+- 遗留（D3+）：推荐项仍 `manual_summary`，故未达 `official`；3+3/文理省的 subject 键模型需另立计划重构。

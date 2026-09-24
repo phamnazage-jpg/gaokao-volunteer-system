@@ -27,8 +27,9 @@ def test_gate_passes_on_real_data():
     module = _load_module()
     counts, problems = module.check(module.DEFAULT_ROOT)
     assert problems == []
-    # 当前 31 省均无结构化 official_evidence → 待官方复核
-    assert counts.get("manual", 0) >= 1
+    # D2 完成后 31 省均已补结构化 official_evidence → cross_checked
+    assert counts.get("cross_checked", 0) >= 1
+    assert counts.get("manual", 0) == 0
 
 
 def test_gate_flags_official_claim_without_evidence(tmp_path: Path):
