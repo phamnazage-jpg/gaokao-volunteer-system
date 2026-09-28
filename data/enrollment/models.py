@@ -17,10 +17,15 @@ class EnrollmentRecord:
     batch: str
     subject: str
     school: str
+    school_code: Optional[str] = None
+    major_group: Optional[str] = None
+    major_code: Optional[str] = None
+    major: Optional[str] = None
+    exam_type: Optional[str] = None
     min_score: Optional[int] = None
     min_rank: Optional[int] = None
     plan_count: Optional[int] = None
-    major_group: Optional[str] = None
+    admitted_count: Optional[int] = None
     source_url: Optional[str] = None
     fetched_at: Optional[str] = None
     verified_by: Optional[str] = None
@@ -36,7 +41,7 @@ class EnrollmentRecord:
             raise EnrollmentDataError("batch 必填")
         if not isinstance(self.subject, str) or not self.subject.strip():
             raise EnrollmentDataError("subject 必填")
-        for name in ("min_score", "min_rank", "plan_count"):
+        for name in ("min_score", "min_rank", "plan_count", "admitted_count"):
             value = getattr(self, name)
             if value is not None and (not isinstance(value, int) or value < 0):
                 raise EnrollmentDataError(f"{name} 必须为非负整数: {value!r}")
@@ -49,10 +54,15 @@ class EnrollmentRecord:
             batch=str(data.get("batch") or ""),
             subject=str(data.get("subject") or ""),
             school=str(data.get("school") or ""),
+            school_code=_opt_str(data.get("school_code")),
+            major_group=_opt_str(data.get("major_group")),
+            major_code=_opt_str(data.get("major_code")),
+            major=_opt_str(data.get("major")),
+            exam_type=_opt_str(data.get("exam_type")),
             min_score=_opt_int(data.get("min_score")),
             min_rank=_opt_int(data.get("min_rank")),
             plan_count=_opt_int(data.get("plan_count")),
-            major_group=_opt_str(data.get("major_group")),
+            admitted_count=_opt_int(data.get("admitted_count")),
             source_url=_opt_str(data.get("source_url")),
             fetched_at=_opt_str(data.get("fetched_at")),
             verified_by=_opt_str(data.get("verified_by")),
@@ -65,10 +75,15 @@ class EnrollmentRecord:
             "batch": self.batch,
             "subject": self.subject,
             "school": self.school,
+            "school_code": self.school_code,
+            "major_group": self.major_group,
+            "major_code": self.major_code,
+            "major": self.major,
+            "exam_type": self.exam_type,
             "min_score": self.min_score,
             "min_rank": self.min_rank,
             "plan_count": self.plan_count,
-            "major_group": self.major_group,
+            "admitted_count": self.admitted_count,
             "source_url": self.source_url,
             "fetched_at": self.fetched_at,
             "verified_by": self.verified_by,

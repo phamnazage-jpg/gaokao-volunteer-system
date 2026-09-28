@@ -1,7 +1,7 @@
-# data/enrollment — 官方投档/录取数据（D3-P1 骨架）
+# data/enrollment — 官方投档/录取数据（D3-P1）
 
-> 状态：**骨架（无真实数据）**。用于接入各省官方「院校投档线 / 录取最低分」，
-> 反推竞争度，替代/佐证 crowd_db 的 LLM 推荐汇总。
+> 状态：**贵州已接入**（2026 普通类本科批，22,815 条，含投档最低位次）；
+> 其余省份待接入（见 P1-0 数据源调研）。
 
 ## 文件结构
 
@@ -20,18 +20,21 @@
   "records": [
     {
       "school": "贵州大学",
+      "school_code": "0100",
       "batch": "本科批",
       "subject": "物理",
-      "major_group": "101",
+      "major_code": "501",
+      "major": "数学与应用数学",
+      "exam_type": "一般统考生",
+      "admitted_count": 120,
       "min_score": 520,
-      "min_rank": 31234,
-      "plan_count": 120
+      "min_rank": 31234
     }
   ]
 }
 ```
 
-字段说明见 `models.EnrollmentRecord`。
+字段说明见 `models.EnrollmentRecord`（`school_code/major_code/major/exam_type/admitted_count/min_score/min_rank/plan_count/major_group` 均为可选）。
 
 ## 代码骨架
 
