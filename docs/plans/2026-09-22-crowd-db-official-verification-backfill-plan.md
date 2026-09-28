@@ -151,3 +151,10 @@ source_type in {official_cross_checked,cross_checked,...} -> cross_checked (交�
 - 结果：31 省维持 `cross_checked`（分数线官方；推荐为公开讨论估计）。
 - 报告：`reports/CROWD_DB_D3_RECOMMENDATION_OFFICIALIZATION_FEASIBILITY_2026-09-22.md`。
 - 后续可选：P3 产品侧"非官方估计"免责（可立即做）；P1 接入官方投档/录取数据反推竞争度（需立项）。
+
+### D3-P1-0 数据源调研结果（2026-09-22）
+- 详见 `reports/CROWD_DB_D3_P1_0_DATA_SOURCE_SURVEY_2026-09-22.md`。
+- 31 省中约 **15 省可自动化**获取院校级投档线（京/沪/浙/鲁/琼/粤/苏/湘/鄂/冀/晋/黑/渝/黔/桂）。
+- **位次**仅 浙/鲁/粤/黔/皖 官方直接给出；其余需用一分一段表换算。
+- **受限省**：津/赣/川/滇/甘/陕/藏（登录或仅本人或不公开）、吉（未见）、皖/闽/新（图片 OCR）。
+- 建议 P1 第一批：贵州、浙江、山东、广东、黑龙江、广西（结构化 + 含位次优先）。
