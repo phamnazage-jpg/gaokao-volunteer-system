@@ -236,3 +236,42 @@ def test_payment_provider_unknown_value_fails_closed_in_prod(monkeypatch):
 
     with pytest.raises(RuntimeError, match=r"GAOKAO_PAYMENT_PROVIDER=foo"):
         _reload_settings()
+
+
+# ---------------------------------------------------------------------------
+# M8: 生产环境 GAOKAO_ORDERS_FERNET_KEY 强度 fail-closed
+# ---------------------------------------------------------------------------
+
+
+def _set_prod_required_secrets(monkeypatch) -> None:
+    monkeypatch.setenv("GAOKAO_ENV", "prod")
+    monkeypatch.setenv("GAOKAO_JWT_SECRET", "x" * 64)
+    monkeypatch.setenv("GAOKAO_PORTAL_TOKEN_SECRET", "Z" * 64)
+    monkeypatch.setenv("GAOKAO_PAYMENT_WEBHOOK_SECRET", "P" + "r" * 31 + "!" * 32)
+
+
+def test_orders_fernet_fails_closed_when_missing_in_prod(monkeypatch):
+    _set_prod_required_secrets(monkeypatch)
+    monkeypatch.delenv("GAOKAO_ORDERS_FERNET_KEY", raising=False)
+
+    with pytest.raises(RuntimeError, match=r"GAOKAO_ORDERS_FERNET_KEY"):
+        _reload_settings()
+
+
+def test_orders_fernet_fails_closed_when_weak_in_prod(monkeypatch):
+    _set_prod_required_secrets(monkeypatch)
+    monkeypatch.setenv("GAOKAO_ORDERS_FERNET_KEY", "short")
+
+    with pytest.raises(RuntimeError, match=r"GAOKAO_ORDERS_FERNET_KEY"):
+        _reload_settings()
+
+
+def test_orders_fernet_fails_closed_when_placeholder_in_prod(monkeypatch):
+    _set_prod_required_secrets(monkeypatch)
+    monkeypatch.setenv(
+        "GAOKAO_ORDERS_FERNET_KEY",
+        "dev-only-local-orders-fernet-key-please-change",
+    )
+
+    with pytest.raises(RuntimeError, match=r"GAOKAO_ORDERS_FERNET_KEY"):
+        _reload_settings()

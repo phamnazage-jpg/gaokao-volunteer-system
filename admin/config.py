@@ -133,6 +133,32 @@ def _enforce_payment_webhook_secret_policy(settings: Settings) -> None:
         )
 
 
+def _enforce_orders_fernet_policy(settings: Settings) -> None:
+    """生产环境订单字段加密密钥 (Fernet) fail-closed 校验 (M8)。
+
+    ``crypto.get_fernet`` 只要求非空；这里补充长度/占位符门槛，避免生产误配弱密钥。
+    """
+    if settings.env != "prod":
+        return
+    key = os.environ.get("GAOKAO_ORDERS_FERNET_KEY", "")
+    if not key:
+        raise RuntimeError(
+            "GAOKAO_ORDERS_FERNET_KEY 缺失,生产环境必须显式设置 (M8 fail-closed)"
+        )
+    if len(key) < 32:
+        raise RuntimeError(
+            "GAOKAO_ORDERS_FERNET_KEY 长度 {} 小于生产环境最低要求 32 (M8 fail-closed)".format(
+                len(key)
+            )
+        )
+    lowered = key.lower()
+    markers = ("please-change", "dev-only", "changeme", "placeholder", "example")
+    if any(marker in lowered for marker in markers):
+        raise RuntimeError(
+            "GAOKAO_ORDERS_FERNET_KEY 使用占位/开发值,生产环境禁止 (M8 fail-closed)"
+        )
+
+
 def _resolve_portal_token_secret(env: str) -> str:
     raw = os.getenv("GAOKAO_PORTAL_TOKEN_SECRET")
     if raw is None or raw == "":
@@ -347,6 +373,7 @@ def load_settings() -> Settings:
     # 生产环境 post-load 校验:webhook / portal token / JWT / admin password
     # / payment provider 必须满足强度门槛, 任一不满足 fail-closed (P0-2/P2-4/P2-5/6/20)。
     _enforce_payment_webhook_secret_policy(settings)
+    _enforce_orders_fernet_policy(settings)
     _enforce_portal_token_secret_policy(settings)
     _enforce_jwt_secret_policy(settings)
     _enforce_default_admin_password_policy(settings)

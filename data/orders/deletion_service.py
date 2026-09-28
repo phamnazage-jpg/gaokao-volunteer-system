@@ -100,7 +100,7 @@ class OrderDeletionService:
             files_deleted = self._delete_order_files(
                 order_id,
                 intake_payload=intake_payload,
-                artifact_paths=(order.audit_report, order.pdf_path),
+                artifact_paths=(order.audit_report, order.pdf_path, order.plan_file),
             )
             deleted = dao.delete(
                 order_id,
@@ -120,14 +120,14 @@ class OrderDeletionService:
     ) -> DeletionResult:
         with OrdersDAO(self._conn) as dao:
             try:
-                dao.get(order_id)
+                order = dao.get(order_id)
             except OrderNotFound:
                 raise
             intake_payload = self._get_intake_payload(order_id)
             files_deleted = self._delete_order_files(
                 order_id,
                 intake_payload=intake_payload,
-                artifact_paths=(),
+                artifact_paths=(order.audit_report, order.pdf_path, order.plan_file),
             )
             now = utc_now_iso()
             self._conn.execute(
@@ -144,6 +144,13 @@ class OrderDeletionService:
                     candidate_strong_subjects=NULL,
                     candidate_weak_subjects=NULL,
                     candidate_family=NULL,
+                    candidate_province=NULL,
+                    candidate_score=NULL,
+                    candidate_rank=NULL,
+                    candidate_subjects='[]',
+                    audit_report=NULL,
+                    pdf_path=NULL,
+                    plan_file=NULL,
                     notes=?,
                     status_updated_at=?
                 WHERE id=?

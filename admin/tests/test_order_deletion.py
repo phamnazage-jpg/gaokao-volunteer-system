@@ -420,3 +420,49 @@ def test_admin_delete_allowed_after_retention_window(client, auth_headers, setti
     body = resp.json()
     assert body["action"] == "deleted"
     assert body["order_id"] == order.id
+
+
+def test_admin_anonymize_removes_artifacts_and_clears_quasi_identifiers(
+    client, auth_headers, settings, tmp_path: Path
+):
+    """M6：匿名化必须删除产物文件并清空准标识（省份/分数/位次/选科）。"""
+    order = _seed_order(settings.orders_db_path, order_id="GKO-20260614-ANON-M6")
+    _mark_paid(settings, order)
+    report_path, pdf_path = _prepare_order_with_artifacts(settings, tmp_path, order.id)
+    plan_root = Path(settings.share_report_dir)
+    plan_path = plan_root / f"{order.id}-plan.html"
+    plan_path.write_text("<h1>plan</h1>", encoding="utf-8")
+    with OrdersDAO.connect(settings.orders_db_path) as dao:
+        dao.update(
+            order.id,
+            {
+                "plan_file": str(plan_path),
+                "candidate_province": "湖南",
+                "candidate_score": 578,
+                "candidate_rank": 12034,
+                "candidate_subjects": ["物理", "化学"],
+            },
+            actor="test",
+            reason="attach_quasi",
+        )
+    _expire_retention_window(settings.orders_db_path, order.id)
+
+    resp = client.delete(
+        f"/api/orders/{order.id}?mode=anonymize&reason=retention_expired",
+        headers=auth_headers,
+    )
+
+    assert resp.status_code == 200, resp.text
+    assert not report_path.exists()
+    assert not pdf_path.exists()
+    assert not plan_path.exists()
+
+    with OrdersDAO.connect(settings.orders_db_path) as dao:
+        anonymized = dao.get(order.id)
+    assert anonymized.candidate_province is None
+    assert anonymized.candidate_score is None
+    assert anonymized.candidate_rank is None
+    assert anonymized.candidate_subjects in (None, [])
+    assert anonymized.audit_report is None
+    assert anonymized.pdf_path is None
+    assert anonymized.plan_file is None
