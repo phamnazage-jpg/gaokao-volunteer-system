@@ -352,3 +352,21 @@ curl -s -o /dev/null -w '%{http_code}' -X POST http://127.0.0.1:8010/api/consult
 **验证**：`dev-verify` exit 0（`1295 passed / 3 skipped`，coverage `overall=81.67%/core=100%/critical=83.15%`）；前端 typecheck/lint/build 通过；real-backend smoke 实测通过。
 
 **仍待推进**：F-H4（错误文案双语）、M5（手机号索引无盐 SHA-256，需迁移）、M10（支付回调事务级别）、M1/M2（限流加固）、L 类杂项、D3-P1（官方投档/录取数据反推）、3+3/文理 subject 键模型重构。
+
+---
+
+## 14. Review 项继续推进（2026-09-22，第二批）
+
+| 项 | 状态 | 内容 | 提交 |
+|---|---|---|---|
+| F-H4 错误文案双语 | **已修** | 新增 `packages/i18n/en-US/errors.json`；`getLocalizedApiErrorMessage(code, locale)` 按 UI locale 选择，未知回退 zh-CN；测试 | `d2f4767` |
+| M5 手机号索引无盐 SHA-256 | **已修** | 改 HMAC-SHA256（`GAOKAO_ORDERS_INDEX_HMAC_KEY` 或 fernet 派生）；迁移 v5 回填历史值；`hash_for_index_candidates` 兼容过渡查询 | `6bd9ed1` |
+| M10 支付回调事务级别 | **已修** | 支付状态变更统一 `BEGIN IMMEDIATE` | `eef0152` |
+| M1 下单限流绕过 | **已修** | `idempotency_key` 不再跳过限流；桶超上界剪枝 | `eef0152` |
+| M2 登录限流 | **已修** | 新增 IP 维度限流（20/5min）+ 桶上界/剪枝 | `eef0152` |
+| D3-P1 官方投档/录取数据 | **已评估** | 可行性报告：需外部数据获取，属独立数据工程项目；建议先做数据源调研（`reports/CROWD_DB_D3_P1_...md`） | `f74b909` |
+| 3+3/文理 subject 键重构 | **已修** | `score_distribution.mode`（phys_history 23 / comprehensive 6 / arts_science 2）；3+3 用 `综合`，新疆 `文科/理科`、西藏 `文史/理工`；`normalize_subjects` 兼容旧键 | `f74b909` |
+
+**验证**：`dev-verify` exit 0（`1304 passed / 3 skipped`，coverage `overall=81.73%/core=100%/critical=83.22%`）；前端 i18n 测试 4 例通过。
+
+**剩余**：D3-P1 实施（需立项）、L 类杂项；以及 B1–B11 线上 acceptance（真实支付/域名/流量/告警/备份/密钥轮换）。
