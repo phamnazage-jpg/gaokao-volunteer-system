@@ -6,8 +6,63 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Optional
 
+from data.orders.crypto import (
+    EncryptionError,
+    MissingEncryptionKey,
+    decrypt,
+    encrypt,
+    get_fernet,
+)
 from data.orders.models import utc_now_iso
 from data.orders.schema import apply_schema
+
+
+# 落库前需字段级加密的 PII 字段（与 orders 表一致，避免明文旁路）。
+_PII_FIELDS = (
+    "customer_name",
+    "customer_phone",
+    "customer_wechat",
+    "candidate_name",
+    "candidate_id_card",
+)
+
+
+def _intake_fernet():
+    """返回 Fernet 或 None（未配置密钥时保持旧明文行为，避免破坏无密钥场景）。"""
+    try:
+        return get_fernet()
+    except (MissingEncryptionKey, EncryptionError):
+        return None
+
+
+def _is_fernet_token(value: str) -> bool:
+    return value.startswith("gAAAAA")
+
+
+def _encrypt_pii(payload: dict[str, Any], fernet: Any) -> dict[str, Any]:
+    if fernet is None:
+        return payload
+    out = dict(payload)
+    for key in _PII_FIELDS:
+        value = out.get(key)
+        if isinstance(value, str) and value and not _is_fernet_token(value):
+            out[key] = encrypt(value)
+    return out
+
+
+def _decrypt_pii(payload: dict[str, Any], fernet: Any) -> dict[str, Any]:
+    if fernet is None:
+        return payload
+    out = dict(payload)
+    for key in _PII_FIELDS:
+        value = out.get(key)
+        if isinstance(value, str) and _is_fernet_token(value):
+            try:
+                out[key] = decrypt(value)
+            except EncryptionError:
+                # 历史/异常密文：保留原值，避免读取整体失败。
+                pass
+    return out
 
 
 SCHEMA_SQL = """
@@ -56,10 +111,12 @@ class IntakeStore:
         ).fetchone()
         if row is None:
             return None
+        fernet = _intake_fernet()
+        raw_payload = json.loads(row["payload_json"])
         return IntakeRecord(
             order_id=row["order_id"],
             status=row["status"],
-            payload=json.loads(row["payload_json"]),
+            payload=_decrypt_pii(raw_payload, fernet),
             created_at=row["created_at"],
             updated_at=row["updated_at"],
             submitted_at=row["submitted_at"],
@@ -80,13 +137,16 @@ class IntakeStore:
             if normalized_payload.get("service_terms_accepted"):
                 normalized_payload.setdefault("service_terms_accepted_at", now)
         current = self.get(order_id)
+        payload_json = json.dumps(
+            _encrypt_pii(normalized_payload, _intake_fernet()), ensure_ascii=False
+        )
         if current is None:
             self._conn.execute(
                 "INSERT INTO order_intakes(order_id, status, payload_json, created_at, updated_at, submitted_at) VALUES (?, ?, ?, ?, ?, ?)",
                 (
                     order_id,
                     status,
-                    json.dumps(normalized_payload, ensure_ascii=False),
+                    payload_json,
                     now,
                     now,
                     now if submit else None,
@@ -97,7 +157,7 @@ class IntakeStore:
                 "UPDATE order_intakes SET status=?, payload_json=?, updated_at=?, submitted_at=? WHERE order_id=?",
                 (
                     status,
-                    json.dumps(normalized_payload, ensure_ascii=False),
+                    payload_json,
                     now,
                     now if submit else current.submitted_at,
                     order_id,

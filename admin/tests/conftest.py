@@ -334,6 +334,22 @@ def _reset_login_rate_limit():
     reset_login_rate_limit_for_tests()
 
 
+@pytest.fixture(autouse=True)
+def _disable_llm_network(monkeypatch):
+    """Admin 测试不得发起真实 LLM 网络请求。
+
+    settings fixture 默认配置了 dashscope + 假 key，若不拦截，review 等路径会发起
+    真实网络请求，在受限网络环境下导致 30s 超时（见 review 报告"环境脆弱测试"）。
+    这里让 LLM 调用快速失败，走 `_llm_review_contract` 的降级路径（返回 None）。
+    """
+    from data.llm import client as llm_client
+
+    def _offline(self, **kwargs):  # noqa: ANN001, ARG001
+        raise llm_client.LLMError("LLM network disabled in admin tests")
+
+    monkeypatch.setattr(llm_client.LLMClient, "_call_single_provider", _offline)
+
+
 @pytest.fixture
 def app(settings):
     """FastAPI 实例（lifespan 已运行）。"""
