@@ -22,6 +22,7 @@ class EnrollmentRecord:
     major_code: Optional[str] = None
     major: Optional[str] = None
     exam_type: Optional[str] = None
+    select_requirement: Optional[str] = None
     min_score: Optional[int] = None
     min_rank: Optional[int] = None
     plan_count: Optional[int] = None
@@ -59,6 +60,7 @@ class EnrollmentRecord:
             major_code=_opt_str(data.get("major_code")),
             major=_opt_str(data.get("major")),
             exam_type=_opt_str(data.get("exam_type")),
+            select_requirement=_opt_str(data.get("select_requirement")),
             min_score=_opt_int(data.get("min_score")),
             min_rank=_opt_int(data.get("min_rank")),
             plan_count=_opt_int(data.get("plan_count")),
@@ -80,6 +82,7 @@ class EnrollmentRecord:
             "major_code": self.major_code,
             "major": self.major,
             "exam_type": self.exam_type,
+            "select_requirement": self.select_requirement,
             "min_score": self.min_score,
             "min_rank": self.min_rank,
             "plan_count": self.plan_count,
