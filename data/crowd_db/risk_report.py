@@ -53,6 +53,36 @@ RECOMMENDATION_DISCLAIMER = (
     "最终填报请以各省教育考试院官方信息为准。"
 )
 
+_SUBJECT_MODE_ORDER: Dict[str, List[str]] = {
+    "phys_history": ["物理", "历史"],
+    "comprehensive": ["综合"],
+    "arts_science": ["文科", "理科", "文史", "理工"],
+}
+
+
+def normalize_subjects(score_distribution: Dict[str, Any] | None) -> Dict[str, Any]:
+    """归一化 `score_distribution.subjects`，兼容旧 `物理/历史` 键。
+
+    返回 ``{"mode": <str>, "labels": [<str>, ...]}``：
+    - phys_history：物理/历史（3+1+2）
+    - comprehensive：综合（3+3）
+    - arts_science：文科/理科 或 文史/理工（文理分科）
+    """
+    data = score_distribution or {}
+    subjects = data.get("subjects") or {}
+    mode = str(data.get("mode") or "").strip()
+    if mode not in _SUBJECT_MODE_ORDER:
+        if "综合" in subjects:
+            mode = "comprehensive"
+        elif any(k in subjects for k in ("文科", "理科", "文史", "理工")):
+            mode = "arts_science"
+        else:
+            mode = "phys_history"
+    preferred = _SUBJECT_MODE_ORDER[mode]
+    labels = [k for k in preferred if k in subjects]
+    labels += [k for k in subjects if k not in labels]
+    return {"mode": mode, "labels": labels}
+
 
 class _LoaderProtocol(Protocol):
     """loader 必须提供的方法（duck-typing，避免对 CrowdDBLoader 强依赖）。"""

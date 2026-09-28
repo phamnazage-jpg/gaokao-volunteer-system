@@ -17,6 +17,7 @@ from __future__ import annotations
 import pytest
 
 from data.crowd_db.loader import CrowdDBLoader
+from data.crowd_db.risk_report import normalize_subjects
 
 
 # 已接入 score_distribution 的省份（含官方一分一段 / 官方分数线级别接入）
@@ -79,15 +80,16 @@ def test_score_distribution_structure_is_valid(loader: CrowdDBLoader):
         sd = data.get("score_distribution")
         assert isinstance(sd, dict), f"{province} score_distribution 应为 dict"
 
-        # 必须有 subjects
+        # 必须有 subjects，且按高考模式归一化（3+1+2 / 3+3 / 文理）
         subjects = sd.get("subjects")
         assert isinstance(subjects, dict), f"{province} subjects 应为 dict"
-        assert REQUIRED_SUBJECTS.issubset(subjects.keys()), (
-            f"{province} subjects 缺少物理/历史: {subjects.keys()}"
-        )
+        normalized = normalize_subjects(sd)
+        assert normalized["mode"] in {"phys_history", "comprehensive", "arts_science"}
+        labels = normalized["labels"]
+        assert labels, f"{province} subjects 为空"
 
         # 每个 subject 的结构
-        for subject_name in REQUIRED_SUBJECTS:
+        for subject_name in labels:
             subj = subjects.get(subject_name)
             assert isinstance(subj, dict), f"{province}/{subject_name} 应为 dict"
 

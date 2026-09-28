@@ -1444,19 +1444,20 @@
     "source_type": "official_release",
     "last_updated": "2026-06-26",
     "subjects": {
-      "物理": {
+      "理工": {
         "benchmarks": [],
         "score_line_at_600": 0,
         "total_above_bachelor_line": 0,
         "bachelor_score_line": 300
       },
-      "历史": {
+      "文史": {
         "benchmarks": [],
         "score_line_at_600": 0,
         "total_above_bachelor_line": 0,
         "bachelor_score_line": 330
       }
-    }
+    },
+    "mode": "arts_science"
   },
   "official_evidence": {
     "publisher": "西藏自治区教育考试院",

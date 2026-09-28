@@ -2979,7 +2979,7 @@
     "source_type": "official_release",
     "last_updated": "2026-06-25",
     "subjects": {
-      "物理": {
+      "综合": {
         "benchmarks": [
           {
             "score": 697,
@@ -2993,14 +2993,9 @@
         "score_line_at_600": 30192,
         "total_above_bachelor_line": 355637,
         "bachelor_score_line": 442
-      },
-      "历史": {
-        "benchmarks": [],
-        "score_line_at_600": 0,
-        "total_above_bachelor_line": 0,
-        "bachelor_score_line": 442
       }
-    }
+    },
+    "mode": "comprehensive"
   },
   "official_evidence": {
     "publisher": "山东省教育招生考试院",

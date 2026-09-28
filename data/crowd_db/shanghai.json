@@ -1474,7 +1474,7 @@
     "source_type": "official_release",
     "last_updated": "2026-06-25",
     "subjects": {
-      "物理": {
+      "综合": {
         "benchmarks": [
           {
             "score": 616,
@@ -1496,14 +1496,9 @@
         "score_line_at_600": 626,
         "total_above_bachelor_line": 0,
         "bachelor_score_line": 403
-      },
-      "历史": {
-        "benchmarks": [],
-        "score_line_at_600": 0,
-        "total_above_bachelor_line": 0,
-        "bachelor_score_line": 403
       }
-    }
+    },
+    "mode": "comprehensive"
   },
   "official_evidence": {
     "publisher": "上海市教育考试院",

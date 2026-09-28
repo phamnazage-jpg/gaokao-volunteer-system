@@ -1474,19 +1474,20 @@
     "source_type": "official_release",
     "last_updated": "2026-06-26",
     "subjects": {
-      "物理": {
+      "理科": {
         "benchmarks": [],
         "score_line_at_600": 0,
         "total_above_bachelor_line": 0,
         "bachelor_score_line": 468
       },
-      "历史": {
+      "文科": {
         "benchmarks": [],
         "score_line_at_600": 0,
         "total_above_bachelor_line": 0,
         "bachelor_score_line": 451
       }
-    }
+    },
+    "mode": "arts_science"
   },
   "official_evidence": {
     "publisher": "新疆维吾尔自治区教育考试院",
