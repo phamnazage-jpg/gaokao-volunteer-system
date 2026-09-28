@@ -247,7 +247,7 @@ class PaymentService:
             )
             with OrdersDAO.connect(self.db_path) as orders_dao:
                 payments = PaymentDAO.from_connection(orders_dao.conn)
-                with orders_dao.transaction():
+                with orders_dao.transaction(begin_mode="immediate"):
                     payment = payments.get(payment_id)
                     if payment is None:
                         raise PaymentError("payment not found")
@@ -286,7 +286,7 @@ class PaymentService:
 
         with OrdersDAO.connect(self.db_path) as orders_dao:
             payments = PaymentDAO.from_connection(orders_dao.conn)
-            with orders_dao.transaction():
+            with orders_dao.transaction(begin_mode="immediate"):
                 payment = payments.get(payment_id)
                 if payment is None:
                     raise PaymentError("payment not found")
@@ -339,7 +339,7 @@ class PaymentService:
     def request_refund(self, order_id: str, *, reason: str) -> RefundRequestResult:
         with OrdersDAO.connect(self.db_path) as orders_dao:
             payments = PaymentDAO.from_connection(orders_dao.conn)
-            with orders_dao.transaction():
+            with orders_dao.transaction(begin_mode="immediate"):
                 payment = payments.get_by_order(order_id)
                 if payment is None:
                     raise PaymentError("payment not found for order")

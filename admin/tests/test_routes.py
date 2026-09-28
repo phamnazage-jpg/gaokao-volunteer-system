@@ -218,3 +218,23 @@ def test_meta_full_enums(client, auth_headers):
     }
     assert set(body["order_sources"]) == {"xianyu", "wechat", "web", "school"}
     assert set(body["service_versions"]) == {"audit", "basic", "standard", "premium"}
+
+
+def test_login_ip_rate_limited_across_usernames(client):
+    """M2：同一 IP 对不同用户名连续失败也应触发 IP 维度限流。"""
+    from admin.routes.auth import _LOGIN_IP_FAILURE_LIMIT
+
+    resp = None
+    for i in range(_LOGIN_IP_FAILURE_LIMIT - 1):
+        resp = client.post(
+            "/api/auth/login",
+            json={"username": f"ghost-{i}", "password": "WRONG"},
+        )
+        assert resp.status_code == 401
+
+    resp = client.post(
+        "/api/auth/login",
+        json={"username": "ghost-final", "password": "WRONG"},
+    )
+    assert resp.status_code == 429
+    assert resp.json()["code"] == "E02501"

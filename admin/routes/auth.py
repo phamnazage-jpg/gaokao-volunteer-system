@@ -30,6 +30,8 @@ router = APIRouter(prefix="/api/auth", tags=["auth"])
 _LOGIN_FAILURE_LOCK = threading.Lock()
 _LOGIN_FAILURE_BUCKETS: dict[str, deque[float]] = {}
 _LOGIN_FAILURE_LIMIT = 5
+_LOGIN_IP_FAILURE_LIMIT = 20
+_MAX_LOGIN_BUCKETS = 10000
 _LOGIN_FAILURE_WINDOW_SECONDS = 300.0
 
 
@@ -58,13 +60,34 @@ def _login_rate_limit_key(request: Request, username: str) -> str:
     return f"{username.lower()}@{client_host}"
 
 
+def _login_ip_rate_limit_key(request: Request) -> str:
+    client_host = request.client.host if request.client else "unknown"
+    return f"ip:{client_host}"
+
+
 def _prune_failures(bucket: deque[float], *, now: float) -> None:
     cutoff = now - _LOGIN_FAILURE_WINDOW_SECONDS
     while bucket and bucket[0] < cutoff:
         bucket.popleft()
 
 
-def _login_retry_after_seconds(key: str, *, now: float | None = None) -> int | None:
+def _prune_login_buckets_locked(*, now: float) -> None:
+    """超过上界时清理过期/空桶，避免恶意用户名/IP 撑爆内存。"""
+    if len(_LOGIN_FAILURE_BUCKETS) <= _MAX_LOGIN_BUCKETS:
+        return
+    for key in list(_LOGIN_FAILURE_BUCKETS.keys()):
+        bucket = _LOGIN_FAILURE_BUCKETS[key]
+        _prune_failures(bucket, now=now)
+        if not bucket:
+            _LOGIN_FAILURE_BUCKETS.pop(key, None)
+
+
+def _login_retry_after_seconds(
+    key: str,
+    *,
+    now: float | None = None,
+    limit: int = _LOGIN_FAILURE_LIMIT,
+) -> int | None:
     if now is None:
         now = time.time()
     with _LOGIN_FAILURE_LOCK:
@@ -72,7 +95,7 @@ def _login_retry_after_seconds(key: str, *, now: float | None = None) -> int | N
         if not bucket:
             return None
         _prune_failures(bucket, now=now)
-        if len(bucket) < _LOGIN_FAILURE_LIMIT:
+        if len(bucket) < limit:
             if not bucket:
                 _LOGIN_FAILURE_BUCKETS.pop(key, None)
             return None
@@ -84,6 +107,7 @@ def _record_login_failure(key: str, *, now: float | None = None) -> None:
     if now is None:
         now = time.time()
     with _LOGIN_FAILURE_LOCK:
+        _prune_login_buckets_locked(now=now)
         bucket = _LOGIN_FAILURE_BUCKETS.setdefault(key, deque())
         _prune_failures(bucket, now=now)
         bucket.append(now)
@@ -106,7 +130,10 @@ def login(
     settings: Settings = Depends(get_settings_dep),
 ) -> LoginResponse:
     rate_limit_key = _login_rate_limit_key(request, body.username)
+    ip_key = _login_ip_rate_limit_key(request)
     retry_after = _login_retry_after_seconds(rate_limit_key)
+    if retry_after is None:
+        retry_after = _login_retry_after_seconds(ip_key, limit=_LOGIN_IP_FAILURE_LIMIT)
     if retry_after is not None:
         raise BusinessError(
             BIZ_RATE_LIMITED,
@@ -117,7 +144,12 @@ def login(
     user = authenticate(repo, body.username, body.password)
     if user is None:
         _record_login_failure(rate_limit_key)
+        _record_login_failure(ip_key)
         retry_after = _login_retry_after_seconds(rate_limit_key)
+        if retry_after is None:
+            retry_after = _login_retry_after_seconds(
+                ip_key, limit=_LOGIN_IP_FAILURE_LIMIT
+            )
         if retry_after is not None:
             raise BusinessError(
                 BIZ_RATE_LIMITED,

@@ -68,6 +68,7 @@ _ALIPAY_NOTIFY_MAX_BODY_BYTES = 64 * 1024
 
 _PUBLIC_ORDER_RATE_LIMIT = 5
 _PUBLIC_ORDER_RATE_LIMIT_WINDOW_SECONDS = 60.0
+_MAX_RATE_LIMIT_BUCKETS = 10000
 _PUBLIC_ORDER_RATE_LIMIT_BUCKETS: dict[str, deque[float]] = {}
 
 
@@ -81,15 +82,25 @@ def _public_order_rate_limit_key(
     return f"{settings.orders_db_path}:{client_host}:{contact}"
 
 
+def _prune_rate_limit_buckets(cutoff: float) -> None:
+    if len(_PUBLIC_ORDER_RATE_LIMIT_BUCKETS) <= _MAX_RATE_LIMIT_BUCKETS:
+        return
+    for key in list(_PUBLIC_ORDER_RATE_LIMIT_BUCKETS.keys()):
+        bucket = _PUBLIC_ORDER_RATE_LIMIT_BUCKETS[key]
+        while bucket and bucket[0] < cutoff:
+            bucket.popleft()
+        if not bucket:
+            del _PUBLIC_ORDER_RATE_LIMIT_BUCKETS[key]
+
+
 def _assert_public_order_rate_limit(
     request: Request, payload: PublicOrderCreate, settings: Settings
 ) -> None:
-    if payload.idempotency_key:
-        return
     now = time.time()
     key = _public_order_rate_limit_key(request, payload, settings)
-    bucket = _PUBLIC_ORDER_RATE_LIMIT_BUCKETS.setdefault(key, deque())
     cutoff = now - _PUBLIC_ORDER_RATE_LIMIT_WINDOW_SECONDS
+    _prune_rate_limit_buckets(cutoff)
+    bucket = _PUBLIC_ORDER_RATE_LIMIT_BUCKETS.setdefault(key, deque())
     while bucket and bucket[0] < cutoff:
         bucket.popleft()
     if len(bucket) >= _PUBLIC_ORDER_RATE_LIMIT:
