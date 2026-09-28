@@ -86,5 +86,14 @@ def aggregate_by_school(
                 rank_percentile=rank_percentile(best_rank, total_candidates),
             )
         )
-    metrics.sort(key=lambda m: (m.rank_percentile is None, m.rank_percentile or 0.0))
+    metrics.sort(key=_competitiveness_sort_key)
     return metrics
+
+
+def _competitiveness_sort_key(m: CompetitionMetrics) -> tuple[int, float, float]:
+    """排序：优先按位次百分位升序；无位次时按投档分降序；都没有则最后。"""
+    if m.rank_percentile is not None:
+        return (0, m.rank_percentile, 0.0)
+    if m.min_score is not None:
+        return (1, 0.0, -float(m.min_score))
+    return (2, 0.0, 0.0)
