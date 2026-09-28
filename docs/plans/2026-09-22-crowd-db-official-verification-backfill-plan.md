@@ -165,3 +165,11 @@ source_type in {official_cross_checked,cross_checked,...} -> cross_checked (交�
 - 当前**无真实数据**（`list_provinces()` 返回空）；待第一批省份官方投档线接入后填充。
 - 下一步：按 P1-0 报告第一批（贵州/浙江/山东/广东/黑龙江/广西）落样例数据 →
   校验字段稳定性 → 接 `score_distribution` 位次 → 竞争度替换 `frequency`。
+
+### D3-P1-2 贵州试点（2026-09-28，已完成）
+- 官方来源：贵州省招生考试院「2026 普通类本科批投档情况」两份 PDF（物理 337 页 / 历史 99 页）。
+- 落库 `data/enrollment/guizhou.json`：**22,815 条**（物理 17,050 / 历史 5,765），
+  含 院校/专业/招考类型/投档数/投档最低分/**投档最低位次** + provenance。
+- 质量校验：无低分高位次/高分低位次异常，无重复键；聚合 top 院校（清华/北大/人大…）合理。
+- 端到端：`EnrollmentLoader` 加载 → `aggregate_by_school` 竞争度排序验证通过。
+- 下一步 P1-2 其余省：浙江/山东/广东/黑龙江/广西（按 P1-0 第一批）。
