@@ -333,3 +333,22 @@ curl -s -o /dev/null -w '%{http_code}' -X POST http://127.0.0.1:8010/api/consult
 - 详见 `reports/CROWD_DB_HIGH_DOWNGRADE_IMPACT_2026-09-22.md`。
 - 结论：31 省 `source_type` 全为 `manual_summary`；若 high 门槛加 `official_release`，**31 省全部降为 usable**，需改 ~8 个测试 + 6 处文档。
 - 推荐 **方案 C（双轴：quality_level 统计丰富度 + verification_level 官方核验）**；次选 A（仅澄清文案）；从严选 B。**未改任何数据，等拍板。**
+
+---
+
+## 13. Review 项继续推进（2026-09-22）
+
+| 项 | 状态 | 内容 | 提交 |
+|---|---|---|---|
+| H3 intake PII 明文 | **已修** | `IntakeStore` 落库前对 name/phone/wechat/id_card 字段级加密，读取透明解密；兼容历史明文 | `c1440a5` |
+| 测试隔离（网络脆弱） | **已修** | admin 测试 autouse 夹具禁用真实 LLM 网络（settings 默认假 dashscope key 曾致 30s 超时） | `c1440a5` |
+| H7 Lighthouse 门禁 | **已修** | `lighthouserc.cjs` 加 `startServerCommand: pnpm preview`；workflow 移除无效 `serverUrl/url` 输入 | `90ba596` |
+| H6 real-backend smoke | **已修** | 断言改为现有 React 应用壳（升学助手）；实测后端在跑时通过 | `90ba596` |
+| Chromatic 永不失败 | **已修** | `exitZeroOnChanges: false` | `90ba596` |
+| 后端变更不触发前端 E2E | **已修** | web-ci 触发路径新增 `admin/**`、`packages/**` | `90ba596` |
+| M8 Fernet 密钥强度 | **已修** | prod 下 `GAOKAO_ORDERS_FERNET_KEY` 须 ≥32 且非占位值，fail-closed | `c7548a3` |
+| M6 匿名化不彻底 | **已修** | 匿名化删除 `audit_report/pdf_path/plan_file` 并清空准标识（省份/分数/位次/选科）；硬删除补 `plan_file` | `c7548a3` |
+
+**验证**：`dev-verify` exit 0（`1295 passed / 3 skipped`，coverage `overall=81.67%/core=100%/critical=83.15%`）；前端 typecheck/lint/build 通过；real-backend smoke 实测通过。
+
+**仍待推进**：F-H4（错误文案双语）、M5（手机号索引无盐 SHA-256，需迁移）、M10（支付回调事务级别）、M1/M2（限流加固）、L 类杂项、D3-P1（官方投档/录取数据反推）、3+3/文理 subject 键模型重构。
