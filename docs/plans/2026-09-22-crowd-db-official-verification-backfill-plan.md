@@ -158,3 +158,10 @@ source_type in {official_cross_checked,cross_checked,...} -> cross_checked (交�
 - **位次**仅 浙/鲁/粤/黔/皖 官方直接给出；其余需用一分一段表换算。
 - **受限省**：津/赣/川/滇/甘/陕/藏（登录或仅本人或不公开）、吉（未见）、皖/闽/新（图片 OCR）。
 - 建议 P1 第一批：贵州、浙江、山东、广东、黑龙江、广西（结构化 + 含位次优先）。
+
+### D3-P1-1 代码骨架（2026-09-22，已完成）
+- `data/enrollment/`：`EnrollmentRecord`（校验+dict 往返）、`EnrollmentLoader`（按省 JSON）、
+  `competition`（rank_percentile / score_lift / competition_index / aggregate_by_school）、README、13 个测试。
+- 当前**无真实数据**（`list_provinces()` 返回空）；待第一批省份官方投档线接入后填充。
+- 下一步：按 P1-0 报告第一批（贵州/浙江/山东/广东/黑龙江/广西）落样例数据 →
+  校验字段稳定性 → 接 `score_distribution` 位次 → 竞争度替换 `frequency`。
