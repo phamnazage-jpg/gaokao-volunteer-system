@@ -76,7 +76,7 @@ export function AdminLoginPage() {
       const errorLike = error as { code?: unknown; message?: unknown };
       const code = typeof errorLike.code === 'string' ? errorLike.code : undefined;
       const fallback = typeof errorLike.message === 'string' ? errorLike.message : undefined;
-      setSubmitError(getLocalizedApiErrorMessage(code)?.message ?? fallback ?? intl.formatMessage({ id: 'admin.login.genericError' }));
+      setSubmitError(getLocalizedApiErrorMessage(code, intl.locale)?.message ?? fallback ?? intl.formatMessage({ id: 'admin.login.genericError' }));
     }
   };
 

@@ -1,0 +1,121 @@
+{
+  "E01101": {
+    "code": "E01101",
+    "message": "Incorrect username or password",
+    "suggestion": "Check capitalization and input method, then sign in again. If you forgot your password, contact an administrator to reset it.",
+    "severity": "warn",
+    "retryable": false
+  },
+  "E01102": {
+    "code": "E01102",
+    "message": "This account has been disabled",
+    "suggestion": "Contact an administrator to confirm the account status and re-enable it before signing in.",
+    "severity": "warn",
+    "retryable": false
+  },
+  "E01201": {
+    "code": "E01201",
+    "message": "Your session has expired",
+    "suggestion": "Please sign in again to continue. Sessions last 5 minutes by default.",
+    "severity": "warn",
+    "retryable": false
+  },
+  "E01202": {
+    "code": "E01202",
+    "message": "Invalid credentials",
+    "suggestion": "Please sign in again. If this keeps happening, clear your browser cookies and retry.",
+    "severity": "warn",
+    "retryable": false
+  },
+  "E01301": {
+    "code": "E01301",
+    "message": "Your account does not have access",
+    "suggestion": "Sign in with an account that has the required permission, or contact an administrator to grant access.",
+    "severity": "warn",
+    "retryable": false
+  },
+  "E02001": {
+    "code": "E02001",
+    "message": "Order not found",
+    "suggestion": "Check the order number, or search the order list with filters.",
+    "severity": "warn",
+    "retryable": false
+  },
+  "E02002": {
+    "code": "E02002",
+    "message": "Order is still within its data-retention window",
+    "suggestion": "Wait until the retention window (180 days after service completion) ends, or follow the payment-dispute / legal-exemption approval process.",
+    "severity": "warn",
+    "retryable": false
+  },
+  "E02301": {
+    "code": "E02301",
+    "message": "This action is not allowed in the order's current status",
+    "suggestion": "Refresh the order detail to see the latest status, or open the order list to view status transitions.",
+    "severity": "warn",
+    "retryable": false
+  },
+  "E02501": {
+    "code": "E02501",
+    "message": "Too many requests",
+    "suggestion": "Please wait about 30 seconds and try again. If it persists, contact an administrator to adjust the quota.",
+    "severity": "warn",
+    "retryable": true
+  },
+  "E03001": {
+    "code": "E03001",
+    "message": "Request data failed validation",
+    "suggestion": "Check required fields and formats. Hover over a field label to see its requirements.",
+    "severity": "warn",
+    "retryable": false
+  },
+  "E03002": {
+    "code": "E03002",
+    "message": "Record not found",
+    "suggestion": "The record may have been deleted or not yet created. Refresh the page or return to the list.",
+    "severity": "warn",
+    "retryable": false
+  },
+  "E03003": {
+    "code": "E03003",
+    "message": "Failed to save data",
+    "suggestion": "Please try again later. If it keeps failing, contact support and keep the error code.",
+    "severity": "error",
+    "retryable": true
+  },
+  "E04001": {
+    "code": "E04001",
+    "message": "Upstream service temporarily unavailable",
+    "suggestion": "We are syncing the upstream status. Please retry later, or contact support if urgent.",
+    "severity": "error",
+    "retryable": true
+  },
+  "E04002": {
+    "code": "E04002",
+    "message": "Upstream service timed out",
+    "suggestion": "Please retry later, or try again on a stable network.",
+    "severity": "error",
+    "retryable": true
+  },
+  "E05001": {
+    "code": "E05001",
+    "message": "Internal system error",
+    "suggestion": "Please retry later. If it persists, contact support and provide the error code.",
+    "severity": "error",
+    "retryable": true
+  },
+  "E05002": {
+    "code": "E05002",
+    "message": "System configuration missing",
+    "suggestion": "Contact operations to check the service configuration and confirm environment variables are injected.",
+    "severity": "error",
+    "retryable": false
+  },
+  "E05003": {
+    "code": "E05003",
+    "message": "Insufficient system resources",
+    "suggestion": "Traffic is currently high. Please retry later, or contact operations for scaling if urgent.",
+    "severity": "error",
+    "retryable": true
+  }
+}
