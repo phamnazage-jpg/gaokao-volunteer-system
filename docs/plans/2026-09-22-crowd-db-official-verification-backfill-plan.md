@@ -188,3 +188,13 @@ source_type in {official_cross_checked,cross_checked,...} -> cross_checked (交�
 - 待做：上海/海南/湖南/湖北/河北/山西/重庆（第二批余 7）；
   湖南主批次（非"第二次征集"）文章待定位；随后图片 OCR 省（皖/闽/新）、
   无位次省位次换算、竞争度接入 crowd_db 推荐。
+
+### D3-P1-3/4 位次换算 + 竞争度桥接（2026-09-28，已完成代码）
+- 位次换算：`data/enrollment/rank.py::score_to_rank`（一分一段线性插值），仅写 `estimated_rank`（不与官方 `min_rank` 混用）。
+  回填结果：黑龙江 1867、江苏 1810、广西 1107 条；北京/浙江/山东/广东/贵州 0（benchmarks 不足或已有位次）。
+- 竞争度桥接：`data/enrollment/bridge.py`
+  - `build_school_lookup(records, total_candidates=...)` / `lookup_for_province(province)`
+  - `enrich_recommendations(province, recommendations, ...)` 为推荐项附加 `official_competition`
+    （`min_rank`→`estimated_rank`→`min_score` 优先级；`source` 标注来源）。
+- 边界：**不改变 crowd_db `verification_level`**（推荐项仍 `manual`）；官方竞争度用于替代/佐证 `frequency`。
+- 测试：43 passed。

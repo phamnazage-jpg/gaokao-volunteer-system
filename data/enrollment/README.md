@@ -48,6 +48,8 @@
 - `models.py`：`EnrollmentRecord`（校验 + dict 往返）
 - `loader.py`：`EnrollmentLoader`（list_provinces / load_province / iter_records）
 - `competition.py`：`rank_percentile` / `score_lift` / `competition_index` / `aggregate_by_school`
+- `rank.py`：`score_to_rank`（由一分一段 benchmarks 插值出 `estimated_rank`）
+- `bridge.py`：`build_school_lookup` / `lookup_for_province` / `enrich_recommendations`（把官方竞争度附加到 crowd_db 推荐项）
 
 ## 使用
 

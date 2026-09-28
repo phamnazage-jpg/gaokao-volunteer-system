@@ -10,6 +10,12 @@
 
 from __future__ import annotations
 
+from .bridge import (
+    SchoolCompetition,
+    build_school_lookup,
+    enrich_recommendations,
+    lookup_for_province,
+)
 from .competition import (
     CompetitionMetrics,
     aggregate_by_school,
@@ -26,6 +32,10 @@ __all__ = [
     "EnrollmentLoader",
     "EnrollmentRecord",
     "ProvinceEnrollment",
+    "SchoolCompetition",
+    "build_school_lookup",
+    "enrich_recommendations",
+    "lookup_for_province",
     "aggregate_by_school",
     "competition_index",
     "rank_percentile",

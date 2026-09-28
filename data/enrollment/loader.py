@@ -35,7 +35,7 @@ class EnrollmentLoader:
         self._root = Path(root)
 
     @classmethod
-    def from_root(cls, root: Path | str) -> "EnrollmentLoader":
+    def from_root(cls, root: Path | str = DEFAULT_ROOT) -> "EnrollmentLoader":
         return cls(root)
 
     def _files(self) -> list[Path]:
