@@ -235,7 +235,7 @@ def test_status_history_cascade_delete(tmp_db):
 def test_get_schema_version_returns_max_migration_after_apply(tmp_db):
     conn = apply_schema(tmp_db)
     try:
-        assert get_schema_version(conn) == 4
+        assert get_schema_version(conn) == 5
     finally:
         conn.close()
 
@@ -246,9 +246,9 @@ def test_schema_migrations_table_records_all_migrations(tmp_db):
         rows = conn.execute(
             "SELECT version, name FROM schema_migrations ORDER BY version"
         ).fetchall()
-        assert len(rows) == 4
+        assert len(rows) == 5
         assert rows[0] == (1, "initial_schema")
-        assert rows[-1] == (4, "add_portal_token_revocations")
+        assert rows[-1] == (5, "index_phone_hash_hmac")
     finally:
         conn.close()
 
@@ -280,9 +280,9 @@ def test_old_database_without_migrations_table_is_auto_upgraded(tmp_db):
     # Now apply_schema should auto-upgrade: create schema_migrations and register all migrations
     conn = apply_schema(tmp_db)
     try:
-        assert get_schema_version(conn) == 4
+        assert get_schema_version(conn) == 5
         rows = conn.execute("SELECT COUNT(*) FROM schema_migrations").fetchone()
-        assert rows[0] == 4
+        assert rows[0] == 5
     finally:
         conn.close()
 
@@ -324,3 +324,43 @@ def test_intake_payload_submit_accepts_minimal_step1_payload(tmp_db):
     assert payload.candidate_subjects == ["物理", "化学", "生物"]
     assert payload.candidate_score == 578
     assert payload.candidate_rank == 12345
+
+
+def test_migration_backfills_phone_hash_to_hmac(tmp_path, monkeypatch):
+    """M5：历史无盐 SHA-256 索引在迁移后回填为 HMAC-SHA256。"""
+    from data.orders import crypto
+    from data.orders.schema import _migrate_phone_hashes_to_hmac, apply_schema
+
+    monkeypatch.setenv("GAOKAO_ORDERS_FERNET_KEY", "unit-fernet-key")
+    monkeypatch.setenv("GAOKAO_ORDERS_INDEX_HMAC_KEY", "unit-index-key")
+    crypto.get_fernet.cache_clear()
+    crypto.get_index_hmac_key.cache_clear()
+
+    conn = apply_schema(tmp_path / "orders.db")
+    phone = "13800001234"
+    conn.execute(
+        "INSERT INTO orders(id, source, service_version, amount_cents, status,"
+        " status_updated_at, created_at, customer_phone_enc, customer_phone_hash)"
+        " VALUES(?,?,?,?,?,?,?,?,?)",
+        (
+            "O1",
+            "web",
+            "basic",
+            100,
+            "pending",
+            "t",
+            "t",
+            crypto.encrypt(phone),
+            crypto.legacy_hash_for_index(phone),
+        ),
+    )
+    conn.commit()
+
+    _migrate_phone_hashes_to_hmac(conn)
+    conn.commit()
+
+    stored = conn.execute(
+        "SELECT customer_phone_hash FROM orders WHERE id='O1'"
+    ).fetchone()[0]
+    assert stored == crypto.hash_for_index(phone)
+    assert stored != crypto.legacy_hash_for_index(phone)

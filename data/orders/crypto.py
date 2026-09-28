@@ -20,6 +20,7 @@ from cryptography.fernet import Fernet, InvalidToken
 
 
 ENV_KEY_NAME = "GAOKAO_ORDERS_FERNET_KEY"
+ENV_INDEX_KEY_NAME = "GAOKAO_ORDERS_INDEX_HMAC_KEY"
 _KEY_LENGTH = 32  # bytes; SHA-256 digest length
 
 
@@ -84,15 +85,41 @@ def decrypt(ciphertext: str) -> str:
 
 
 def hash_for_index(value: str) -> str:
-    """对索引字段（如手机号）计算 SHA-256 hex，用于去重查询。
+    """对索引字段（如手机号）计算带密钥的 HMAC-SHA256 hex，用于去重查询。
 
-    注意：SHA-256 不抗碰撞查找，仅用于去重，不应用于需要抗碰撞审计的场景。
+    M5：无盐 SHA-256 可被字典/彩虹表还原；改用 HMAC-SHA256。
+    密钥优先取 ``GAOKAO_ORDERS_INDEX_HMAC_KEY``，否则复用 ``GAOKAO_ORDERS_FERNET_KEY``；
+    两者都缺失时回退到旧的无盐 SHA-256（保持无密钥开发场景兼容）。
     """
     if not isinstance(value, str):
         raise EncryptionError(
             f"hash_for_index 输入必须为 str，实际为 {type(value).__name__}"
         )
+    key = get_index_hmac_key()
+    if key is None:
+        return legacy_hash_for_index(value)
+    return hmac.new(key, value.strip().encode("utf-8"), hashlib.sha256).hexdigest()
+
+
+def legacy_hash_for_index(value: str) -> str:
+    """旧版无盐 SHA-256（仅供迁移期读取历史索引值）。"""
     return hashlib.sha256(value.strip().encode("utf-8")).hexdigest()
+
+
+@lru_cache(maxsize=1)
+def get_index_hmac_key() -> bytes | None:
+    """索引 HMAC 密钥；未配置任何密钥时返回 None。"""
+    secret = os.environ.get(ENV_INDEX_KEY_NAME) or os.environ.get(ENV_KEY_NAME)
+    if not secret:
+        return None
+    return hashlib.sha256(("index::" + secret).encode("utf-8")).digest()
+
+
+def hash_for_index_candidates(value: str) -> list[str]:
+    """去重查询用：返回新 HMAC 与历史 SHA-256（去重，保持顺序）。"""
+    current = hash_for_index(value)
+    legacy = legacy_hash_for_index(value)
+    return [current] if current == legacy else [current, legacy]
 
 
 def constant_time_equals(a: str, b: str) -> bool:

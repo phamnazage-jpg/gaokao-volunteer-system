@@ -18,7 +18,7 @@ from dataclasses import dataclass
 from typing import Any, Optional
 
 from admin.db import get_connection
-from data.orders.crypto import hash_for_index
+from data.orders.crypto import hash_for_index_candidates
 from data.orders.models import Order
 
 
@@ -123,8 +123,7 @@ def _matches_query(order: Order, query: str) -> bool:
             return True
         if (
             order.customer_phone_hash
-            and order.customer_phone_hash
-            == hash_for_index(phone)
+            and order.customer_phone_hash in hash_for_index_candidates(phone)
         ):
             return True
     haystack = [

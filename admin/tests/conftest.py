@@ -295,6 +295,7 @@ def settings(tmp_path, secure_secret, monkeypatch):
     from data.orders import crypto
 
     crypto.get_fernet.cache_clear()
+    crypto.get_index_hmac_key.cache_clear()
 
     return load_settings()
 

@@ -24,6 +24,7 @@ def setup_function(_):
     from data.orders import crypto
 
     crypto.get_fernet.cache_clear()
+    crypto.get_index_hmac_key.cache_clear()
 
 
 # -------- derive_key --------
@@ -155,3 +156,39 @@ def test_constant_time_equals_unequal():
 
 def test_constant_time_equals_different_length():
     assert constant_time_equals("abc", "abcd") is False
+
+
+# -------- M5: keyed index hash (HMAC) --------
+
+
+def test_hash_for_index_uses_hmac_when_key_present(monkeypatch):
+    from data.orders import crypto
+
+    crypto.get_index_hmac_key.cache_clear()
+    monkeypatch.setenv("GAOKAO_ORDERS_INDEX_HMAC_KEY", "unit-index-key")
+    try:
+        hmac_hash = crypto.hash_for_index("13800001234")
+        legacy = crypto.legacy_hash_for_index("13800001234")
+        assert hmac_hash != legacy
+        assert hmac_hash == crypto.hash_for_index("13800001234")
+        assert crypto.hash_for_index_candidates("13800001234") == [hmac_hash, legacy]
+    finally:
+        crypto.get_index_hmac_key.cache_clear()
+
+
+def test_hash_for_index_falls_back_to_legacy_without_key(monkeypatch):
+    from data.orders import crypto
+
+    crypto.get_index_hmac_key.cache_clear()
+    monkeypatch.delenv("GAOKAO_ORDERS_INDEX_HMAC_KEY", raising=False)
+    monkeypatch.delenv("GAOKAO_ORDERS_FERNET_KEY", raising=False)
+    try:
+        assert (
+            crypto.hash_for_index("13800001234")
+            == crypto.legacy_hash_for_index("13800001234")
+        )
+        assert crypto.hash_for_index_candidates("13800001234") == [
+            crypto.legacy_hash_for_index("13800001234")
+        ]
+    finally:
+        crypto.get_index_hmac_key.cache_clear()

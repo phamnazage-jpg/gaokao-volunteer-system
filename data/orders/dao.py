@@ -726,13 +726,15 @@ class OrdersDAO:
 
         phone 接受明文；DAO 内部按 SHA-256 hash 查询。
         """
-        from .crypto import hash_for_index
+        from .crypto import hash_for_index_candidates
 
+        candidates = hash_for_index_candidates(phone)
+        placeholders = ",".join("?" for _ in candidates)
         with self._row_factory_ctx():
             rows = self._conn.execute(
                 f"SELECT {self._select_columns()} FROM orders "
-                "WHERE customer_phone_hash=? ORDER BY created_at DESC",
-                (hash_for_index(phone),),
+                f"WHERE customer_phone_hash IN ({placeholders}) ORDER BY created_at DESC",
+                tuple(candidates),
             ).fetchall()
         return [self._row_to_order(r) for r in rows]
 

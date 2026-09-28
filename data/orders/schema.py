@@ -137,7 +137,38 @@ _MIGRATIONS: list[tuple[int, str]] = [
     (2, "add_customer_email"),
     (3, "add_consent_audit_columns"),
     (4, "add_portal_token_revocations"),
+    (5, "index_phone_hash_hmac"),
 ]
+
+
+def _migrate_phone_hashes_to_hmac(conn: sqlite3.Connection) -> None:
+    """M5：把历史无盐 SHA-256 手机号索引回填为 HMAC-SHA256。
+
+    无索引密钥（开发/无密钥）时跳过；无法解密的行跳过（保留旧值，
+    查询侧 `hash_for_index_candidates` 仍能匹配）。
+    """
+    from .crypto import decrypt, get_index_hmac_key, hash_for_index
+
+    if get_index_hmac_key() is None:
+        return
+    try:
+        rows = conn.execute(
+            "SELECT id, customer_phone_enc, customer_phone_hash FROM orders "
+            "WHERE customer_phone_hash IS NOT NULL AND customer_phone_enc IS NOT NULL"
+        ).fetchall()
+    except sqlite3.OperationalError:
+        return
+    for order_id, phone_enc, current_hash in rows:
+        try:
+            phone = decrypt(phone_enc)
+        except Exception:  # noqa: BLE001 - 单行失败不应中断迁移
+            continue
+        new_hash = hash_for_index(phone)
+        if new_hash != current_hash:
+            conn.execute(
+                "UPDATE orders SET customer_phone_hash=? WHERE id=?",
+                (new_hash, order_id),
+            )
 
 
 def _apply_migration(conn: sqlite3.Connection, version: int, name: str) -> None:
@@ -156,6 +187,8 @@ def _apply_migration(conn: sqlite3.Connection, version: int, name: str) -> None:
             conn.execute("ALTER TABLE orders ADD COLUMN consent_given_at TEXT")
     elif version == 4:
         pass  # portal_token_revocations already in SCHEMA_SQL
+    elif version == 5:
+        _migrate_phone_hashes_to_hmac(conn)
     conn.execute(
         "INSERT OR IGNORE INTO schema_migrations(version, name, applied_at) VALUES (?, ?, ?)",
         (version, name, sqlite3.Connection is not None and __import__("datetime").datetime.now(__import__("datetime").timezone.utc).replace(microsecond=0).isoformat()),
