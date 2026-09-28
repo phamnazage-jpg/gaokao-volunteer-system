@@ -12,6 +12,8 @@ test.describe('Real backend smoke', () => {
     }
 
     await page.goto('/');
-    await expect(page.getByRole('heading', { name: /高考志愿|志愿填报|规划服务/ })).toBeVisible();
+    // 2026-07 后用户端为 React 应用（apps/web），品牌名为「升学助手」；
+    // 不再断言旧后端页面标题。
+    await expect(page.getByRole('link', { name: /升学助手/ })).toBeVisible();
   });
 });

@@ -5,12 +5,16 @@ on:
     branches: [main, develop]
     paths:
       - 'apps/web/**'
+      - 'packages/**'
+      - 'admin/**'
       - 'package.json'
       - 'pnpm-lock.yaml'
       - 'turbo.json'
   pull_request:
     paths:
       - 'apps/web/**'
+      - 'packages/**'
+      - 'admin/**'
       - 'package.json'
       - 'pnpm-lock.yaml'
       - 'turbo.json'
@@ -126,7 +130,7 @@ jobs:
           projectToken: ${{ secrets.CHROMATIC_TOKEN }}
           workingDir: apps/web
           buildScriptName: build
-          exitZeroOnChanges: true
+          exitZeroOnChanges: false
 
   lighthouse:
     # G3 闸门真实化：P/A/B/S 均 ≥ 90
@@ -159,10 +163,3 @@ jobs:
           uploadArtifacts: true
           temporaryPublicStorage: true
           runs: 3
-          serverUrl: http://127.0.0.1:8080/
-          # treosh action 自动启动 vite preview @ 8080
-          url: |
-            http://127.0.0.1:8080/
-            http://127.0.0.1:8080/data-query
-            http://127.0.0.1:8080/plans
-            http://127.0.0.1:8080/about
