@@ -15,7 +15,8 @@ from pathlib import Path
 from typing import Literal, Any, cast
 from uuid import uuid4
 
-from fastapi import APIRouter, Depends, HTTPException, Request
+import secrets as _secrets
+from fastapi import APIRouter, Cookie, Depends, HTTPException, Request, Response
 from pydantic import BaseModel, Field
 
 from admin.auth import require_role
@@ -46,6 +47,42 @@ class _BoundedStore(dict):
             if oldest is not None:
                 super().__delitem__(oldest)
         super().__setitem__(key, value)
+
+
+_SESSION_COOKIE = "gaokao_session"
+_SESSION_MAX_AGE = 86400 * 30  # 30 days
+
+
+def _get_session_id(
+    request: Request,
+    response: Response,
+    gaokao_session: str | None = Cookie(default=None),
+) -> str:
+    """从 cookie 读取 session ID；无则生成新 ID 并写入 cookie。"""
+    sid = gaokao_session
+    if not sid or len(sid) < 16:
+        sid = _secrets.token_urlsafe(24)
+        response.set_cookie(
+            _SESSION_COOKIE, sid,
+            max_age=_SESSION_MAX_AGE, httponly=True, samesite="lax",
+        )
+    return sid
+
+
+def _session_store(request: Request, name: str) -> dict[str, _BoundedStore]:
+    """按 session_id 隔离的嵌套 store：store[sid][item_id] = item。"""
+    root = getattr(request.app.state, name, None)
+    if not isinstance(root, dict):
+        root = {}
+        setattr(request.app.state, name, root)
+    return root
+
+
+def _scoped_store(request: Request, name: str, sid: str) -> _BoundedStore:
+    root = _session_store(request, name)
+    if sid not in root:
+        root[sid] = _BoundedStore()
+    return root[sid]
 
 
 router = APIRouter(prefix="/api", tags=["react-sprint3"])
@@ -438,12 +475,8 @@ _ONE_PIXEL_PNG = base64.b64decode(
 )
 
 
-def _consultation_store(request: Request) -> dict[str, ConsultationDetailResponse]:
-    store = getattr(request.app.state, "react_consultations", None)
-    if not isinstance(store, dict):
-        store = _BoundedStore()
-        request.app.state.react_consultations = store
-    return store
+def _consultation_store(request: Request, sid: str) -> _BoundedStore:
+    return _scoped_store(request, "react_consultations", sid)
 
 
 def _sample_plan(plan_id: str = "plan-001") -> PlanResponse:
@@ -487,12 +520,8 @@ def _sample_plan(plan_id: str = "plan-001") -> PlanResponse:
     )
 
 
-def _audit_store(request: Request) -> dict[str, AuditResponse]:
-    store = getattr(request.app.state, "react_audits", None)
-    if not isinstance(store, dict):
-        store = _BoundedStore()
-        request.app.state.react_audits = store
-    return store
+def _audit_store(request: Request, sid: str) -> _BoundedStore:
+    return _scoped_store(request, "react_audits", sid)
 
 
 def _share_result_type(note: str | None) -> Literal["review_result", "report"]:
@@ -535,12 +564,8 @@ def _share_trend(stats: dict[str, Any] | None) -> list[AdminShareLinkTrendPoint]
     ]
 
 
-def _plan_store(request: Request) -> dict[str, PlanResponse]:
-    store = getattr(request.app.state, "react_plans", None)
-    if not isinstance(store, dict):
-        store = _BoundedStore()
-        request.app.state.react_plans = store
-    return store
+def _plan_store(request: Request, sid: str) -> _BoundedStore:
+    return _scoped_store(request, "react_plans", sid)
 
 
 def _chat_reply(payload: ChatSendInput) -> str:
@@ -562,7 +587,7 @@ def _chat_reply(payload: ChatSendInput) -> str:
     )
 
 
-def _chat_response(payload: ChatSendInput, request: Request) -> ChatSendResponse:
+def _chat_response(payload: ChatSendInput, request: Request, sid: str = "") -> ChatSendResponse:
     session_id = payload.sessionId or str(uuid4())
     now = _now_iso()
     user_message = ChatMessageResponse(
@@ -578,7 +603,7 @@ def _chat_response(payload: ChatSendInput, request: Request) -> ChatSendResponse
         timestamp=now,
     )
     title = payload.message.strip()[:32] or "新咨询"
-    _consultation_store(request)[session_id] = ConsultationDetailResponse(
+    _consultation_store(request, sid)[session_id] = ConsultationDetailResponse(
         id=session_id,
         title=title,
         messages=[user_message, assistant_message],
@@ -594,26 +619,26 @@ def _chat_response(payload: ChatSendInput, request: Request) -> ChatSendResponse
 
 
 @router.post("/chat/send", response_model=ChatSendResponse)
-def send_chat_message(payload: ChatSendInput, request: Request) -> ChatSendResponse:
-    return _chat_response(payload, request)
+def send_chat_message(payload: ChatSendInput, request: Request, sid: str = Depends(_get_session_id)) -> ChatSendResponse:
+    return _chat_response(payload, request, sid)
 
 
 @router.post("/chat/stream", response_model=ChatStreamResponse)
-def stream_chat_message(payload: ChatSendInput, request: Request) -> ChatStreamResponse:
-    response = _chat_response(payload, request)
+def stream_chat_message(payload: ChatSendInput, request: Request, sid: str = Depends(_get_session_id)) -> ChatStreamResponse:
+    response = _chat_response(payload, request, sid)
     return ChatStreamResponse(content=response.assistantMessage.content)
 
 
 @router.get("/chat/history", response_model=ChatHistoryResponse)
-def get_chat_history(sessionId: str, request: Request) -> ChatHistoryResponse:
-    consultation = _consultation_store(request).get(sessionId)
+def get_chat_history(sessionId: str, request: Request, sid: str = Depends(_get_session_id)) -> ChatHistoryResponse:
+    consultation = _consultation_store(request, sid).get(sessionId)
     if consultation is None:
         raise HTTPException(status_code=404, detail="chat history not found")
     return ChatHistoryResponse(sessionId=sessionId, messages=consultation.messages)
 
 
 @router.get("/consultations", response_model=ConsultationListResponse)
-def list_consultations(request: Request) -> ConsultationListResponse:
+def list_consultations(request: Request, sid: str = Depends(_get_session_id)) -> ConsultationListResponse:
     items = [
         ConsultationItem(
             id=item.id,
@@ -622,17 +647,17 @@ def list_consultations(request: Request) -> ConsultationListResponse:
             createdAt=item.createdAt,
             updatedAt=item.updatedAt,
         )
-        for item in _consultation_store(request).values()
+        for item in _consultation_store(request, sid).values()
     ]
     return ConsultationListResponse(consultations=items, total=len(items))
 
 
 @router.post("/consultations", response_model=ConsultationItem)
-def create_consultation(payload: ConsultationCreateInput, request: Request) -> ConsultationItem:
+def create_consultation(payload: ConsultationCreateInput, request: Request, sid: str = Depends(_get_session_id)) -> ConsultationItem:
     now = _now_iso()
     consultation_id = str(uuid4())
     title = (payload.title or "新咨询").strip() or "新咨询"
-    _consultation_store(request)[consultation_id] = ConsultationDetailResponse(
+    _consultation_store(request, sid)[consultation_id] = ConsultationDetailResponse(
         id=consultation_id,
         title=title,
         messages=[],
@@ -643,16 +668,16 @@ def create_consultation(payload: ConsultationCreateInput, request: Request) -> C
 
 
 @router.get("/consultations/{consultation_id}", response_model=ConsultationDetailResponse)
-def get_consultation(consultation_id: str, request: Request) -> ConsultationDetailResponse:
-    consultation = _consultation_store(request).get(consultation_id)
+def get_consultation(consultation_id: str, request: Request, sid: str = Depends(_get_session_id)) -> ConsultationDetailResponse:
+    consultation = _consultation_store(request, sid).get(consultation_id)
     if consultation is None:
         raise HTTPException(status_code=404, detail="consultation not found")
     return consultation
 
 
 @router.patch("/consultations/{consultation_id}", response_model=SuccessResponse)
-def update_consultation(consultation_id: str, payload: ConsultationUpdateInput, request: Request) -> SuccessResponse:
-    store = _consultation_store(request)
+def update_consultation(consultation_id: str, payload: ConsultationUpdateInput, request: Request, sid: str = Depends(_get_session_id)) -> SuccessResponse:
+    store = _consultation_store(request, sid)
     consultation = store.get(consultation_id)
     if consultation is None:
         raise HTTPException(status_code=404, detail="consultation not found")
@@ -667,20 +692,20 @@ def update_consultation(consultation_id: str, payload: ConsultationUpdateInput, 
 
 
 @router.delete("/consultations/{consultation_id}", response_model=SuccessResponse)
-def delete_consultation(consultation_id: str, request: Request) -> SuccessResponse:
-    if _consultation_store(request).pop(consultation_id, None) is None:
+def delete_consultation(consultation_id: str, request: Request, sid: str = Depends(_get_session_id)) -> SuccessResponse:
+    if _consultation_store(request, sid).pop(consultation_id, None) is None:
         raise HTTPException(status_code=404, detail="consultation not found")
     return SuccessResponse()
 
 
 @router.get("/plans", response_model=PlanListResponse)
-def list_plans(request: Request) -> PlanListResponse:
-    plans = list(_plan_store(request).values())
+def list_plans(request: Request, sid: str = Depends(_get_session_id)) -> PlanListResponse:
+    plans = list(_plan_store(request, sid).values())
     return PlanListResponse(plans=plans, total=len(plans))
 
 
 @router.post("/plans", response_model=PlanResponse)
-def create_plan(payload: PlanCreateInput, request: Request) -> PlanResponse:
+def create_plan(payload: PlanCreateInput, request: Request, sid: str = Depends(_get_session_id)) -> PlanResponse:
     plan_id = f"plan_{secrets.token_hex(4)}"
     plan = PlanResponse(
         id=plan_id,
@@ -690,13 +715,13 @@ def create_plan(payload: PlanCreateInput, request: Request) -> PlanResponse:
         safe=payload.safe,
         createdAt=_now_iso(),
     )
-    _plan_store(request)[plan_id] = plan
+    _plan_store(request, sid)[plan_id] = plan
     return plan
 
 
 @router.get("/plans/{plan_id}", response_model=PlanResponse)
-def get_plan(plan_id: str, request: Request) -> PlanResponse:
-    plan = _plan_store(request).get(plan_id)
+def get_plan(plan_id: str, request: Request, sid: str = Depends(_get_session_id)) -> PlanResponse:
+    plan = _plan_store(request, sid).get(plan_id)
     if plan is None and plan_id == "plan-001":
         plan = _sample_plan(plan_id)
     if plan is None:
@@ -705,8 +730,8 @@ def get_plan(plan_id: str, request: Request) -> PlanResponse:
 
 
 @router.put("/plans/{plan_id}", response_model=PlanResponse)
-def update_plan(plan_id: str, payload: PlanUpdateInput, request: Request) -> PlanResponse:
-    store = _plan_store(request)
+def update_plan(plan_id: str, payload: PlanUpdateInput, request: Request, sid: str = Depends(_get_session_id)) -> PlanResponse:
+    store = _plan_store(request, sid)
     plan = store.get(plan_id)
     if plan is None:
         raise HTTPException(status_code=404, detail="plan not found")
@@ -723,8 +748,8 @@ def update_plan(plan_id: str, payload: PlanUpdateInput, request: Request) -> Pla
 
 
 @router.delete("/plans/{plan_id}", response_model=SuccessResponse)
-def delete_plan(plan_id: str, request: Request) -> SuccessResponse:
-    if _plan_store(request).pop(plan_id, None) is None:
+def delete_plan(plan_id: str, request: Request, sid: str = Depends(_get_session_id)) -> SuccessResponse:
+    if _plan_store(request, sid).pop(plan_id, None) is None:
         raise HTTPException(status_code=404, detail="plan not found")
     return SuccessResponse()
 
@@ -962,7 +987,7 @@ def create_assessment(payload: AssessmentInput) -> AssessmentResponse:
 
 
 @router.post("/audit/submit", response_model=AuditResponse)
-def submit_audit(payload: AuditSubmitInput, request: Request) -> AuditResponse:
+def submit_audit(payload: AuditSubmitInput, request: Request, sid: str = Depends(_get_session_id)) -> AuditResponse:
     audit = AuditResponse(
         auditId=f"audit_{secrets.token_hex(4)}",
         status="completed",
@@ -976,13 +1001,13 @@ def submit_audit(payload: AuditSubmitInput, request: Request) -> AuditResponse:
         ],
         score=82,
     )
-    _audit_store(request)[audit.auditId] = audit
+    _audit_store(request, sid)[audit.auditId] = audit
     return audit
 
 
 @router.get("/audit/{audit_id}/status", response_model=AuditStatusResponse)
-def get_audit_status(audit_id: str, request: Request) -> AuditStatusResponse:
-    audit = _audit_store(request).get(audit_id)
+def get_audit_status(audit_id: str, request: Request, sid: str = Depends(_get_session_id)) -> AuditStatusResponse:
+    audit = _audit_store(request, sid).get(audit_id)
     if audit is None:
         raise HTTPException(status_code=404, detail="audit not found")
     return AuditStatusResponse(auditId=audit.auditId, status=audit.status, progress=100)
