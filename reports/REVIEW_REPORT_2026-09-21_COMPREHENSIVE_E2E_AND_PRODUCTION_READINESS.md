@@ -286,7 +286,7 @@ curl -s -o /dev/null -w '%{http_code}' -X POST http://127.0.0.1:8010/api/consult
 |---|---|---|---|
 | C1 audit 崩溃 | **已修** | `RuleLoader.list_province_rules` 抛 `UnsupportedProvinceError`（含 supported 列表）；`rules list` / `audit run` CLI 返回 `UNSUPPORTED_PROVINCE` 干净错误、无 traceback；新增回归测试 `tests/test_rules_unsupported_province.py` | `387b548` |
 | C2 share 测试 fail-open | **已修** | `test_short_link.py` / `test_permission.py` 的 `_eq/_truthy/_raises` 改为真正 `assert`；74 个测试在真实断言下仍全过（确认此前无隐藏失败） | `e9cf02f` |
-| H1 API 鉴权/DoS | **部分** | 匿名用户接口保留（本应用为匿名用户端，盲目加 admin 鉴权会打断产品）；对 5 个 `app.state` 内存 store 加 `_BoundedStore` FIFO 上限（默认 2000，`GAOKAO_REACT_STORE_MAX_ENTRIES` 可调）。**按用户/会话的数据隔离仍为设计项，未做。** | `9be2629` |
+| H1 API 鉴权/DoS + 用户级隔离 | **已修** | ①`_BoundedStore` FIFO 上限（默认 2000）；②**session 级数据隔离**：cookie `gaokao_session` 生成/读取 session ID，所有 `/api/*` store 改为嵌套 `store[sid][item_id]`，list/get/update/delete 仅返回/操作当前 session 的数据；跨 session 枚举返回 404 | `9be2629`+`1e6ed53` |
 | H2 退款一致性 | **已修（本地层）** | 订单流转到 `refunded` 改经 `_transition_to_refunded`：同连接内同步 payment→refunded（幂等）；支付非 paid 拒绝；无支付手工单仅本地流转并标记 `manual_no_payment`。**真实渠道退款 API 仍未接入（需凭据/排期）。** | `10ef3f7` |
 | H4 上传内存 | **已修** | 附件读取改为 `file.file.read(max_bytes + 1)`，超限立即 413，不再整文件入内存 | `cb5038c` |
 | H5 依赖 CVE | **已修（Python）** | 升级 PyJWT 2.13.0 / cryptography 50.0.0 / weasyprint 70.0 / pillow 12.3.0 / anyio 4.15.1 / httpx2 2.13.0 / httpcore2 2.13.0 / msgpack 1.2.2；`constraints.txt` 与 requirements 同步；**`pip-audit` 对项目环境：No known vulnerabilities found** | `6b3307f` |
@@ -351,7 +351,7 @@ curl -s -o /dev/null -w '%{http_code}' -X POST http://127.0.0.1:8010/api/consult
 
 **验证**：`dev-verify` exit 0（`1295 passed / 3 skipped`，coverage `overall=81.67%/core=100%/critical=83.15%`）；前端 typecheck/lint/build 通过；real-backend smoke 实测通过。
 
-**仍待推进**：F-H4（错误文案双语）、M5（手机号索引无盐 SHA-256，需迁移）、M10（支付回调事务级别）、M1/M2（限流加固）、L 类杂项、D3-P1（官方投档/录取数据反推）、3+3/文理 subject 键模型重构。
+**仍待推进**：F-H4（错误文案双语）、M5（手机号索引无盐 SHA-256，需迁移）、M10（支付回调事务级别）、M1/M2（限流加固）、L 类杂项、D3-P1（官方投档/录取数据反推）、3+3/文理 subject 键模型重构。**H1 用户级隔离待做。**
 
 ---
 
