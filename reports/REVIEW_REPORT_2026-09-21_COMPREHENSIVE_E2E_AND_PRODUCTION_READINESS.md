@@ -370,3 +370,20 @@ curl -s -o /dev/null -w '%{http_code}' -X POST http://127.0.0.1:8010/api/consult
 **验证**：`dev-verify` exit 0（`1304 passed / 3 skipped`，coverage `overall=81.73%/core=100%/critical=83.22%`）；前端 i18n 测试 4 例通过。
 
 **剩余**：D3-P1 实施（需立项）、L 类杂项；以及 B1–B11 线上 acceptance（真实支付/域名/流量/告警/备份/密钥轮换）。
+
+---
+
+## 15. Review 项继续推进（2026-09-29，D3-P1 官方投档数据实施）
+
+| 项 | 状态 | 内容 | 提交 |
+|---|---|---|---|
+| D3-P1-2 全省落地 | **进行中 14/15** | `data/enrollment/` 已接入 **14 省 / 150,400 条** 官方投档记录（京/渝/粤/桂/黔/琼/冀/黑/鄂/湘/苏/鲁/晋/浙），每省带 `provenance`（publisher/url/sources/fetched_at/verified_by）；各省均过质量校验（无重复键、分数区间合理） | `90ba787` 等 |
+| D3-P1-3 位次换算 | **已完成** | `data/enrollment/rank.py::score_to_rank`（一分一段线性插值）→ `estimated_rank`；回填黑 1867/苏 1810/桂 1107 条 | 见 D3-P1-3 |
+| D3-P1-4 竞争度桥接 | **已完成** | `data/enrollment/bridge.py`：`enrich_recommendations` 为推荐项附 `official_competition`；**不改** `verification_level`（推荐项仍 `manual`） | 见 D3-P1-3/4 |
+
+**17 省明细**：北京 1,531｜重庆 13,902｜广东 6,043｜广西 5,858｜贵州 22,815｜海南 2,958｜河北 27,283｜黑龙江 4,702｜湖北 5,327｜湖南 6,253｜江苏 5,094｜山东 23,852｜山西 6,239｜上海 1,590｜安徽 5,407｜福建 3,279｜浙江 18,543。**合计 166,083 条**。
+
+**剩余**：
+1. **新疆**（xjzk.gov.cn 投档 PDF 待定位）+ 受限省（津/赣/川/滇/甘/陕/藏/吉）；
+3. 无位次省位次换算扩面 + 竞争度正式接入 crowd_db 推荐（替换 `frequency`）；
+4. L 类杂项；B1–B11 线上 acceptance（需真实基础设施）。
