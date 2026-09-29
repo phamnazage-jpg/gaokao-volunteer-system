@@ -19,6 +19,8 @@ from __future__ import annotations
 from dataclasses import dataclass, field, asdict
 from typing import Any, Dict, Iterable, List, Optional, Union
 
+from data.enrollment.bridge import lookup_for_province as _enrollment_lookup
+
 from data.crowd_db.loader import CrowdDBLoader, CrowdRecommendation
 
 
@@ -42,6 +44,7 @@ class RiskFinding:
     platforms: List[str] = field(default_factory=list)
     predicted_increase: int = 0
     alternatives: List[Dict[str, Any]] = field(default_factory=list)
+    official_competition: Optional[Dict[str, Any]] = None
 
     def to_dict(self) -> Dict[str, Any]:
         return asdict(self)
@@ -160,6 +163,13 @@ def detect_crowd_risk(
 
     findings: List[RiskFinding] = []
 
+    # 1.5) 官方投档竞争度（若该省有 enrollment 数据）
+    _enroll_lookup: Dict[str, Any] = {}
+    try:
+        _enroll_lookup = _enrollment_lookup(province)
+    except Exception:
+        _enroll_lookup = {}
+
     # 2) 遍历 plan
     for raw_entry in plan:
         entry = _normalize_entry(raw_entry)
@@ -189,6 +199,7 @@ def detect_crowd_risk(
                 freq = 0
             if freq <= 0:
                 continue
+            _comp = _enroll_lookup.get(rec_name)
             findings.append(
                 RiskFinding(
                     school=rec_name,
@@ -198,6 +209,7 @@ def detect_crowd_risk(
                     platforms=list(rec.get("platforms") or []),
                     predicted_increase=int(rec.get("predicted_increase") or 0),
                     alternatives=list(rec.get("alternatives") or []),
+                    official_competition=_comp.to_dict() if _comp else None,
                 )
             )
             break  # 一条 plan entry 命中一次即可
