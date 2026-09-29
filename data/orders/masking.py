@@ -53,7 +53,9 @@ def mask_phone(value: Optional[str]) -> Optional[str]:
         return f"{stripped[:3]}****{stripped[-4:]}"
     # 非标准形态:长度 >= 7 时遮中段(至少遮 1 个 *),否则原样
     if len(stripped) >= 7:
-        return stripped[:3] + "*" * max(1, len(stripped) - 7) + stripped[-4:]
+        # 至少遮 3 个 *，短号(7-8位)遮更多中段
+        mask_len = max(3, len(stripped) - 7)
+        return stripped[:3] + "*" * mask_len + stripped[-4:]
     return s
 
 

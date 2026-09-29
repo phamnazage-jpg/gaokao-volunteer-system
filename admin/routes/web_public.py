@@ -243,11 +243,12 @@ def _log_deletion_request(
 
     path = Path(settings.deletion_request_log_path)
     path.parent.mkdir(parents=True, exist_ok=True)
+    from data.orders.masking import mask_name, mask_phone
     item = {
         "created_at": datetime.utcnow().isoformat() + "Z",
         "order_id": order_id,
-        "requester_name": payload.requester_name,
-        "requester_contact": payload.requester_contact,
+        "requester_name": mask_name(payload.requester_name),
+        "requester_contact": mask_phone(payload.requester_contact),
         "reason": payload.reason,
         "scope": payload.scope,
         "confirm_guardian": payload.confirm_guardian,
