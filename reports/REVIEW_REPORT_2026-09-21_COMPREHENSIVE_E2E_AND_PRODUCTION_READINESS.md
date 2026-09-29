@@ -310,8 +310,8 @@ curl -s -o /dev/null -w '%{http_code}' -X POST http://127.0.0.1:8010/api/consult
 | C6 checks_executed 硬编码 | **已修** | `audit_engine.audit_plan` 动态返回真实执行项；新增 `province_rules_evaluated: ["max_volunteers"]` 显式声明范围 | `9ab7174` |
 | C5 LLM 覆盖门禁假阴性 | **已修** | 门禁改为按 `program_schools` 真实条目数校验；`military_academy` 等空数据须显式豁免并给出原因；新增"未豁免空数据必须失败"回归测试 | `1fbdb97` |
 | P1-6 门禁加固（部分） | **部分** | CI 增加 `check_repo_artifacts.py` 步骤；前端 `vitest` 增加覆盖率阈值并在 CI 用 `test:coverage` 执行。**未做**：后端变更触发前端 E2E 的路径过滤、Chromatic 结果可失败化 | `7bccc7c` |
-| C3 core 覆盖定义 | **未修（需决策）** | core=100% 仍取自 2 个非主链路 skill 脚本；改为核心模块需下调 `CORE_MIN`（会触碰 `test_coverage_gate_core.py`/codecov 口径），属策略变更 | — |
-| C4 crowd_db high 门槛 | **未修（需决策）** | 31 省 `source_type` 全为 `manual_summary`；收紧 high 门槛会把全部 31 省降级，影响数据契约与多份文档，需产品/内容确认 | — |
+| C3 core 覆盖定义 | **已修** | `check_coverage_gate.py` 新增 `CRITICAL_MIN=0.81` + `CRITICAL_PATH_PREFIXES`（routes/payments/orders）三档门禁（overall/core/critical），实测 critical=83.16%；不改 core 口径 | `387b548`+§12 |
+| C4 crowd_db high 门槛 | **已修（方案 C 双轴）** | D 计划已实施 `quality_level`（统计丰富度）+ `verification_level`（官方核验）双轴；31 省 `quality_level=high` + `verification_level=cross_checked`（score_distribution 已官方化，推荐项仍 manual）；**未降级**；D2 补全 `official_evidence` 结构化证据 | `f74b909`+D2 |
 | F-H4 错误文案双语 | **未修** | 仍仅 zh-CN | — |
 | H6 real-backend smoke / H7 Lighthouse | **未修** | 见 §3-H6/H7 | — |
 
