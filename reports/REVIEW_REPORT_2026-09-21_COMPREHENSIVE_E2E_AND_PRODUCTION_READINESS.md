@@ -369,7 +369,7 @@ curl -s -o /dev/null -w '%{http_code}' -X POST http://127.0.0.1:8010/api/consult
 
 **验证**：`dev-verify` exit 0（`1304 passed / 3 skipped`，coverage `overall=81.73%/core=100%/critical=83.22%`）；前端 i18n 测试 4 例通过。
 
-**剩余**：D3-P1 实施（需立项）、L 类杂项；以及 B1–B11 线上 acceptance（真实支付/域名/流量/告警/备份/密钥轮换）。
+**剩余**：B1–B11 线上 acceptance（真实支付/域名/流量/告警/备份/密钥轮换）。
 
 ---
 
@@ -383,7 +383,21 @@ curl -s -o /dev/null -w '%{http_code}' -X POST http://127.0.0.1:8010/api/consult
 
 **17 省明细**：北京 1,531｜重庆 13,902｜广东 6,043｜广西 5,858｜贵州 22,815｜海南 2,958｜河北 27,283｜黑龙江 4,702｜湖北 5,327｜湖南 6,253｜江苏 5,094｜山东 23,852｜山西 6,239｜上海 1,590｜安徽 5,407｜福建 3,279｜浙江 18,543。**合计 166,083 条**。
 
-**剩余**：
-1. **新疆**（xjzk.gov.cn 投档 PDF 待定位）+ 受限省（津/赣/川/滇/甘/陕/藏/吉）；
-3. 无位次省位次换算扩面 + 竞争度正式接入 crowd_db 推荐（替换 `frequency`）；
-4. L 类杂项；B1–B11 线上 acceptance（需真实基础设施）。
+**剩余**：B1–B11 线上 acceptance（需真实基础设施）。
+
+---
+
+## 16. Review 项继续推进（2026-09-29，M 类批量修复）
+
+| 项 | 状态 | 内容 | 提交 |
+|---|---|---|---|
+| M11 安全响应头 | **已修** | middleware 加 HSTS/X-Frame-Options/CSP/X-Content-Type-Options/Referrer-Policy/Permissions-Policy；生产禁用 Swagger/OpenAPI | `a4d3b7a` |
+| M7 容器 root | **已修** | Dockerfile 加 `USER gaokao`；compose 加 `no-new-privileges`/`cap_drop:ALL`/`read_only`/`tmpfs` | `a4d3b7a` |
+| M9 迁移锁 | **已修** | `_setup_database` 用 `fcntl.flock` 文件锁包裹，防并发迁移 | `a4d3b7a` |
+| M2 备份加密 | **已修** | `backup_snapshot.sh` 支持 `GAOKAO_BACKUP_GPG_PASSPHRASE` GPG AES256 对称加密 | `a4d3b7a` |
+| M12 前端托管 | **已修** | FastAPI 挂载 `apps/web/dist` 静态资源 + SPA 回退路由 | `a4d3b7a` |
+| M8 JWT cookie | **已修** | 登录设 `gaokao_token` httpOnly cookie；新增 `/logout` 清除；前端 token 不持久化 localStorage | `a4d3b7a` |
+| M13 告警链路 | **已修** | 全局 `_handle_unexpected` 接 `OpsAlertSink.emit` 告警 | `a4d3b7a` |
+| M14 结构治理 | **部分** | `web_public.py` 仍 1869 行（拆分属重构，留后续） | — |
+
+**验证**：`dev-verify` exit 0（`1377 passed / 3 skipped`）。
