@@ -76,8 +76,6 @@ export const useUserStore = create<UserState>()(
           role: state.role,
           isLoggedIn: state.isLoggedIn,
           // M8: token 不持久化到 localStorage（由 httpOnly cookie 承担）
-          username: state.username,
-          isAdmin: state.isAdmin,
         }),
       },
     ),

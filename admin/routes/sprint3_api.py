@@ -757,20 +757,12 @@ def _now_iso() -> str:
     return datetime.now(timezone.utc).isoformat()
 
 
-def _review_store(request: Request) -> dict[str, ReviewStatusResponse]:
-    store = getattr(request.app.state, "react_sprint3_reviews", None)
-    if not isinstance(store, dict):
-        store = _BoundedStore()
-        request.app.state.react_sprint3_reviews = store
-    return store
+def _review_store(request: Request, sid: str) -> _BoundedStore:
+    return _scoped_store(request, "react_sprint3_reviews", sid)
 
 
-def _poster_store(request: Request) -> dict[str, PosterStatusResponse]:
-    store = getattr(request.app.state, "react_sprint4_posters", None)
-    if not isinstance(store, dict):
-        store = _BoundedStore()
-        request.app.state.react_sprint4_posters = store
-    return store
+def _poster_store(request: Request, sid: str) -> _BoundedStore:
+    return _scoped_store(request, "react_sprint4_posters", sid)
 
 
 def _catalog_loader() -> MajorsCatalogLoader:
@@ -841,7 +833,7 @@ def list_schools(keyword: str | None = None) -> SchoolsResponse:
 
 
 @router.post("/review/start", response_model=ReviewStatusResponse)
-def start_review(payload: ReviewStartInput, request: Request) -> ReviewStatusResponse:
+def start_review(payload: ReviewStartInput, request: Request, sid: str = Depends(_get_session_id)) -> ReviewStatusResponse:
     review = ReviewStatusResponse(
         id=f"rvw_{secrets.token_hex(4)}",
         planId=payload.planId,
@@ -850,21 +842,21 @@ def start_review(payload: ReviewStartInput, request: Request) -> ReviewStatusRes
         comment=None,
         updatedAt=_now_iso(),
     )
-    _review_store(request)[review.id] = review
+    _review_store(request, sid)[review.id] = review
     return review
 
 
 @router.get("/review/{review_id}/status", response_model=ReviewStatusResponse)
-def get_review_status(review_id: str, request: Request) -> ReviewStatusResponse:
-    review = _review_store(request).get(review_id)
+def get_review_status(review_id: str, request: Request, sid: str = Depends(_get_session_id)) -> ReviewStatusResponse:
+    review = _review_store(request, sid).get(review_id)
     if review is None:
         raise HTTPException(status_code=404, detail="review not found")
     return review
 
 
 @router.post("/review/action", response_model=ReviewStatusResponse)
-def apply_review_action(payload: ReviewActionInput, request: Request) -> ReviewStatusResponse:
-    review = _review_store(request).get(payload.reviewId)
+def apply_review_action(payload: ReviewActionInput, request: Request, sid: str = Depends(_get_session_id)) -> ReviewStatusResponse:
+    review = _review_store(request, sid).get(payload.reviewId)
     if review is None:
         raise HTTPException(status_code=404, detail="review not found")
     next_status: ReviewStatus = cast(
@@ -882,15 +874,20 @@ def apply_review_action(payload: ReviewActionInput, request: Request) -> ReviewS
             "updatedAt": _now_iso(),
         }
     )
-    _review_store(request)[updated.id] = updated
+    _review_store(request, sid)[updated.id] = updated
     return updated
 
 
 @router.post("/poster/generate", response_model=PosterGenerateResponse)
-def generate_poster(payload: PosterGenerateInput, request: Request) -> PosterGenerateResponse:
+def generate_poster(payload: PosterGenerateInput, request: Request, sid: str = Depends(_get_session_id)) -> PosterGenerateResponse:
     poster_dir = Path(__file__).resolve().parent.parent / "static" / "posters"
     poster_dir.mkdir(parents=True, exist_ok=True)
-    filename = f"{payload.planId}-{payload.template}-{secrets.token_hex(3)}.png"
+    import re as _re
+    safe_plan_id = _re.sub(r'[^A-Za-z0-9_-]', '_', payload.planId)[:64]
+    filename = f"{safe_plan_id}-{payload.template}-{secrets.token_hex(3)}.png"
+    resolved = (poster_dir / filename).resolve()
+    if not str(resolved).startswith(str(poster_dir.resolve())):
+        raise HTTPException(status_code=400, detail="invalid planId")
     (poster_dir / filename).write_bytes(_ONE_PIXEL_PNG)
     expires_at = datetime.now(timezone.utc) + timedelta(days=7)
     base = str(request.base_url).rstrip("/")
@@ -905,7 +902,7 @@ def generate_poster(payload: PosterGenerateInput, request: Request) -> PosterGen
         expiresAt=expires_at.isoformat(),
         updatedAt=_now_iso(),
     )
-    _poster_store(request)[job_id] = status_payload
+    _poster_store(request, sid)[job_id] = status_payload
     return PosterGenerateResponse(
         jobId=job_id,
         status=status_payload.status,
@@ -917,8 +914,8 @@ def generate_poster(payload: PosterGenerateInput, request: Request) -> PosterGen
 
 
 @router.get("/poster/{job_id}/status", response_model=PosterStatusResponse)
-def get_poster_status(job_id: str, request: Request) -> PosterStatusResponse:
-    poster = _poster_store(request).get(job_id)
+def get_poster_status(job_id: str, request: Request, sid: str = Depends(_get_session_id)) -> PosterStatusResponse:
+    poster = _poster_store(request, sid).get(job_id)
     if poster is None:
         raise HTTPException(status_code=404, detail="poster job not found")
     return poster
@@ -933,7 +930,7 @@ def list_admin_posters(
     template: str | None = None,
     _: AdminUser = Depends(require_role("admin")),
 ) -> AdminPostersResponse:
-    posters = list(_poster_store(request).values())
+    posters = [item for store in _session_store(request, 'react_sprint4_posters').values() for item in store.values()]
     if status:
         posters = [poster for poster in posters if poster.status == status]
     items = posters[offset : offset + limit]

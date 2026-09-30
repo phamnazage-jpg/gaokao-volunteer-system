@@ -206,11 +206,14 @@ def register_exception_handler(app: FastAPI) -> None:
         code_str = str(exc.code)
         msg = get_message(code_str, locale=exc.locale)
         http_status = exc.http_status or http_status_for(code_str)
+        # M-8: detail 仅在非生产环境返回
+        from admin.config import load_settings
+        _is_prod = (getattr(load_settings(), "env", "") or "").lower() == "prod"
         body = error_response(
             code=code_str,
             message=msg,
             detail=exc.detail,
-            include_detail=exc.detail is not None,
+            include_detail=exc.detail is not None and not _is_prod,
         )
         log_event(
             logger,

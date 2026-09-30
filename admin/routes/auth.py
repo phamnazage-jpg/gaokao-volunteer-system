@@ -168,7 +168,7 @@ def login(
         value=token,
         max_age=settings.jwt_expire_minutes * 60,
         httponly=True,
-        secure=False,
+        secure=(getattr(settings, "env", "") or "").lower() == "prod",
         samesite="lax",
         path="/",
     )
