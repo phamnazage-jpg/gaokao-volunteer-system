@@ -75,9 +75,9 @@ export const useUserStore = create<UserState>()(
           phone: state.phone,
           role: state.role,
           isLoggedIn: state.isLoggedIn,
-          token: state.token,
-          tokenType: state.tokenType,
-          tokenExpiresAt: state.tokenExpiresAt,
+          // M8: token 不持久化到 localStorage（由 httpOnly cookie 承担）
+          username: state.username,
+          isAdmin: state.isAdmin,
         }),
       },
     ),

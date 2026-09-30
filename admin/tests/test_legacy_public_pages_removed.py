@@ -6,6 +6,14 @@ and data endpoints only; old HTML page routes should not keep rendering stale UI
 
 
 def test_legacy_public_get_pages_are_removed(client):
+    """Legacy 后端渲染页已移除。
+
+    M12 前端 SPA 托管后，这些路径返回 index.html（200）或 404（无 dist 时）。
+    重点：不再返回旧 HTML 页面内容。
+    """
+    from pathlib import Path
+    web_dist = Path(__file__).resolve().parents[2] / "apps" / "web" / "dist"
+    has_spa = web_dist.is_dir()
     removed_paths = [
         "/",
         "/pricing",
@@ -26,7 +34,10 @@ def test_legacy_public_get_pages_are_removed(client):
     ]
     for path in removed_paths:
         resp = client.get(path)
-        assert resp.status_code == 404, path
+        if has_spa:
+            assert resp.status_code == 200, path  # SPA index.html
+        else:
+            assert resp.status_code == 404, path
 
 
 def test_public_order_api_is_still_registered(client):

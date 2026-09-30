@@ -31,6 +31,10 @@ RUN python -m pip install --upgrade pip \
 
 COPY . /app
 
+RUN groupadd -r gaokao && useradd -r -g gaokao -d /app -s /sbin/nologin gaokao \
+    && chown -R gaokao:gaokao /app
+USER gaokao
+
 ARG GAOKAO_ADMIN_BIND=0.0.0.0
 ARG GAOKAO_ADMIN_PORT=8000
 ENV GAOKAO_ADMIN_BIND=${GAOKAO_ADMIN_BIND} \

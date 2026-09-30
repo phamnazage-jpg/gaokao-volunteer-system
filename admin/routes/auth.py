@@ -11,7 +11,7 @@ import time
 from collections import deque
 from typing import Optional
 
-from fastapi import APIRouter, Depends, Request
+from fastapi import Response, APIRouter, Depends, Request
 from pydantic import BaseModel, Field
 
 from admin.auth import encode_token, get_current_user
@@ -126,6 +126,7 @@ def reset_login_rate_limit_for_tests() -> None:
 @router.post("/login", response_model=LoginResponse, summary="登录")
 def login(
     request: Request,
+    response: Response,
     body: LoginRequest,
     settings: Settings = Depends(get_settings_dep),
 ) -> LoginResponse:
@@ -162,10 +163,25 @@ def login(
         raise BusinessError(AUTH_ACCOUNT_DISABLED, detail={"user_id": user.id})
     _clear_login_failures(rate_limit_key)
     token = encode_token(user, settings)
+    response.set_cookie(
+        key="gaokao_token",
+        value=token,
+        max_age=settings.jwt_expire_minutes * 60,
+        httponly=True,
+        secure=False,
+        samesite="lax",
+        path="/",
+    )
     return LoginResponse(
         access_token=token,
         expires_in=settings.jwt_expire_minutes * 60,
     )
+
+
+@router.post("/logout", summary="登出（清除 cookie）")
+def logout(response: Response) -> dict:
+    response.delete_cookie("gaokao_token", path="/")
+    return {"status": "ok"}
 
 
 @router.get("/me", response_model=UserPublic, summary="当前用户")

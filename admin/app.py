@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import argparse
 import logging
+import fcntl
 import secrets
 import sys
 from contextlib import asynccontextmanager
@@ -95,19 +96,29 @@ def _validate_and_log_settings(settings: Settings) -> None:
 
 
 def _setup_database(settings: Settings) -> None:
-    """应用启动时: 初始化 admin/orders schema + bootstrap admin。"""
-    ensure_schema(settings.db_path)
-    cases_conn = apply_cases_schema(settings.db_path)
-    cases_conn.close()
-    orders_conn = apply_orders_schema(settings.orders_db_path)
-    orders_conn.executescript(INTAKE_SCHEMA_SQL)
-    orders_conn.commit()
-    orders_conn.close()
-    created, msg = bootstrap_admin(settings)
-    if created:
-        logger.warning("Bootstrap 管理员: %s", msg)
-    else:
-        logger.info("Bootstrap: %s", msg)
+    """应用启动时: 初始化 admin/orders schema + bootstrap admin。
+
+    M9: 用文件锁包裹迁移，防止并发启动时重复执行。
+    """
+    lock_path = Path(settings.db_path).parent / ".schema_migrate.lock"
+    lock_path.parent.mkdir(parents=True, exist_ok=True)
+    with open(lock_path, "w") as lock_f:
+        fcntl.flock(lock_f, fcntl.LOCK_EX)
+        try:
+            ensure_schema(settings.db_path)
+            cases_conn = apply_cases_schema(settings.db_path)
+            cases_conn.close()
+            orders_conn = apply_orders_schema(settings.orders_db_path)
+            orders_conn.executescript(INTAKE_SCHEMA_SQL)
+            orders_conn.commit()
+            orders_conn.close()
+            created, msg = bootstrap_admin(settings)
+            if created:
+                logger.warning("Bootstrap 管理员: %s", msg)
+            else:
+                logger.info("Bootstrap: %s", msg)
+        finally:
+            fcntl.flock(lock_f, fcntl.LOCK_UN)
 
 
 async def request_context_middleware(request: Request, call_next):
@@ -128,6 +139,28 @@ async def request_context_middleware(request: Request, call_next):
         clear_request_context(token)
 
 
+async def security_headers_middleware(request: Request, call_next):
+    """M11: 安全响应头（HSTS / X-Frame-Options / CSP / X-Content-Type-Options）。"""
+    response = await call_next(request)
+    response.headers["X-Content-Type-Options"] = "nosniff"
+    response.headers["X-Frame-Options"] = "DENY"
+    response.headers["Referrer-Policy"] = "strict-origin-when-cross-origin"
+    response.headers["Permissions-Policy"] = "camera=(), microphone=(), geolocation=()"
+    if request.url.scheme == "https":
+        response.headers["Strict-Transport-Security"] = "max-age=31536000; includeSubDomains"
+    # CSP: 允许同源资源 + inline 样式（FastAPI Swagger 需要），禁止外部脚本
+    response.headers["Content-Security-Policy"] = (
+        "default-src 'self'; "
+        "script-src 'self' 'unsafe-inline'; "
+        "style-src 'self' 'unsafe-inline'; "
+        "img-src 'self' data:; "
+        "font-src 'self'; "
+        "connect-src 'self'; "
+        "frame-ancestors 'none'"
+    )
+    return response
+
+
 def create_app(settings: Optional[Settings] = None) -> FastAPI:
     """构造 FastAPI app 实例。
 
@@ -146,9 +179,13 @@ def create_app(settings: Optional[Settings] = None) -> FastAPI:
         _setup_database(app.state.settings)
         yield
 
+    _is_prod = (getattr(settings, "env", "") or "").lower() == "prod"
     app = FastAPI(
         title="高考志愿填报管理后台 API",
         version="0.1.0",
+        docs_url=None if _is_prod else "/docs",
+        redoc_url=None if _is_prod else "/redoc",
+        openapi_url=None if _is_prod else "/openapi.json",
         description=(
             "管理后台 MVP API。\n\n"
             "**认证流程**: `POST /api/auth/login` → 获取 Bearer JWT →\n"
@@ -166,6 +203,7 @@ def create_app(settings: Optional[Settings] = None) -> FastAPI:
 
     # T9.3: per-request 上下文 (request_id / path / method)
     app.middleware("http")(request_context_middleware)
+    app.middleware("http")(security_headers_middleware)
 
     # 注册路由（统一 /api 前缀已由各 router 处理）
     app.include_router(health_router)
@@ -186,6 +224,25 @@ def create_app(settings: Optional[Settings] = None) -> FastAPI:
 
     static_dir = Path(__file__).resolve().parent / "static"
     app.mount("/static", StaticFiles(directory=static_dir), name="static")
+
+    # M12: 前端 SPA 静态托管（apps/web/dist）
+    web_dist = Path(__file__).resolve().parents[1] / "apps" / "web" / "dist"
+    if web_dist.is_dir():
+        app.mount("/assets", StaticFiles(directory=web_dist / "assets"), name="web-assets")
+
+        @app.get("/{full_path:path}", include_in_schema=False)
+        async def spa_catchall(full_path: str):
+            """SPA 回退：非 API/静态路径返回 index.html。"""
+            # 不拦截 API/健康检查/admin 等
+            if full_path.startswith(("api/", "static/", "docs", "redoc", "openapi", "health")):
+                from fastapi import HTTPException
+                raise HTTPException(status_code=404)
+            file_path = web_dist / full_path
+            if file_path.is_file():
+                from fastapi.responses import FileResponse
+                return FileResponse(file_path)
+            from fastapi.responses import FileResponse
+            return FileResponse(web_dist / "index.html")
 
     # 注册全局错误处理 (T9.2) — 业务异常 → 标准响应体 + 中文文案
     register_exception_handler(app)

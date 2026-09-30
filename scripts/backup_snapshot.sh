@@ -192,9 +192,29 @@ main() {
   manifest_path="$(write_manifest)"
   log "manifest written: $manifest_path"
 
-  prune_old_snapshots "$BACKUP_ROOT" "$KEEP_COUNT"
-  log "backup snapshot finished"
-  printf '%s\n' "$SNAPSHOT_DIR"
+  # M2: GPG 对称加密整个快照目录（可选，需 GAOKAO_BACKUP_GPG_PASSPHRASE）
+  if [[ -n "${GAOKAO_BACKUP_GPG_PASSPHRASE:-}" ]] && command -v gpg &>/dev/null; then
+    local enc_path="${SNAPSHOT_DIR}.tar.gz.gpg"
+    tar czf - -C "$(dirname "$SNAPSHOT_DIR")" "$(basename "$SNAPSHOT_DIR")" \
+      | gpg --batch --yes --cipher-algo AES256 \
+          --passphrase "$GAOKAO_BACKUP_GPG_PASSPHRASE" \
+          --symmetric --output "$enc_path"
+    if [[ -f "$enc_path" ]]; then
+      rm -rf "$SNAPSHOT_DIR"
+      log "snapshot encrypted: $enc_path"
+      printf '%s\n' "$enc_path"
+    else
+      log "WARN: gpg encryption failed, keeping plaintext snapshot"
+      printf '%s\n' "$SNAPSHOT_DIR"
+    fi
+  else
+    if [[ -n "${GAOKAO_BACKUP_GPG_PASSPHRASE:-}" ]]; then
+      log "WARN: GAOKAO_BACKUP_GPG_PASSPHRASE set but gpg not found, keeping plaintext"
+    fi
+    prune_old_snapshots "$BACKUP_ROOT" "$KEEP_COUNT"
+    log "backup snapshot finished"
+    printf '%s\n' "$SNAPSHOT_DIR"
+  fi
 }
 
 main "$@"

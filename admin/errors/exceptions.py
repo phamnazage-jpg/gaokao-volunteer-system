@@ -292,9 +292,10 @@ def register_exception_handler(app: FastAPI) -> None:
 
     @app.exception_handler(Exception)
     async def _handle_unexpected(request: Request, exc: Exception):
-        """任何未捕获异常 → SYS_INTERNAL_ERROR + 兜底文案.
+        """任何未捕获异常 → SYS_INTERNAL_ERROR + 兜底文案 + 告警.
 
         注意: 不在响应里暴露 traceback / 异常类名 (信息泄露面), 仅日志记录.
+        M13: 未捕获异常触发 OpsAlertSink 告警.
         """
         from admin.errors.codes import SYS_INTERNAL_ERROR
 
@@ -308,6 +309,20 @@ def register_exception_handler(app: FastAPI) -> None:
             path=request.url.path,
             method=request.method,
         )
+        # M13: 发送告警（异步，不阻塞响应）
+        try:
+            from data.notifications.ops_alerts import build_alert_sink_from_settings
+            settings = getattr(request.app.state, "settings", None)
+            if settings:
+                sink = build_alert_sink_from_settings(settings)
+                sink.emit(
+                    alert_type="unhandled_exception",
+                    title=f"500: {request.method} {request.url.path}",
+                    body=f"{type(exc).__name__}: {exc}",
+                    details={"path": request.url.path, "method": request.method},
+                )
+        except Exception:
+            pass  # 告警失败不影响响应
         body = error_response(
             code=str(SYS_INTERNAL_ERROR),
             message=msg,
