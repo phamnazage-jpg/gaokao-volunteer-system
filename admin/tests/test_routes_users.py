@@ -98,7 +98,7 @@ def test_users_list_groups_and_masks_pii(client, auth_headers, settings):
     li = next(item for item in body["items"] if item["customer_phone"] == "138****1234")
     assert li["customer_name"] == "李*"
     assert li["customer_wechat"] == "wx*li"
-    assert li["candidate_name"] == "李*明"
+    assert li["candidate_name"] == "李**"  # M-12: 3字姓名不暴露尾字
     assert li["order_count"] == 2
     assert li["latest_status"] == "paid"
     assert li["total_amount_cents"] == 22800

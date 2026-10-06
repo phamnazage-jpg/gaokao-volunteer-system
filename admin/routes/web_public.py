@@ -5,7 +5,6 @@ from __future__ import annotations
 import json
 import logging
 import secrets
-from html import escape
 from pathlib import Path
 from collections import deque
 from datetime import datetime, timedelta, timezone
@@ -262,7 +261,6 @@ def _assert_simulated_payment_routes_allowed(settings: Settings) -> None:
         raise HTTPException(status_code=404, detail=_SIMULATED_PAYMENT_ROUTE_NOT_FOUND)
 
 
-
 # Legacy backend-rendered page route removed: GET /
 
 # Legacy backend-rendered page route removed: GET /pricing
@@ -385,7 +383,6 @@ async def alipay_notify_webhook(
     return PlainTextResponse("success")
 
 
-
 # Legacy backend-rendered page route removed: GET /pay/mock/{payment_id}
 @router.post("/pay/mock/{payment_id}/complete", include_in_schema=False)
 def complete_mock_payment(
@@ -396,7 +393,6 @@ def complete_mock_payment(
     return _complete_simulated_payment(payment_id, settings, provider_slug="mock")
 
 
-
 # Legacy backend-rendered page route removed: GET /pay/alipay-sim/{payment_id}
 @router.post("/pay/alipay-sim/{payment_id}/complete", include_in_schema=False)
 def complete_alipay_sim_payment(
@@ -405,7 +401,6 @@ def complete_alipay_sim_payment(
 ) -> RedirectResponse:
     _assert_simulated_payment_routes_allowed(settings)
     return _complete_simulated_payment(payment_id, settings, provider_slug="alipay-sim")
-
 
 
 # Legacy backend-rendered page route removed: GET /portal/payment-return
@@ -661,7 +656,6 @@ def review_action_endpoint(
     return RedirectResponse(url=result.next_href, status_code=303)
 
 
-
 # Legacy backend-rendered page route removed: GET /portal/{token}/deletion-request
 @router.post("/portal/{token}/deletion-request", response_model=DeletionRequestCreated)
 def submit_deletion_request(
@@ -678,7 +672,6 @@ def submit_deletion_request(
         request_logged=True,
         next_step=_next_step_for_retention(retention_status),
     )
-
 
 
 # Legacy backend-rendered page route removed: GET /portal/{token}/notifications
@@ -888,7 +881,6 @@ def portal_revoke_share_link(
     return payload
 
 
-
 # Legacy backend-rendered page route removed: GET /portal/{token}/status
 
 # Legacy backend-rendered page route removed: GET /portal/{token}/report
@@ -1057,52 +1049,28 @@ def _build_portal_context(order: Order, settings: Settings) -> dict[str, Any]:
     }
 
 
-
 # Legacy backend-rendered helper removed: _render_global_nav
-
 
 
 # Legacy backend-rendered helper removed: _render_global_toast_script
 
 
-
 # Legacy backend-rendered helper removed: _render_footer_links
-
 
 
 # Legacy backend-rendered helper removed: _render_share_status_panel
 
 
-
 # Legacy backend-rendered helper removed: _render_share_link_script
-
 
 
 # Legacy backend-rendered helper removed: _render_basic_page
 
 
-
 # Legacy backend-rendered helper removed: _render_placeholder_shell
 
 
-def _find_legal_doc_path(doc_filename: str) -> Path | None:
-    """定位 docs/<doc_filename> 法务文档；找不到返回 None。
-
-    搜索顺序：项目根 docs/（开发态）→ 包内 admin/legal/（部署态）。
-    """
-    candidates = [
-        Path(__file__).resolve().parents[2] / "docs" / doc_filename,
-        Path(__file__).resolve().parent / "legal" / doc_filename,
-    ]
-    for path in candidates:
-        if path.is_file():
-            return path
-    return None
-
-
-
 # Legacy backend-rendered helper removed: _render_legal_doc_page
-
 
 
 # Legacy backend-rendered page route removed: GET /privacy
@@ -1208,32 +1176,6 @@ def _latest_profile_version(payload: dict[str, Any]) -> dict[str, Any] | None:
     return versions[-1] if versions else None
 
 
-def _profile_version_label_from_payload(payload: dict[str, Any]) -> str:
-    latest = _latest_profile_version(payload)
-    if latest is not None:
-        return str(latest.get("profile_version_id") or "profile-step1-incomplete")
-    return _profile_version_label(
-        {
-            "intake_summary": payload,
-            "profile_minimum_complete": _is_profile_minimum_complete(payload),
-        }
-    )
-
-
-def _report_version_profile_reference(
-    payload: dict[str, Any], *, report_version_id: str, fallback_profile_version_id: str
-) -> str:
-    for item in list(payload.get("report_versions") or []):
-        if not isinstance(item, dict):
-            continue
-        if str(item.get("report_version_id") or "") != report_version_id:
-            continue
-        referenced = str(item.get("profile_version_id") or "").strip()
-        if referenced:
-            return referenced
-    return fallback_profile_version_id
-
-
 def _ensure_report_version_metadata(
     payload: dict[str, Any],
     *,
@@ -1266,98 +1208,6 @@ def _ensure_report_version_metadata(
     return updated
 
 
-def _current_intake_payload(context: dict[str, Any]) -> dict[str, Any]:
-    intake = context.get("intake")
-    if intake is not None and isinstance(getattr(intake, "payload", None), dict):
-        return dict(intake.payload)
-    summary = context.get("intake_summary")
-    if isinstance(summary, dict):
-        return dict(summary)
-    return {}
-
-
-def _helper_entry_hrefs(payload: dict[str, Any], order: Order) -> tuple[str, str]:
-    province = (
-        str(
-            payload.get("candidate_province") or order.candidate_province or "湖南"
-        ).strip()
-        or "湖南"
-    )
-    score = payload.get("candidate_score") or order.candidate_score or 0
-    return (
-        f"/policy-center?province={escape(province)}",
-        f"/same-score-reference?province={escape(province)}&score={escape(str(score))}",
-    )
-
-
-def _profile_version_state(payload: dict[str, Any], profile_version_id: str) -> str:
-    latest_profile_version = str(
-        payload.get("latest_profile_version_id") or profile_version_id
-    )
-    if profile_version_id == latest_profile_version:
-        return "基于最新档案生成"
-    return "基于历史档案版本生成，建议刷新"
-
-
-def _render_auxiliary_factor_section(payload: dict[str, Any]) -> str:
-    rows: list[str] = []
-    if payload.get("interest_assessment_result"):
-        rows.append(
-            f"<li>测评结果：{escape(str(payload.get('interest_assessment_result') or ''))}</li>"
-        )
-    if payload.get("family_background"):
-        rows.append(
-            f"<li>家庭背景：{escape(str(payload.get('family_background') or ''))}</li>"
-        )
-    if payload.get("industry_resources"):
-        rows.append(
-            f"<li>行业资源：{escape(str(payload.get('industry_resources') or ''))}</li>"
-        )
-    if payload.get("extra_notes"):
-        rows.append(
-            f"<li>补充说明：{escape(str(payload.get('extra_notes') or ''))}</li>"
-        )
-    if not rows:
-        return ""
-    return (
-        '<section class="panel"><h2>辅助判断因子</h2>'
-        '<p class="meta">这些内容只用于辅助解释，不作为唯一判断。</p>'
-        f"<ul>{''.join(rows)}</ul></section>"
-    )
-
-
-def _sync_report_version_metadata(
-    order_id: str,
-    settings: Settings,
-    *,
-    report_version_id: str,
-    profile_version_id: str,
-    review_result_version_id: str | None,
-    artifact_refs: dict[str, Any],
-) -> None:
-    intake_store = IntakeStore.for_db(settings.orders_db_path)
-    try:
-        current = intake_store.get(order_id)
-        if current is None:
-            return
-        updated_payload = _ensure_report_version_metadata(
-            current.payload,
-            report_version_id=report_version_id,
-            profile_version_id=profile_version_id,
-            review_result_version_id=review_result_version_id,
-            artifact_refs=artifact_refs,
-        )
-        if updated_payload != current.payload:
-            intake_store.save(
-                order_id=order_id,
-                payload=updated_payload,
-                submit=(current.status == "submitted"),
-            )
-    finally:
-        intake_store.close()
-
-
-
 # Legacy backend-rendered page route removed: GET /policy-center
 
 # Legacy backend-rendered page route removed: GET /same-score-reference
@@ -1383,25 +1233,19 @@ def _sync_report_version_metadata(
 # Legacy backend-rendered helper removed: _render_landing_page
 
 
-
 # Legacy backend-rendered helper removed: _render_pricing_page
-
 
 
 # Legacy backend-rendered helper removed: _render_checkout_page
 
 
-
 # Legacy backend-rendered helper removed: _render_payment_success_page
-
 
 
 # Legacy backend-rendered helper removed: _render_mock_payment_page
 
 
-
 # Legacy backend-rendered helper removed: _render_alipay_sim_payment_page
-
 
 
 # Legacy backend-rendered helper removed: _render_simulated_payment_html
@@ -1427,47 +1271,6 @@ def _profile_missing_fields(payload: dict[str, Any]) -> list[str]:
     if not payload.get("candidate_subjects"):
         missing.append("candidate_subjects")
     return missing
-
-
-def _province_options_html(selected: str) -> str:
-    province_options = [
-        "",
-        "北京",
-        "上海",
-        "天津",
-        "重庆",
-        "河北",
-        "河南",
-        "山东",
-        "山西",
-        "陕西",
-        "辽宁",
-        "吉林",
-        "黑龙江",
-        "江苏",
-        "浙江",
-        "安徽",
-        "福建",
-        "江西",
-        "湖北",
-        "湖南",
-        "广东",
-        "海南",
-        "四川",
-        "贵州",
-        "云南",
-        "甘肃",
-        "青海",
-        "新疆",
-    ]
-
-    return "".join(
-        f'<option value="{escape(p)}"'
-        + (" selected" if p == selected else "")
-        + f">{escape(p) or '请选择考试省份（可稍后补充）'}</option>"
-        for p in province_options
-    )
-
 
 
 # Legacy backend-rendered helper removed: _render_simulated_payment_page
@@ -1508,27 +1311,16 @@ def _complete_simulated_payment(
     )
 
 
-
 # Legacy backend-rendered helper removed: _render_info_page
-
 
 
 # Legacy backend-rendered helper removed: _render_delivery_next_steps
 
 
-
 # Legacy backend-rendered helper removed: _render_status_page
 
 
-
 # Legacy backend-rendered helper removed: _render_notification_audit_page
-
-
-def _report_version_label(order: Order) -> str:
-    timestamp = (
-        order.delivered_at or order.completed_at or order.paid_at or order.created_at
-    )
-    return f"report-{timestamp}" if timestamp else f"report-{order.id}"
 
 
 def _profile_version_label(context: dict[str, Any]) -> str:
@@ -1541,49 +1333,10 @@ def _profile_version_label(context: dict[str, Any]) -> str:
     return "profile-step1-incomplete"
 
 
-def _review_version_label(contract: ReviewResultContract | None) -> str:
-    if contract is None:
-        return "review-none"
-    return contract.review_result_id
-
-
-def _review_history_summary(order_id: str, settings: Settings) -> str:
-    intake_store = IntakeStore.for_db(settings.orders_db_path)
-    try:
-        current = intake_store.get(order_id)
-    finally:
-        intake_store.close()
-    if current is None:
-        return "暂无版本历史"
-    review_map = dict(current.payload.get("review_results") or {})
-    if not review_map:
-        return "暂无版本历史"
-    return f"版本历史：{len(review_map)} 个版本，最新 {escape(str(current.payload.get('latest_review_result_id') or 'unknown'))}"
-
-
-
 # Legacy backend-rendered helper removed: _render_report_shell
 
 
-
 # Legacy backend-rendered helper removed: _render_report_page
-
-
-def _review_payload_key() -> str:
-    return "review_result_contract"
-
-
-def _review_constraints_subjects_text(value: Any) -> str:
-    if isinstance(value, list):
-        parts = [str(item).strip() for item in value if str(item).strip()]
-        return " / ".join(parts) or "待补充"
-    text = str(value or "").strip()
-    return text or "待补充"
-
-
-def _review_constraints_display(value: Any) -> str:
-    text = str(value or "").strip()
-    return text or "待补充"
 
 
 def _get_crowd_db_recs_for_review(constraints: dict[str, Any]) -> list[dict[str, Any]]:
@@ -1601,90 +1354,6 @@ def _get_crowd_db_recs_for_review(constraints: dict[str, Any]) -> list[dict[str,
         return loader.find_recommendations(province, score_int)
     except Exception:
         return []
-
-
-def _llm_review_contract(
-    *,
-    settings: Settings,
-    review_result_id: str,
-    source: Literal["home", "status", "report", "direct"],
-    resolved_summary: str,
-    resolved_constraints: dict[str, Any],
-    resolved_attachments: list[str],
-) -> ReviewResultContract | None:
-    """尝试用 LLM 生成审核结果；未配置或失败时返回 None。"""
-    client = LLMClient(settings)
-    if not client.is_configured:
-        return None
-
-    province = (
-        str(resolved_constraints.get("candidate_province") or "").strip() or "湖南"
-    )
-    score = resolved_constraints.get("candidate_score")
-    rank = resolved_constraints.get("candidate_rank")
-    subjects = list(resolved_constraints.get("candidate_subjects") or [])
-    crowd_recs = _get_crowd_db_recs_for_review(resolved_constraints)
-    system, user = build_audit_prompt(
-        province=province,
-        score=int(str(score)) if score not in (None, "") else None,
-        rank=int(str(rank)) if rank not in (None, "") else None,
-        subjects=[str(s) for s in subjects],
-        existing_plan=resolved_summary,
-        crowd_db_recs=crowd_recs,
-    )
-    try:
-        resp = client.chat_with_system(system, user, temperature=0.3)
-        data = json.loads(resp.content)
-    except (LLMError, json.JSONDecodeError, TypeError, ValueError):
-        return None
-
-    risk_level = str(data.get("risk_level") or "medium").lower()
-    if risk_level not in {"low", "medium", "high"}:
-        risk_level = "medium"
-    findings = [
-        str(x).strip() for x in list(data.get("key_findings") or []) if str(x).strip()
-    ][:5]
-    if not findings:
-        findings = [str(data.get("risk_summary") or "当前方案可继续复核")]
-    cwb = data.get("cwb_suggestions") or {}
-    cwb_suggestions = {
-        "rush": [
-            f"{item.get('school', '?')} - {item.get('major', '?')}"
-            for item in list(cwb.get("rush") or [])
-            if isinstance(item, dict)
-        ],
-        "stable": [
-            f"{item.get('school', '?')} - {item.get('major', '?')}"
-            for item in list(cwb.get("stable") or [])
-            if isinstance(item, dict)
-        ],
-        "safety": [
-            f"{item.get('school', '?')} - {item.get('major', '?')}"
-            for item in list(cwb.get("safety") or [])
-            if isinstance(item, dict)
-        ],
-    }
-
-    profile_ready = _is_profile_minimum_complete(resolved_constraints)
-    recommended_action: Literal["go_cwb", "go_step1", "go_full_plan"] = (
-        "go_cwb" if profile_ready else "go_step1"
-    )
-
-    return ReviewResultContract(
-        review_result_id=review_result_id,
-        risk_level=risk_level,  # type: ignore[arg-type]
-        top_findings=findings,
-        recommended_action=recommended_action,
-        available_actions=["go_cwb", "go_step1", "go_full_plan"],
-        review_entry_source=source,
-        review_followup_action="none",
-        review_input_summary=resolved_summary or "未提供现有方案说明",
-        review_input_attachments=resolved_attachments,
-        review_constraints=resolved_constraints,
-        llm_generated=True,
-        llm_summary=str(data.get("risk_summary") or ""),
-        llm_cwb_suggestions=cwb_suggestions,
-    )
 
 
 def _start_review_result(
@@ -1798,6 +1467,91 @@ def _start_review_result(
 
 
 
+
+def _llm_review_contract(
+    *,
+    settings: Settings,
+    review_result_id: str,
+    source: Literal["home", "status", "report", "direct"],
+    resolved_summary: str,
+    resolved_constraints: dict[str, Any],
+    resolved_attachments: list[str],
+) -> ReviewResultContract | None:
+    """尝试用 LLM 生成审核结果；未配置或失败时返回 None。"""
+    client = LLMClient(settings)
+    if not client.is_configured:
+        return None
+
+    province = (
+        str(resolved_constraints.get("candidate_province") or "").strip() or "湖南"
+    )
+    score = resolved_constraints.get("candidate_score")
+    rank = resolved_constraints.get("candidate_rank")
+    subjects = list(resolved_constraints.get("candidate_subjects") or [])
+    crowd_recs = _get_crowd_db_recs_for_review(resolved_constraints)
+    system, user = build_audit_prompt(
+        province=province,
+        score=int(str(score)) if score not in (None, "") else None,
+        rank=int(str(rank)) if rank not in (None, "") else None,
+        subjects=[str(s) for s in subjects],
+        existing_plan=resolved_summary,
+        crowd_db_recs=crowd_recs,
+    )
+    try:
+        resp = client.chat_with_system(system, user, temperature=0.3)
+        data = json.loads(resp.content)
+    except (LLMError, json.JSONDecodeError, TypeError, ValueError):
+        return None
+
+    risk_level = str(data.get("risk_level") or "medium").lower()
+    if risk_level not in {"low", "medium", "high"}:
+        risk_level = "medium"
+    findings = [
+        str(x).strip() for x in list(data.get("key_findings") or []) if str(x).strip()
+    ][:5]
+    if not findings:
+        findings = [str(data.get("risk_summary") or "当前方案可继续复核")]
+    cwb = data.get("cwb_suggestions") or {}
+    cwb_suggestions = {
+        "rush": [
+            f"{item.get('school', '?')} - {item.get('major', '?')}"
+            for item in list(cwb.get("rush") or [])
+            if isinstance(item, dict)
+        ],
+        "stable": [
+            f"{item.get('school', '?')} - {item.get('major', '?')}"
+            for item in list(cwb.get("stable") or [])
+            if isinstance(item, dict)
+        ],
+        "safety": [
+            f"{item.get('school', '?')} - {item.get('major', '?')}"
+            for item in list(cwb.get("safety") or [])
+            if isinstance(item, dict)
+        ],
+    }
+
+    profile_ready = _is_profile_minimum_complete(resolved_constraints)
+    recommended_action: Literal["go_cwb", "go_step1", "go_full_plan"] = (
+        "go_cwb" if profile_ready else "go_step1"
+    )
+
+    return ReviewResultContract(
+        review_result_id=review_result_id,
+        risk_level=risk_level,  # type: ignore[arg-type]
+        top_findings=findings,
+        recommended_action=recommended_action,
+        available_actions=["go_cwb", "go_step1", "go_full_plan"],
+        review_entry_source=source,
+        review_followup_action="none",
+        review_input_summary=resolved_summary or "未提供现有方案说明",
+        review_input_attachments=resolved_attachments,
+        review_constraints=resolved_constraints,
+        llm_generated=True,
+        llm_summary=str(data.get("risk_summary") or ""),
+        llm_cwb_suggestions=cwb_suggestions,
+    )
+
+
 # Legacy backend-rendered helper removed: _render_review_start_page
 
 
@@ -1857,13 +1611,10 @@ def _load_latest_review_result(
     return ReviewResultContract.model_validate(contract_raw)
 
 
-
 # Legacy backend-rendered helper removed: _render_cwb_placeholder_page
 
 
-
 # Legacy backend-rendered helper removed: _render_full_plan_placeholder_page
-
 
 
 # Legacy backend-rendered helper removed: _render_deletion_request_page

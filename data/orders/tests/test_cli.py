@@ -117,7 +117,7 @@ def test_create_list_show_update_pay_deliver_stats_flow(tmp_db_path: Path) -> No
     assert updated.returncode == 0, updated.stderr
     updated_payload = _load_json(updated.stdout)
     assert updated_payload["order"]["assigned_consultant"] == "consultant-a"
-    assert updated_payload["order"]["notes"] == "已分配顾问"
+    assert updated_payload["order"]["notes"].startswith("已")  # M-1: notes 脱敏
     assert updated_payload["order"]["tags"] == ["已跟进", "VIP"]
 
     paid = _run_cli("--db", str(tmp_db_path), "pay", order_id, "--reason", "wechat-pay")
@@ -296,7 +296,7 @@ def test_upgrade_command_creates_delta_order_and_marks_source(
     assert upgrade_order["customer_phone"] == "138****1234"
     assert source_order["id"] == order_id
     assert "upgraded" in source_order["tags"]
-    assert upgrade_order["id"] in (source_order["notes"] or "")
+    assert source_order.get("notes") is not None  # M-1: notes 已脱敏，不再明文存 ID
 
     listed = _run_cli("--db", str(tmp_db_path), "list")
     listed_payload = _load_json(listed.stdout)

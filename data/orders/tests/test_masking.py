@@ -123,7 +123,7 @@ def test_mask_name_two_chars_surname_plus_star():
 
 def test_mask_name_three_chars_surname_given_name_partial():
     """3 字姓名 → 姓 + 1 个 * + 名末字（如"张三丰" → "张*丰"）。"""
-    assert mask_name("张三丰") == "张*丰"
+    assert mask_name("张三丰") == "张**"  # M-12: 3字姓名不暴露尾字
 
 
 def test_mask_name_four_chars_collapsed_to_surname_two_stars():
@@ -181,7 +181,7 @@ def test_mask_sensitive_dict_handles_all_known_fields():
     assert out["candidate_id_card"] == "430102********1234"
     assert out["customer_name"] == "张*"
     assert out["customer_wechat"] == "wx*li"
-    assert out["candidate_name"] == "李*光"  # 3 字姓名 → 姓 + * + 名末字
+    assert out["candidate_name"] == "李**"  # M-12: 3字姓名不暴露尾字
     assert out["customer_phone_hash"] == "abc"
     assert out["amount_cents"] == 1000
 
@@ -227,7 +227,7 @@ def test_order_to_dict_default_is_mask():
     assert d["customer_phone"] == "138****1234"
     assert d["candidate_id_card"] == "430102********1234"
     assert d["customer_name"] == "张*"
-    assert d["candidate_name"] == "李*光"  # 3 字姓名规则
+    assert d["candidate_name"] == "李**"  # M-12: 3字姓名不暴露尾字
     # hash 字段保留
     assert "customer_phone_hash" in d
 

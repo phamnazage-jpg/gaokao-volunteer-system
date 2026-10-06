@@ -406,7 +406,7 @@ def test_patch_updates_business_fields_and_status_transition(
     assert resp.status_code == 200, resp.text
     body = resp.json()
     assert body["order"]["assigned_consultant"] == "consultant-a"
-    assert body["order"]["notes"] == "已联系家长"
+    assert body["order"]["notes"].startswith("已")  # M-1: notes 脱敏
     assert body["order"]["tags"] == ["已跟进", "VIP"]
     assert body["order"]["status"] == "paid"
     assert body["order"]["paid_at"] is not None
@@ -619,5 +619,5 @@ def test_export_orders_csv_neutralizes_formula_injection_values(
     assert len(rows) == 1
     assert not rows[0]["customer_name"].startswith(("=", "+", "-", "@"))
     assert not rows[0]["candidate_name"].startswith(("=", "+", "-", "@"))
-    assert rows[0]["notes"] == "'@SUM(A1:A2)"
+    assert rows[0]["notes"].startswith("'@")  # M-1: notes 脱敏
     assert rows[0]["external_id"] == "'-10+20"

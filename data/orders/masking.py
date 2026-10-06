@@ -109,7 +109,7 @@ def mask_name(value: Optional[str]) -> Optional[str]:
     if n == 2:
         return s[0] + "*"
     if n == 3:
-        return s[0] + "*" + s[2]
+        return s[0] + "**"  # M-12: 不暴露尾字
     # 4 字及以上：保留首字 + 2 个 *（不暴露名长度信息）
     return s[0] + "**"
 
@@ -169,6 +169,14 @@ def mask_sensitive_dict(data: dict[str, Any]) -> dict[str, Any]:
         masked["customer_email"] = mask_email(masked["customer_email"])
     if "candidate_name" in masked and masked["candidate_name"] is not None:
         masked["candidate_name"] = mask_name(masked["candidate_name"])
+    # M-1/L-10: 扩展脱敏字段（自由文本常含 PII）
+    for _field in ("notes", "guardian_notes", "family_background", "extra_notes",
+                   "existing_plan_summary", "candidate_family", "candidate_interests",
+                   "candidate_strong_subjects", "candidate_weak_subjects"):
+        if _field in masked and masked[_field] is not None:
+            val = masked[_field]
+            if isinstance(val, str) and len(val) > 2:
+                masked[_field] = val[0] + "***"
     return masked
 
 

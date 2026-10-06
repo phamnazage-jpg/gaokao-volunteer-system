@@ -716,27 +716,28 @@ def _transition_to_refunded(
     注意：当前未调用真实渠道退款 API，渠道资金退回仍需人工处理。
     """
     payments = PaymentDAO.from_connection(dao.conn)
-    payment = payments.get_by_order(order_id)
-    if payment is None:
-        return dao.transition_status(
-            order_id, "refunded", actor=actor, reason=f"{reason}:manual_no_payment"
-        )
-    if payment.status == "refunded":
-        order = dao.get(order_id)
-        if order.status != "refunded":
-            order = dao.transition_status(
-                order_id, "refunded", actor=actor, reason=f"{reason}:idempotent"
-            )
-        return order
-    if payment.status != "paid":
-        raise BusinessError(
-            DATA_VALIDATION_FAILED,
-            detail={
-                "reason": "payment is not refundable",
-                "payment_status": payment.status,
-            },
-        )
     with dao.transaction():
+        # M-5: 读取移入事务内，避免 TOCTOU 竞态
+        payment = payments.get_by_order(order_id)
+        if payment is None:
+            return dao.transition_status(
+                order_id, "refunded", actor=actor, reason=f"{reason}:manual_no_payment"
+            )
+        if payment.status == "refunded":
+            order = dao.get(order_id)
+            if order.status != "refunded":
+                order = dao.transition_status(
+                    order_id, "refunded", actor=actor, reason=f"{reason}:idempotent"
+                )
+            return order
+        if payment.status != "paid":
+            raise BusinessError(
+                DATA_VALIDATION_FAILED,
+                detail={
+                    "reason": "payment is not refundable",
+                    "payment_status": payment.status,
+                },
+            )
         payments.update_status(payment.id, status="refunded", refund_reason=reason)
         return dao.transition_status(order_id, "refunded", actor=actor, reason=reason)
 
