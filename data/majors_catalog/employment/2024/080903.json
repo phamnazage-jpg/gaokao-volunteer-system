@@ -1,0 +1,64 @@
+{
+  "major_name": "网络工程",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.93,
+    "avg_salary": 11000,
+    "salary_p25": 7500,
+    "salary_p50": 10000,
+    "salary_p75": 15000,
+    "salary_p90": 22000,
+    "job_match_rate": 0.78,
+    "satisfaction": 4.0,
+    "unemployment_rate": 0.03,
+    "further_study_rate": 0.18
+  },
+  "top_industries": [
+    {
+      "industry": "互联网/IT",
+      "ratio": 0.42
+    },
+    {
+      "industry": "通信",
+      "ratio": 0.18
+    },
+    {
+      "industry": "金融",
+      "ratio": 0.1
+    }
+  ],
+  "top_employers": [
+    "华为",
+    "腾讯",
+    "阿里",
+    "中国电信",
+    "奇安信"
+  ],
+  "top_cities": [
+    {
+      "city": "深圳",
+      "ratio": 0.2
+    },
+    {
+      "city": "北京",
+      "ratio": 0.18
+    },
+    {
+      "city": "上海",
+      "ratio": 0.14
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "网络工程师",
+      "avg_salary": 12000,
+      "growth": "工程师→高级→架构师"
+    },
+    {
+      "title": "安全运维",
+      "avg_salary": 13000,
+      "growth": "运维→安全专家→CSO"
+    }
+  ]
+}

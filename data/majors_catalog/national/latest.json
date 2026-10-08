@@ -1,6 +1,6 @@
 {
   "year": 2024,
-  "version": "2024.5",
+  "version": "2024.6",
   "coverage_mode": "official_full",
   "source": "教育部普通高等学校本科专业目录（2023年整理，2024版）",
   "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
@@ -4538,7 +4538,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养电子科学与技术领域的研究与开发能力",
+      "core_courses": [
+        "半导体物理",
+        "微电子学",
+        "光电子技术",
+        "集成电路",
+        "电子材料"
+      ],
+      "employment": [
+        "芯片设计",
+        "半导体工艺",
+        "光电子研发",
+        "电子器件"
+      ]
     },
     {
       "code": "080703",
@@ -4578,7 +4592,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养信息显示与光电技术的工程人才",
+      "core_courses": [
+        "光电技术",
+        "显示技术",
+        "薄膜物理",
+        "LED技术",
+        "OLED"
+      ],
+      "employment": [
+        "显示面板",
+        "光电研发",
+        "LED企业",
+        "半导体"
+      ]
     },
     {
       "code": "080705",
@@ -4591,7 +4619,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养光电信息工程与光通信的技术人才",
+      "core_courses": [
+        "物理光学",
+        "光纤通信",
+        "激光技术",
+        "光电检测",
+        "光电子学"
+      ],
+      "employment": [
+        "光通信",
+        "激光研发",
+        "光电检测",
+        "光纤传感"
+      ]
     },
     {
       "code": "080706",
@@ -4604,7 +4646,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养信息工程与信号处理的技术人才",
+      "core_courses": [
+        "信号与系统",
+        "数字信号处理",
+        "信息论",
+        "通信原理",
+        "图像处理"
+      ],
+      "employment": [
+        "信号处理",
+        "通信研发",
+        "图像算法",
+        "雷达系统"
+      ]
     },
     {
       "code": "080707T",
@@ -4643,7 +4699,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养电子封装技术与微系统集成的人才",
+      "core_courses": [
+        "电子封装",
+        "微电子工艺",
+        "材料连接",
+        "可靠性",
+        "热管理"
+      ],
+      "employment": [
+        "电子封装",
+        "半导体后段",
+        "微系统",
+        "可靠性工程"
+      ]
     },
     {
       "code": "080710T",
@@ -4656,7 +4726,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养医学信息工程与智慧医疗的技术人才",
+      "core_courses": [
+        "医学信号处理",
+        "医学图像",
+        "生物医学仪器",
+        "健康大数据",
+        "远程医疗"
+      ],
+      "employment": [
+        "医疗电子",
+        "智慧医疗",
+        "医学影像",
+        "健康科技"
+      ]
     },
     {
       "code": "080711T",
@@ -4669,7 +4753,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养电磁场与无线技术的工程技术人才",
+      "core_courses": [
+        "电磁场理论",
+        "微波技术",
+        "天线设计",
+        "射频电路",
+        "无线通信"
+      ],
+      "employment": [
+        "射频工程师",
+        "天线设计",
+        "微波器件",
+        "无线通信"
+      ]
     },
     {
       "code": "080712T",
@@ -4682,7 +4780,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养电波传播与天线技术的人才",
+      "core_courses": [
+        "电波传播",
+        "天线理论",
+        "微波技术",
+        "电磁兼容",
+        "无线系统"
+      ],
+      "employment": [
+        "天线设计",
+        "电磁兼容",
+        "无线网络",
+        "雷达系统"
+      ]
     },
     {
       "code": "080713T",
@@ -4695,7 +4807,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养智能测控与仪器技术的人才",
+      "core_courses": [
+        "智能仪器",
+        "测控技术",
+        "传感器",
+        "嵌入式系统",
+        "机器视觉"
+      ],
+      "employment": [
+        "智能仪器",
+        "测控系统",
+        "机器视觉",
+        "自动化测试"
+      ]
     },
     {
       "code": "080714T",
@@ -4708,7 +4834,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养电磁场与微波技术的高级人才",
+      "core_courses": [
+        "电磁场",
+        "微波网络",
+        "微波器件",
+        "天线",
+        "电磁兼容"
+      ],
+      "employment": [
+        "微波工程师",
+        "射频设计",
+        "电磁兼容",
+        "无线系统"
+      ]
     },
     {
       "code": "080715T",
@@ -4721,7 +4861,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养电信工程及管理的复合型人才",
+      "core_courses": [
+        "通信原理",
+        "电信管理",
+        "项目管理",
+        "网络规划",
+        "电信法规"
+      ],
+      "employment": [
+        "电信管理",
+        "网络规划",
+        "项目管理",
+        "运营商"
+      ]
     },
     {
       "code": "080716T",
@@ -4734,7 +4888,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养应用电子技术的工程人才",
+      "core_courses": [
+        "电子技术",
+        "单片机",
+        "PLC",
+        "传感器",
+        "电子工艺"
+      ],
+      "employment": [
+        "电子工程师",
+        "嵌入式开发",
+        "电子维修",
+        "技术支持"
+      ]
     },
     {
       "code": "080717T",
@@ -4747,7 +4915,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养智能医学工程与AI医疗的人才",
+      "core_courses": [
+        "医学AI",
+        "医学图像",
+        "深度学习",
+        "医学机器人",
+        "精准医疗"
+      ],
+      "employment": [
+        "医疗AI",
+        "医学影像AI",
+        "手术机器人",
+        "精准医疗"
+      ]
     },
     {
       "code": "080718T",
@@ -4760,7 +4942,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养智能视觉与机器视觉的工程技术人才",
+      "core_courses": [
+        "计算机视觉",
+        "图像处理",
+        "模式识别",
+        "深度学习",
+        "光学成像"
+      ],
+      "employment": [
+        "机器视觉",
+        "自动驾驶",
+        "安防监控",
+        "工业检测"
+      ]
     },
     {
       "code": "080719T",

@@ -1,0 +1,64 @@
+{
+  "major_name": "教育学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.88,
+    "avg_salary": 7500,
+    "salary_p25": 5000,
+    "salary_p50": 6500,
+    "salary_p75": 10000,
+    "salary_p90": 15000,
+    "job_match_rate": 0.72,
+    "satisfaction": 3.7,
+    "unemployment_rate": 0.05,
+    "further_study_rate": 0.25
+  },
+  "top_industries": [
+    {
+      "industry": "教育",
+      "ratio": 0.55
+    },
+    {
+      "industry": "培训",
+      "ratio": 0.15
+    },
+    {
+      "industry": "公务员",
+      "ratio": 0.1
+    }
+  ],
+  "top_employers": [
+    "各地中小学",
+    "新东方",
+    "学而思",
+    "教育局",
+    "高校"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.18
+    },
+    {
+      "city": "上海",
+      "ratio": 0.12
+    },
+    {
+      "city": "广州",
+      "ratio": 0.1
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "教师",
+      "avg_salary": 8000,
+      "growth": "助教→讲师→高级教师"
+    },
+    {
+      "title": "教育管理",
+      "avg_salary": 10000,
+      "growth": "教研员→主任→校长"
+    }
+  ]
+}

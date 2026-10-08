@@ -1,0 +1,64 @@
+{
+  "major_name": "生物科学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.86,
+    "avg_salary": 8500,
+    "salary_p25": 5500,
+    "salary_p50": 7500,
+    "salary_p75": 11500,
+    "salary_p90": 17000,
+    "job_match_rate": 0.62,
+    "satisfaction": 3.6,
+    "unemployment_rate": 0.06,
+    "further_study_rate": 0.45
+  },
+  "top_industries": [
+    {
+      "industry": "生物医药",
+      "ratio": 0.3
+    },
+    {
+      "industry": "教育科研",
+      "ratio": 0.25
+    },
+    {
+      "industry": "农业",
+      "ratio": 0.1
+    }
+  ],
+  "top_employers": [
+    "药明康德",
+    "华大基因",
+    "恒瑞医药",
+    "中科院",
+    "高校"
+  ],
+  "top_cities": [
+    {
+      "city": "上海",
+      "ratio": 0.18
+    },
+    {
+      "city": "北京",
+      "ratio": 0.16
+    },
+    {
+      "city": "深圳",
+      "ratio": 0.1
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "生物研发",
+      "avg_salary": 10000,
+      "growth": "研发助理→研究员→总监"
+    },
+    {
+      "title": "生物教师",
+      "avg_salary": 7500,
+      "growth": "助教→讲师→高级教师"
+    }
+  ]
+}
