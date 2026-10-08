@@ -1,0 +1,279 @@
+{
+  "major_name": "国际政治",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 35,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京语言大学",
+          "min_score": null,
+          "min_rank": 30873,
+          "major_code": "4A",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中国政法大学",
+          "min_score": null,
+          "min_rank": 14739,
+          "major_code": "23",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "辽宁大学",
+          "min_score": null,
+          "min_rank": 36066,
+          "major_code": "21",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "上海对外经贸大学",
+          "min_score": null,
+          "min_rank": 37284,
+          "major_code": "43",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中南财经政法大学",
+          "min_score": null,
+          "min_rank": 23214,
+          "major_code": "56",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "新疆大学",
+          "min_score": null,
+          "min_rank": 53483,
+          "major_code": "0E",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青岛大学",
+          "min_score": null,
+          "min_rank": 65598,
+          "major_code": "09",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "广东外语外贸大学",
+          "min_score": null,
+          "min_rank": 45649,
+          "major_code": "24",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京语言大学",
+          "min_score": 608,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "广东外语外贸大学",
+          "min_score": 599,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 601,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "天津外国语大学",
+          "min_score": 597,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆大学",
+          "min_score": 600,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国政法大学",
+          "min_score": 629,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京语言大学",
+          "min_score": 629,
+          "min_rank": 26436,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "中国政法大学",
+          "min_score": 655,
+          "min_rank": 10180,
+          "major_code": "012",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 628,
+          "min_rank": 26990,
+          "major_code": "028",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "广东外语外贸大学",
+          "min_score": 620,
+          "min_rank": 34015,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "四川大学",
+          "min_score": 652,
+          "min_rank": 11588,
+          "major_code": "025",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京语言大学",
+          "min_score": 590,
+          "min_rank": 14577,
+          "major_code": "513",
+          "batch": "本科批"
+        },
+        {
+          "school": "广东外语外贸大学",
+          "min_score": 542,
+          "min_rank": 34838,
+          "major_code": "517",
+          "batch": "本科批"
+        },
+        {
+          "school": "广东外语外贸大学",
+          "min_score": 574,
+          "min_rank": 3460,
+          "major_code": "116",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 553,
+          "min_rank": 5739,
+          "major_code": "118",
+          "batch": "本科批"
+        },
+        {
+          "school": "天津外国语大学",
+          "min_score": 539,
+          "min_rank": 7760,
+          "major_code": "124",
+          "batch": "本科批"
+        },
+        {
+          "school": "西安外国语大学",
+          "min_score": 533,
+          "min_rank": 8828,
+          "major_code": "110",
+          "batch": "本科批"
+        },
+        {
+          "school": "新疆大学",
+          "min_score": 545,
+          "min_rank": 6769,
+          "major_code": "111",
+          "batch": "本科批"
+        },
+        {
+          "school": "中山大学",
+          "min_score": 631,
+          "min_rank": 375,
+          "major_code": "108",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "北京语言大学",
+          "min_score": 555,
+          "min_rank": null,
+          "major_code": "515",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "广东外语外贸大学",
+          "min_score": 548,
+          "min_rank": null,
+          "major_code": "548",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安外国语大学",
+          "min_score": 503,
+          "min_rank": null,
+          "major_code": "532",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "北京语言大学",
+          "min_score": 588,
+          "min_rank": null,
+          "major_code": "114",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 568,
+          "min_rank": null,
+          "major_code": "143",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "广东外语外贸大学",
+          "min_score": 563,
+          "min_rank": null,
+          "major_code": "147",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川大学",
+          "min_score": 617,
+          "min_rank": null,
+          "major_code": "1T2",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安外国语大学",
+          "min_score": 549,
+          "min_rank": null,
+          "major_code": "134",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

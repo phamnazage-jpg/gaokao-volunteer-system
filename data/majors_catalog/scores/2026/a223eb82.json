@@ -1,0 +1,307 @@
+{
+  "major_name": "统计学类",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 39,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中央财经大学",
+          "min_score": null,
+          "min_rank": 10949,
+          "major_code": "12",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中央民族大学",
+          "min_score": null,
+          "min_rank": 17257,
+          "major_code": "52",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "华东师范大学",
+          "min_score": null,
+          "min_rank": 4813,
+          "major_code": "56",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "上海财经大学",
+          "min_score": null,
+          "min_rank": 9287,
+          "major_code": "0U",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "厦门大学",
+          "min_score": null,
+          "min_rank": 5064,
+          "major_code": "09",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中南财经政法大学",
+          "min_score": null,
+          "min_rank": 20403,
+          "major_code": "51",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "湖南大学",
+          "min_score": null,
+          "min_rank": 10526,
+          "major_code": "22",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西南财经大学",
+          "min_score": null,
+          "min_rank": 19647,
+          "major_code": "17",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "湖南大学",
+          "min_score": 642,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "华东师范大学",
+          "min_score": 655,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海财经大学",
+          "min_score": 639,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "天津商业大学",
+          "min_score": 581,
+          "min_rank": null,
+          "major_code": "21",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南财经大学",
+          "min_score": 628,
+          "min_rank": null,
+          "major_code": "34",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "厦门大学",
+          "min_score": 651,
+          "min_rank": null,
+          "major_code": "22",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中南财经政法大学",
+          "min_score": 622,
+          "min_rank": null,
+          "major_code": "26",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中央财经大学",
+          "min_score": 640,
+          "min_rank": null,
+          "major_code": "18",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中央民族大学",
+          "min_score": 634,
+          "min_rank": null,
+          "major_code": "25",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中央财经大学",
+          "min_score": 655,
+          "min_rank": 10006,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "中央民族大学",
+          "min_score": 648,
+          "min_rank": 13412,
+          "major_code": "037",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "华东师范大学",
+          "min_score": 663,
+          "min_rank": 6537,
+          "major_code": "028",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海财经大学",
+          "min_score": 661,
+          "min_rank": 7279,
+          "major_code": "015",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "厦门大学",
+          "min_score": 664,
+          "min_rank": 6460,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西南财经大学",
+          "min_score": 645,
+          "min_rank": 14839,
+          "major_code": "017",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "华东师范大学",
+          "min_score": 644,
+          "min_rank": 2340,
+          "major_code": "513",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海财经大学",
+          "min_score": 633,
+          "min_rank": 3833,
+          "major_code": "513",
+          "batch": "本科批"
+        },
+        {
+          "school": "天津商业大学",
+          "min_score": 519,
+          "min_rank": 48102,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南财经大学",
+          "min_score": 614,
+          "min_rank": 7657,
+          "major_code": "521",
+          "batch": "本科批"
+        },
+        {
+          "school": "厦门大学",
+          "min_score": 644,
+          "min_rank": 2216,
+          "major_code": "519",
+          "batch": "本科批"
+        },
+        {
+          "school": "中南财经政法大学",
+          "min_score": 615,
+          "min_rank": 7341,
+          "major_code": "511",
+          "batch": "本科批"
+        },
+        {
+          "school": "中央财经大学",
+          "min_score": 626,
+          "min_rank": 4945,
+          "major_code": "512",
+          "batch": "本科批"
+        },
+        {
+          "school": "中央民族大学",
+          "min_score": 621,
+          "min_rank": 6109,
+          "major_code": "509",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中央财经大学",
+          "min_score": 630,
+          "min_rank": null,
+          "major_code": "512",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中央民族大学",
+          "min_score": 618,
+          "min_rank": null,
+          "major_code": "552",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "天津商业大学",
+          "min_score": 527,
+          "min_rank": null,
+          "major_code": "530",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "华东师范大学",
+          "min_score": 649,
+          "min_rank": null,
+          "major_code": "556",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海财经大学",
+          "min_score": 635,
+          "min_rank": null,
+          "major_code": "50G",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中南财经政法大学",
+          "min_score": 607,
+          "min_rank": null,
+          "major_code": "551",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湖南大学",
+          "min_score": 629,
+          "min_rank": null,
+          "major_code": "522",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南财经大学",
+          "min_score": 608,
+          "min_rank": null,
+          "major_code": "517",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

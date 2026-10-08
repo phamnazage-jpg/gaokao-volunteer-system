@@ -1,0 +1,64 @@
+{
+  "major_name": "工程造价",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.92,
+    "avg_salary": 9500,
+    "salary_p25": 6500,
+    "salary_p50": 8500,
+    "salary_p75": 12500,
+    "salary_p90": 18000,
+    "job_match_rate": 0.82,
+    "satisfaction": 3.7,
+    "unemployment_rate": 0.03,
+    "further_study_rate": 0.1
+  },
+  "top_industries": [
+    {
+      "industry": "工程咨询",
+      "ratio": 0.38
+    },
+    {
+      "industry": "建筑",
+      "ratio": 0.25
+    },
+    {
+      "industry": "房地产",
+      "ratio": 0.15
+    }
+  ],
+  "top_employers": [
+    "广联达",
+    "中建集团",
+    "万科",
+    "各造价咨询公司",
+    "审计局"
+  ],
+  "top_cities": [
+    {
+      "city": "上海",
+      "ratio": 0.15
+    },
+    {
+      "city": "北京",
+      "ratio": 0.12
+    },
+    {
+      "city": "成都",
+      "ratio": 0.1
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "造价工程师",
+      "avg_salary": 11000,
+      "growth": "造价员→工程师→高级→总工"
+    },
+    {
+      "title": "成本经理",
+      "avg_salary": 13000,
+      "growth": "成本员→经理→总监"
+    }
+  ]
+}
