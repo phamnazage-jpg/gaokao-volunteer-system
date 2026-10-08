@@ -1,0 +1,64 @@
+{
+  "major_name": "产品设计",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.9,
+    "avg_salary": 10000,
+    "salary_p25": 7000,
+    "salary_p50": 9000,
+    "salary_p75": 13500,
+    "salary_p90": 19500,
+    "job_match_rate": 0.72,
+    "satisfaction": 3.8,
+    "unemployment_rate": 0.04,
+    "further_study_rate": 0.1
+  },
+  "top_industries": [
+    {
+      "industry": "制造业",
+      "ratio": 0.32
+    },
+    {
+      "industry": "互联网",
+      "ratio": 0.28
+    },
+    {
+      "industry": "设计",
+      "ratio": 0.15
+    }
+  ],
+  "top_employers": [
+    "华为",
+    "小米",
+    "大疆",
+    "美的",
+    "OPPO"
+  ],
+  "top_cities": [
+    {
+      "city": "深圳",
+      "ratio": 0.22
+    },
+    {
+      "city": "上海",
+      "ratio": 0.15
+    },
+    {
+      "city": "杭州",
+      "ratio": 0.12
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "产品设计师",
+      "avg_salary": 11500,
+      "growth": "初级→高级→设计总监"
+    },
+    {
+      "title": "产品经理",
+      "avg_salary": 13000,
+      "growth": "产品助理→经理→总监"
+    }
+  ]
+}

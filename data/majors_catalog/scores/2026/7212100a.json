@@ -1,0 +1,272 @@
+{
+  "major_name": "动植物检疫",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 34,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "河北农业大学",
+          "min_score": null,
+          "min_rank": 208119,
+          "major_code": "1H",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山西农业大学",
+          "min_score": null,
+          "min_rank": 208047,
+          "major_code": "14",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "内蒙古农业大学",
+          "min_score": null,
+          "min_rank": 218904,
+          "major_code": "3F",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "黑龙江八一农垦大学",
+          "min_score": null,
+          "min_rank": 220818,
+          "major_code": "H4",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "江西农业大学",
+          "min_score": null,
+          "min_rank": 183495,
+          "major_code": "A4",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "湖南农业大学",
+          "min_score": null,
+          "min_rank": 127502,
+          "major_code": "06",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "四川农业大学",
+          "min_score": null,
+          "min_rank": 46854,
+          "major_code": "08",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "甘肃民族师范学院",
+          "min_score": null,
+          "min_rank": 265163,
+          "major_code": "32",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河北北方学院",
+          "min_score": 495,
+          "min_rank": null,
+          "major_code": "50",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北农业大学",
+          "min_score": 536,
+          "min_rank": null,
+          "major_code": "69",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "黑龙江八一农垦大学",
+          "min_score": 522,
+          "min_rank": null,
+          "major_code": "36",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湖南农业大学",
+          "min_score": 544,
+          "min_rank": null,
+          "major_code": "53",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉林农业科技学院",
+          "min_score": 509,
+          "min_rank": null,
+          "major_code": "24",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "锦州医科大学",
+          "min_score": 533,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "内蒙古农业大学",
+          "min_score": 524,
+          "min_rank": null,
+          "major_code": "47",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山西农业大学",
+          "min_score": 530,
+          "min_rank": null,
+          "major_code": "65",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆农业大学",
+          "min_score": 510,
+          "min_rank": null,
+          "major_code": "54",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "沈阳工学院",
+          "min_score": 450,
+          "min_rank": null,
+          "major_code": "39",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "山西农业大学",
+          "min_score": 537,
+          "min_rank": 131435,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖南农业大学",
+          "min_score": 546,
+          "min_rank": 120344,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "四川农业大学",
+          "min_score": 605,
+          "min_rank": 48260,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "新疆农业大学",
+          "min_score": 524,
+          "min_rank": 148174,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "黑龙江八一农垦大学",
+          "min_score": 456,
+          "min_rank": 99476,
+          "major_code": "544",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖南农业大学",
+          "min_score": 522,
+          "min_rank": 46560,
+          "major_code": "507",
+          "batch": "本科批"
+        },
+        {
+          "school": "佳木斯大学",
+          "min_score": 452,
+          "min_rank": 103142,
+          "major_code": "513",
+          "batch": "本科批"
+        },
+        {
+          "school": "江西农业大学",
+          "min_score": 507,
+          "min_rank": 56576,
+          "major_code": "509",
+          "batch": "本科批"
+        },
+        {
+          "school": "锦州医科大学",
+          "min_score": 485,
+          "min_rank": 73015,
+          "major_code": "518",
+          "batch": "本科批"
+        },
+        {
+          "school": "山西农业大学",
+          "min_score": 495,
+          "min_rank": 65321,
+          "major_code": "505",
+          "batch": "本科批"
+        },
+        {
+          "school": "四川农业大学",
+          "min_score": 576,
+          "min_rank": 19635,
+          "major_code": "517",
+          "batch": "本科批"
+        },
+        {
+          "school": "宜宾学院",
+          "min_score": 493,
+          "min_rank": 66307,
+          "major_code": "502",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "山西农业大学",
+          "min_score": 527,
+          "min_rank": null,
+          "major_code": "514",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "江西农业大学",
+          "min_score": 527,
+          "min_rank": null,
+          "major_code": "5A4",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川农业大学",
+          "min_score": 573,
+          "min_rank": null,
+          "major_code": "508",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "宜宾学院",
+          "min_score": 515,
+          "min_rank": null,
+          "major_code": "539",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

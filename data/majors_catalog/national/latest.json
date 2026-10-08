@@ -1,6 +1,6 @@
 {
   "year": 2024,
-  "version": "2024.11",
+  "version": "2024.12",
   "coverage_mode": "official_full",
   "source": "教育部普通高等学校本科专业目录（2023年整理，2024版）",
   "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
@@ -71,7 +71,22 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "国家控制布点",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养宗教学理论与宗教文化研究能力的人才",
+      "core_courses": [
+        "宗教学",
+        "佛教",
+        "道教",
+        "基督教",
+        "伊斯兰教",
+        "宗教哲学"
+      ],
+      "employment": [
+        "宗教研究",
+        "文化研究",
+        "教育科研",
+        "公务员"
+      ]
     },
     {
       "code": "010104T",
@@ -84,7 +99,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养伦理学与道德哲学研究能力的人才",
+      "core_courses": [
+        "伦理学",
+        "应用伦理",
+        "道德哲学",
+        "政治哲学",
+        "美学"
+      ],
+      "employment": [
+        "教育科研",
+        "公务员",
+        "文化传媒",
+        "企业管理"
+      ]
     },
     {
       "code": "020101",
@@ -259,7 +288,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养劳动经济学与劳动关系分析能力的人才",
+      "core_courses": [
+        "劳动经济学",
+        "劳动关系",
+        "人力资源",
+        "社会保障",
+        "劳动法"
+      ],
+      "employment": [
+        "人力资源",
+        "劳动关系",
+        "社保管理",
+        "政策研究"
+      ]
     },
     {
       "code": "020108T",
@@ -272,7 +315,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养经济工程与数字治理能力的人才",
+      "core_courses": [
+        "经济工程",
+        "数字治理",
+        "公共管理",
+        "数据分析",
+        "政策分析"
+      ],
+      "employment": [
+        "经济管理",
+        "政策研究",
+        "数字治理",
+        "咨询"
+      ]
     },
     {
       "code": "020109T",
@@ -285,7 +342,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养数字经济与数字治理能力的人才",
+      "core_courses": [
+        "数字经济",
+        "数字治理",
+        "大数据分析",
+        "平台经济",
+        "数字金融"
+      ],
+      "employment": [
+        "数字经济",
+        "数据分析",
+        "平台运营",
+        "金融科技"
+      ]
     },
     {
       "code": "020201K",
@@ -432,7 +503,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养金融数学与量化分析能力的人才",
+      "core_courses": [
+        "金融数学",
+        "随机分析",
+        "量化金融",
+        "衍生品定价",
+        "风险管理"
+      ],
+      "employment": [
+        "量化分析",
+        "金融工程",
+        "风险管理",
+        "投行"
+      ]
     },
     {
       "code": "020306T",
@@ -445,7 +530,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养信用管理与风险控制能力的人才",
+      "core_courses": [
+        "信用管理",
+        "风险评估",
+        "征信",
+        "信用评级",
+        "风险管理"
+      ],
+      "employment": [
+        "信用管理",
+        "风控",
+        "征信",
+        "金融监管"
+      ]
     },
     {
       "code": "020307T",
@@ -458,7 +557,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养经济与金融交叉能力的人才",
+      "core_courses": [
+        "经济学",
+        "金融学",
+        "国际金融",
+        "投资学",
+        "金融监管"
+      ],
+      "employment": [
+        "金融分析",
+        "投资管理",
+        "银行",
+        "证券"
+      ]
     },
     {
       "code": "020308T",
@@ -471,7 +584,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养精算学与风险管理能力的人才",
+      "core_courses": [
+        "精算数学",
+        "风险理论",
+        "寿险精算",
+        "非寿险精算",
+        "投资学"
+      ],
+      "employment": [
+        "精算师",
+        "风险管理",
+        "保险产品",
+        "金融分析"
+      ]
     },
     {
       "code": "020309T",
@@ -484,7 +611,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养互联网金融与金融科技能力的人才",
+      "core_courses": [
+        "互联网金融",
+        "金融科技",
+        "区块链",
+        "大数据金融",
+        "支付结算"
+      ],
+      "employment": [
+        "金融科技",
+        "互联网金融",
+        "支付",
+        "区块链"
+      ]
     },
     {
       "code": "020310T",
@@ -497,7 +638,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养金融科技与区块链能力的人才",
+      "core_courses": [
+        "金融科技",
+        "区块链",
+        "数字货币",
+        "智能合约",
+        "金融安全"
+      ],
+      "employment": [
+        "金融科技",
+        "区块链开发",
+        "数字货币",
+        "金融监管"
+      ]
     },
     {
       "code": "020401",
@@ -630,7 +785,20 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养知识产权与科技法律能力的人才",
+      "core_courses": [
+        "知识产权法",
+        "专利法",
+        "科技法",
+        "竞争法",
+        "技术转让"
+      ],
+      "employment": [
+        "知识产权律师",
+        "专利代理",
+        "科技企业法务"
+      ]
     },
     {
       "code": "030105T",
@@ -643,7 +811,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养国际经贸规则与贸易合规能力的人才",
+      "core_courses": [
+        "国际经贸法",
+        "贸易合规",
+        "WTO规则",
+        "国际商法",
+        "贸易救济"
+      ],
+      "employment": [
+        "贸易合规",
+        "国际律师",
+        "外贸企业",
+        "政府商务"
+      ]
     },
     {
       "code": "030201",
@@ -805,7 +987,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养家政学与家庭发展能力的人才",
+      "core_courses": [
+        "家政学",
+        "家庭社会学",
+        "家庭发展",
+        "营养学",
+        "家庭教育"
+      ],
+      "employment": [
+        "家政服务",
+        "家庭教育",
+        "社区服务",
+        "健康管理"
+      ]
     },
     {
       "code": "030304T",
@@ -818,7 +1014,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养女性学与性别研究能力的人才",
+      "core_courses": [
+        "女性学",
+        "性别研究",
+        "女性主义",
+        "社会工作",
+        "家庭研究"
+      ],
+      "employment": [
+        "女性研究",
+        "NGO",
+        "社会工作",
+        "教育科研"
+      ]
     },
     {
       "code": "030305T",
@@ -831,7 +1041,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养老年学与老龄化研究能力的人才",
+      "core_courses": [
+        "老年学",
+        "老龄政策",
+        "老年心理",
+        "养老服务",
+        "健康管理"
+      ],
+      "employment": [
+        "养老服务",
+        "老龄研究",
+        "健康管理",
+        "政策研究"
+      ]
     },
     {
       "code": "030306T",
@@ -844,7 +1068,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养社会政策与社会管理能力的人才",
+      "core_courses": [
+        "社会政策",
+        "社会管理",
+        "公共政策",
+        "社会福利",
+        "社会统计"
+      ],
+      "employment": [
+        "政策研究",
+        "社会管理",
+        "公务员",
+        "NGO管理"
+      ]
     },
     {
       "code": "030307T",

@@ -1,0 +1,251 @@
+{
+  "major_name": "铁道工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 31,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "石家庄铁道大学",
+          "min_score": null,
+          "min_rank": 66726,
+          "major_code": "3A",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "华东交通大学",
+          "min_score": null,
+          "min_rank": 71215,
+          "major_code": "0R",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西南交通大学",
+          "min_score": null,
+          "min_rank": 21478,
+          "major_code": "41",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "兰州交通大学",
+          "min_score": null,
+          "min_rank": 74437,
+          "major_code": "13",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "上海工程技术大学",
+          "min_score": null,
+          "min_rank": 53269,
+          "major_code": "48",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "新疆工程学院",
+          "min_score": null,
+          "min_rank": 255285,
+          "major_code": "33",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南昌交通学院",
+          "min_score": null,
+          "min_rank": 285374,
+          "major_code": "09",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "华东交通大学",
+          "min_score": 582,
+          "min_rank": null,
+          "major_code": "57",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "兰州交通大学",
+          "min_score": 579,
+          "min_rank": null,
+          "major_code": "50",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海工程技术大学",
+          "min_score": 573,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "石家庄铁道大学",
+          "min_score": 582,
+          "min_rank": null,
+          "major_code": "38",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "石家庄铁道大学",
+          "min_score": 585,
+          "min_rank": null,
+          "major_code": "26",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南交通大学",
+          "min_score": 626,
+          "min_rank": null,
+          "major_code": "41",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆工程学院",
+          "min_score": 504,
+          "min_rank": null,
+          "major_code": "24",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "上海工程技术大学",
+          "min_score": 590,
+          "min_rank": 65682,
+          "major_code": "021",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "华东交通大学",
+          "min_score": 602,
+          "min_rank": 51750,
+          "major_code": "020",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西南交通大学",
+          "min_score": 640,
+          "min_rank": 18212,
+          "major_code": "037",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "兰州交通大学",
+          "min_score": 582,
+          "min_rank": 74766,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "华东交通大学",
+          "min_score": 584,
+          "min_rank": 16699,
+          "major_code": "518",
+          "batch": "本科批"
+        },
+        {
+          "school": "兰州交通大学",
+          "min_score": 575,
+          "min_rank": 19758,
+          "major_code": "512",
+          "batch": "本科批"
+        },
+        {
+          "school": "南昌交通学院",
+          "min_score": 446,
+          "min_rank": 108337,
+          "major_code": "513",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海工程技术大学",
+          "min_score": 537,
+          "min_rank": 37649,
+          "major_code": "525",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海应用技术大学",
+          "min_score": 536,
+          "min_rank": 38281,
+          "major_code": "517",
+          "batch": "本科批"
+        },
+        {
+          "school": "石家庄铁道大学",
+          "min_score": 573,
+          "min_rank": 20514,
+          "major_code": "505",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南交通大学",
+          "min_score": 622,
+          "min_rank": 5928,
+          "major_code": "543",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "上海工程技术大学",
+          "min_score": 562,
+          "min_rank": null,
+          "major_code": "548",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "华东交通大学",
+          "min_score": 570,
+          "min_rank": null,
+          "major_code": "50R",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南昌交通学院",
+          "min_score": 470,
+          "min_rank": null,
+          "major_code": "509",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南交通大学",
+          "min_score": 612,
+          "min_rank": null,
+          "major_code": "541",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "兰州交通大学",
+          "min_score": 570,
+          "min_rank": null,
+          "major_code": "513",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆工程学院",
+          "min_score": 492,
+          "min_rank": null,
+          "major_code": "533",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

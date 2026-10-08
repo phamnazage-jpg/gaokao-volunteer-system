@@ -1,0 +1,258 @@
+{
+  "major_name": "交通运输类",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 32,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京交通大学",
+          "min_score": null,
+          "min_rank": 13304,
+          "major_code": "26",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "大连海事大学",
+          "min_score": null,
+          "min_rank": 30294,
+          "major_code": "WB",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "吉林大学",
+          "min_score": null,
+          "min_rank": 16254,
+          "major_code": "9B",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "东北林业大学",
+          "min_score": null,
+          "min_rank": 37792,
+          "major_code": "HC",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "武汉理工大学",
+          "min_score": null,
+          "min_rank": 22939,
+          "major_code": "24",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西南交通大学",
+          "min_score": null,
+          "min_rank": 17419,
+          "major_code": "12",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京交通大学",
+          "min_score": 639,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "大连海事大学",
+          "min_score": 612,
+          "min_rank": null,
+          "major_code": "18",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "东北林业大学",
+          "min_score": 602,
+          "min_rank": null,
+          "major_code": "36",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "黑龙江工程学院",
+          "min_score": 534,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉林大学",
+          "min_score": 635,
+          "min_rank": null,
+          "major_code": "76",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "武汉理工大学",
+          "min_score": 626,
+          "min_rank": null,
+          "major_code": "36",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南交通大学",
+          "min_score": 637,
+          "min_rank": null,
+          "major_code": "46",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中南大学",
+          "min_score": 639,
+          "min_rank": null,
+          "major_code": "21",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京交通大学",
+          "min_score": 654,
+          "min_rank": 10266,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "大连海事大学",
+          "min_score": 633,
+          "min_rank": 23341,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "东北林业大学",
+          "min_score": 617,
+          "min_rank": 36018,
+          "major_code": "012",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "武汉理工大学",
+          "min_score": 642,
+          "min_rank": 16655,
+          "major_code": "022",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西南交通大学",
+          "min_score": 646,
+          "min_rank": 14552,
+          "major_code": "012",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京交通大学",
+          "min_score": 629,
+          "min_rank": 4435,
+          "major_code": "508",
+          "batch": "本科批"
+        },
+        {
+          "school": "大连海事大学",
+          "min_score": 596,
+          "min_rank": 12510,
+          "major_code": "509",
+          "batch": "本科批"
+        },
+        {
+          "school": "东北林业大学",
+          "min_score": 577,
+          "min_rank": 19094,
+          "major_code": "526",
+          "batch": "本科批"
+        },
+        {
+          "school": "黑龙江工程学院",
+          "min_score": 470,
+          "min_rank": 86080,
+          "major_code": "510",
+          "batch": "本科批"
+        },
+        {
+          "school": "武汉理工大学",
+          "min_score": 617,
+          "min_rank": 6794,
+          "major_code": "518",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南交通大学",
+          "min_score": 624,
+          "min_rank": 5352,
+          "major_code": "518",
+          "batch": "本科批"
+        },
+        {
+          "school": "中南大学",
+          "min_score": 630,
+          "min_rank": 4210,
+          "major_code": "513",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "北京交通大学",
+          "min_score": 631,
+          "min_rank": null,
+          "major_code": "504",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "大连海事大学",
+          "min_score": 598,
+          "min_rank": null,
+          "major_code": "500",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉林大学",
+          "min_score": 620,
+          "min_rank": null,
+          "major_code": "59B",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "东北林业大学",
+          "min_score": 586,
+          "min_rank": null,
+          "major_code": "530",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "武汉理工大学",
+          "min_score": 616,
+          "min_rank": null,
+          "major_code": "524",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南交通大学",
+          "min_score": 619,
+          "min_rank": null,
+          "major_code": "512",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

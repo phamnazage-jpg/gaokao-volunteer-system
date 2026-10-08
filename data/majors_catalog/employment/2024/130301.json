@@ -1,0 +1,64 @@
+{
+  "major_name": "表演",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.82,
+    "avg_salary": 8000,
+    "salary_p25": 5000,
+    "salary_p50": 7000,
+    "salary_p75": 11000,
+    "salary_p90": 18000,
+    "job_match_rate": 0.55,
+    "satisfaction": 3.4,
+    "unemployment_rate": 0.1,
+    "further_study_rate": 0.1
+  },
+  "top_industries": [
+    {
+      "industry": "影视/戏剧",
+      "ratio": 0.35
+    },
+    {
+      "industry": "教育",
+      "ratio": 0.2
+    },
+    {
+      "industry": "新媒体",
+      "ratio": 0.15
+    }
+  ],
+  "top_employers": [
+    "各大剧院",
+    "影视公司",
+    "培训机构",
+    "MCN机构",
+    "综艺制作"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.25
+    },
+    {
+      "city": "上海",
+      "ratio": 0.15
+    },
+    {
+      "city": "横店",
+      "ratio": 0.08
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "演员",
+      "avg_salary": 8000,
+      "growth": "配角→主角→知名演员"
+    },
+    {
+      "title": "表演教师",
+      "avg_salary": 8000,
+      "growth": "助教→讲师→高级"
+    }
+  ]
+}

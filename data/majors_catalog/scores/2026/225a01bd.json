@@ -1,0 +1,230 @@
+{
+  "major_name": "水利类",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 28,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国农业大学",
+          "min_score": null,
+          "min_rank": 12432,
+          "major_code": "63",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "河北地质大学",
+          "min_score": null,
+          "min_rank": 128418,
+          "major_code": "04",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "东北农业大学",
+          "min_score": null,
+          "min_rank": 49204,
+          "major_code": "43",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "郑州大学",
+          "min_score": null,
+          "min_rank": 37731,
+          "major_code": "48",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "长安大学",
+          "min_score": null,
+          "min_rank": 35624,
+          "major_code": "5G",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": null,
+          "min_rank": 26333,
+          "major_code": "32",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "长安大学",
+          "min_score": 601,
+          "min_rank": null,
+          "major_code": "33",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "东北农业大学",
+          "min_score": 593,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北地质大学",
+          "min_score": 549,
+          "min_rank": null,
+          "major_code": "27",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北地质大学",
+          "min_score": 548,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉林大学",
+          "min_score": 631,
+          "min_rank": null,
+          "major_code": "70",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": 616,
+          "min_rank": null,
+          "major_code": "26",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "郑州大学",
+          "min_score": 604,
+          "min_rank": null,
+          "major_code": "23",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国农业大学",
+          "min_score": 641,
+          "min_rank": null,
+          "major_code": "26",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中国农业大学",
+          "min_score": 654,
+          "min_rank": 10578,
+          "major_code": "017",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "长安大学",
+          "min_score": 628,
+          "min_rank": 26522,
+          "major_code": "017",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": 642,
+          "min_rank": 16905,
+          "major_code": "013",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "长安大学",
+          "min_score": 596,
+          "min_rank": 12528,
+          "major_code": "522",
+          "batch": "本科批"
+        },
+        {
+          "school": "东北农业大学",
+          "min_score": 550,
+          "min_rank": 30605,
+          "major_code": "523",
+          "batch": "本科批"
+        },
+        {
+          "school": "吉林大学",
+          "min_score": 621,
+          "min_rank": 6008,
+          "major_code": "516",
+          "batch": "本科批"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": 610,
+          "min_rank": 8449,
+          "major_code": "531",
+          "batch": "本科批"
+        },
+        {
+          "school": "郑州大学",
+          "min_score": 598,
+          "min_rank": 11872,
+          "major_code": "517",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国农业大学",
+          "min_score": 628,
+          "min_rank": 4634,
+          "major_code": "524",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国农业大学",
+          "min_score": 622,
+          "min_rank": null,
+          "major_code": "509",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北地质大学",
+          "min_score": 520,
+          "min_rank": null,
+          "major_code": "504",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "东北农业大学",
+          "min_score": 575,
+          "min_rank": null,
+          "major_code": "503",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": 605,
+          "min_rank": null,
+          "major_code": "522",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "长安大学",
+          "min_score": 595,
+          "min_rank": null,
+          "major_code": "525",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

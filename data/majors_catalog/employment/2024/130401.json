@@ -1,0 +1,64 @@
+{
+  "major_name": "美术学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.85,
+    "avg_salary": 8000,
+    "salary_p25": 5200,
+    "salary_p50": 7000,
+    "salary_p75": 10500,
+    "salary_p90": 16000,
+    "job_match_rate": 0.62,
+    "satisfaction": 3.5,
+    "unemployment_rate": 0.07,
+    "further_study_rate": 0.2
+  },
+  "top_industries": [
+    {
+      "industry": "教育",
+      "ratio": 0.38
+    },
+    {
+      "industry": "设计",
+      "ratio": 0.18
+    },
+    {
+      "industry": "文创",
+      "ratio": 0.12
+    }
+  ],
+  "top_employers": [
+    "中小学",
+    "画室",
+    "设计公司",
+    "博物馆",
+    "文创企业"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.2
+    },
+    {
+      "city": "上海",
+      "ratio": 0.15
+    },
+    {
+      "city": "杭州",
+      "ratio": 0.1
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "美术教师",
+      "avg_salary": 7500,
+      "growth": "助教→讲师→高级"
+    },
+    {
+      "title": "艺术家/画家",
+      "avg_salary": 8000,
+      "growth": "独立创作→知名艺术家"
+    }
+  ]
+}
