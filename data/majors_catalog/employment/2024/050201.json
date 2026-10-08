@@ -1,0 +1,72 @@
+{
+  "major_name": "英语",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.87,
+    "avg_salary": 8000,
+    "salary_p25": 5000,
+    "salary_p50": 7000,
+    "salary_p75": 11000,
+    "salary_p90": 16000,
+    "job_match_rate": 0.55,
+    "satisfaction": 3.5,
+    "unemployment_rate": 0.07,
+    "further_study_rate": 0.25
+  },
+  "top_industries": [
+    {
+      "industry": "教育",
+      "ratio": 0.32
+    },
+    {
+      "industry": "外贸",
+      "ratio": 0.18
+    },
+    {
+      "industry": "翻译",
+      "ratio": 0.12
+    },
+    {
+      "industry": "互联网",
+      "ratio": 0.1
+    }
+  ],
+  "top_employers": [
+    "新东方",
+    "字节跳动",
+    "华为",
+    "阿里巴巴",
+    "环球雅思"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.22
+    },
+    {
+      "city": "上海",
+      "ratio": 0.18
+    },
+    {
+      "city": "深圳",
+      "ratio": 0.12
+    },
+    {
+      "city": "广州",
+      "ratio": 0.1
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "英语教师",
+      "avg_salary": 8000,
+      "growth": "助教→讲师→高级教师"
+    },
+    {
+      "title": "翻译",
+      "avg_salary": 10000,
+      "growth": "助理翻译→翻译→资深翻译"
+    }
+  ]
+}
