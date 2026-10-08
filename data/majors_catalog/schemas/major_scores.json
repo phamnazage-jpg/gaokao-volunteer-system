@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "description": "专业分数数据模型——历年投档分数/位次趋势",
+  "structure": {
+    "major_code": "str (6位专业代码)",
+    "major_name": "str",
+    "year": "int (数据年份)",
+    "province": "str (招生省份)",
+    "subject": "str (物理/历史/综合/文史/理工)",
+    "school": "str (院校名称)",
+    "school_code": "str",
+    "batch": "str (批次)",
+    "admission_data": {
+      "min_score": "int (最低投档分)",
+      "min_rank": "int (最低位次，可选)",
+      "avg_score": "float (平均分，可选)",
+      "max_score": "int (最高分，可选)",
+      "plan_count": "int (计划数，可选)",
+      "admitted_count": "int (实录数，可选)"
+    },
+    "score_line": "int (批次线)",
+    "score_lift": "int (线差 = min_score - score_line)",
+    "trend": "dict (近3年趋势: {year: {min_score, min_rank}})"
+  },
+  "data_sources": [
+    "data/enrollment/ (官方投档)",
+    "省教育考试院一分一段"
+  ],
+  "api_endpoint": "/api/majors/{code}/scores"
+}

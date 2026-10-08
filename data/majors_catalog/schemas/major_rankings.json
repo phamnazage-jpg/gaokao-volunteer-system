@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "description": "专业排行数据模型——学科评估/软科排名",
+  "structure": {
+    "major_code": "str",
+    "major_name": "str",
+    "year": "int (评估年份)",
+    "source": "str (教育部学科评估/软科/校友会/QS/THE)",
+    "source_url": "str",
+    "rankings": [
+      {
+        "school": "str",
+        "school_code": "str",
+        "rank": "int (排名)",
+        "tier": "str (A+/A/A-/B+/B/B-/C+/C/C- 或 1-100)",
+        "score": "float (评分，可选)",
+        "indicators": {
+          "faculty": "int (师资，0-100)",
+          "research": "int (科研，0-100)",
+          "employment": "int (就业，0-100)",
+          "reputation": "int (声誉，0-100)"
+        },
+        "is_key_discipline": "bool (国家重点学科)",
+        "is_double_first_class": "bool (双一流学科)"
+      }
+    ]
+  },
+  "data_sources": [
+    "教育部第四/五轮学科评估",
+    "软科中国最好学科排名",
+    "校友会专业排名"
+  ],
+  "api_endpoint": "/api/majors/{code}/rankings"
+}

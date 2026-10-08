@@ -1,6 +1,6 @@
 {
   "year": 2024,
-  "version": "2024.2",
+  "version": "2024.3",
   "coverage_mode": "official_full",
   "source": "教育部普通高等学校本科专业目录（2023年整理，2024版）",
   "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
@@ -69,7 +69,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养具备经济学理论与分析能力的经济人才",
+      "core_courses": [
+        "微观经济学",
+        "宏观经济学",
+        "计量经济学",
+        "国际经济学",
+        "发展经济学"
+      ],
+      "employment": [
+        "经济分析",
+        "政策研究",
+        "金融",
+        "咨询"
+      ]
     },
     {
       "code": "020102",
@@ -342,7 +356,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养国际贸易理论与实务能力的国际经济人才",
+      "core_courses": [
+        "国际贸易",
+        "国际结算",
+        "外贸函电",
+        "国际商法",
+        "跨境电商"
+      ],
+      "employment": [
+        "外贸业务员",
+        "跨境电商",
+        "国际物流",
+        "海关"
+      ]
     },
     {
       "code": "020402",
@@ -706,7 +734,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养具备教育理论与教学实践能力的教育人才",
+      "core_courses": [
+        "教育学原理",
+        "心理学",
+        "课程与教学论",
+        "教育技术学",
+        "教育研究方法"
+      ],
+      "employment": [
+        "中小学教师",
+        "教育管理",
+        "教育研究",
+        "培训"
+      ]
     },
     {
       "code": "040102",
@@ -1005,7 +1047,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养具备中文素养与文化传播能力的人才",
+      "core_courses": [
+        "古代汉语",
+        "现代汉语",
+        "中国古代文学",
+        "现当代文学",
+        "文学理论"
+      ],
+      "employment": [
+        "编辑出版",
+        "文化传播",
+        "教育",
+        "公务员"
+      ]
     },
     {
       "code": "050102",
@@ -1135,7 +1191,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养英语语言能力与跨文化交际能力的人才",
+      "core_courses": [
+        "英语精读",
+        "英语写作",
+        "翻译理论",
+        "英美文学",
+        "语言学"
+      ],
+      "employment": [
+        "翻译",
+        "外贸",
+        "教育",
+        "国际交流"
+      ]
     },
     {
       "code": "050202",
@@ -2435,7 +2505,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养新闻采编与传播能力的新闻人才",
+      "core_courses": [
+        "新闻学概论",
+        "传播学",
+        "新闻采访与写作",
+        "新媒体",
+        "新闻法规"
+      ],
+      "employment": [
+        "记者",
+        "编辑",
+        "新媒体运营",
+        "公关传播"
+      ]
     },
     {
       "code": "050302",
@@ -2682,7 +2766,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养数学理论与应用能力的数学人才",
+      "core_courses": [
+        "数学分析",
+        "高等代数",
+        "概率论",
+        "实变函数",
+        "抽象代数"
+      ],
+      "employment": [
+        "数据分析",
+        "金融建模",
+        "教育",
+        "科研"
+      ]
     },
     {
       "code": "070102",
@@ -3163,7 +3261,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养生命科学基础研究与应用能力的生物人才",
+      "core_courses": [
+        "细胞生物学",
+        "遗传学",
+        "分子生物学",
+        "生物化学",
+        "生态学"
+      ],
+      "employment": [
+        "生物技术",
+        "医药研发",
+        "环保",
+        "教育科研"
+      ]
     },
     {
       "code": "071002",
@@ -3345,7 +3457,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养机械设计制造与自动化领域的工程技术人才",
+      "core_courses": [
+        "机械设计",
+        "机械制造",
+        "控制工程",
+        "机电一体化",
+        "CAD/CAM"
+      ],
+      "employment": [
+        "机械工程师",
+        "产品设计",
+        "制造工艺",
+        "自动化集成"
+      ]
     },
     {
       "code": "080202",
@@ -3592,7 +3718,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养测控技术与仪器设计的工程技术人才",
+      "core_courses": [
+        "精密机械设计",
+        "传感器",
+        "测控电路",
+        "误差理论",
+        "智能仪器"
+      ],
+      "employment": [
+        "仪器仪表",
+        "计量检测",
+        "自动化测试",
+        "质量控制"
+      ]
     },
     {
       "code": "080302T",
@@ -3943,7 +4083,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养电气工程及其自动化领域的高级技术人才",
+      "core_courses": [
+        "电路原理",
+        "电机学",
+        "电力电子",
+        "自动控制",
+        "电力系统分析"
+      ],
+      "employment": [
+        "电力工程师",
+        "自动化工程师",
+        "新能源开发",
+        "电气设计"
+      ]
     },
     {
       "code": "080602T",
@@ -4047,7 +4201,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养电子技术与信息系统设计的工程技术人才",
+      "core_courses": [
+        "信号与系统",
+        "数字电路",
+        "通信原理",
+        "嵌入式系统",
+        "EDA技术"
+      ],
+      "employment": [
+        "电子工程师",
+        "通信工程师",
+        "嵌入式开发",
+        "芯片设计"
+      ]
     },
     {
       "code": "080702",
@@ -4073,7 +4241,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养通信系统设计与网络技术的工程技术人才",
+      "core_courses": [
+        "通信原理",
+        "信号处理",
+        "移动通信",
+        "光纤通信",
+        "计算机网络"
+      ],
+      "employment": [
+        "通信工程师",
+        "网络规划",
+        "5G/6G研发",
+        "运营商"
+      ]
     },
     {
       "code": "080704",
@@ -4307,7 +4489,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养自动化系统设计与智能控制的工程技术人才",
+      "core_courses": [
+        "自动控制原理",
+        "现代控制",
+        "PLC",
+        "机器人",
+        "人工智能"
+      ],
+      "employment": [
+        "自动化工程师",
+        "机器人研发",
+        "智能制造",
+        "过程控制"
+      ]
     },
     {
       "code": "080802T",
@@ -4411,7 +4607,22 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养具备计算机软硬件系统设计、开发与应用能力的高级工程技术人才",
+      "core_courses": [
+        "数据结构",
+        "操作系统",
+        "计算机网络",
+        "数据库原理",
+        "编译原理",
+        "人工智能"
+      ],
+      "employment": [
+        "IT企业研发工程师",
+        "算法工程师",
+        "架构师",
+        "技术管理"
+      ]
     },
     {
       "code": "080902",
@@ -4424,7 +4635,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养掌握软件工程理论与方法的高级软件人才",
+      "core_courses": [
+        "软件需求分析",
+        "软件设计与架构",
+        "软件测试",
+        "项目管理",
+        "DevOps"
+      ],
+      "employment": [
+        "软件开发工程师",
+        "测试工程师",
+        "技术经理",
+        "产品经理"
+      ]
     },
     {
       "code": "080903",
@@ -4606,7 +4831,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养土木工程设计、施工与管理的工程技术人才",
+      "core_courses": [
+        "结构力学",
+        "混凝土结构",
+        "钢结构",
+        "土力学",
+        "工程测量"
+      ],
+      "employment": [
+        "结构工程师",
+        "施工管理",
+        "工程监理",
+        "设计院"
+      ]
     },
     {
       "code": "081002",
@@ -4840,7 +5079,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养测绘与地理信息技术的工程技术人才",
+      "core_courses": [
+        "大地测量",
+        "摄影测量",
+        "GIS原理",
+        "遥感技术",
+        "工程测量"
+      ],
+      "employment": [
+        "测绘工程师",
+        "GIS开发",
+        "国土规划",
+        "地图导航"
+      ]
     },
     {
       "code": "081202",
@@ -5997,7 +6250,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养环境保护与治理能力的环境工程人才",
+      "core_courses": [
+        "环境化学",
+        "水污染控制",
+        "大气污染控制",
+        "固体废物处理",
+        "环境监测"
+      ],
+      "employment": [
+        "环保工程师",
+        "环境监测",
+        "污水处理",
+        "碳中和"
+      ]
     },
     {
       "code": "082502",
@@ -6296,7 +6563,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养建筑设计与规划能力的建筑人才",
+      "core_courses": [
+        "建筑历史",
+        "建筑设计",
+        "建筑构造",
+        "城市规划",
+        "建筑物理"
+      ],
+      "employment": [
+        "建筑师",
+        "城市规划",
+        "景观设计",
+        "房地产"
+      ]
     },
     {
       "code": "082802",
@@ -6504,7 +6785,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养现代农业生产与管理能力的农业人才",
+      "core_courses": [
+        "作物栽培学",
+        "植物保护",
+        "土壤学",
+        "遗传育种",
+        "农业机械化"
+      ],
+      "employment": [
+        "农业技术",
+        "种子研发",
+        "农业管理",
+        "农技推广"
+      ]
     },
     {
       "code": "090102",
@@ -7648,7 +7943,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养信息管理与数据分析能力的管理人才",
+      "core_courses": [
+        "数据结构",
+        "数据库",
+        "信息系统分析",
+        "数据挖掘",
+        "商业智能"
+      ],
+      "employment": [
+        "数据分析师",
+        "IT咨询",
+        "产品管理",
+        "信息管理"
+      ]
     },
     {
       "code": "120103",
@@ -7804,7 +8113,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养财务管理与资本运营能力的专业人才",
+      "core_courses": [
+        "财务管理",
+        "成本管理",
+        "投资学",
+        "资本运营",
+        "财务分析"
+      ],
+      "employment": [
+        "财务分析师",
+        "投资顾问",
+        "资本运营",
+        "CFO"
+      ]
     },
     {
       "code": "120205",
@@ -8272,7 +8595,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养工业系统优化与管理能力的工程管理人才",
+      "core_courses": [
+        "系统工程",
+        "生产管理",
+        "质量管理",
+        "人因工程",
+        "精益制造"
+      ],
+      "employment": [
+        "工业工程师",
+        "生产管理",
+        "供应链",
+        "质量管理"
+      ]
     },
     {
       "code": "120702T",
@@ -8883,7 +9220,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养视觉传达设计与创意能力的设计人才",
+      "core_courses": [
+        "平面设计",
+        "品牌设计",
+        "包装设计",
+        "UI设计",
+        "设计心理学"
+      ],
+      "employment": [
+        "平面设计师",
+        "UI/UX设计师",
+        "品牌策划",
+        "广告创意"
+      ]
     },
     {
       "code": "130503",

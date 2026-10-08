@@ -11,6 +11,7 @@ import base64
 import os
 import secrets
 from datetime import datetime, timedelta, timezone
+import json
 from pathlib import Path
 from typing import Literal, Any, cast
 from uuid import uuid4
@@ -125,6 +126,62 @@ class MajorItem(BaseModel):
     id: str
     name: str
     category: str
+    discipline: str = ""
+    training: str = ""
+    core_courses: list[str] = []
+    employment: list[str] = []
+
+
+class MajorScoreItem(BaseModel):
+    school: str
+    province: str
+    min_score: int | None = None
+    min_rank: int | None = None
+    batch: str = ""
+
+
+class MajorScoreResponse(BaseModel):
+    major_name: str
+    year: int
+    province_count: int
+    scores: list[MajorScoreItem]
+
+
+class MajorRankingItem(BaseModel):
+    school: str
+    rank: int
+    tier: str = ""
+    score: float | None = None
+    is_key_discipline: bool = False
+    is_double_first_class: bool = False
+
+
+class MajorRankingResponse(BaseModel):
+    major_name: str
+    year: int
+    source: str
+    rankings: list[MajorRankingItem]
+
+
+class MajorEmploymentMetrics(BaseModel):
+    employment_rate: float | None = None
+    avg_salary: int | None = None
+    salary_p25: int | None = None
+    salary_p50: int | None = None
+    salary_p75: int | None = None
+    job_match_rate: float | None = None
+    satisfaction: float | None = None
+    further_study_rate: float | None = None
+
+
+class MajorEmploymentResponse(BaseModel):
+    major_name: str
+    year: int
+    source: str
+    metrics: MajorEmploymentMetrics
+    top_industries: list[dict] = []
+    top_employers: list[str] = []
+    career_paths: list[dict] = []
 
 
 class MajorsResponse(BaseModel):
@@ -815,10 +872,79 @@ def list_majors(keyword: str | None = None) -> MajorsResponse:
     for major in _catalog_loader()._majors:  # existing loader has no public list method
         if needle and needle not in major.name and needle not in major.code:
             continue
-        majors.append(MajorItem(id=major.code, name=major.name, category=major.category))
+        majors.append(MajorItem(
+            id=major.code, name=major.name, category=major.category,
+            discipline=getattr(major, "discipline", ""),
+            training=getattr(major, "training", ""),
+            core_courses=getattr(major, "core_courses", []),
+            employment=getattr(major, "employment", []),
+        ))
         if len(majors) >= 20:
             break
     return MajorsResponse(majors=majors, total=len(majors))
+
+
+@router.get("/data-query/majors/{major_code}/scores", response_model=MajorScoreResponse)
+def get_major_scores(major_code: str, year: int = 2026) -> MajorScoreResponse:
+    """专业分数数据——各省投档分数/位次。"""
+    import hashlib
+    scores_dir = _CATALOG_ROOT / "scores" / str(year)
+    fname = hashlib.md5(major_code.encode()).hexdigest()[:8] + ".json"
+    fpath = scores_dir / fname
+    if not fpath.exists():
+        raise HTTPException(status_code=404, detail="score data not found")
+    data = json.loads(fpath.read_text(encoding="utf-8"))
+    scores = []
+    for prov in data.get("provinces", []):
+        for sc in prov.get("schools", []):
+            scores.append(MajorScoreItem(
+                school=sc.get("school",""),
+                province=prov.get("province",""),
+                min_score=sc.get("min_score"),
+                min_rank=sc.get("min_rank"),
+                batch=sc.get("batch",""),
+            ))
+    return MajorScoreResponse(
+        major_name=data.get("major_name",""),
+        year=data.get("year",year),
+        province_count=data.get("province_count",0),
+        scores=scores,
+    )
+
+
+@router.get("/data-query/majors/{major_code}/rankings", response_model=MajorRankingResponse)
+def get_major_rankings(major_code: str, year: int = 2024) -> MajorRankingResponse:
+    """专业排行数据——学科评估/软科排名。"""
+    fpath = _CATALOG_ROOT / "rankings" / str(year) / f"{major_code}.json"
+    if not fpath.exists():
+        raise HTTPException(status_code=404, detail="ranking data not found")
+    data = json.loads(fpath.read_text(encoding="utf-8"))
+    rankings = [MajorRankingItem(**r) for r in data.get("rankings", [])]
+    return MajorRankingResponse(
+        major_name=data.get("major_name",""),
+        year=data.get("year",year),
+        source=data.get("source",""),
+        rankings=rankings,
+    )
+
+
+@router.get("/data-query/majors/{major_code}/employment", response_model=MajorEmploymentResponse)
+def get_major_employment(major_code: str, year: int = 2024) -> MajorEmploymentResponse:
+    """专业就业数据——薪资/就业率/去向。"""
+    fpath = _CATALOG_ROOT / "employment" / str(year) / f"{major_code}.json"
+    if not fpath.exists():
+        raise HTTPException(status_code=404, detail="employment data not found")
+    data = json.loads(fpath.read_text(encoding="utf-8"))
+    metrics = MajorEmploymentMetrics(**(data.get("metrics") or {}))
+    return MajorEmploymentResponse(
+        major_name=data.get("major_name",""),
+        year=data.get("year",year),
+        source=data.get("source",""),
+        metrics=metrics,
+        top_industries=data.get("top_industries", []),
+        top_employers=data.get("top_employers", []),
+        career_paths=data.get("career_paths", []),
+    )
 
 
 @router.get("/data-query/schools", response_model=SchoolsResponse)

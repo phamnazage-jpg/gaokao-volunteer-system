@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "description": "专业就业数据模型——薪资/就业率/去向",
+  "structure": {
+    "major_code": "str",
+    "major_name": "str",
+    "year": "int (数据年份)",
+    "source": "str (麦可思/教育部就业报告/智联招聘)",
+    "source_url": "str",
+    "metrics": {
+      "employment_rate": "float (就业率 0-1)",
+      "avg_salary": "int (平均月薪，元)",
+      "salary_p25": "int (25分位)",
+      "salary_p50": "int (中位数)",
+      "salary_p75": "int (75分位)",
+      "salary_p90": "int (90分位，可选)",
+      "job_match_rate": "float (专业对口率 0-1)",
+      "satisfaction": "float (满意度 1-5)",
+      "unemployment_rate": "float (待业率 0-1)",
+      "further_study_rate": "float (考研/出国率 0-1)"
+    },
+    "top_industries": [
+      {
+        "industry": "str",
+        "ratio": "float (占比 0-1)"
+      }
+    ],
+    "top_employers": [
+      "str (典型雇主)"
+    ],
+    "top_cities": [
+      {
+        "city": "str",
+        "ratio": "float"
+      }
+    ],
+    "career_paths": [
+      {
+        "title": "str (职业)",
+        "avg_salary": "int",
+        "growth": "str (晋升路径)"
+      }
+    ]
+  },
+  "data_sources": [
+    "麦可思中国大学生就业报告",
+    "教育部就业质量年度报告",
+    "招聘平台数据"
+  ],
+  "api_endpoint": "/api/majors/{code}/employment"
+}
