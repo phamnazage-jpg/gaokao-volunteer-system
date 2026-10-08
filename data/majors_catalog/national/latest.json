@@ -1,6 +1,6 @@
 {
   "year": 2024,
-  "version": "2024.7",
+  "version": "2024.8",
   "coverage_mode": "official_full",
   "source": "教育部普通高等学校本科专业目录（2023年整理，2024版）",
   "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
@@ -6150,7 +6150,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养航空运输与飞行技术的专业人才",
+      "core_courses": [
+        "飞行原理",
+        "航空气象",
+        "飞行技术",
+        "航空法规",
+        "航空英语"
+      ],
+      "employment": [
+        "飞行员",
+        "航空管理",
+        "飞行教员",
+        "航空安全"
+      ]
     },
     {
       "code": "081802",
@@ -6163,7 +6177,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养飞行器设计与工程的技术人才",
+      "core_courses": [
+        "空气动力学",
+        "飞行力学",
+        "飞行器结构",
+        "航空发动机",
+        "航空电子"
+      ],
+      "employment": [
+        "飞行器设计",
+        "航空航天研发",
+        "航空制造",
+        "无人机"
+      ]
     },
     {
       "code": "081803K",
@@ -6215,7 +6243,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养航空航天工程的综合技术人才",
+      "core_courses": [
+        "航空航天概论",
+        "飞行力学",
+        "航天器设计",
+        "推进技术",
+        "航空电子"
+      ],
+      "employment": [
+        "航天科技",
+        "航空研发",
+        "卫星应用",
+        "无人机"
+      ]
     },
     {
       "code": "081807T",
@@ -6228,7 +6270,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养无人机系统工程的技术人才",
+      "core_courses": [
+        "无人机设计",
+        "飞控系统",
+        "无人机应用",
+        "遥感技术",
+        "航空法规"
+      ],
+      "employment": [
+        "无人机研发",
+        "飞控设计",
+        "无人机应用",
+        "航测航拍"
+      ]
     },
     {
       "code": "081809T",
@@ -6293,7 +6349,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养船舶与海洋工程的技术人才",
+      "core_courses": [
+        "船舶设计",
+        "船舶结构",
+        "船舶动力",
+        "海洋工程",
+        "船舶制造"
+      ],
+      "employment": [
+        "船舶设计",
+        "船舶制造",
+        "海洋工程",
+        "船级社"
+      ]
     },
     {
       "code": "081902T",
@@ -6358,7 +6428,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养航空航天制造的技术人才",
+      "core_courses": [
+        "航空制造",
+        "复合材料",
+        "3D打印",
+        "精密加工",
+        "航空检测"
+      ],
+      "employment": [
+        "航空制造",
+        "3D打印",
+        "精密加工",
+        "航空检测"
+      ]
     },
     {
       "code": "082002",
@@ -6514,7 +6598,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养兵器科学与技术的专业人才",
+      "core_courses": [
+        "弹药工程",
+        "火炸药",
+        "武器系统",
+        "爆炸力学",
+        "弹道学"
+      ],
+      "employment": [
+        "兵器工业",
+        "国防科技",
+        "弹药研发",
+        "安全工程"
+      ]
     },
     {
       "code": "082102",
@@ -6527,7 +6625,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养武器发射工程的技术人才",
+      "core_courses": [
+        "发射技术",
+        "弹道学",
+        "武器系统",
+        "自动控制",
+        "火炮技术"
+      ],
+      "employment": [
+        "兵器研发",
+        "国防科技",
+        "武器系统",
+        "航天发射"
+      ]
     },
     {
       "code": "082103",
@@ -6540,7 +6652,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养探测制导与控制的技术人才",
+      "core_courses": [
+        "制导与控制",
+        "雷达技术",
+        "目标探测",
+        "信号处理",
+        "飞行控制"
+      ],
+      "employment": [
+        "雷达研发",
+        "制导系统",
+        "航空电子",
+        "国防科技"
+      ]
     },
     {
       "code": "082104",
@@ -6553,7 +6679,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养弹药工程与爆炸技术的人才",
+      "core_courses": [
+        "爆炸力学",
+        "弹药设计",
+        "火炸药",
+        "安全工程",
+        "爆破技术"
+      ],
+      "employment": [
+        "弹药研发",
+        "爆破工程",
+        "安全评价",
+        "国防科技"
+      ]
     },
     {
       "code": "082105",
@@ -6566,7 +6706,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养特种能源技术与工程的人才",
+      "core_courses": [
+        "火炸药",
+        "含能材料",
+        "燃烧学",
+        "安全技术",
+        "能源材料"
+      ],
+      "employment": [
+        "含能材料",
+        "火炸药研发",
+        "安全工程",
+        "国防科技"
+      ]
     },
     {
       "code": "082106",
@@ -6579,7 +6733,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养装甲车辆工程的技术人才",
+      "core_courses": [
+        "装甲车辆",
+        "车辆动力",
+        "防护技术",
+        "车辆电子",
+        "车辆设计"
+      ],
+      "employment": [
+        "装甲车辆",
+        "国防科技",
+        "车辆工程",
+        "特种车辆"
+      ]
     },
     {
       "code": "082107",
@@ -6592,7 +6760,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养信息对抗技术的技术人才",
+      "core_courses": [
+        "信息对抗",
+        "电子战",
+        "网络攻防",
+        "信号处理",
+        "雷达对抗"
+      ],
+      "employment": [
+        "电子战",
+        "网络安全",
+        "信息对抗",
+        "国防科技"
+      ]
     },
     {
       "code": "082108T",
@@ -6605,7 +6787,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养智能无人系统技术的人才",
+      "core_courses": [
+        "无人系统",
+        "人工智能",
+        "自主控制",
+        "机器视觉",
+        "集群智能"
+      ],
+      "employment": [
+        "无人系统",
+        "智能机器人",
+        "国防科技",
+        "无人机"
+      ]
     },
     {
       "code": "082201",

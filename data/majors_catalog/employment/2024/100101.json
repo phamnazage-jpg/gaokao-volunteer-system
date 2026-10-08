@@ -1,0 +1,64 @@
+{
+  "major_name": "基础医学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.86,
+    "avg_salary": 9000,
+    "salary_p25": 6000,
+    "salary_p50": 8000,
+    "salary_p75": 12000,
+    "salary_p90": 18000,
+    "job_match_rate": 0.72,
+    "satisfaction": 3.7,
+    "unemployment_rate": 0.05,
+    "further_study_rate": 0.55
+  },
+  "top_industries": [
+    {
+      "industry": "医学科研",
+      "ratio": 0.35
+    },
+    {
+      "industry": "生物医药",
+      "ratio": 0.25
+    },
+    {
+      "industry": "医院",
+      "ratio": 0.15
+    }
+  ],
+  "top_employers": [
+    "中科院",
+    "药明康德",
+    "恒瑞医药",
+    "高校",
+    "三甲医院"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.22
+    },
+    {
+      "city": "上海",
+      "ratio": 0.18
+    },
+    {
+      "city": "广州",
+      "ratio": 0.08
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "医学研究",
+      "avg_salary": 12000,
+      "growth": "助理→副研→研究员"
+    },
+    {
+      "title": "生物医药研发",
+      "avg_salary": 13000,
+      "growth": "研发→高级→总监"
+    }
+  ]
+}

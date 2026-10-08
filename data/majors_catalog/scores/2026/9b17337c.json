@@ -1,0 +1,622 @@
+{
+  "major_name": "生物信息学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 84,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山西农业大学",
+          "min_score": null,
+          "min_rank": 216854,
+          "major_code": "59",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "内蒙古科技大学",
+          "min_score": null,
+          "min_rank": 210655,
+          "major_code": "36",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "辽宁大学",
+          "min_score": null,
+          "min_rank": 35854,
+          "major_code": "61",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "吉林农业大学",
+          "min_score": null,
+          "min_rank": 192737,
+          "major_code": "08",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "哈尔滨医科大学",
+          "min_score": null,
+          "min_rank": 71316,
+          "major_code": "0H",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南京林业大学",
+          "min_score": null,
+          "min_rank": 46619,
+          "major_code": "61",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南京医科大学",
+          "min_score": null,
+          "min_rank": 23090,
+          "major_code": "19",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "福建农林大学",
+          "min_score": null,
+          "min_rank": 140290,
+          "major_code": "31",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "济宁医学院",
+          "min_score": null,
+          "min_rank": 236624,
+          "major_code": "21",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "德州学院",
+          "min_score": null,
+          "min_rank": 253971,
+          "major_code": "1H",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "济宁学院",
+          "min_score": null,
+          "min_rank": 251161,
+          "major_code": "72",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "郑州大学",
+          "min_score": null,
+          "min_rank": 34618,
+          "major_code": "60",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "华中农业大学",
+          "min_score": null,
+          "min_rank": 27477,
+          "major_code": "31",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西南交通大学",
+          "min_score": null,
+          "min_rank": 27296,
+          "major_code": "30",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": null,
+          "min_rank": 24842,
+          "major_code": "49",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "枣庄学院",
+          "min_score": null,
+          "min_rank": 257499,
+          "major_code": "14",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "海南医科大学",
+          "min_score": null,
+          "min_rank": 202660,
+          "major_code": "23",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "齐鲁师范学院",
+          "min_score": null,
+          "min_rank": 247093,
+          "major_code": "37",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "康复大学",
+          "min_score": null,
+          "min_rank": 62365,
+          "major_code": "06",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "大连理工大学(盘锦校区)",
+          "min_score": null,
+          "min_rank": 21718,
+          "major_code": "03",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "承德医学院",
+          "min_score": 513,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆医科大学",
+          "min_score": 588,
+          "min_rank": null,
+          "major_code": "01",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "大连理工大学",
+          "min_score": 621,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "福建医科大学",
+          "min_score": 577,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "哈尔滨医科大学",
+          "min_score": 574,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北北方学院",
+          "min_score": 505,
+          "min_rank": null,
+          "major_code": "30",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北农业大学",
+          "min_score": 535,
+          "min_rank": null,
+          "major_code": "31",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北医科大学",
+          "min_score": 562,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湖南农业大学",
+          "min_score": 555,
+          "min_rank": null,
+          "major_code": "24",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "华中农业大学",
+          "min_score": 620,
+          "min_rank": null,
+          "major_code": "25",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉林农业大学",
+          "min_score": 531,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "康复大学",
+          "min_score": 588,
+          "min_rank": null,
+          "major_code": "01",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "兰州大学",
+          "min_score": 627,
+          "min_rank": null,
+          "major_code": "35",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "辽宁大学",
+          "min_score": 603,
+          "min_rank": null,
+          "major_code": "35",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南方医科大学",
+          "min_score": 593,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京林业大学",
+          "min_score": 594,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京医科大学",
+          "min_score": 605,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "内蒙古科技大学",
+          "min_score": 525,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山西农业大学",
+          "min_score": 528,
+          "min_rank": null,
+          "major_code": "23",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "沈阳医学院",
+          "min_score": 520,
+          "min_rank": null,
+          "major_code": "01",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "首都师范大学",
+          "min_score": 606,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "塔里木大学",
+          "min_score": 510,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": 618,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南交通大学",
+          "min_score": 617,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "天津医科大学",
+          "min_score": 636,
+          "min_rank": 21104,
+          "major_code": "013",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "山西农业大学",
+          "min_score": 526,
+          "min_rank": 145853,
+          "major_code": "023",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "大连理工大学(盘锦校区)",
+          "min_score": 649,
+          "min_rank": 13013,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "吉林农业大学",
+          "min_score": 524,
+          "min_rank": 148068,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "哈尔滨医科大学",
+          "min_score": 563,
+          "min_rank": 98538,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京医科大学",
+          "min_score": 633,
+          "min_rank": 22753,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "安徽医科大学",
+          "min_score": 566,
+          "min_rank": 95017,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "福建农林大学",
+          "min_score": 556,
+          "min_rank": 108358,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "河南大学",
+          "min_score": 581,
+          "min_rank": 76121,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "黄河科技学院",
+          "min_score": 496,
+          "min_rank": 182235,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖南农业大学",
+          "min_score": 542,
+          "min_rank": 126228,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南方医科大学",
+          "min_score": 616,
+          "min_rank": 37466,
+          "major_code": "021",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "重庆医科大学",
+          "min_score": 605,
+          "min_rank": 48780,
+          "major_code": "025",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西南交通大学",
+          "min_score": 637,
+          "min_rank": 19958,
+          "major_code": "029",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "重庆邮电大学",
+          "min_score": 580,
+          "min_rank": 17780,
+          "major_code": "512",
+          "batch": "本科批"
+        },
+        {
+          "school": "德州学院",
+          "min_score": 453,
+          "min_rank": 101998,
+          "major_code": "503",
+          "batch": "本科批"
+        },
+        {
+          "school": "哈尔滨医科大学",
+          "min_score": 519,
+          "min_rank": 48007,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖北大学",
+          "min_score": 534,
+          "min_rank": 39008,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖南农业大学",
+          "min_score": 528,
+          "min_rank": 42957,
+          "major_code": "506",
+          "batch": "本科批"
+        },
+        {
+          "school": "华中农业大学",
+          "min_score": 609,
+          "min_rank": 8914,
+          "major_code": "525",
+          "batch": "本科批"
+        },
+        {
+          "school": "吉林农业大学",
+          "min_score": 461,
+          "min_rank": 94309,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "济宁医学院",
+          "min_score": 471,
+          "min_rank": 84878,
+          "major_code": "510",
+          "batch": "本科批"
+        },
+        {
+          "school": "辽宁大学",
+          "min_score": 576,
+          "min_rank": 19551,
+          "major_code": "521",
+          "batch": "本科批"
+        },
+        {
+          "school": "南方医科大学",
+          "min_score": 598,
+          "min_rank": 11986,
+          "major_code": "526",
+          "batch": "本科批"
+        },
+        {
+          "school": "苏州大学",
+          "min_score": 610,
+          "min_rank": 8470,
+          "major_code": "539",
+          "batch": "本科批"
+        },
+        {
+          "school": "天津医科大学",
+          "min_score": 594,
+          "min_rank": 13023,
+          "major_code": "516",
+          "batch": "本科批"
+        },
+        {
+          "school": "武汉轻工大学",
+          "min_score": 507,
+          "min_rank": 56127,
+          "major_code": "506",
+          "batch": "本科批"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": 606,
+          "min_rank": 9712,
+          "major_code": "539",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南交通大学",
+          "min_score": 605,
+          "min_rank": 9745,
+          "major_code": "531",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "山西农业大学",
+          "min_score": 506,
+          "min_rank": null,
+          "major_code": "559",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "内蒙古科技大学",
+          "min_score": 490,
+          "min_rank": null,
+          "major_code": "536",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "哈尔滨医科大学",
+          "min_score": 537,
+          "min_rank": null,
+          "major_code": "50H",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湖北大学",
+          "min_score": 557,
+          "min_rank": null,
+          "major_code": "517",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南方医科大学",
+          "min_score": 583,
+          "min_rank": null,
+          "major_code": "5C5",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "海南医科大学",
+          "min_score": 518,
+          "min_rank": null,
+          "major_code": "523",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆邮电大学",
+          "min_score": 569,
+          "min_rank": null,
+          "major_code": "505",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆医科大学",
+          "min_score": 559,
+          "min_rank": null,
+          "major_code": "570",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南交通大学",
+          "min_score": 603,
+          "min_rank": null,
+          "major_code": "530",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": 608,
+          "min_rank": null,
+          "major_code": "549",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "兰州大学",
+          "min_score": 610,
+          "min_rank": null,
+          "major_code": "585",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

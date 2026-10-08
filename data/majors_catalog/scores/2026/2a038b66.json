@@ -1,0 +1,657 @@
+{
+  "major_name": "中医骨伤科学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 89,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京中医药大学",
+          "min_score": null,
+          "min_rank": 19418,
+          "major_code": "10",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "长春中医药大学",
+          "min_score": null,
+          "min_rank": 73954,
+          "major_code": "0B",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "黑龙江中医药大学",
+          "min_score": null,
+          "min_rank": 82781,
+          "major_code": "10",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "浙江中医药大学",
+          "min_score": null,
+          "min_rank": 48427,
+          "major_code": "08",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "安徽中医药大学",
+          "min_score": null,
+          "min_rank": 57815,
+          "major_code": "08",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "福建中医药大学",
+          "min_score": null,
+          "min_rank": 112437,
+          "major_code": "04",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "江西中医药大学",
+          "min_score": null,
+          "min_rank": 77397,
+          "major_code": "0A",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东中医药大学",
+          "min_score": null,
+          "min_rank": 99828,
+          "major_code": "34",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "湖北中医药大学",
+          "min_score": null,
+          "min_rank": 59012,
+          "major_code": "06",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "武汉体育学院",
+          "min_score": null,
+          "min_rank": 143909,
+          "major_code": "20",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "湖南中医药大学",
+          "min_score": null,
+          "min_rank": 46564,
+          "major_code": "12",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "广州中医药大学",
+          "min_score": null,
+          "min_rank": 29507,
+          "major_code": "12",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "成都体育学院",
+          "min_score": null,
+          "min_rank": 91204,
+          "major_code": "32",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "云南中医药大学",
+          "min_score": null,
+          "min_rank": 89470,
+          "major_code": "0X",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "甘肃中医药大学",
+          "min_score": null,
+          "min_rank": 88153,
+          "major_code": "03",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山西中医药大学",
+          "min_score": null,
+          "min_rank": 86342,
+          "major_code": "21",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "重庆中医药学院",
+          "min_score": null,
+          "min_rank": 85983,
+          "major_code": "05",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "安徽中医药大学",
+          "min_score": 555,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "北京中医药大学",
+          "min_score": 615,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "长春中医药大学",
+          "min_score": 542,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "成都体育学院",
+          "min_score": 541,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆中医药学院",
+          "min_score": 545,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "福建中医药大学",
+          "min_score": 545,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "甘肃中医药大学",
+          "min_score": 542,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "广州中医药大学",
+          "min_score": 592,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北中医药大学",
+          "min_score": 550,
+          "min_rank": null,
+          "major_code": "23",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "黑龙江中医药大学",
+          "min_score": 552,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湖北中医药大学",
+          "min_score": 569,
+          "min_rank": null,
+          "major_code": "25",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湖南中医药大学",
+          "min_score": 556,
+          "min_rank": null,
+          "major_code": "37",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "江西中医药大学",
+          "min_score": 553,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "辽宁中医药大学",
+          "min_score": 545,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山西中医药大学",
+          "min_score": 558,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "武汉体育学院",
+          "min_score": 539,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "云南中医药大学",
+          "min_score": 550,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙江中医药大学",
+          "min_score": 585,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "成都体育学院",
+          "min_score": 569,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆中医药学院",
+          "min_score": 574,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北中医药大学",
+          "min_score": 577,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湖南中医药大学",
+          "min_score": 583,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "辽宁中医药大学",
+          "min_score": 593,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山西中医药大学",
+          "min_score": 578,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江中医药大学",
+          "min_score": 592,
+          "min_rank": 63636,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "北京中医药大学",
+          "min_score": 640,
+          "min_rank": 18418,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "山西中医药大学",
+          "min_score": 592,
+          "min_rank": 63225,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "黑龙江中医药大学",
+          "min_score": 594,
+          "min_rank": 61322,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "安徽中医药大学",
+          "min_score": 615,
+          "min_rank": 38759,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "福建中医药大学",
+          "min_score": 585,
+          "min_rank": 71480,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江西中医药大学",
+          "min_score": 613,
+          "min_rank": 39996,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖北中医药大学",
+          "min_score": 610,
+          "min_rank": 43317,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "武汉体育学院",
+          "min_score": 567,
+          "min_rank": 93557,
+          "major_code": "013",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖南中医药大学",
+          "min_score": 619,
+          "min_rank": 34867,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "广州中医药大学",
+          "min_score": 640,
+          "min_rank": 18369,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "广西中医药大学",
+          "min_score": 599,
+          "min_rank": 55564,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "成都体育学院",
+          "min_score": 589,
+          "min_rank": 66931,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "甘肃中医药大学",
+          "min_score": 589,
+          "min_rank": 66649,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "安徽中医药大学",
+          "min_score": 522,
+          "min_rank": 46162,
+          "major_code": "501",
+          "batch": "本科批"
+        },
+        {
+          "school": "北京中医药大学",
+          "min_score": 605,
+          "min_rank": 9940,
+          "major_code": "515",
+          "batch": "本科批"
+        },
+        {
+          "school": "长春中医药大学",
+          "min_score": 515,
+          "min_rank": 50998,
+          "major_code": "502",
+          "batch": "本科批"
+        },
+        {
+          "school": "成都体育学院",
+          "min_score": 517,
+          "min_rank": 49826,
+          "major_code": "502",
+          "batch": "本科批"
+        },
+        {
+          "school": "重庆中医药学院",
+          "min_score": 542,
+          "min_rank": 34964,
+          "major_code": "505",
+          "batch": "本科批"
+        },
+        {
+          "school": "福建中医药大学",
+          "min_score": 524,
+          "min_rank": 45114,
+          "major_code": "512",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州中医药大学",
+          "min_score": 519,
+          "min_rank": 48236,
+          "major_code": "526",
+          "batch": "本科批"
+        },
+        {
+          "school": "黑龙江中医药大学",
+          "min_score": 512,
+          "min_rank": 53179,
+          "major_code": "502",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖北中医药大学",
+          "min_score": 527,
+          "min_rank": 43563,
+          "major_code": "501",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖南中医药大学",
+          "min_score": 554,
+          "min_rank": 29054,
+          "major_code": "511",
+          "batch": "本科批"
+        },
+        {
+          "school": "江西中医药大学",
+          "min_score": 533,
+          "min_rank": 39577,
+          "major_code": "501",
+          "batch": "本科批"
+        },
+        {
+          "school": "辽宁中医药大学",
+          "min_score": 512,
+          "min_rank": 52727,
+          "major_code": "508",
+          "batch": "本科批"
+        },
+        {
+          "school": "武汉体育学院",
+          "min_score": 511,
+          "min_rank": 53612,
+          "major_code": "508",
+          "batch": "本科批"
+        },
+        {
+          "school": "云南中医药大学",
+          "min_score": 543,
+          "min_rank": 34299,
+          "major_code": "502",
+          "batch": "本科批"
+        },
+        {
+          "school": "浙江中医药大学",
+          "min_score": 573,
+          "min_rank": 20597,
+          "major_code": "504",
+          "batch": "本科批"
+        },
+        {
+          "school": "成都体育学院",
+          "min_score": 531,
+          "min_rank": 9171,
+          "major_code": "102",
+          "batch": "本科批"
+        },
+        {
+          "school": "重庆中医药学院",
+          "min_score": 545,
+          "min_rank": 6773,
+          "major_code": "105",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州中医药大学",
+          "min_score": 533,
+          "min_rank": 8807,
+          "major_code": "121",
+          "batch": "本科批"
+        },
+        {
+          "school": "黑龙江中医药大学",
+          "min_score": 543,
+          "min_rank": 7139,
+          "major_code": "103",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖北中医药大学",
+          "min_score": 541,
+          "min_rank": 7413,
+          "major_code": "107",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖南中医药大学",
+          "min_score": 574,
+          "min_rank": 3405,
+          "major_code": "107",
+          "batch": "本科批"
+        },
+        {
+          "school": "辽宁中医药大学",
+          "min_score": 540,
+          "min_rank": 7580,
+          "major_code": "108",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "北京中医药大学",
+          "min_score": 619,
+          "min_rank": null,
+          "major_code": "510",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北中医药大学",
+          "min_score": 536,
+          "min_rank": null,
+          "major_code": "508",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "长春中医药大学",
+          "min_score": 550,
+          "min_rank": null,
+          "major_code": "50B",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "黑龙江中医药大学",
+          "min_score": 524,
+          "min_rank": null,
+          "major_code": "510",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "福建中医药大学",
+          "min_score": 584,
+          "min_rank": null,
+          "major_code": "504",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "江西中医药大学",
+          "min_score": 543,
+          "min_rank": null,
+          "major_code": "50A",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湖北中医药大学",
+          "min_score": 567,
+          "min_rank": null,
+          "major_code": "506",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆中医药学院",
+          "min_score": 545,
+          "min_rank": null,
+          "major_code": "529",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "云南中医药大学",
+          "min_score": 544,
+          "min_rank": null,
+          "major_code": "50X",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆中医药学院",
+          "min_score": 564,
+          "min_rank": null,
+          "major_code": "130",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "成都中医药大学",
+          "min_score": 594,
+          "min_rank": null,
+          "major_code": "122",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "成都体育学院",
+          "min_score": 558,
+          "min_rank": null,
+          "major_code": "104",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

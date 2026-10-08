@@ -1,0 +1,64 @@
+{
+  "major_name": "人力资源管理",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.91,
+    "avg_salary": 9500,
+    "salary_p25": 6200,
+    "salary_p50": 8500,
+    "salary_p75": 13000,
+    "salary_p90": 19000,
+    "job_match_rate": 0.72,
+    "satisfaction": 3.7,
+    "unemployment_rate": 0.04,
+    "further_study_rate": 0.12
+  },
+  "top_industries": [
+    {
+      "industry": "互联网",
+      "ratio": 0.25
+    },
+    {
+      "industry": "金融",
+      "ratio": 0.18
+    },
+    {
+      "industry": "制造",
+      "ratio": 0.15
+    }
+  ],
+  "top_employers": [
+    "华为",
+    "腾讯",
+    "阿里",
+    "字节跳动",
+    "宝洁"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.22
+    },
+    {
+      "city": "上海",
+      "ratio": 0.18
+    },
+    {
+      "city": "深圳",
+      "ratio": 0.14
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "HRBP",
+      "avg_salary": 12000,
+      "growth": "专员→经理→总监→CHRO"
+    },
+    {
+      "title": "招聘经理",
+      "avg_salary": 11000,
+      "growth": "招聘→经理→总监"
+    }
+  ]
+}
