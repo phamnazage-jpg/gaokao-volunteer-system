@@ -1,6 +1,6 @@
 {
   "year": 2024,
-  "version": "2024.8",
+  "version": "2024.9",
   "coverage_mode": "official_full",
   "source": "教育部普通高等学校本科专业目录（2023年整理，2024版）",
   "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
@@ -227,7 +227,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养税务筹划与税务管理能力的人才",
+      "core_courses": [
+        "税法",
+        "税务会计",
+        "税务筹划",
+        "国际税收",
+        "税务代理"
+      ],
+      "employment": [
+        "税务师",
+        "税务筹划",
+        "企业税务",
+        "税务机关"
+      ]
     },
     {
       "code": "020301K",
@@ -253,7 +267,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养金融工程与量化分析能力的人才",
+      "core_courses": [
+        "金融工程",
+        "随机过程",
+        "衍生品定价",
+        "量化投资",
+        "风险管理"
+      ],
+      "employment": [
+        "量化分析师",
+        "金融工程",
+        "风险管理",
+        "投行"
+      ]
     },
     {
       "code": "020303",
@@ -266,7 +294,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养保险精算与风险管理的专业人才",
+      "core_courses": [
+        "精算数学",
+        "寿险精算",
+        "非寿险精算",
+        "风险理论",
+        "保险学"
+      ],
+      "employment": [
+        "精算师",
+        "保险产品",
+        "风险管理",
+        "保险咨询"
+      ]
     },
     {
       "code": "020304",
@@ -279,7 +321,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养投资学与资产管理能力的专业人才",
+      "core_courses": [
+        "投资学",
+        "证券分析",
+        "股权投资",
+        "基金投资",
+        "投资组合"
+      ],
+      "employment": [
+        "投资经理",
+        "基金经理",
+        "证券分析",
+        "资产管理"
+      ]
     },
     {
       "code": "020305T",
@@ -488,7 +544,22 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养政治学理论与国际关系的专业人才",
+      "core_courses": [
+        "政治学原理",
+        "国际关系",
+        "比较政治",
+        "外交学",
+        "国际法"
+      ],
+      "employment": [
+        "外交",
+        "国际组织",
+        "公务员",
+        "政策研究",
+        "智库"
+      ]
     },
     {
       "code": "030202",
@@ -553,7 +624,22 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养社会学理论与社会调查能力的人才",
+      "core_courses": [
+        "社会学概论",
+        "社会调查",
+        "社会统计",
+        "社会心理学",
+        "社会工作"
+      ],
+      "employment": [
+        "社会研究",
+        "市场调查",
+        "NGO",
+        "社区管理",
+        "公务员"
+      ]
     },
     {
       "code": "030302",
@@ -644,7 +730,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养民族学与文化人类学的专业人才",
+      "core_courses": [
+        "民族学",
+        "人类学",
+        "民族史",
+        "民族文化",
+        "民族政策"
+      ],
+      "employment": [
+        "民族事务",
+        "文化研究",
+        "博物馆",
+        "公务员"
+      ]
     },
     {
       "code": "030501",
@@ -775,7 +875,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养学前教育与儿童发展能力的专业人才",
+      "core_courses": [
+        "学前教育学",
+        "儿童心理学",
+        "幼儿游戏",
+        "幼儿园课程",
+        "幼儿卫生"
+      ],
+      "employment": [
+        "幼儿园教师",
+        "早教机构",
+        "幼儿研究",
+        "教育管理"
+      ]
     },
     {
       "code": "040103",
@@ -788,7 +902,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养特殊教育与融合教育能力的人才",
+      "core_courses": [
+        "特殊教育学",
+        "特殊儿童心理",
+        "康复训练",
+        "融合教育",
+        "手语"
+      ],
+      "employment": [
+        "特教教师",
+        "康复训练",
+        "融合教育",
+        "特教管理"
+      ]
     },
     {
       "code": "040104",
@@ -801,7 +929,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养教育技术与智慧教育能力的人才",
+      "core_courses": [
+        "教育技术学",
+        "多媒体教学",
+        "在线教育",
+        "教育游戏",
+        "教育大数据"
+      ],
+      "employment": [
+        "教育技术",
+        "在线教育",
+        "教育产品",
+        "培训设计"
+      ]
     },
     {
       "code": "040105",
@@ -971,7 +1113,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养社会体育与健身指导能力的人才",
+      "core_courses": [
+        "社会体育",
+        "健身指导",
+        "体育营销",
+        "体育管理",
+        "运动营养"
+      ],
+      "employment": [
+        "健身教练",
+        "体育培训",
+        "体育赛事",
+        "体育营销"
+      ]
     },
     {
       "code": "040204K",
@@ -1246,7 +1402,22 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养俄语语言与跨文化交际能力的人才",
+      "core_courses": [
+        "俄语精读",
+        "俄语写作",
+        "俄罗斯文学",
+        "翻译",
+        "俄语口语"
+      ],
+      "employment": [
+        "翻译",
+        "外贸",
+        "教育",
+        "国际交流",
+        "俄语教师"
+      ]
     },
     {
       "code": "050203",
@@ -1259,7 +1430,22 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养德语语言与跨文化交际能力的人才",
+      "core_courses": [
+        "德语精读",
+        "德语写作",
+        "德国文学",
+        "翻译",
+        "德语口语"
+      ],
+      "employment": [
+        "翻译",
+        "外贸",
+        "教育",
+        "德企",
+        "德语教师"
+      ]
     },
     {
       "code": "050204",
@@ -1272,7 +1458,22 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养法语语言与跨文化交际能力的人才",
+      "core_courses": [
+        "法语精读",
+        "法语写作",
+        "法国文学",
+        "翻译",
+        "法语口语"
+      ],
+      "employment": [
+        "翻译",
+        "外贸",
+        "教育",
+        "法企",
+        "法语教师"
+      ]
     },
     {
       "code": "050205",
@@ -1285,7 +1486,22 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养西班牙语语言与跨文化交际能力的人才",
+      "core_courses": [
+        "西语精读",
+        "西语写作",
+        "拉美文学",
+        "翻译",
+        "西语口语"
+      ],
+      "employment": [
+        "翻译",
+        "外贸",
+        "教育",
+        "拉美贸易",
+        "西语教师"
+      ]
     },
     {
       "code": "050206",
@@ -1311,7 +1527,22 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养日语语言与跨文化交际能力的人才",
+      "core_courses": [
+        "日语精读",
+        "日语写作",
+        "日本文学",
+        "翻译",
+        "日语口语"
+      ],
+      "employment": [
+        "翻译",
+        "日企",
+        "教育",
+        "动漫",
+        "日语教师"
+      ]
     },
     {
       "code": "050208",
@@ -1337,7 +1568,22 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养朝鲜语语言与跨文化交际能力的人才",
+      "core_courses": [
+        "韩语精读",
+        "韩语写作",
+        "韩国文学",
+        "翻译",
+        "韩语口语"
+      ],
+      "employment": [
+        "翻译",
+        "韩企",
+        "教育",
+        "外贸",
+        "韩语教师"
+      ]
     },
     {
       "code": "050210",
@@ -2013,7 +2259,22 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养翻译理论与实践能力的专业人才",
+      "core_courses": [
+        "翻译理论",
+        "笔译",
+        "口译",
+        "翻译技术",
+        "跨文化交际"
+      ],
+      "employment": [
+        "翻译",
+        "口译",
+        "本地化",
+        "翻译管理",
+        "语言服务"
+      ]
     },
     {
       "code": "050262",
@@ -2560,7 +2821,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养广播电视学与视听传播能力的人才",
+      "core_courses": [
+        "广播电视学",
+        "视听语言",
+        "电视摄像",
+        "节目制作",
+        "纪录片"
+      ],
+      "employment": [
+        "编导",
+        "记者",
+        "节目制作",
+        "新媒体视频"
+      ]
     },
     {
       "code": "050303",
@@ -2600,7 +2875,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养传播学与新媒体传播能力的人才",
+      "core_courses": [
+        "传播学",
+        "新媒体传播",
+        "网络传播",
+        "媒介经营",
+        "数据传播"
+      ],
+      "employment": [
+        "新媒体运营",
+        "公关传播",
+        "品牌传播",
+        "内容运营"
+      ]
     },
     {
       "code": "050305",
@@ -2626,7 +2915,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养网络与新媒体传播能力的人才",
+      "core_courses": [
+        "新媒体概论",
+        "网络传播",
+        "社交媒体",
+        "短视频",
+        "数据新闻"
+      ],
+      "employment": [
+        "新媒体编辑",
+        "内容运营",
+        "社交媒体",
+        "短视频"
+      ]
     },
     {
       "code": "050307T",
@@ -2719,7 +3022,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养世界史研究与教学能力的人才",
+      "core_courses": [
+        "世界通史",
+        "西方史学史",
+        "国际关系史",
+        "世界文明",
+        "考古学"
+      ],
+      "employment": [
+        "教育",
+        "文博",
+        "国际关系",
+        "文化研究"
+      ]
     },
     {
       "code": "060103",
@@ -2732,7 +3049,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养考古学与文博保护能力的专业人才",
+      "core_courses": [
+        "考古学通论",
+        "田野考古",
+        "文物学",
+        "博物馆学",
+        "文化遗产"
+      ],
+      "employment": [
+        "考古研究所",
+        "博物馆",
+        "文物保护",
+        "文旅"
+      ]
     },
     {
       "code": "060104",

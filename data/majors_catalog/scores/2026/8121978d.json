@@ -1,0 +1,517 @@
+{
+  "major_name": "护理",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 69,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "辽宁理工职业大学",
+          "min_score": null,
+          "min_rank": 258294,
+          "major_code": "0D",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "上海中侨职业技术大学",
+          "min_score": null,
+          "min_rank": 204586,
+          "major_code": "16",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "海南科技职业大学",
+          "min_score": null,
+          "min_rank": 349627,
+          "major_code": "0J",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "运城职业技术大学",
+          "min_score": null,
+          "min_rank": 213116,
+          "major_code": "0F",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "贵阳康养职业大学",
+          "min_score": null,
+          "min_rank": 164385,
+          "major_code": "07",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "贵阳康养职业大学",
+          "min_score": 513,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "兴安职业技术大学",
+          "min_score": 507,
+          "min_rank": null,
+          "major_code": "18",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "辽宁理工职业大学",
+          "min_score": 444,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "运城职业技术大学",
+          "min_score": 495,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "贵阳康养职业大学",
+          "min_score": 564,
+          "min_rank": null,
+          "major_code": "01",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "金华职业技术大学",
+          "min_score": 549,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "兴安职业技术大学",
+          "min_score": 536,
+          "min_rank": null,
+          "major_code": "01",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "海南科技职业大学",
+          "min_score": 485,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海中侨职业技术大学",
+          "min_score": 491,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "运城职业技术大学",
+          "min_score": 532,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江工业职业技术学院",
+          "min_score": 508,
+          "min_rank": 168129,
+          "major_code": "534",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "浙江长征职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "511",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "浙江广厦建设职业技术大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "506",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "金华职业技术大学",
+          "min_score": 570,
+          "min_rank": 90293,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "金华职业技术大学",
+          "min_score": 536,
+          "min_rank": 133515,
+          "major_code": "526",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "台州职业技术学院",
+          "min_score": 501,
+          "min_rank": 176836,
+          "major_code": "520",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "绍兴职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "528",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "衢州职业技术学院",
+          "min_score": 502,
+          "min_rank": 175736,
+          "major_code": "502",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "杭州万向职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "507",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖州健康职业学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "501",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "宁波卫生职业技术学院",
+          "min_score": 503,
+          "min_rank": 174335,
+          "major_code": "501",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "浙江药科职业大学",
+          "min_score": 562,
+          "min_rank": 100473,
+          "major_code": "016",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "浙江舟山群岛新区旅游与健康职业学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "504",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "民政职业大学",
+          "min_score": 531,
+          "min_rank": 139195,
+          "major_code": "501",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "邢台医学院",
+          "min_score": 503,
+          "min_rank": 174487,
+          "major_code": "503",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "辽宁理工职业大学",
+          "min_score": 536,
+          "min_rank": 133350,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "长春医学高等专科学校",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "503",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海城建职业学院",
+          "min_score": 527,
+          "min_rank": 145250,
+          "major_code": "524",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海建桥学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "504",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海中侨职业技术大学",
+          "min_score": 542,
+          "min_rank": 125944,
+          "major_code": "016",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海南湖职业技术学院",
+          "min_score": 503,
+          "min_rank": 173887,
+          "major_code": "501",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江苏食品药品职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "505",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "苏州卫生职业技术学院",
+          "min_score": 530,
+          "min_rank": 140692,
+          "major_code": "501",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "徐州生物工程职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "501",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江苏护理职业学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "501",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江苏卫生健康职业学院",
+          "min_score": 502,
+          "min_rank": 175101,
+          "major_code": "504",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江苏医药职业学院",
+          "min_score": 503,
+          "min_rank": 173684,
+          "major_code": "503",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "安徽第二医学院",
+          "min_score": 519,
+          "min_rank": 155163,
+          "major_code": "516",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "安徽中医药高等专科学校",
+          "min_score": 501,
+          "min_rank": 176597,
+          "major_code": "514",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "合肥职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "503",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "淮北职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "502",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "淮南联合大学",
+          "min_score": 517,
+          "min_rank": 157411,
+          "major_code": "510",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "铜陵职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "503",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "抚州医药学院",
+          "min_score": 496,
+          "min_rank": 182325,
+          "major_code": "501",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江西医学高等专科学校",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "506",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "宜春职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "502",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南昌健康职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "501",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖北职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "505",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖北中医药高等专科学校",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "507",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "海南科技职业大学",
+          "min_score": 509,
+          "min_rank": 167374,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "重庆医药高等专科学校",
+          "min_score": 539,
+          "min_rank": 129986,
+          "major_code": "503",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "成都文理学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "501",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "安顺职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "506",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "六盘水职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "504",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵阳康养职业大学",
+          "min_score": 456,
+          "min_rank": 99154,
+          "major_code": "501",
+          "batch": "本科批"
+        },
+        {
+          "school": "海南科技职业大学",
+          "min_score": 396,
+          "min_rank": 155729,
+          "major_code": "512",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵阳康养职业大学",
+          "min_score": 479,
+          "min_rank": 22725,
+          "major_code": "101",
+          "batch": "本科批"
+        },
+        {
+          "school": "海南科技职业大学",
+          "min_score": 447,
+          "min_rank": 34635,
+          "major_code": "103",
+          "batch": "本科批"
+        },
+        {
+          "school": "金华职业技术大学",
+          "min_score": 489,
+          "min_rank": 19596,
+          "major_code": "104",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海中侨职业技术大学",
+          "min_score": 443,
+          "min_rank": 36320,
+          "major_code": "108",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "贵阳康养职业大学",
+          "min_score": 517,
+          "min_rank": null,
+          "major_code": "501",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "运城职业技术大学",
+          "min_score": 498,
+          "min_rank": null,
+          "major_code": "102",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海中侨职业技术大学",
+          "min_score": 480,
+          "min_rank": null,
+          "major_code": "116",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "贵阳康养职业大学",
+          "min_score": 534,
+          "min_rank": null,
+          "major_code": "100",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

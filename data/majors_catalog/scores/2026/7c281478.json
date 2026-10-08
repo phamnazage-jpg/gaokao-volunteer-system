@@ -1,0 +1,454 @@
+{
+  "major_name": "智能交互设计",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 60,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "沈阳理工大学",
+          "min_score": null,
+          "min_rank": 61089,
+          "major_code": "49",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "哈尔滨理工大学",
+          "min_score": null,
+          "min_rank": 69569,
+          "major_code": "42",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "江南大学",
+          "min_score": null,
+          "min_rank": 18994,
+          "major_code": "42",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南京艺术学院",
+          "min_score": null,
+          "min_rank": 83043,
+          "major_code": "03",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "齐鲁工业大学",
+          "min_score": null,
+          "min_rank": 83063,
+          "major_code": "1B",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "郑州轻工业大学",
+          "min_score": null,
+          "min_rank": 99450,
+          "major_code": "49",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "湖南理工大学",
+          "min_score": null,
+          "min_rank": 121090,
+          "major_code": "1V",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东工艺美术学院",
+          "min_score": null,
+          "min_rank": 243962,
+          "major_code": "A9",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "三明学院",
+          "min_score": null,
+          "min_rank": 223640,
+          "major_code": "79",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "河北传媒学院",
+          "min_score": null,
+          "min_rank": 292888,
+          "major_code": "74",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "大连艺术学院",
+          "min_score": null,
+          "min_rank": 355198,
+          "major_code": "T4",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "辽宁传媒学院",
+          "min_score": null,
+          "min_rank": 354682,
+          "major_code": "1A",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "潍坊理工学院",
+          "min_score": null,
+          "min_rank": 314834,
+          "major_code": "84",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "天津仁爱学院",
+          "min_score": null,
+          "min_rank": 305652,
+          "major_code": "06",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京服装学院",
+          "min_score": 551,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "哈尔滨理工大学",
+          "min_score": 592,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉首大学",
+          "min_score": 552,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "洛阳理工学院",
+          "min_score": 546,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京艺术学院",
+          "min_score": 578,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "宁波工程学院",
+          "min_score": 565,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "齐鲁工业大学",
+          "min_score": 575,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山东工艺美术学院",
+          "min_score": 531,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "沈阳理工大学",
+          "min_score": 590,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "石家庄学院",
+          "min_score": 533,
+          "min_rank": null,
+          "major_code": "46",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "无锡学院",
+          "min_score": 573,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙大宁波理工学院",
+          "min_score": 565,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "郑州轻工业大学",
+          "min_score": 576,
+          "min_rank": null,
+          "major_code": "21",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "大连工业大学艺术与信息工程学院",
+          "min_score": 470,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "大连东软信息学院",
+          "min_score": 452,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "大连艺术学院",
+          "min_score": 444,
+          "min_rank": null,
+          "major_code": "18",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "哈尔滨石油学院",
+          "min_score": 444,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北传媒学院",
+          "min_score": 480,
+          "min_rank": null,
+          "major_code": "31",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北美术学院",
+          "min_score": 446,
+          "min_rank": null,
+          "major_code": "21",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "辽宁传媒学院",
+          "min_score": 447,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "天津仁爱学院",
+          "min_score": 457,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西京学院",
+          "min_score": 507,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "郑州升达经贸管理学院",
+          "min_score": 491,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙大宁波理工学院",
+          "min_score": 572,
+          "min_rank": 87120,
+          "major_code": "032",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "宁波工程学院",
+          "min_score": 559,
+          "min_rank": 103464,
+          "major_code": "041",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "天津仁爱学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "哈尔滨理工大学",
+          "min_score": 576,
+          "min_rank": 82140,
+          "major_code": "016",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江南大学",
+          "min_score": 646,
+          "min_rank": 14509,
+          "major_code": "036",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京艺术学院",
+          "min_score": 605,
+          "min_rank": 48597,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "三明学院",
+          "min_score": 543,
+          "min_rank": 123678,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "山东工艺美术学院",
+          "min_score": 531,
+          "min_rank": 139844,
+          "major_code": "022",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "齐鲁工业大学",
+          "min_score": 568,
+          "min_rank": 92960,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "郑州轻工业大学",
+          "min_score": 558,
+          "min_rank": 104836,
+          "major_code": "017",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "吉首大学",
+          "min_score": 541,
+          "min_rank": 126478,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京服装学院",
+          "min_score": 497,
+          "min_rank": 63206,
+          "major_code": "504",
+          "batch": "本科批"
+        },
+        {
+          "school": "哈尔滨石油学院",
+          "min_score": 403,
+          "min_rank": 150101,
+          "major_code": "511",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖北汽车工业学院",
+          "min_score": 516,
+          "min_rank": 50074,
+          "major_code": "529",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖南理工大学",
+          "min_score": 538,
+          "min_rank": 37162,
+          "major_code": "514",
+          "batch": "本科批"
+        },
+        {
+          "school": "江苏师范大学",
+          "min_score": 541,
+          "min_rank": 35244,
+          "major_code": "525",
+          "batch": "本科批"
+        },
+        {
+          "school": "宁波工程学院",
+          "min_score": 514,
+          "min_rank": 51803,
+          "major_code": "524",
+          "batch": "本科批"
+        },
+        {
+          "school": "三明学院",
+          "min_score": 480,
+          "min_rank": 77309,
+          "major_code": "529",
+          "batch": "本科批"
+        },
+        {
+          "school": "沈阳理工大学",
+          "min_score": 533,
+          "min_rank": 39989,
+          "major_code": "537",
+          "batch": "本科批"
+        },
+        {
+          "school": "天津仁爱学院",
+          "min_score": 397,
+          "min_rank": 155615,
+          "major_code": "516",
+          "batch": "本科批"
+        },
+        {
+          "school": "浙大宁波理工学院",
+          "min_score": 523,
+          "min_rank": 45772,
+          "major_code": "513",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "江南大学",
+          "min_score": 610,
+          "min_rank": null,
+          "major_code": "542",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京艺术学院",
+          "min_score": 555,
+          "min_rank": null,
+          "major_code": "503",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "major_name": "地理科学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.87,
+    "avg_salary": 8000,
+    "salary_p25": 5200,
+    "salary_p50": 7000,
+    "salary_p75": 10500,
+    "salary_p90": 15500,
+    "job_match_rate": 0.65,
+    "satisfaction": 3.5,
+    "unemployment_rate": 0.055,
+    "further_study_rate": 0.28
+  },
+  "top_industries": [
+    {
+      "industry": "教育",
+      "ratio": 0.35
+    },
+    {
+      "industry": "GIS/遥感",
+      "ratio": 0.2
+    },
+    {
+      "industry": "国土/规划",
+      "ratio": 0.15
+    }
+  ],
+  "top_employers": [
+    "各地中小学",
+    "超图软件",
+    "中地数码",
+    "自然资源局",
+    "高校"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.18
+    },
+    {
+      "city": "武汉",
+      "ratio": 0.1
+    },
+    {
+      "city": "广州",
+      "ratio": 0.08
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "地理教师",
+      "avg_salary": 7500,
+      "growth": "助教→讲师→高级"
+    },
+    {
+      "title": "GIS工程师",
+      "avg_salary": 11000,
+      "growth": "开发→高级→项目经理"
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+{
+  "major_name": "数据科学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 60,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京物资学院",
+          "min_score": null,
+          "min_rank": 100936,
+          "major_code": "30",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山西财经大学",
+          "min_score": null,
+          "min_rank": 132012,
+          "major_code": "55",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "东北财经大学",
+          "min_score": null,
+          "min_rank": 44853,
+          "major_code": "25",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "东北师范大学",
+          "min_score": null,
+          "min_rank": 27192,
+          "major_code": "BC",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "吉林财经大学",
+          "min_score": null,
+          "min_rank": 145389,
+          "major_code": "B6",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "福建师范大学",
+          "min_score": null,
+          "min_rank": 80789,
+          "major_code": "35",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "江西财经大学",
+          "min_score": null,
+          "min_rank": 58044,
+          "major_code": "53",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "曲阜师范大学",
+          "min_score": null,
+          "min_rank": 126870,
+          "major_code": "E6",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东财经大学",
+          "min_score": null,
+          "min_rank": 83672,
+          "major_code": "12",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "郑州轻工业大学",
+          "min_score": null,
+          "min_rank": 116941,
+          "major_code": "53",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中南民族大学",
+          "min_score": null,
+          "min_rank": 88299,
+          "major_code": "28",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "河北经贸大学",
+          "min_score": null,
+          "min_rank": 125455,
+          "major_code": "57",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "湖南第一师范学院",
+          "min_score": null,
+          "min_rank": 192145,
+          "major_code": "70",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东财经大学燕山学院",
+          "min_score": null,
+          "min_rank": 288055,
+          "major_code": "0T",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "赣南师范大学科技学院",
+          "min_score": null,
+          "min_rank": 283269,
+          "major_code": "15",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "齐鲁师范学院",
+          "min_score": null,
+          "min_rank": 228500,
+          "major_code": "24",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京物资学院",
+          "min_score": 581,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "东北财经大学",
+          "min_score": 596,
+          "min_rank": null,
+          "major_code": "28",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "对外经济贸易大学",
+          "min_score": 634,
+          "min_rank": null,
+          "major_code": "27",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "广西财经学院",
+          "min_score": 513,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北经贸大学",
+          "min_score": 557,
+          "min_rank": null,
+          "major_code": "53",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湖南第一师范学院",
+          "min_score": 555,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉林财经大学",
+          "min_score": 564,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "江苏科技大学",
+          "min_score": 580,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "江西财经大学",
+          "min_score": 589,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "曲阜师范大学",
+          "min_score": 564,
+          "min_rank": null,
+          "major_code": "22",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山西财经大学",
+          "min_score": 579,
+          "min_rank": null,
+          "major_code": "44",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山西大学",
+          "min_score": 594,
+          "min_rank": null,
+          "major_code": "25",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "郑州轻工业大学",
+          "min_score": 567,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中南民族大学",
+          "min_score": 575,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "江西财经大学现代经济管理学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中南林业科技大学涉外学院",
+          "min_score": 490,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙江越秀外国语学院",
+          "min_score": 450,
+          "min_rank": null,
+          "major_code": "27",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江越秀外国语学院",
+          "min_score": 507,
+          "min_rank": 169804,
+          "major_code": "026",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "河北经贸大学",
+          "min_score": 531,
+          "min_rank": 138943,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "东北财经大学",
+          "min_score": 603,
+          "min_rank": 50760,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "吉林财经大学",
+          "min_score": 554,
+          "min_rank": 110057,
+          "major_code": "025",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 621,
+          "min_rank": 32619,
+          "major_code": "026",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海师范大学天华学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江西财经大学现代经济管理学院",
+          "min_score": 505,
+          "min_rank": 171159,
+          "major_code": "019",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南昌应用技术师范学院",
+          "min_score": 507,
+          "min_rank": 168885,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "山东财经大学",
+          "min_score": 577,
+          "min_rank": 81386,
+          "major_code": "020",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "中南民族大学",
+          "min_score": 567,
+          "min_rank": 93508,
+          "major_code": "015",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖南第一师范学院",
+          "min_score": 559,
+          "min_rank": 104096,
+          "major_code": "015",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "福建师范大学",
+          "min_score": 546,
+          "min_rank": 32614,
+          "major_code": "525",
+          "batch": "本科批"
+        },
+        {
+          "school": "广西财经学院",
+          "min_score": 497,
+          "min_rank": 63649,
+          "major_code": "504",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州财经大学",
+          "min_score": 511,
+          "min_rank": 53419,
+          "major_code": "538",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州商学院",
+          "min_score": 460,
+          "min_rank": 95211,
+          "major_code": "533",
+          "batch": "本科批"
+        },
+        {
+          "school": "哈尔滨师范大学",
+          "min_score": 478,
+          "min_rank": 78699,
+          "major_code": "522",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖南第一师范学院",
+          "min_score": 526,
+          "min_rank": 43885,
+          "major_code": "507",
+          "batch": "本科批"
+        },
+        {
+          "school": "江苏第二师范学院",
+          "min_score": 498,
+          "min_rank": 62506,
+          "major_code": "516",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京审计大学",
+          "min_score": 569,
+          "min_rank": 22360,
+          "major_code": "528",
+          "batch": "本科批"
+        },
+        {
+          "school": "山东财经大学",
+          "min_score": 546,
+          "min_rank": 32508,
+          "major_code": "522",
+          "batch": "本科批"
+        },
+        {
+          "school": "山西财经大学",
+          "min_score": 501,
+          "min_rank": 60249,
+          "major_code": "526",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 554,
+          "min_rank": 28991,
+          "major_code": "522",
+          "batch": "本科批"
+        },
+        {
+          "school": "中南民族大学",
+          "min_score": 543,
+          "min_rank": 34428,
+          "major_code": "520",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "对外经济贸易大学",
+          "min_score": 622,
+          "min_rank": null,
+          "major_code": "540",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "北京物资学院",
+          "min_score": 529,
+          "min_rank": null,
+          "major_code": "530",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "江西财经大学",
+          "min_score": 575,
+          "min_rank": null,
+          "major_code": "553",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湖南第一师范学院",
+          "min_score": 544,
+          "min_rank": null,
+          "major_code": "570",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}
