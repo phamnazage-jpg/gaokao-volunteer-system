@@ -1,6 +1,6 @@
 {
   "year": 2024,
-  "version": "2024.6",
+  "version": "2024.7",
   "coverage_mode": "official_full",
   "source": "教育部普通高等学校本科专业目录（2023年整理，2024版）",
   "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
@@ -7180,7 +7180,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养城乡规划与区域发展的规划人才",
+      "core_courses": [
+        "城市规划原理",
+        "城市设计",
+        "区域规划",
+        "交通规划",
+        "GIS"
+      ],
+      "employment": [
+        "城市规划师",
+        "国土规划",
+        "景观设计",
+        "房地产策划"
+      ]
     },
     {
       "code": "082803",
@@ -7193,7 +7207,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养风景园林设计与生态修复的人才",
+      "core_courses": [
+        "园林设计",
+        "景观生态",
+        "植物学",
+        "园林工程",
+        "园林史"
+      ],
+      "employment": [
+        "景观设计师",
+        "园林工程",
+        "生态修复",
+        "公园规划"
+      ]
     },
     {
       "code": "082804T",
@@ -7232,7 +7260,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养历史建筑保护与修复的技术人才",
+      "core_courses": [
+        "建筑历史",
+        "建筑修复",
+        "保护技术",
+        "测绘",
+        "古建保护"
+      ],
+      "employment": [
+        "古建修复",
+        "文物保护",
+        "建筑测绘",
+        "文化遗产"
+      ]
     },
     {
       "code": "082807T",
@@ -7245,7 +7287,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养智慧建筑与绿色建筑的技术人才",
+      "core_courses": [
+        "绿色建筑",
+        "建筑节能",
+        "智能建筑",
+        "建筑环境",
+        "可持续设计"
+      ],
+      "employment": [
+        "绿色建筑",
+        "建筑节能",
+        "智慧建筑",
+        "LEED认证"
+      ]
     },
     {
       "code": "082901",
@@ -7258,7 +7314,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养安全科学与工程的安全管理人才",
+      "core_courses": [
+        "安全工程学",
+        "安全系统工程",
+        "防火防爆",
+        "安全管理",
+        "职业卫生"
+      ],
+      "employment": [
+        "安全工程师",
+        "安全管理",
+        "消防工程",
+        "安全评价"
+      ]
     },
     {
       "code": "082902T",
@@ -7310,7 +7380,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养生物工程与生物制造的技术人才",
+      "core_courses": [
+        "生物化学",
+        "微生物学",
+        "发酵工程",
+        "生物分离",
+        "基因工程"
+      ],
+      "employment": [
+        "生物制药",
+        "发酵工程",
+        "生物制造",
+        "基因检测"
+      ]
     },
     {
       "code": "083002T",
@@ -7362,7 +7446,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "国家控制布点",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养消防工程与应急管理的技术人才",
+      "core_courses": [
+        "消防工程",
+        "火灾科学",
+        "消防法规",
+        "灭火技术",
+        "应急管理"
+      ],
+      "employment": [
+        "消防工程师",
+        "应急管理",
+        "消防设计",
+        "安全评估"
+      ]
     },
     {
       "code": "090101",
@@ -7402,7 +7500,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养种子科学与种业技术的人才",
+      "core_courses": [
+        "种子学",
+        "种子检验",
+        "种子加工",
+        "种业管理",
+        "遗传育种"
+      ],
+      "employment": [
+        "种业研发",
+        "种子检验",
+        "农业技术",
+        "种业管理"
+      ]
     },
     {
       "code": "090103",
@@ -7415,7 +7527,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养植物保护与病虫害防治的人才",
+      "core_courses": [
+        "植物病理学",
+        "农业昆虫学",
+        "农药学",
+        "生物防治",
+        "植物检疫"
+      ],
+      "employment": [
+        "植保技术",
+        "农药研发",
+        "农业推广",
+        "植物检疫"
+      ]
     },
     {
       "code": "090104",
@@ -7428,7 +7554,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养设施农业与园艺技术的人才",
+      "core_courses": [
+        "设施园艺",
+        "无土栽培",
+        "温室工程",
+        "园艺植物",
+        "农业生态"
+      ],
+      "employment": [
+        "设施农业",
+        "园艺技术",
+        "农业工程",
+        "温室设计"
+      ]
     },
     {
       "code": "090105",
