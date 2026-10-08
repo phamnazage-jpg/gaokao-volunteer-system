@@ -1,0 +1,263 @@
+{
+  "name": "长春电子科技学院",
+  "provinces": [
+    "北京",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 27,
+  "majors": [
+    {
+      "name": "会计学",
+      "codes": [
+        "04",
+        "101"
+      ],
+      "min_score": 494,
+      "min_rank": 37422
+    },
+    {
+      "name": "光电信息科学与工程",
+      "codes": [
+        "019",
+        "020",
+        "15",
+        "16",
+        "501",
+        "505"
+      ],
+      "min_score": 494,
+      "min_rank": 147444
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "009"
+      ],
+      "min_score": 515,
+      "min_rank": 160115
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "010"
+      ],
+      "min_score": 513,
+      "min_rank": 162423
+    },
+    {
+      "name": "广告学",
+      "codes": [
+        "013",
+        "03"
+      ],
+      "min_score": 512,
+      "min_rank": 163193
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "23"
+      ],
+      "min_score": 456,
+      "min_rank": null
+    },
+    {
+      "name": "新能源科学与工程",
+      "codes": [
+        "10"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "07"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "智能感知工程",
+      "codes": [
+        "09"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "服装设计与工程",
+      "codes": [
+        "014"
+      ],
+      "min_score": 515,
+      "min_rank": 159561
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "008",
+        "06"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "007",
+        "05",
+        "17",
+        "502"
+      ],
+      "min_score": 494,
+      "min_rank": 140739
+    },
+    {
+      "name": "汉语国际教育",
+      "codes": [
+        "018",
+        "02"
+      ],
+      "min_score": 515,
+      "min_rank": 159682
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "01",
+        "102"
+      ],
+      "min_score": 498,
+      "min_rank": 32041
+    },
+    {
+      "name": "测控技术与仪器",
+      "codes": [
+        "08"
+      ],
+      "min_score": 460,
+      "min_rank": null
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "011"
+      ],
+      "min_score": 513,
+      "min_rank": 161727
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "22"
+      ],
+      "min_score": 465,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "002",
+        "12"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息科学与技术",
+      "codes": [
+        "17"
+      ],
+      "min_score": 470,
+      "min_rank": null
+    },
+    {
+      "name": "电子科学与技术",
+      "codes": [
+        "13"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "003",
+        "09",
+        "11",
+        "503",
+        "509"
+      ],
+      "min_score": 494,
+      "min_rank": 131328
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "18"
+      ],
+      "min_score": 465,
+      "min_rank": null
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "017"
+      ],
+      "min_score": 514,
+      "min_rank": 161267
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "005",
+        "13",
+        "20",
+        "504"
+      ],
+      "min_score": 494,
+      "min_rank": 141927
+    },
+    {
+      "name": "轨道交通信号与控制",
+      "codes": [
+        "004",
+        "19"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "006",
+        "21",
+        "514"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "14"
+      ],
+      "min_score": 444,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

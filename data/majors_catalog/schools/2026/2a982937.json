@@ -1,0 +1,31 @@
+{
+  "name": "四川警察学院",
+  "provinces": [
+    "山西",
+    "广西",
+    "江苏",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆"
+  ],
+  "major_count": 1,
+  "majors": [
+    {
+      "name": "法学",
+      "codes": [
+        "001",
+        "100",
+        "101",
+        "501"
+      ],
+      "min_score": 597,
+      "min_rank": 5755
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

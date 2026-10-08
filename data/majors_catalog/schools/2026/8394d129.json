@@ -1,0 +1,35 @@
+{
+  "name": "铜陵职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 3,
+  "majors": [
+    {
+      "name": "医学影像技术",
+      "codes": [
+        "506"
+      ],
+      "min_score": 496,
+      "min_rank": 182141
+    },
+    {
+      "name": "护理",
+      "codes": [
+        "503"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "504"
+      ],
+      "min_score": 553,
+      "min_rank": 111812
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

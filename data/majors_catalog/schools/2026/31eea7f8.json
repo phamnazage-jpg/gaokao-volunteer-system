@@ -1,0 +1,154 @@
+{
+  "name": "桂林师范学院",
+  "provinces": [
+    "山东",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州"
+  ],
+  "major_count": 16,
+  "majors": [
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "504"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "传播与策划",
+      "codes": [
+        "511"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "商务英语",
+      "codes": [
+        "509"
+      ],
+      "min_score": 499,
+      "min_rank": 178484
+    },
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "503"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育(师范类)",
+      "codes": [
+        "101"
+      ],
+      "min_score": 488,
+      "min_rank": 19937
+    },
+    {
+      "name": "小学教育",
+      "codes": [
+        "01"
+      ],
+      "min_score": 533,
+      "min_rank": null
+    },
+    {
+      "name": "应用化学",
+      "codes": [
+        "004",
+        "H1"
+      ],
+      "min_score": 510,
+      "min_rank": 165597
+    },
+    {
+      "name": "心理健康教育(师范)",
+      "codes": [
+        "507"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "11"
+      ],
+      "min_score": 500,
+      "min_rank": null
+    },
+    {
+      "name": "早期教育(师范)",
+      "codes": [
+        "508"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "102",
+        "W1"
+      ],
+      "min_score": 505,
+      "min_rank": 14996
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "003",
+        "103",
+        "G1"
+      ],
+      "min_score": 562,
+      "min_rank": 19697
+    },
+    {
+      "name": "科学教育(师范)",
+      "codes": [
+        "005"
+      ],
+      "min_score": 561,
+      "min_rank": 101787
+    },
+    {
+      "name": "科学教育(师范类)",
+      "codes": [
+        "501",
+        "X1"
+      ],
+      "min_score": 479,
+      "min_rank": 77948
+    },
+    {
+      "name": "计算机网络技术",
+      "codes": [
+        "510"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "食品营养与健康",
+      "codes": [
+        "506"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

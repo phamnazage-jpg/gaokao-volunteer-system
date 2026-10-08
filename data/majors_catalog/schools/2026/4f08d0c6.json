@@ -1,0 +1,274 @@
+{
+  "name": "南京工业大学浦江学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 28,
+  "majors": [
+    {
+      "name": "交通工程",
+      "codes": [
+        "07"
+      ],
+      "min_score": 501,
+      "min_rank": null
+    },
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "013",
+        "20"
+      ],
+      "min_score": 563,
+      "min_rank": 99472
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "011"
+      ],
+      "min_score": 541,
+      "min_rank": 126657
+    },
+    {
+      "name": "国际税收",
+      "codes": [
+        "018",
+        "03",
+        "528"
+      ],
+      "min_score": 554,
+      "min_rank": 110250
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "012"
+      ],
+      "min_score": 563,
+      "min_rank": 99111
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "007",
+        "06",
+        "10",
+        "510"
+      ],
+      "min_score": 508,
+      "min_rank": 167519
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "016",
+        "08",
+        "102",
+        "123"
+      ],
+      "min_score": 562,
+      "min_rank": 29107
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "010"
+      ],
+      "min_score": 519,
+      "min_rank": 154246
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "014",
+        "103"
+      ],
+      "min_score": 554,
+      "min_rank": 31529
+    },
+    {
+      "name": "建筑学",
+      "codes": [
+        "006",
+        "09"
+      ],
+      "min_score": 506,
+      "min_rank": 170182
+    },
+    {
+      "name": "建筑环境与能源应用工程",
+      "codes": [
+        "008",
+        "11"
+      ],
+      "min_score": 510,
+      "min_rank": 165259
+    },
+    {
+      "name": "慈善管理",
+      "codes": [
+        "017",
+        "104",
+        "127",
+        "27"
+      ],
+      "min_score": 546,
+      "min_rank": 33844
+    },
+    {
+      "name": "新能源汽车工程",
+      "codes": [
+        "04"
+      ],
+      "min_score": 511,
+      "min_rank": null
+    },
+    {
+      "name": "日语",
+      "codes": [
+        "021",
+        "33"
+      ],
+      "min_score": 546,
+      "min_rank": 120894
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "005"
+      ],
+      "min_score": 533,
+      "min_rank": 136511
+    },
+    {
+      "name": "机械工程",
+      "codes": [
+        "001",
+        "01",
+        "501"
+      ],
+      "min_score": 542,
+      "min_rank": 124977
+    },
+    {
+      "name": "泰语",
+      "codes": [
+        "107"
+      ],
+      "min_score": 442,
+      "min_rank": 36566
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "002",
+        "502"
+      ],
+      "min_score": 535,
+      "min_rank": 133990
+    },
+    {
+      "name": "税收学",
+      "codes": [
+        "01"
+      ],
+      "min_score": 531,
+      "min_rank": null
+    },
+    {
+      "name": "给排水科学与工程",
+      "codes": [
+        "009",
+        "512"
+      ],
+      "min_score": 512,
+      "min_rank": 163425
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "003",
+        "05",
+        "503"
+      ],
+      "min_score": 533,
+      "min_rank": 136795
+    },
+    {
+      "name": "行政管理",
+      "codes": [
+        "106"
+      ],
+      "min_score": 458,
+      "min_rank": 30421
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "516"
+      ],
+      "min_score": 478,
+      "min_rank": null
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "015",
+        "101"
+      ],
+      "min_score": 567,
+      "min_rank": 25575
+    },
+    {
+      "name": "轨道交通信号与控制",
+      "codes": [
+        "004"
+      ],
+      "min_score": 528,
+      "min_rank": 143226
+    },
+    {
+      "name": "酒店管理",
+      "codes": [
+        "02",
+        "105",
+        "129"
+      ],
+      "min_score": 517,
+      "min_rank": 35053
+    },
+    {
+      "name": "酒店管理(中外合作办学)",
+      "codes": [
+        "020"
+      ],
+      "min_score": 532,
+      "min_rank": 138780
+    },
+    {
+      "name": "食品科学与工程",
+      "codes": [
+        "019",
+        "30"
+      ],
+      "min_score": 516,
+      "min_rank": 157792
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

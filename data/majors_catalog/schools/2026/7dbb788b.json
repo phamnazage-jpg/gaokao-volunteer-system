@@ -1,0 +1,67 @@
+{
+  "name": "江西生物科技职业学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 7,
+  "majors": [
+    {
+      "name": "动漫制作技术",
+      "codes": [
+        "510"
+      ],
+      "min_score": 534,
+      "min_rank": 135883
+    },
+    {
+      "name": "动物医学",
+      "codes": [
+        "503"
+      ],
+      "min_score": 541,
+      "min_rank": 126967
+    },
+    {
+      "name": "宠物医疗技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 561,
+      "min_rank": 101876
+    },
+    {
+      "name": "水产养殖技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 512,
+      "min_rank": 162946
+    },
+    {
+      "name": "畜牧兽医",
+      "codes": [
+        "501"
+      ],
+      "min_score": 527,
+      "min_rank": 145222
+    },
+    {
+      "name": "软件技术",
+      "codes": [
+        "509"
+      ],
+      "min_score": 496,
+      "min_rank": 181865
+    },
+    {
+      "name": "食品营养与健康",
+      "codes": [
+        "505"
+      ],
+      "min_score": 546,
+      "min_rank": 120918
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

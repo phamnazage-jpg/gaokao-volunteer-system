@@ -1,0 +1,27 @@
+{
+  "name": "陕西交通职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "电力储能应用技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 523,
+      "min_rank": 149580
+    },
+    {
+      "name": "铁道工程技术",
+      "codes": [
+        "506"
+      ],
+      "min_score": 495,
+      "min_rank": 183155
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

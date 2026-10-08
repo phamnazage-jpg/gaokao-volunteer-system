@@ -1,0 +1,137 @@
+{
+  "name": "福建师范大学协和学院",
+  "provinces": [
+    "安徽",
+    "山西",
+    "广东",
+    "广西",
+    "浙江",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆"
+  ],
+  "major_count": 13,
+  "majors": [
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "011"
+      ],
+      "min_score": 547,
+      "min_rank": 119536
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "013",
+        "103",
+        "128"
+      ],
+      "min_score": 547,
+      "min_rank": 29500
+    },
+    {
+      "name": "学前教育(师范类)",
+      "codes": [
+        "101",
+        "102",
+        "504"
+      ],
+      "min_score": 477,
+      "min_rank": 26151
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "010"
+      ],
+      "min_score": 550,
+      "min_rank": 115785
+    },
+    {
+      "name": "广告学",
+      "codes": [
+        "002"
+      ],
+      "min_score": 553,
+      "min_rank": 112174
+    },
+    {
+      "name": "投资学",
+      "codes": [
+        "009"
+      ],
+      "min_score": 543,
+      "min_rank": 123958
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "001",
+        "100",
+        "101",
+        "502"
+      ],
+      "min_score": 560,
+      "min_rank": 21954
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "008",
+        "103",
+        "505"
+      ],
+      "min_score": 560,
+      "min_rank": 102591
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "012"
+      ],
+      "min_score": 546,
+      "min_rank": 120933
+    },
+    {
+      "name": "网络工程",
+      "codes": [
+        "522"
+      ],
+      "min_score": 466,
+      "min_rank": null
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "014",
+        "130"
+      ],
+      "min_score": 551,
+      "min_rank": 114589
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "015",
+        "513"
+      ],
+      "min_score": 547,
+      "min_rank": 119824
+    },
+    {
+      "name": "金融学",
+      "codes": [
+        "016",
+        "104",
+        "510"
+      ],
+      "min_score": 542,
+      "min_rank": 27293
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

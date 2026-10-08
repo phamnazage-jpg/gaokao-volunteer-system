@@ -1,0 +1,251 @@
+{
+  "name": "武汉商学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广西",
+    "河北",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆"
+  ],
+  "major_count": 27,
+  "majors": [
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "108"
+      ],
+      "min_score": 516,
+      "min_rank": 12381
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "08",
+        "512"
+      ],
+      "min_score": 561,
+      "min_rank": 55668
+    },
+    {
+      "name": "会展经济与管理",
+      "codes": [
+        "103"
+      ],
+      "min_score": 496,
+      "min_rank": 17512
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "03",
+        "107",
+        "142"
+      ],
+      "min_score": 572,
+      "min_rank": 9104
+    },
+    {
+      "name": "供应链管理",
+      "codes": [
+        "06",
+        "110"
+      ],
+      "min_score": 561,
+      "min_rank": 16596
+    },
+    {
+      "name": "商务经济学",
+      "codes": [
+        "08",
+        "102"
+      ],
+      "min_score": 504,
+      "min_rank": 15138
+    },
+    {
+      "name": "商务英语",
+      "codes": [
+        "135"
+      ],
+      "min_score": 510,
+      "min_rank": null
+    },
+    {
+      "name": "大数据管理与应用",
+      "codes": [
+        "501"
+      ],
+      "min_score": 509,
+      "min_rank": 55211
+    },
+    {
+      "name": "审计学",
+      "codes": [
+        "05",
+        "106"
+      ],
+      "min_score": 568,
+      "min_rank": 9433
+    },
+    {
+      "name": "建筑环境与能源应用工程",
+      "codes": [
+        "12"
+      ],
+      "min_score": 524,
+      "min_rank": null
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "503"
+      ],
+      "min_score": 498,
+      "min_rank": 62987
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "11",
+        "511"
+      ],
+      "min_score": 560,
+      "min_rank": 53717
+    },
+    {
+      "name": "新能源汽车工程",
+      "codes": [
+        "510"
+      ],
+      "min_score": 516,
+      "min_rank": 50332
+    },
+    {
+      "name": "旅游管理与服务教育",
+      "codes": [
+        "104"
+      ],
+      "min_score": 490,
+      "min_rank": 19202
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "09",
+        "507"
+      ],
+      "min_score": 555,
+      "min_rank": 50416
+    },
+    {
+      "name": "烹饪与营养教育",
+      "codes": [
+        "14",
+        "509"
+      ],
+      "min_score": 514,
+      "min_rank": 78258
+    },
+    {
+      "name": "物联网工程(智能系统方向)",
+      "codes": [
+        "506"
+      ],
+      "min_score": 511,
+      "min_rank": 53798
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "07",
+        "109"
+      ],
+      "min_score": 559,
+      "min_rank": 16736
+    },
+    {
+      "name": "税收学",
+      "codes": [
+        "01",
+        "101"
+      ],
+      "min_score": 564,
+      "min_rank": 9995
+    },
+    {
+      "name": "经济与金融",
+      "codes": [
+        "02",
+        "07"
+      ],
+      "min_score": 561,
+      "min_rank": 134206
+    },
+    {
+      "name": "经济统计学",
+      "codes": [
+        "502"
+      ],
+      "min_score": 505,
+      "min_rank": 57770
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "04",
+        "140"
+      ],
+      "min_score": 567,
+      "min_rank": null
+    },
+    {
+      "name": "车辆工程",
+      "codes": [
+        "504"
+      ],
+      "min_score": 507,
+      "min_rank": 56281
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "10"
+      ],
+      "min_score": 565,
+      "min_rank": null
+    },
+    {
+      "name": "酒店管理",
+      "codes": [
+        "105"
+      ],
+      "min_score": 489,
+      "min_rank": 19686
+    },
+    {
+      "name": "食品科学与工程",
+      "codes": [
+        "13",
+        "508"
+      ],
+      "min_score": 539,
+      "min_rank": 72216
+    },
+    {
+      "name": "食品质量与安全",
+      "codes": [
+        "505"
+      ],
+      "min_score": 484,
+      "min_rank": 73365
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

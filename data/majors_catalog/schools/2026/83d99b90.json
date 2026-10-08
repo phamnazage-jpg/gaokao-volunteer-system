@@ -1,0 +1,113 @@
+{
+  "name": "安徽职业技术大学",
+  "provinces": [
+    "安徽",
+    "河北",
+    "浙江",
+    "湖北",
+    "重庆"
+  ],
+  "major_count": 12,
+  "majors": [
+    {
+      "name": "人工智能工程技术",
+      "codes": [
+        "07"
+      ],
+      "min_score": 531,
+      "min_rank": null
+    },
+    {
+      "name": "信息安全技术应用",
+      "codes": [
+        "501"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "全媒体电商运营",
+      "codes": [
+        "01",
+        "109"
+      ],
+      "min_score": 533,
+      "min_rank": null
+    },
+    {
+      "name": "化工智能制造工程技术",
+      "codes": [
+        "508"
+      ],
+      "min_score": 478,
+      "min_rank": null
+    },
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "503"
+      ],
+      "min_score": 497,
+      "min_rank": 180749
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "111"
+      ],
+      "min_score": 486,
+      "min_rank": null
+    },
+    {
+      "name": "智慧社区管理",
+      "codes": [
+        "02"
+      ],
+      "min_score": 525,
+      "min_rank": null
+    },
+    {
+      "name": "智能制造工程技术",
+      "codes": [
+        "06"
+      ],
+      "min_score": 531,
+      "min_rank": null
+    },
+    {
+      "name": "智能建造工程",
+      "codes": [
+        "506"
+      ],
+      "min_score": 476,
+      "min_rank": null
+    },
+    {
+      "name": "生态环境工程技术",
+      "codes": [
+        "05",
+        "507"
+      ],
+      "min_score": 506,
+      "min_rank": null
+    },
+    {
+      "name": "酒店管理与数字化运营",
+      "codes": [
+        "505"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "集成电路工程技术",
+      "codes": [
+        "505"
+      ],
+      "min_score": 479,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

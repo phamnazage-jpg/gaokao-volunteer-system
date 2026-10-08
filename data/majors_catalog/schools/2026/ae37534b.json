@@ -1,0 +1,35 @@
+{
+  "name": "天津滨海职业学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 3,
+  "majors": [
+    {
+      "name": "电子信息工程技术",
+      "codes": [
+        "506"
+      ],
+      "min_score": 546,
+      "min_rank": 120155
+    },
+    {
+      "name": "电气自动化技术",
+      "codes": [
+        "505"
+      ],
+      "min_score": 499,
+      "min_rank": 178295
+    },
+    {
+      "name": "计算机网络技术",
+      "codes": [
+        "509"
+      ],
+      "min_score": 516,
+      "min_rank": 158765
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

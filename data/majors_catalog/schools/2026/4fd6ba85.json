@@ -1,0 +1,75 @@
+{
+  "name": "四川建筑职业技术大学",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广西",
+    "浙江",
+    "湖北",
+    "重庆"
+  ],
+  "major_count": 7,
+  "majors": [
+    {
+      "name": "城市地下工程",
+      "codes": [
+        "563",
+        "63"
+      ],
+      "min_score": 473,
+      "min_rank": 264983
+    },
+    {
+      "name": "工程造价",
+      "codes": [
+        "502"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "建筑电气与智能化工程",
+      "codes": [
+        "565",
+        "65"
+      ],
+      "min_score": 476,
+      "min_rank": 258944
+    },
+    {
+      "name": "建设工程管理",
+      "codes": [
+        "561"
+      ],
+      "min_score": 474,
+      "min_rank": null
+    },
+    {
+      "name": "智能建造工程",
+      "codes": [
+        "560"
+      ],
+      "min_score": 475,
+      "min_rank": null
+    },
+    {
+      "name": "道路与桥梁工程",
+      "codes": [
+        "564"
+      ],
+      "min_score": 474,
+      "min_rank": null
+    },
+    {
+      "name": "高速铁路工程",
+      "codes": [
+        "562"
+      ],
+      "min_score": 479,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

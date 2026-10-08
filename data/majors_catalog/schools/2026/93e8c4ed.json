@@ -1,0 +1,27 @@
+{
+  "name": "保定电力职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "供用电技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 510,
+      "min_rank": 166182
+    },
+    {
+      "name": "发电厂及电力系统",
+      "codes": [
+        "501"
+      ],
+      "min_score": 494,
+      "min_rank": 184722
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

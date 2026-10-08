@@ -1,0 +1,30 @@
+{
+  "name": "西安戏剧学院",
+  "provinces": [
+    "山东",
+    "河北"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "戏剧影视文学",
+      "codes": [
+        "02",
+        "08"
+      ],
+      "min_score": 533,
+      "min_rank": 202163
+    },
+    {
+      "name": "非物质文化遗产保护",
+      "codes": [
+        "01",
+        "07"
+      ],
+      "min_score": 537,
+      "min_rank": 189312
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

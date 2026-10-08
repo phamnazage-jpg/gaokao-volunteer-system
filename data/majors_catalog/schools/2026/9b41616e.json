@@ -1,0 +1,43 @@
+{
+  "name": "安徽警官职业学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 4,
+  "majors": [
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "503"
+      ],
+      "min_score": 518,
+      "min_rank": 155835
+    },
+    {
+      "name": "心理咨询",
+      "codes": [
+        "502"
+      ],
+      "min_score": 496,
+      "min_rank": 181697
+    },
+    {
+      "name": "法律事务",
+      "codes": [
+        "501"
+      ],
+      "min_score": 498,
+      "min_rank": 179828
+    },
+    {
+      "name": "计算机网络技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 494,
+      "min_rank": 184399
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

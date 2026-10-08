@@ -1,0 +1,142 @@
+{
+  "name": "哈尔滨广厦学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "江苏",
+    "河北",
+    "贵州",
+    "黑龙江"
+  ],
+  "major_count": 13,
+  "majors": [
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "08",
+        "23",
+        "505"
+      ],
+      "min_score": 485,
+      "min_rank": 155713
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "17",
+        "507"
+      ],
+      "min_score": 443,
+      "min_rank": 153634
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "06",
+        "105",
+        "21",
+        "504"
+      ],
+      "min_score": 495,
+      "min_rank": 36767
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "01"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育(师范类)",
+      "codes": [
+        "101",
+        "501"
+      ],
+      "min_score": 441,
+      "min_rank": 36887
+    },
+    {
+      "name": "审计学",
+      "codes": [
+        "09",
+        "24"
+      ],
+      "min_score": 495,
+      "min_rank": null
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "05",
+        "14",
+        "503"
+      ],
+      "min_score": 485,
+      "min_rank": 147940
+    },
+    {
+      "name": "数字人文",
+      "codes": [
+        "04",
+        "103"
+      ],
+      "min_score": 485,
+      "min_rank": 26448
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "03",
+        "04",
+        "102",
+        "13",
+        "502"
+      ],
+      "min_score": 493,
+      "min_rank": 37648
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "15",
+        "506"
+      ],
+      "min_score": 452,
+      "min_rank": 150060
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "10",
+        "18",
+        "508"
+      ],
+      "min_score": 445,
+      "min_rank": 151895
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "07",
+        "22"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "19",
+        "509"
+      ],
+      "min_score": 462,
+      "min_rank": 151295
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

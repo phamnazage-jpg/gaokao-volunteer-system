@@ -1,0 +1,203 @@
+{
+  "name": "宿迁学院",
+  "provinces": [
+    "上海",
+    "安徽",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "浙江",
+    "贵州"
+  ],
+  "major_count": 21,
+  "majors": [
+    {
+      "name": "交通工程",
+      "codes": [
+        "013",
+        "512"
+      ],
+      "min_score": 553,
+      "min_rank": 75350
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "004",
+        "105"
+      ],
+      "min_score": 578,
+      "min_rank": 12021
+    },
+    {
+      "name": "园林",
+      "codes": [
+        "514"
+      ],
+      "min_score": 452,
+      "min_rank": 102408
+    },
+    {
+      "name": "土木工程(创新班)",
+      "codes": [
+        "018",
+        "513"
+      ],
+      "min_score": 532,
+      "min_rank": 96117
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "014",
+        "501"
+      ],
+      "min_score": 545,
+      "min_rank": 84525
+    },
+    {
+      "name": "新能源汽车工程",
+      "codes": [
+        "510"
+      ],
+      "min_score": 507,
+      "min_rank": 56376
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "009",
+        "505"
+      ],
+      "min_score": 555,
+      "min_rank": 58266
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "008",
+        "504"
+      ],
+      "min_score": 561,
+      "min_rank": 54805
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "006",
+        "506"
+      ],
+      "min_score": 567,
+      "min_rank": 49630
+    },
+    {
+      "name": "材料成型及控制工程",
+      "codes": [
+        "007",
+        "509"
+      ],
+      "min_score": 549,
+      "min_rank": 72608
+    },
+    {
+      "name": "材料科学与工程",
+      "codes": [
+        "011",
+        "508"
+      ],
+      "min_score": 549,
+      "min_rank": 70032
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "015",
+        "102"
+      ],
+      "min_score": 577,
+      "min_rank": 11300
+    },
+    {
+      "name": "测绘工程",
+      "codes": [
+        "012",
+        "503"
+      ],
+      "min_score": 544,
+      "min_rank": 82391
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "005",
+        "104"
+      ],
+      "min_score": 571,
+      "min_rank": 17417
+    },
+    {
+      "name": "电子商务(与北京京东世纪贸易有限公司联合培养)",
+      "codes": [
+        "017"
+      ],
+      "min_score": 577,
+      "min_rank": 81894
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "010",
+        "507"
+      ],
+      "min_score": 557,
+      "min_rank": 50061
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "016",
+        "106"
+      ],
+      "min_score": 572,
+      "min_rank": 16012
+    },
+    {
+      "name": "行政管理",
+      "codes": [
+        "002",
+        "101"
+      ],
+      "min_score": 572,
+      "min_rank": 15687
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "003",
+        "103"
+      ],
+      "min_score": 577,
+      "min_rank": 14040
+    },
+    {
+      "name": "金融科技",
+      "codes": [
+        "001",
+        "502"
+      ],
+      "min_score": 535,
+      "min_rank": 81038
+    },
+    {
+      "name": "高分子材料与工程",
+      "codes": [
+        "511"
+      ],
+      "min_score": 489,
+      "min_rank": 69708
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

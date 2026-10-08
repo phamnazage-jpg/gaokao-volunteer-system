@@ -1,0 +1,118 @@
+{
+  "name": "辽宁财贸学院",
+  "provinces": [
+    "安徽",
+    "广东",
+    "河北",
+    "浙江",
+    "海南",
+    "贵州",
+    "黑龙江"
+  ],
+  "major_count": 12,
+  "majors": [
+    {
+      "name": "互联网金融",
+      "codes": [
+        "002"
+      ],
+      "min_score": 514,
+      "min_rank": 161309
+    },
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "007"
+      ],
+      "min_score": 515,
+      "min_rank": 160132
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "005",
+        "01",
+        "02",
+        "502"
+      ],
+      "min_score": 520,
+      "min_rank": 152945
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "003"
+      ],
+      "min_score": 515,
+      "min_rank": 159301
+    },
+    {
+      "name": "审计学",
+      "codes": [
+        "008",
+        "503"
+      ],
+      "min_score": 519,
+      "min_rank": 151253
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "010"
+      ],
+      "min_score": 516,
+      "min_rank": 158365
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "011"
+      ],
+      "min_score": 514,
+      "min_rank": 160478
+    },
+    {
+      "name": "经济学",
+      "codes": [
+        "001"
+      ],
+      "min_score": 516,
+      "min_rank": 158920
+    },
+    {
+      "name": "行政管理",
+      "codes": [
+        "009"
+      ],
+      "min_score": 515,
+      "min_rank": 160096
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "006",
+        "501"
+      ],
+      "min_score": 518,
+      "min_rank": 154024
+    },
+    {
+      "name": "贸易经济",
+      "codes": [
+        "004"
+      ],
+      "min_score": 514,
+      "min_rank": 161293
+    },
+    {
+      "name": "跨境电子商务",
+      "codes": [
+        "012"
+      ],
+      "min_score": 514,
+      "min_rank": 160951
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,75 @@
+{
+  "name": "重庆电力高等专科学校",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 8,
+  "majors": [
+    {
+      "name": "发电厂及电力系统",
+      "codes": [
+        "501"
+      ],
+      "min_score": 518,
+      "min_rank": 156325
+    },
+    {
+      "name": "工业互联网应用",
+      "codes": [
+        "508"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "新能源汽车技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 501,
+      "min_rank": 176889
+    },
+    {
+      "name": "智能机电技术",
+      "codes": [
+        "509"
+      ],
+      "min_score": 497,
+      "min_rank": 180454
+    },
+    {
+      "name": "热能动力工程技术",
+      "codes": [
+        "506"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "电力系统自动化技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 521,
+      "min_rank": 152371
+    },
+    {
+      "name": "电气自动化技术",
+      "codes": [
+        "505"
+      ],
+      "min_score": 516,
+      "min_rank": 157783
+    },
+    {
+      "name": "输配电工程技术",
+      "codes": [
+        "503"
+      ],
+      "min_score": 510,
+      "min_rank": 166083
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

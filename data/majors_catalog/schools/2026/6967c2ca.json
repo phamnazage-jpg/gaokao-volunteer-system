@@ -1,0 +1,43 @@
+{
+  "name": "哈尔滨铁道职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 4,
+  "majors": [
+    {
+      "name": "城市轨道交通运营管理",
+      "codes": [
+        "505"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "铁道供电技术",
+      "codes": [
+        "507"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "铁道工程技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "铁道机车运用与维护",
+      "codes": [
+        "508"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

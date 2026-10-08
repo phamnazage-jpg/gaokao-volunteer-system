@@ -1,0 +1,246 @@
+{
+  "name": "江苏第二师范学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广西",
+    "江苏",
+    "河北",
+    "湖南",
+    "福建",
+    "贵州"
+  ],
+  "major_count": 27,
+  "majors": [
+    {
+      "name": "俄语",
+      "codes": [
+        "103"
+      ],
+      "min_score": 482,
+      "min_rank": 21993
+    },
+    {
+      "name": "化学(师范类)",
+      "codes": [
+        "507"
+      ],
+      "min_score": 508,
+      "min_rank": 55619
+    },
+    {
+      "name": "化学测量学与技术",
+      "codes": [
+        "517"
+      ],
+      "min_score": 472,
+      "min_rank": 84073
+    },
+    {
+      "name": "商务英语",
+      "codes": [
+        "104"
+      ],
+      "min_score": 506,
+      "min_rank": 14691
+    },
+    {
+      "name": "地理科学(师范类)",
+      "codes": [
+        "106",
+        "520"
+      ],
+      "min_score": 520,
+      "min_rank": 11299
+    },
+    {
+      "name": "小学教育(师范类)",
+      "codes": [
+        "101",
+        "11",
+        "503"
+      ],
+      "min_score": 520,
+      "min_rank": 11407
+    },
+    {
+      "name": "应用物理学",
+      "codes": [
+        "518"
+      ],
+      "min_score": 491,
+      "min_rank": 68154
+    },
+    {
+      "name": "应用统计学",
+      "codes": [
+        "508"
+      ],
+      "min_score": 494,
+      "min_rank": 65812
+    },
+    {
+      "name": "思想政治教育(师范类)",
+      "codes": [
+        "105"
+      ],
+      "min_score": 534,
+      "min_rank": 8670
+    },
+    {
+      "name": "教育技术学(师范)",
+      "codes": [
+        "01"
+      ],
+      "min_score": 529,
+      "min_rank": null
+    },
+    {
+      "name": "教育技术学(师范类)",
+      "codes": [
+        "504"
+      ],
+      "min_score": 478,
+      "min_rank": 78854
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "515"
+      ],
+      "min_score": 508,
+      "min_rank": 55644
+    },
+    {
+      "name": "数学与应用数学(师范)",
+      "codes": [
+        "02"
+      ],
+      "min_score": 553,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学(师范类)",
+      "codes": [
+        "01",
+        "505"
+      ],
+      "min_score": 523,
+      "min_rank": 46061
+    },
+    {
+      "name": "数据科学",
+      "codes": [
+        "516"
+      ],
+      "min_score": 498,
+      "min_rank": 62506
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "513"
+      ],
+      "min_score": 506,
+      "min_rank": 56792
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "07",
+        "502"
+      ],
+      "min_score": 513,
+      "min_rank": 52075
+    },
+    {
+      "name": "物理学(师范类)",
+      "codes": [
+        "06",
+        "506"
+      ],
+      "min_score": 497,
+      "min_rank": 63185
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "511"
+      ],
+      "min_score": 511,
+      "min_rank": 53775
+    },
+    {
+      "name": "生物制药",
+      "codes": [
+        "510"
+      ],
+      "min_score": 488,
+      "min_rank": 70494
+    },
+    {
+      "name": "生物科学(师范类)",
+      "codes": [
+        "03",
+        "514"
+      ],
+      "min_score": 482,
+      "min_rank": 75571
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "509"
+      ],
+      "min_score": 514,
+      "min_rank": 51259
+    },
+    {
+      "name": "电子信息工程(中外合作办学)",
+      "codes": [
+        "03",
+        "521"
+      ],
+      "min_score": 515,
+      "min_rank": 62784
+    },
+    {
+      "name": "电子科学与技术",
+      "codes": [
+        "519"
+      ],
+      "min_score": 508,
+      "min_rank": 55518
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "102",
+        "501"
+      ],
+      "min_score": 520,
+      "min_rank": 11350
+    },
+    {
+      "name": "计算机科学与技术(中外合作办学)",
+      "codes": [
+        "04",
+        "522",
+        "92"
+      ],
+      "min_score": 498,
+      "min_rank": 62487
+    },
+    {
+      "name": "食品科学与工程",
+      "codes": [
+        "512"
+      ],
+      "min_score": 487,
+      "min_rank": 71517
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

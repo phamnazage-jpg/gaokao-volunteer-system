@@ -1,0 +1,324 @@
+{
+  "name": "西安外事学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 33,
+  "majors": [
+    {
+      "name": "中药学",
+      "codes": [
+        "509"
+      ],
+      "min_score": 414,
+      "min_rank": 140269
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "31"
+      ],
+      "min_score": 473,
+      "min_rank": null
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "08",
+        "101",
+        "103",
+        "16",
+        "500"
+      ],
+      "min_score": 507,
+      "min_rank": 35199
+    },
+    {
+      "name": "俄语",
+      "codes": [
+        "26"
+      ],
+      "min_score": null,
+      "min_rank": 294212
+    },
+    {
+      "name": "口腔医学技术",
+      "codes": [
+        "510"
+      ],
+      "min_score": 412,
+      "min_rank": 141979
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "32"
+      ],
+      "min_score": null,
+      "min_rank": 250880
+    },
+    {
+      "name": "审计学",
+      "codes": [
+        "10",
+        "108",
+        "17",
+        "517"
+      ],
+      "min_score": 504,
+      "min_rank": 36448
+    },
+    {
+      "name": "小学教育",
+      "codes": [
+        "02"
+      ],
+      "min_score": 492,
+      "min_rank": null
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "07",
+        "107",
+        "31"
+      ],
+      "min_score": 497,
+      "min_rank": 37429
+    },
+    {
+      "name": "广播电视编导",
+      "codes": [
+        "005",
+        "12"
+      ],
+      "min_score": 529,
+      "min_rank": 142520
+    },
+    {
+      "name": "康复治疗学",
+      "codes": [
+        "508",
+        "510"
+      ],
+      "min_score": 465,
+      "min_rank": 150945
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "36",
+        "512"
+      ],
+      "min_score": 447,
+      "min_rank": 158743
+    },
+    {
+      "name": "数字出版",
+      "codes": [
+        "006",
+        "34"
+      ],
+      "min_score": 524,
+      "min_rank": 149043
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "506"
+      ],
+      "min_score": 403,
+      "min_rank": 149803
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "505"
+      ],
+      "min_score": 406,
+      "min_rank": 146929
+    },
+    {
+      "name": "新闻学",
+      "codes": [
+        "105",
+        "24"
+      ],
+      "min_score": 443,
+      "min_rank": 36296
+    },
+    {
+      "name": "日语",
+      "codes": [
+        "007",
+        "05",
+        "35"
+      ],
+      "min_score": 524,
+      "min_rank": 148886
+    },
+    {
+      "name": "朝鲜语",
+      "codes": [
+        "27"
+      ],
+      "min_score": null,
+      "min_rank": 282310
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "32",
+        "507"
+      ],
+      "min_score": 485,
+      "min_rank": 148259
+    },
+    {
+      "name": "汉语国际教育",
+      "codes": [
+        "002",
+        "03",
+        "21"
+      ],
+      "min_score": 524,
+      "min_rank": 148848
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "102",
+        "118",
+        "18"
+      ],
+      "min_score": 456,
+      "min_rank": 36202
+    },
+    {
+      "name": "法语",
+      "codes": [
+        "36"
+      ],
+      "min_score": null,
+      "min_rank": 250836
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "003",
+        "11",
+        "25"
+      ],
+      "min_score": 526,
+      "min_rank": 146176
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "34",
+        "504"
+      ],
+      "min_score": 470,
+      "min_rank": 139547
+    },
+    {
+      "name": "生物医学工程",
+      "codes": [
+        "35"
+      ],
+      "min_score": 464,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "30",
+        "503"
+      ],
+      "min_score": 485,
+      "min_rank": 133749
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "29",
+        "502"
+      ],
+      "min_score": 486,
+      "min_rank": 137237
+    },
+    {
+      "name": "经济与金融",
+      "codes": [
+        "004",
+        "01",
+        "28"
+      ],
+      "min_score": 531,
+      "min_rank": 139902
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "06",
+        "103",
+        "19"
+      ],
+      "min_score": 500,
+      "min_rank": 37394
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "001",
+        "04",
+        "104",
+        "20"
+      ],
+      "min_score": 525,
+      "min_rank": 35267
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "511"
+      ],
+      "min_score": 410,
+      "min_rank": 143255
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "33",
+        "501"
+      ],
+      "min_score": 478,
+      "min_rank": 147993
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "09",
+        "106",
+        "29"
+      ],
+      "min_score": 506,
+      "min_rank": 35090
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

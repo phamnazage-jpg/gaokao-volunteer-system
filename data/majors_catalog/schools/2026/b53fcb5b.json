@@ -1,0 +1,107 @@
+{
+  "name": "江苏护理职业学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 12,
+  "majors": [
+    {
+      "name": "中医学",
+      "codes": [
+        "507"
+      ],
+      "min_score": 511,
+      "min_rank": 164081
+    },
+    {
+      "name": "中医康复技术",
+      "codes": [
+        "511"
+      ],
+      "min_score": 494,
+      "min_rank": 184377
+    },
+    {
+      "name": "中药学",
+      "codes": [
+        "509"
+      ],
+      "min_score": 507,
+      "min_rank": 169180
+    },
+    {
+      "name": "健康管理",
+      "codes": [
+        "512"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "医学影像技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 503,
+      "min_rank": 174109
+    },
+    {
+      "name": "医学检验技术",
+      "codes": [
+        "503"
+      ],
+      "min_score": 498,
+      "min_rank": 180011
+    },
+    {
+      "name": "医学美容技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 499,
+      "min_rank": 178390
+    },
+    {
+      "name": "口腔医学技术",
+      "codes": [
+        "505"
+      ],
+      "min_score": 523,
+      "min_rank": 149710
+    },
+    {
+      "name": "康复治疗技术",
+      "codes": [
+        "510"
+      ],
+      "min_score": 498,
+      "min_rank": 180005
+    },
+    {
+      "name": "护理",
+      "codes": [
+        "501"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "眼视光技术",
+      "codes": [
+        "513"
+      ],
+      "min_score": 496,
+      "min_rank": 182501
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "508"
+      ],
+      "min_score": 503,
+      "min_rank": 174440
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

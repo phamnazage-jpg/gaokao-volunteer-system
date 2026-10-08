@@ -1,0 +1,68 @@
+{
+  "name": "山东医学高等专科学校",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 7,
+  "majors": [
+    {
+      "name": "临床医学",
+      "codes": [
+        "501"
+      ],
+      "min_score": 540,
+      "min_rank": 127953
+    },
+    {
+      "name": "医学影像技术",
+      "codes": [
+        "507"
+      ],
+      "min_score": 535,
+      "min_rank": 134364
+    },
+    {
+      "name": "医学检验技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 558,
+      "min_rank": 104905
+    },
+    {
+      "name": "口腔医学",
+      "codes": [
+        "502",
+        "506"
+      ],
+      "min_score": 559,
+      "min_rank": 103768
+    },
+    {
+      "name": "康复治疗技术",
+      "codes": [
+        "508"
+      ],
+      "min_score": 540,
+      "min_rank": 128540
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "503"
+      ],
+      "min_score": 542,
+      "min_rank": 126208
+    },
+    {
+      "name": "预防医学",
+      "codes": [
+        "505"
+      ],
+      "min_score": 542,
+      "min_rank": 125156
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

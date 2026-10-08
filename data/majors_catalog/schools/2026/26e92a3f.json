@@ -1,0 +1,222 @@
+{
+  "name": "大连工业大学艺术与信息工程学院",
+  "provinces": [
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "海南",
+    "湖北",
+    "湖南",
+    "黑龙江"
+  ],
+  "major_count": 25,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "22"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "储能科学与工程",
+      "codes": [
+        "17"
+      ],
+      "min_score": 469,
+      "min_rank": null
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "01",
+        "07"
+      ],
+      "min_score": 490,
+      "min_rank": null
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "28"
+      ],
+      "min_score": 452,
+      "min_rank": null
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "06"
+      ],
+      "min_score": 455,
+      "min_rank": null
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "29"
+      ],
+      "min_score": 455,
+      "min_rank": null
+    },
+    {
+      "name": "新能源汽车工程",
+      "codes": [
+        "14"
+      ],
+      "min_score": 457,
+      "min_rank": null
+    },
+    {
+      "name": "新能源科学与工程",
+      "codes": [
+        "16"
+      ],
+      "min_score": 466,
+      "min_rank": null
+    },
+    {
+      "name": "智能交互设计",
+      "codes": [
+        "15"
+      ],
+      "min_score": 470,
+      "min_rank": null
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "13"
+      ],
+      "min_score": 466,
+      "min_rank": null
+    },
+    {
+      "name": "智能电网信息工程",
+      "codes": [
+        "19"
+      ],
+      "min_score": 468,
+      "min_rank": null
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "25"
+      ],
+      "min_score": 454,
+      "min_rank": null
+    },
+    {
+      "name": "机械工程",
+      "codes": [
+        "11"
+      ],
+      "min_score": 459,
+      "min_rank": null
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "12"
+      ],
+      "min_score": 467,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "02",
+        "08"
+      ],
+      "min_score": 504,
+      "min_rank": null
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "27"
+      ],
+      "min_score": 462,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "21"
+      ],
+      "min_score": 471,
+      "min_rank": null
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "05"
+      ],
+      "min_score": 489,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程与智能控制",
+      "codes": [
+        "20"
+      ],
+      "min_score": 491,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "18"
+      ],
+      "min_score": 477,
+      "min_rank": null
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "04",
+        "10"
+      ],
+      "min_score": 493,
+      "min_rank": null
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "23"
+      ],
+      "min_score": 462,
+      "min_rank": null
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "09"
+      ],
+      "min_score": 465,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "26"
+      ],
+      "min_score": 454,
+      "min_rank": null
+    },
+    {
+      "name": "轨道交通信号与控制",
+      "codes": [
+        "24"
+      ],
+      "min_score": 473,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,67 @@
+{
+  "name": "上海行健职业学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 7,
+  "majors": [
+    {
+      "name": "大数据技术",
+      "codes": [
+        "510"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育",
+      "codes": [
+        "514"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "应用日语(动漫运营方向)",
+      "codes": [
+        "504"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "应用法语(商务法语方向)",
+      "codes": [
+        "505"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "应用英语",
+      "codes": [
+        "503"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "影视多媒体技术",
+      "codes": [
+        "517"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "智慧健康养老服务与管理",
+      "codes": [
+        "516"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

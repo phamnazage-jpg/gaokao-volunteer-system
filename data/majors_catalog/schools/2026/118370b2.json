@@ -1,0 +1,39 @@
+{
+  "name": "拉萨师范学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广西",
+    "贵州"
+  ],
+  "major_count": 3,
+  "majors": [
+    {
+      "name": "学前教育(师范类)",
+      "codes": [
+        "101"
+      ],
+      "min_score": 483,
+      "min_rank": 21617
+    },
+    {
+      "name": "思想政治教育(师范类)",
+      "codes": [
+        "01"
+      ],
+      "min_score": null,
+      "min_rank": 183307
+    },
+    {
+      "name": "艺术教育(师范类)",
+      "codes": [
+        "08"
+      ],
+      "min_score": null,
+      "min_rank": 206272
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

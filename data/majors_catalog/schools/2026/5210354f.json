@@ -1,0 +1,88 @@
+{
+  "name": "南昌大学共青学院",
+  "provinces": [
+    "山西",
+    "江苏",
+    "河北",
+    "海南",
+    "福建"
+  ],
+  "major_count": 9,
+  "majors": [
+    {
+      "name": "会计学",
+      "codes": [
+        "04"
+      ],
+      "min_score": 532,
+      "min_rank": null
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "06"
+      ],
+      "min_score": 492,
+      "min_rank": null
+    },
+    {
+      "name": "服装设计与工程",
+      "codes": [
+        "03",
+        "09"
+      ],
+      "min_score": 512,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "01"
+      ],
+      "min_score": 528,
+      "min_rank": null
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "10"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "07"
+      ],
+      "min_score": 500,
+      "min_rank": null
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "02"
+      ],
+      "min_score": 515,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "08"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "金融工程",
+      "codes": [
+        "05"
+      ],
+      "min_score": 491,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

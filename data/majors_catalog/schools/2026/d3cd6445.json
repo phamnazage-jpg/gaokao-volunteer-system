@@ -1,0 +1,118 @@
+{
+  "name": "皖南医科大学",
+  "provinces": [
+    "安徽",
+    "广东",
+    "江苏",
+    "河北",
+    "浙江",
+    "福建",
+    "贵州",
+    "黑龙江"
+  ],
+  "major_count": 11,
+  "majors": [
+    {
+      "name": "临床医学",
+      "codes": [
+        "002",
+        "01",
+        "502"
+      ],
+      "min_score": 577,
+      "min_rank": 24526
+    },
+    {
+      "name": "医学影像学",
+      "codes": [
+        "004",
+        "03",
+        "504"
+      ],
+      "min_score": 565,
+      "min_rank": 32150
+    },
+    {
+      "name": "医学检验技术",
+      "codes": [
+        "008"
+      ],
+      "min_score": 550,
+      "min_rank": 115468
+    },
+    {
+      "name": "卫生检验与检疫",
+      "codes": [
+        "009"
+      ],
+      "min_score": 537,
+      "min_rank": 131627
+    },
+    {
+      "name": "口腔医学",
+      "codes": [
+        "001",
+        "04",
+        "501"
+      ],
+      "min_score": 582,
+      "min_rank": 21348
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "010",
+        "07"
+      ],
+      "min_score": 554,
+      "min_rank": 125555
+    },
+    {
+      "name": "法医学",
+      "codes": [
+        "005",
+        "06"
+      ],
+      "min_score": 585,
+      "min_rank": 71339
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "007",
+        "05"
+      ],
+      "min_score": 560,
+      "min_rank": 102334
+    },
+    {
+      "name": "药物制剂",
+      "codes": [
+        "011"
+      ],
+      "min_score": 541,
+      "min_rank": 126404
+    },
+    {
+      "name": "预防医学",
+      "codes": [
+        "006",
+        "505"
+      ],
+      "min_score": 540,
+      "min_rank": 44575
+    },
+    {
+      "name": "麻醉学",
+      "codes": [
+        "003",
+        "02",
+        "503"
+      ],
+      "min_score": 569,
+      "min_rank": 25445
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

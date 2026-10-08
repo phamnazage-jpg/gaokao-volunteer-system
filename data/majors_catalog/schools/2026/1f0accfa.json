@@ -1,0 +1,31 @@
+{
+  "name": "芜湖学院",
+  "provinces": [
+    "安徽",
+    "江苏",
+    "浙江",
+    "湖北",
+    "福建"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "新能源汽车工程",
+      "codes": [
+        "001"
+      ],
+      "min_score": 520,
+      "min_rank": 153233
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "002"
+      ],
+      "min_score": 525,
+      "min_rank": 146925
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,60 @@
+{
+  "name": "湛江科技学院",
+  "provinces": [
+    "广东",
+    "广西",
+    "江苏",
+    "海南",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆"
+  ],
+  "major_count": 5,
+  "majors": [
+    {
+      "name": "会计学",
+      "codes": [
+        "101",
+        "501"
+      ],
+      "min_score": 443,
+      "min_rank": 36281
+    },
+    {
+      "name": "小学教育",
+      "codes": [
+        "141"
+      ],
+      "min_score": 422,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "503",
+        "521"
+      ],
+      "min_score": 441,
+      "min_rank": 136400
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "131"
+      ],
+      "min_score": 420,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 417,
+      "min_rank": 136813
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

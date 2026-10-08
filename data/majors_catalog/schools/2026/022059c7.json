@@ -1,0 +1,942 @@
+{
+  "name": "山东师范大学",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 104,
+  "majors": [
+    {
+      "name": "中国共产党历史",
+      "codes": [
+        "A3"
+      ],
+      "min_score": null,
+      "min_rank": 45537
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "020",
+        "34",
+        "V6"
+      ],
+      "min_score": 597,
+      "min_rank": 51549
+    },
+    {
+      "name": "会计学(智能会计方向)",
+      "codes": [
+        "43",
+        "X5"
+      ],
+      "min_score": 584,
+      "min_rank": 47700
+    },
+    {
+      "name": "俄语",
+      "codes": [
+        "08"
+      ],
+      "min_score": 578,
+      "min_rank": null
+    },
+    {
+      "name": "俄语(师范类，地方专项计划)",
+      "codes": [
+        "2H"
+      ],
+      "min_score": null,
+      "min_rank": 69989
+    },
+    {
+      "name": "信息管理与信息系统",
+      "codes": [
+        "42",
+        "517",
+        "X4"
+      ],
+      "min_score": 572,
+      "min_rank": 60716
+    },
+    {
+      "name": "信息管理与信息系统(地方专项计划)",
+      "codes": [
+        "4X"
+      ],
+      "min_score": null,
+      "min_rank": 66792
+    },
+    {
+      "name": "光电信息科学与工程",
+      "codes": [
+        "013",
+        "32",
+        "Q4"
+      ],
+      "min_score": 593,
+      "min_rank": 49872
+    },
+    {
+      "name": "光电信息科学与工程(地方专项计划)",
+      "codes": [
+        "4Q"
+      ],
+      "min_score": null,
+      "min_rank": 52329
+    },
+    {
+      "name": "公共管理类",
+      "codes": [
+        "026",
+        "14",
+        "44",
+        "YL"
+      ],
+      "min_score": 587,
+      "min_rank": 68883
+    },
+    {
+      "name": "公共管理类(地方专项计划)",
+      "codes": [
+        "LY"
+      ],
+      "min_score": null,
+      "min_rank": 74866
+    },
+    {
+      "name": "劳动与社会保障(民生治理方向)",
+      "codes": [
+        "109",
+        "15",
+        "505"
+      ],
+      "min_score": 581,
+      "min_rank": 14387
+    },
+    {
+      "name": "化学",
+      "codes": [
+        "25"
+      ],
+      "min_score": 582,
+      "min_rank": null
+    },
+    {
+      "name": "化学(师范)",
+      "codes": [
+        "014"
+      ],
+      "min_score": 571,
+      "min_rank": 88727
+    },
+    {
+      "name": "化学(师范类)",
+      "codes": [
+        "505",
+        "513",
+        "R1"
+      ],
+      "min_score": 543,
+      "min_rank": 34354
+    },
+    {
+      "name": "化学(师范类，地方专项计划)",
+      "codes": [
+        "1R"
+      ],
+      "min_score": null,
+      "min_rank": 75645
+    },
+    {
+      "name": "化学(师范类，非西藏生源定向西藏就业)",
+      "codes": [
+        "RU"
+      ],
+      "min_score": null,
+      "min_rank": 86839
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "39",
+        "509",
+        "5R5",
+        "R2",
+        "R5"
+      ],
+      "min_score": 573,
+      "min_rank": 33107
+    },
+    {
+      "name": "化学工程与工艺(地方专项计划)",
+      "codes": [
+        "2R"
+      ],
+      "min_score": null,
+      "min_rank": 83763
+    },
+    {
+      "name": "化学工程与工艺(新能源化学与工程方向)",
+      "codes": [
+        "015"
+      ],
+      "min_score": 573,
+      "min_rank": 86614
+    },
+    {
+      "name": "历史学(师范)",
+      "codes": [
+        "010"
+      ],
+      "min_score": 603,
+      "min_rank": 51462
+    },
+    {
+      "name": "历史学(师范类)",
+      "codes": [
+        "105",
+        "N1"
+      ],
+      "min_score": 563,
+      "min_rank": 4569
+    },
+    {
+      "name": "历史学(师范类，地方专项计划)",
+      "codes": [
+        "1N"
+      ],
+      "min_score": null,
+      "min_rank": 48935
+    },
+    {
+      "name": "哲学",
+      "codes": [
+        "A4"
+      ],
+      "min_score": null,
+      "min_rank": 58969
+    },
+    {
+      "name": "哲学(地方专项计划)",
+      "codes": [
+        "4Y"
+      ],
+      "min_score": null,
+      "min_rank": 62799
+    },
+    {
+      "name": "国际经济与贸易(地方专项计划)",
+      "codes": [
+        "2B"
+      ],
+      "min_score": null,
+      "min_rank": 68412
+    },
+    {
+      "name": "地理科学类",
+      "codes": [
+        "018",
+        "102",
+        "111",
+        "12",
+        "26",
+        "515",
+        "TL"
+      ],
+      "min_score": 600,
+      "min_rank": 5814
+    },
+    {
+      "name": "地理科学类(地方专项计划)",
+      "codes": [
+        "LT"
+      ],
+      "min_score": null,
+      "min_rank": 63220
+    },
+    {
+      "name": "学前教育",
+      "codes": [
+        "04"
+      ],
+      "min_score": 570,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育(师范)",
+      "codes": [
+        "002"
+      ],
+      "min_score": 580,
+      "min_rank": 78334
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "022",
+        "104",
+        "113",
+        "503",
+        "514",
+        "X1"
+      ],
+      "min_score": 596,
+      "min_rank": 7597
+    },
+    {
+      "name": "工商管理(地方专项计划)",
+      "codes": [
+        "1X"
+      ],
+      "min_score": null,
+      "min_rank": 59054
+    },
+    {
+      "name": "工商管理(新结构经济学产业运营方向)",
+      "codes": [
+        "13"
+      ],
+      "min_score": 592,
+      "min_rank": null
+    },
+    {
+      "name": "广播电视编导",
+      "codes": [
+        "17"
+      ],
+      "min_score": 554,
+      "min_rank": null
+    },
+    {
+      "name": "应用心理学(地方专项计划)",
+      "codes": [
+        "2U"
+      ],
+      "min_score": null,
+      "min_rank": 104807
+    },
+    {
+      "name": "应用心理学(章益卓越班)",
+      "codes": [
+        "28",
+        "502",
+        "511",
+        "U6"
+      ],
+      "min_score": 562,
+      "min_rank": 34088
+    },
+    {
+      "name": "心理学(师范类，非西藏生源定向西藏就业)",
+      "codes": [
+        "UU"
+      ],
+      "min_score": null,
+      "min_rank": 120427
+    },
+    {
+      "name": "思想政治教育(师范类)",
+      "codes": [
+        "110",
+        "A1"
+      ],
+      "min_score": 568,
+      "min_rank": 3992
+    },
+    {
+      "name": "思想政治教育(师范类，地方专项计划)",
+      "codes": [
+        "1A"
+      ],
+      "min_score": null,
+      "min_rank": 45612
+    },
+    {
+      "name": "戏剧影视文学",
+      "codes": [
+        "16"
+      ],
+      "min_score": 570,
+      "min_rank": null
+    },
+    {
+      "name": "教育学(师范类)",
+      "codes": [
+        "D1"
+      ],
+      "min_score": null,
+      "min_rank": 58941
+    },
+    {
+      "name": "教育技术学(师范类，地方专项计划，智能教育方向)",
+      "codes": [
+        "2D"
+      ],
+      "min_score": null,
+      "min_rank": 101620
+    },
+    {
+      "name": "教育技术学(智能教育方向)",
+      "codes": [
+        "21"
+      ],
+      "min_score": 557,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "23",
+        "500",
+        "P2"
+      ],
+      "min_score": 592,
+      "min_rank": 57433
+    },
+    {
+      "name": "数学与应用数学(师范)",
+      "codes": [
+        "011"
+      ],
+      "min_score": 588,
+      "min_rank": 67707
+    },
+    {
+      "name": "数学与应用数学(师范类)",
+      "codes": [
+        "506",
+        "P1"
+      ],
+      "min_score": 590,
+      "min_rank": 14400
+    },
+    {
+      "name": "数学与应用数学(师范类，地方专项计划)",
+      "codes": [
+        "1P"
+      ],
+      "min_score": null,
+      "min_rank": 69728
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "37",
+        "P4"
+      ],
+      "min_score": 596,
+      "min_rank": 47709
+    },
+    {
+      "name": "新闻传播学类",
+      "codes": [
+        "009",
+        "107",
+        "11",
+        "ML"
+      ],
+      "min_score": 596,
+      "min_rank": 5714
+    },
+    {
+      "name": "新闻传播学类(地方专项计划)",
+      "codes": [
+        "LM"
+      ],
+      "min_score": null,
+      "min_rank": 67424
+    },
+    {
+      "name": "旅游管理(旅游规划开发与产业运营方向)",
+      "codes": [
+        "023"
+      ],
+      "min_score": 588,
+      "min_rank": 68554
+    },
+    {
+      "name": "日语",
+      "codes": [
+        "09"
+      ],
+      "min_score": 579,
+      "min_rank": null
+    },
+    {
+      "name": "日语(师范)",
+      "codes": [
+        "007"
+      ],
+      "min_score": 590,
+      "min_rank": 65811
+    },
+    {
+      "name": "日语(师范类)",
+      "codes": [
+        "1H5"
+      ],
+      "min_score": 530,
+      "min_rank": null
+    },
+    {
+      "name": "日语(师范类，地方专项计划)",
+      "codes": [
+        "5H"
+      ],
+      "min_score": null,
+      "min_rank": 97979
+    },
+    {
+      "name": "朝鲜语",
+      "codes": [
+        "10",
+        "103"
+      ],
+      "min_score": 563,
+      "min_rank": 21005
+    },
+    {
+      "name": "汉语国际教育",
+      "codes": [
+        "06"
+      ],
+      "min_score": 594,
+      "min_rank": null
+    },
+    {
+      "name": "汉语国际教育(师范)",
+      "codes": [
+        "005"
+      ],
+      "min_score": 594,
+      "min_rank": 61017
+    },
+    {
+      "name": "汉语国际教育(师范类)",
+      "codes": [
+        "G1"
+      ],
+      "min_score": null,
+      "min_rank": 64181
+    },
+    {
+      "name": "汉语国际教育(师范类，地方专项计划)",
+      "codes": [
+        "1G"
+      ],
+      "min_score": null,
+      "min_rank": 62838
+    },
+    {
+      "name": "汉语言",
+      "codes": [
+        "004",
+        "102",
+        "F2"
+      ],
+      "min_score": 611,
+      "min_rank": 3695
+    },
+    {
+      "name": "汉语言(地方专项计划)",
+      "codes": [
+        "2F"
+      ],
+      "min_score": null,
+      "min_rank": 46202
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "05"
+      ],
+      "min_score": 608,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "F1"
+      ],
+      "min_score": null,
+      "min_rank": 45348
+    },
+    {
+      "name": "汉语言文学(师范类，地方专项计划)",
+      "codes": [
+        "1F"
+      ],
+      "min_score": null,
+      "min_rank": 38351
+    },
+    {
+      "name": "汉语言文学(拔尖人才实验班)",
+      "codes": [
+        "F5"
+      ],
+      "min_score": null,
+      "min_rank": 36410
+    },
+    {
+      "name": "汉语言文学(数字中文方向)",
+      "codes": [
+        "F4"
+      ],
+      "min_score": null,
+      "min_rank": 42202
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "03",
+        "108",
+        "C1"
+      ],
+      "min_score": 608,
+      "min_rank": 3225
+    },
+    {
+      "name": "法学(地方专项计划)",
+      "codes": [
+        "1C"
+      ],
+      "min_score": null,
+      "min_rank": 40171
+    },
+    {
+      "name": "法学(涉外法治实验班)",
+      "codes": [
+        "C2"
+      ],
+      "min_score": null,
+      "min_rank": 34465
+    },
+    {
+      "name": "物流管理(中外合作办学)",
+      "codes": [
+        "024",
+        "18",
+        "45",
+        "XV"
+      ],
+      "min_score": 575,
+      "min_rank": 84565
+    },
+    {
+      "name": "物理学",
+      "codes": [
+        "24"
+      ],
+      "min_score": 583,
+      "min_rank": null
+    },
+    {
+      "name": "物理学(先进光学方向)",
+      "codes": [
+        "507",
+        "Q3"
+      ],
+      "min_score": 555,
+      "min_rank": 70764
+    },
+    {
+      "name": "物理学(师范)",
+      "codes": [
+        "012"
+      ],
+      "min_score": 580,
+      "min_rank": 77259
+    },
+    {
+      "name": "物理学(师范类)",
+      "codes": [
+        "512",
+        "Q1"
+      ],
+      "min_score": 577,
+      "min_rank": 18945
+    },
+    {
+      "name": "物理学(师范类，地方专项计划)",
+      "codes": [
+        "1Q"
+      ],
+      "min_score": null,
+      "min_rank": 74685
+    },
+    {
+      "name": "物理学(师范类，非西藏生源定向西藏就业)",
+      "codes": [
+        "QU"
+      ],
+      "min_score": null,
+      "min_rank": 80021
+    },
+    {
+      "name": "物理学(拔尖人才实验班)",
+      "codes": [
+        "Q2"
+      ],
+      "min_score": null,
+      "min_rank": 62361
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "36",
+        "V3"
+      ],
+      "min_score": 593,
+      "min_rank": 50965
+    },
+    {
+      "name": "物联网工程(地方专项计划)",
+      "codes": [
+        "3V"
+      ],
+      "min_score": null,
+      "min_rank": 53403
+    },
+    {
+      "name": "环境科学",
+      "codes": [
+        "017",
+        "40",
+        "528"
+      ],
+      "min_score": 553,
+      "min_rank": 111400
+    },
+    {
+      "name": "生物科学(卓越创新人才实验班)",
+      "codes": [
+        "509",
+        "S9"
+      ],
+      "min_score": 524,
+      "min_rank": 87404
+    },
+    {
+      "name": "生物科学(师范类，地方专项计划)",
+      "codes": [
+        "1S"
+      ],
+      "min_score": null,
+      "min_rank": 97119
+    },
+    {
+      "name": "生物科学(师范类，非西藏生源定向西藏就业)",
+      "codes": [
+        "SU"
+      ],
+      "min_score": null,
+      "min_rank": 109720
+    },
+    {
+      "name": "生物科学类",
+      "codes": [
+        "016",
+        "27",
+        "508",
+        "SL"
+      ],
+      "min_score": 571,
+      "min_rank": 41292
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "30",
+        "P5"
+      ],
+      "min_score": 596,
+      "min_rank": 48361
+    },
+    {
+      "name": "电子科学与技术(地方专项计划)",
+      "codes": [
+        "3Z"
+      ],
+      "min_score": null,
+      "min_rank": 50782
+    },
+    {
+      "name": "电子科学与技术(集成电路方向)",
+      "codes": [
+        "510"
+      ],
+      "min_score": 555,
+      "min_rank": 28175
+    },
+    {
+      "name": "经济学(地方专项计划)",
+      "codes": [
+        "3B"
+      ],
+      "min_score": null,
+      "min_rank": 56446
+    },
+    {
+      "name": "统计学",
+      "codes": [
+        "29",
+        "514",
+        "5P3",
+        "P3"
+      ],
+      "min_score": 587,
+      "min_rank": 19366
+    },
+    {
+      "name": "网络空间安全",
+      "codes": [
+        "38",
+        "507",
+        "522",
+        "V4"
+      ],
+      "min_score": 596,
+      "min_rank": 23845
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "006",
+        "07",
+        "22",
+        "H0"
+      ],
+      "min_score": 596,
+      "min_rank": 47746
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "106",
+        "504",
+        "H1"
+      ],
+      "min_score": 590,
+      "min_rank": 4357
+    },
+    {
+      "name": "英语(师范类，地方专项计划)",
+      "codes": [
+        "1H"
+      ],
+      "min_score": null,
+      "min_rank": 53411
+    },
+    {
+      "name": "行政管理(数字政府方向)",
+      "codes": [
+        "Y4"
+      ],
+      "min_score": null,
+      "min_rank": 61568
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "019",
+        "35",
+        "511",
+        "V5"
+      ],
+      "min_score": 598,
+      "min_rank": 23277
+    },
+    {
+      "name": "计算机科学与技术(地方专项计划)",
+      "codes": [
+        "5V"
+      ],
+      "min_score": null,
+      "min_rank": 51080
+    },
+    {
+      "name": "财务管理(中外合作办学)",
+      "codes": [
+        "025",
+        "XX"
+      ],
+      "min_score": 593,
+      "min_rank": 62638
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "31",
+        "524",
+        "P7"
+      ],
+      "min_score": 594,
+      "min_rank": 47031
+    },
+    {
+      "name": "金融学(金融市场与资产管理方向)",
+      "codes": [
+        "B5"
+      ],
+      "min_score": null,
+      "min_rank": 59710
+    },
+    {
+      "name": "金融学类",
+      "codes": [
+        "001",
+        "02",
+        "119",
+        "20",
+        "520",
+        "BL"
+      ],
+      "min_score": 592,
+      "min_rank": 67180
+    },
+    {
+      "name": "集成电路设计与集成系统",
+      "codes": [
+        "33",
+        "5Z4",
+        "P6"
+      ],
+      "min_score": 593,
+      "min_rank": 52003
+    },
+    {
+      "name": "食品科学与工程(卓越创新人才实验班)",
+      "codes": [
+        "41",
+        "S3"
+      ],
+      "min_score": 571,
+      "min_rank": 63908
+    },
+    {
+      "name": "食品科学与工程(地方专项计划，卓越创新人才实验班)",
+      "codes": [
+        "3S"
+      ],
+      "min_score": null,
+      "min_rank": 86638
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

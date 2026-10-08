@@ -1,0 +1,49 @@
+{
+  "name": "贵州警察学院",
+  "provinces": [
+    "山东",
+    "广东",
+    "广西",
+    "江苏",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆"
+  ],
+  "major_count": 3,
+  "majors": [
+    {
+      "name": "信息安全",
+      "codes": [
+        "03",
+        "525"
+      ],
+      "min_score": 503,
+      "min_rank": 58927
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "01",
+        "100",
+        "115",
+        "523"
+      ],
+      "min_score": 542,
+      "min_rank": 10522
+    },
+    {
+      "name": "监狱学",
+      "codes": [
+        "02",
+        "114",
+        "524"
+      ],
+      "min_score": 534,
+      "min_rank": 8646
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

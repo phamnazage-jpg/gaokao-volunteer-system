@@ -1,0 +1,123 @@
+{
+  "name": "南京机电职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 14,
+  "majors": [
+    {
+      "name": "云计算技术应用",
+      "codes": [
+        "517"
+      ],
+      "min_score": 517,
+      "min_rank": 157015
+    },
+    {
+      "name": "供用电技术",
+      "codes": [
+        "503"
+      ],
+      "min_score": 496,
+      "min_rank": 182195
+    },
+    {
+      "name": "卫星通信与导航技术",
+      "codes": [
+        "518"
+      ],
+      "min_score": 502,
+      "min_rank": 174669
+    },
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "519"
+      ],
+      "min_score": 504,
+      "min_rank": 172363
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "520"
+      ],
+      "min_score": 515,
+      "min_rank": 159508
+    },
+    {
+      "name": "无人机应用技术",
+      "codes": [
+        "513"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "智能控制技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 511,
+      "min_rank": 164702
+    },
+    {
+      "name": "机械制造及自动化",
+      "codes": [
+        "505"
+      ],
+      "min_score": 509,
+      "min_rank": 167385
+    },
+    {
+      "name": "机械设计与制造",
+      "codes": [
+        "507"
+      ],
+      "min_score": 494,
+      "min_rank": 183937
+    },
+    {
+      "name": "机电一体化技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 505,
+      "min_rank": 171306
+    },
+    {
+      "name": "物联网应用技术",
+      "codes": [
+        "511"
+      ],
+      "min_score": 506,
+      "min_rank": 170627
+    },
+    {
+      "name": "电子信息工程技术",
+      "codes": [
+        "510"
+      ],
+      "min_score": 509,
+      "min_rank": 166859
+    },
+    {
+      "name": "电气自动化技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 500,
+      "min_rank": 177792
+    },
+    {
+      "name": "航天装备精密制造技术",
+      "codes": [
+        "509"
+      ],
+      "min_score": 500,
+      "min_rank": 177466
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

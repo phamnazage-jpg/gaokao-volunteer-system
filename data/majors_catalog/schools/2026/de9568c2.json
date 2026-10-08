@@ -1,0 +1,27 @@
+{
+  "name": "贵州民族大学(中外合作)",
+  "provinces": [
+    "重庆"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "人工智能(中外合作办学)",
+      "codes": [
+        "5ED"
+      ],
+      "min_score": 482,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术(中外合作办学)",
+      "codes": [
+        "5EC"
+      ],
+      "min_score": 479,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,602 @@
+{
+  "name": "东北大学",
+  "provinces": [
+    "上海",
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "新疆",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 60,
+  "majors": [
+    {
+      "name": "人工智能(未来技术学院)",
+      "codes": [
+        "024",
+        "19",
+        "5AZ",
+        "AZ"
+      ],
+      "min_score": 660,
+      "min_rank": 5183
+    },
+    {
+      "name": "人工智能(知行英才班)",
+      "codes": [
+        "016",
+        "18",
+        "517",
+        "5AQ",
+        "AQ"
+      ],
+      "min_score": 658,
+      "min_rank": 2870
+    },
+    {
+      "name": "人文科学试验班",
+      "codes": [
+        "01",
+        "A2"
+      ],
+      "min_score": 625,
+      "min_rank": 19354
+    },
+    {
+      "name": "会计学(双学士学位项目)",
+      "codes": [
+        "29",
+        "505",
+        "S2"
+      ],
+      "min_score": 637,
+      "min_rank": 5516
+    },
+    {
+      "name": "公共管理类",
+      "codes": [
+        "03",
+        "A1"
+      ],
+      "min_score": 622,
+      "min_rank": 20135
+    },
+    {
+      "name": "具身智能",
+      "codes": [
+        "023",
+        "31",
+        "521",
+        "5AY",
+        "AY"
+      ],
+      "min_score": 658,
+      "min_rank": 3032
+    },
+    {
+      "name": "化学类",
+      "codes": [
+        "006",
+        "09",
+        "509",
+        "AA"
+      ],
+      "min_score": 649,
+      "min_rank": 6551
+    },
+    {
+      "name": "化学类(国家专项计划)",
+      "codes": [
+        "525"
+      ],
+      "min_score": 599,
+      "min_rank": 11648
+    },
+    {
+      "name": "化学类(民族班)",
+      "codes": [
+        "533"
+      ],
+      "min_score": 613,
+      "min_rank": 7869
+    },
+    {
+      "name": "外国语言文学类",
+      "codes": [
+        "001",
+        "02",
+        "A3"
+      ],
+      "min_score": 647,
+      "min_rank": 14182
+    },
+    {
+      "name": "工业工程(双学士学位项目)",
+      "codes": [
+        "027",
+        "30",
+        "504",
+        "S1"
+      ],
+      "min_score": 652,
+      "min_rank": 3781
+    },
+    {
+      "name": "工科试验班",
+      "codes": [
+        "007"
+      ],
+      "min_score": 653,
+      "min_rank": 10918
+    },
+    {
+      "name": "工科试验班(1)",
+      "codes": [
+        "06",
+        "510",
+        "AD"
+      ],
+      "min_score": 633,
+      "min_rank": 5321
+    },
+    {
+      "name": "工科试验班(1)(国家专项计划)",
+      "codes": [
+        "524"
+      ],
+      "min_score": 607,
+      "min_rank": 9384
+    },
+    {
+      "name": "工科试验班(1)(民族班)",
+      "codes": [
+        "535"
+      ],
+      "min_score": 618,
+      "min_rank": 6710
+    },
+    {
+      "name": "工科试验班(2)",
+      "codes": [
+        "05",
+        "AB"
+      ],
+      "min_score": 629,
+      "min_rank": 16402
+    },
+    {
+      "name": "工科试验班(2)(国家专项计划)",
+      "codes": [
+        "526"
+      ],
+      "min_score": 599,
+      "min_rank": 11653
+    },
+    {
+      "name": "工科试验班(2)(民族班)",
+      "codes": [
+        "532"
+      ],
+      "min_score": 609,
+      "min_rank": 8820
+    },
+    {
+      "name": "工科试验班(高校专项计划，1)",
+      "codes": [
+        "DD"
+      ],
+      "min_score": null,
+      "min_rank": 21913
+    },
+    {
+      "name": "工科试验班(高校专项计划，2)",
+      "codes": [
+        "DB"
+      ],
+      "min_score": null,
+      "min_rank": 22856
+    },
+    {
+      "name": "工程力学",
+      "codes": [
+        "005",
+        "10",
+        "507",
+        "A8"
+      ],
+      "min_score": 652,
+      "min_rank": 5234
+    },
+    {
+      "name": "应用物理学",
+      "codes": [
+        "004",
+        "08",
+        "508",
+        "A7"
+      ],
+      "min_score": 653,
+      "min_rank": 4611
+    },
+    {
+      "name": "建筑类",
+      "codes": [
+        "021",
+        "27",
+        "5AW",
+        "AW"
+      ],
+      "min_score": 647,
+      "min_rank": 14299
+    },
+    {
+      "name": "建筑类(高校专项计划)",
+      "codes": [
+        "DW"
+      ],
+      "min_score": null,
+      "min_rank": 34451
+    },
+    {
+      "name": "数学类",
+      "codes": [
+        "003",
+        "07",
+        "506",
+        "A6"
+      ],
+      "min_score": 652,
+      "min_rank": 4795
+    },
+    {
+      "name": "数学类(国家专项计划)",
+      "codes": [
+        "522"
+      ],
+      "min_score": 624,
+      "min_rank": 5412
+    },
+    {
+      "name": "新能源材料与器件",
+      "codes": [
+        "14",
+        "AE"
+      ],
+      "min_score": 639,
+      "min_rank": 13250
+    },
+    {
+      "name": "新能源科学与工程",
+      "codes": [
+        "16",
+        "AG"
+      ],
+      "min_score": 641,
+      "min_rank": 12760
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "011",
+        "12",
+        "514",
+        "5AK",
+        "AK"
+      ],
+      "min_score": 656,
+      "min_rank": 3349
+    },
+    {
+      "name": "智能医学工程",
+      "codes": [
+        "020",
+        "AU"
+      ],
+      "min_score": 652,
+      "min_rank": 11234
+    },
+    {
+      "name": "智能采矿工程",
+      "codes": [
+        "AC"
+      ],
+      "min_score": null,
+      "min_rank": 21095
+    },
+    {
+      "name": "智能采矿工程(国家专项计划)",
+      "codes": [
+        "523"
+      ],
+      "min_score": 599,
+      "min_rank": 11607
+    },
+    {
+      "name": "智能采矿工程(高校专项计划)",
+      "codes": [
+        "DC"
+      ],
+      "min_score": null,
+      "min_rank": 31247
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "022",
+        "21",
+        "520",
+        "5AX",
+        "AX"
+      ],
+      "min_score": 657,
+      "min_rank": 3134
+    },
+    {
+      "name": "机械类",
+      "codes": [
+        "010",
+        "11",
+        "513",
+        "5AJ",
+        "AJ"
+      ],
+      "min_score": 656,
+      "min_rank": 4121
+    },
+    {
+      "name": "机械类(国家专项计划)",
+      "codes": [
+        "527"
+      ],
+      "min_score": 631,
+      "min_rank": 4129
+    },
+    {
+      "name": "机械类(高校专项计划)",
+      "codes": [
+        "DJ"
+      ],
+      "min_score": null,
+      "min_rank": 11906
+    },
+    {
+      "name": "材料科学与工程(中外合作办学)",
+      "codes": [
+        "01",
+        "025",
+        "H1"
+      ],
+      "min_score": 640,
+      "min_rank": 18176
+    },
+    {
+      "name": "材料类",
+      "codes": [
+        "009",
+        "13",
+        "512",
+        "5AH",
+        "AH"
+      ],
+      "min_score": 651,
+      "min_rank": 5387
+    },
+    {
+      "name": "材料类(国家专项计划)",
+      "codes": [
+        "530"
+      ],
+      "min_score": 620,
+      "min_rank": 6332
+    },
+    {
+      "name": "材料类(高校专项计划)",
+      "codes": [
+        "DH"
+      ],
+      "min_score": null,
+      "min_rank": 16161
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "014",
+        "25",
+        "AN"
+      ],
+      "min_score": 655,
+      "min_rank": 9329
+    },
+    {
+      "name": "生物医学工程",
+      "codes": [
+        "019",
+        "26",
+        "5AT",
+        "AT"
+      ],
+      "min_score": 652,
+      "min_rank": 11324
+    },
+    {
+      "name": "生物医学工程(中外合作办学)",
+      "codes": [
+        "02",
+        "026",
+        "H2"
+      ],
+      "min_score": 641,
+      "min_rank": 17290
+    },
+    {
+      "name": "生物工程类",
+      "codes": [
+        "28",
+        "519",
+        "AV"
+      ],
+      "min_score": 631,
+      "min_rank": 5856
+    },
+    {
+      "name": "生物工程类(国家专项计划)",
+      "codes": [
+        "531"
+      ],
+      "min_score": 604,
+      "min_rank": 10160
+    },
+    {
+      "name": "电子信息类",
+      "codes": [
+        "015",
+        "17",
+        "5AP",
+        "AP"
+      ],
+      "min_score": 657,
+      "min_rank": 9076
+    },
+    {
+      "name": "经济管理试验班",
+      "codes": [
+        "002",
+        "04",
+        "503",
+        "5A5",
+        "A5"
+      ],
+      "min_score": 643,
+      "min_rank": 9116
+    },
+    {
+      "name": "经济管理试验班(高校专项计划)",
+      "codes": [
+        "D5"
+      ],
+      "min_score": null,
+      "min_rank": 24476
+    },
+    {
+      "name": "能源与动力工程",
+      "codes": [
+        "008",
+        "15",
+        "511",
+        "5AF",
+        "AF"
+      ],
+      "min_score": 653,
+      "min_rank": 3788
+    },
+    {
+      "name": "能源与动力工程(民族班)",
+      "codes": [
+        "536"
+      ],
+      "min_score": 630,
+      "min_rank": 4213
+    },
+    {
+      "name": "能源与动力工程(高校专项计划)",
+      "codes": [
+        "DF"
+      ],
+      "min_score": null,
+      "min_rank": 12634
+    },
+    {
+      "name": "自动化类",
+      "codes": [
+        "012",
+        "20",
+        "515",
+        "5AL",
+        "AL"
+      ],
+      "min_score": 660,
+      "min_rank": 2655
+    },
+    {
+      "name": "自动化类(国家专项计划)",
+      "codes": [
+        "529"
+      ],
+      "min_score": 641,
+      "min_rank": 2596
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "013",
+        "23",
+        "516",
+        "5AM",
+        "AM"
+      ],
+      "min_score": 659,
+      "min_rank": 2831
+    },
+    {
+      "name": "计算机科学与技术(国家专项计划)",
+      "codes": [
+        "528"
+      ],
+      "min_score": 640,
+      "min_rank": 2812
+    },
+    {
+      "name": "计算机科学与技术(民族班)",
+      "codes": [
+        "534"
+      ],
+      "min_score": 635,
+      "min_rank": 3503
+    },
+    {
+      "name": "计算机科学与技术(高校专项计划)",
+      "codes": [
+        "DM"
+      ],
+      "min_score": null,
+      "min_rank": 8067
+    },
+    {
+      "name": "计算机类",
+      "codes": [
+        "017",
+        "22",
+        "518",
+        "5AR",
+        "AR"
+      ],
+      "min_score": 655,
+      "min_rank": 3493
+    },
+    {
+      "name": "软件工程(特色班)",
+      "codes": [
+        "018",
+        "24",
+        "5AS",
+        "AS"
+      ],
+      "min_score": 657,
+      "min_rank": 8911
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

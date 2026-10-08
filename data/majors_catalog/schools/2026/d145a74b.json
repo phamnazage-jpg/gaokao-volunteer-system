@@ -1,0 +1,124 @@
+{
+  "name": "江苏科技大学苏州理工学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "湖北",
+    "福建",
+    "黑龙江"
+  ],
+  "major_count": 12,
+  "majors": [
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "004",
+        "01"
+      ],
+      "min_score": 559,
+      "min_rank": 104100
+    },
+    {
+      "name": "工程造价",
+      "codes": [
+        "08"
+      ],
+      "min_score": 496,
+      "min_rank": null
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "04"
+      ],
+      "min_score": 500,
+      "min_rank": null
+    },
+    {
+      "name": "新能源材料与器件",
+      "codes": [
+        "05"
+      ],
+      "min_score": 504,
+      "min_rank": null
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "002",
+        "04"
+      ],
+      "min_score": 537,
+      "min_rank": 131531
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "07"
+      ],
+      "min_score": 520,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "003",
+        "0B"
+      ],
+      "min_score": 537,
+      "min_rank": 131345
+    },
+    {
+      "name": "能源与动力工程",
+      "codes": [
+        "06"
+      ],
+      "min_score": 514,
+      "min_rank": 242330
+    },
+    {
+      "name": "船舶与海洋工程",
+      "codes": [
+        "001",
+        "01"
+      ],
+      "min_score": 533,
+      "min_rank": 136529
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "006",
+        "02"
+      ],
+      "min_score": 561,
+      "min_rank": 101923
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "08"
+      ],
+      "min_score": null,
+      "min_rank": 226755
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "005",
+        "03",
+        "0J"
+      ],
+      "min_score": 561,
+      "min_rank": 101320
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

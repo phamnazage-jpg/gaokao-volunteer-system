@@ -1,0 +1,150 @@
+{
+  "name": "赣南师范大学科技学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "河北",
+    "湖南",
+    "福建"
+  ],
+  "major_count": 16,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "09"
+      ],
+      "min_score": null,
+      "min_rank": 274629
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "13"
+      ],
+      "min_score": null,
+      "min_rank": 216613
+    },
+    {
+      "name": "家具设计与工程",
+      "codes": [
+        "16"
+      ],
+      "min_score": null,
+      "min_rank": 298633
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "12"
+      ],
+      "min_score": null,
+      "min_rank": 283809
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "04"
+      ],
+      "min_score": 495,
+      "min_rank": null
+    },
+    {
+      "name": "数据科学",
+      "codes": [
+        "15"
+      ],
+      "min_score": null,
+      "min_rank": 283269
+    },
+    {
+      "name": "智能测控工程",
+      "codes": [
+        "07"
+      ],
+      "min_score": 493,
+      "min_rank": 274684
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "02"
+      ],
+      "min_score": 530,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "01"
+      ],
+      "min_score": null,
+      "min_rank": 202877
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "01",
+        "02"
+      ],
+      "min_score": 534,
+      "min_rank": 186797
+    },
+    {
+      "name": "电子与计算机工程",
+      "codes": [
+        "06",
+        "09"
+      ],
+      "min_score": 501,
+      "min_rank": 263020
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "05"
+      ],
+      "min_score": 501,
+      "min_rank": 267173
+    },
+    {
+      "name": "电子科学与技术",
+      "codes": [
+        "06",
+        "08"
+      ],
+      "min_score": 495,
+      "min_rank": 273891
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "03"
+      ],
+      "min_score": 521,
+      "min_rank": null
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "03"
+      ],
+      "min_score": null,
+      "min_rank": 216654
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "08",
+        "11"
+      ],
+      "min_score": 498,
+      "min_rank": 267127
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

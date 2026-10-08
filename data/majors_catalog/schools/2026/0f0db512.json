@@ -1,0 +1,59 @@
+{
+  "name": "滨州职业技术大学",
+  "provinces": [
+    "山东"
+  ],
+  "major_count": 6,
+  "majors": [
+    {
+      "name": "合成生物技术",
+      "codes": [
+        "G3"
+      ],
+      "min_score": null,
+      "min_rank": 256808
+    },
+    {
+      "name": "应用化工技术",
+      "codes": [
+        "G4"
+      ],
+      "min_score": null,
+      "min_rank": 254835
+    },
+    {
+      "name": "智慧健康养老管理",
+      "codes": [
+        "G6"
+      ],
+      "min_score": null,
+      "min_rank": 194433
+    },
+    {
+      "name": "智能建造工程",
+      "codes": [
+        "G1"
+      ],
+      "min_score": null,
+      "min_rank": 255494
+    },
+    {
+      "name": "机械设计制造及自动化",
+      "codes": [
+        "G2"
+      ],
+      "min_score": null,
+      "min_rank": 238670
+    },
+    {
+      "name": "网络工程技术",
+      "codes": [
+        "G5"
+      ],
+      "min_score": null,
+      "min_rank": 245844
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

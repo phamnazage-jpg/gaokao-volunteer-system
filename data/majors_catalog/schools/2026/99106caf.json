@@ -1,0 +1,577 @@
+{
+  "name": "中国石油大学",
+  "provinces": [
+    "广东",
+    "广西",
+    "河北"
+  ],
+  "major_count": 68,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "14",
+        "31"
+      ],
+      "min_score": 635,
+      "min_rank": null
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "05",
+        "55"
+      ],
+      "min_score": 620,
+      "min_rank": null
+    },
+    {
+      "name": "俄语",
+      "codes": [
+        "04"
+      ],
+      "min_score": 605,
+      "min_rank": null
+    },
+    {
+      "name": "信息管理与信息系统",
+      "codes": [
+        "28"
+      ],
+      "min_score": 620,
+      "min_rank": null
+    },
+    {
+      "name": "储能科学与工程",
+      "codes": [
+        "12",
+        "25"
+      ],
+      "min_score": 629,
+      "min_rank": null
+    },
+    {
+      "name": "光电信息科学与工程",
+      "codes": [
+        "29"
+      ],
+      "min_score": 626,
+      "min_rank": null
+    },
+    {
+      "name": "勘查技术与工程",
+      "codes": [
+        "19",
+        "41"
+      ],
+      "min_score": 616,
+      "min_rank": null
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "17"
+      ],
+      "min_score": 622,
+      "min_rank": null
+    },
+    {
+      "name": "化学工程与工艺(中外合作办学)",
+      "codes": [
+        "32"
+      ],
+      "min_score": 595,
+      "min_rank": null
+    },
+    {
+      "name": "化学工程与工艺(菁英班)",
+      "codes": [
+        "40"
+      ],
+      "min_score": 624,
+      "min_rank": null
+    },
+    {
+      "name": "化工与制药类(智能化工)",
+      "codes": [
+        "39"
+      ],
+      "min_score": 612,
+      "min_rank": null
+    },
+    {
+      "name": "地球物理学",
+      "codes": [
+        "12"
+      ],
+      "min_score": 608,
+      "min_rank": null
+    },
+    {
+      "name": "地球物理学(双学士学位)",
+      "codes": [
+        "13"
+      ],
+      "min_score": 611,
+      "min_rank": null
+    },
+    {
+      "name": "地质学",
+      "codes": [
+        "14"
+      ],
+      "min_score": 609,
+      "min_rank": null
+    },
+    {
+      "name": "大数据管理与应用",
+      "codes": [
+        "54"
+      ],
+      "min_score": 619,
+      "min_rank": null
+    },
+    {
+      "name": "安全工程",
+      "codes": [
+        "27",
+        "52"
+      ],
+      "min_score": 615,
+      "min_rank": null
+    },
+    {
+      "name": "工商管理类",
+      "codes": [
+        "29"
+      ],
+      "min_score": 617,
+      "min_rank": null
+    },
+    {
+      "name": "工程力学",
+      "codes": [
+        "15"
+      ],
+      "min_score": 614,
+      "min_rank": null
+    },
+    {
+      "name": "应用化学",
+      "codes": [
+        "06",
+        "11"
+      ],
+      "min_score": 620,
+      "min_rank": null
+    },
+    {
+      "name": "应用物理学",
+      "codes": [
+        "10"
+      ],
+      "min_score": 617,
+      "min_rank": null
+    },
+    {
+      "name": "思想政治教育",
+      "codes": [
+        "01"
+      ],
+      "min_score": 618,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "05"
+      ],
+      "min_score": 624,
+      "min_rank": null
+    },
+    {
+      "name": "数学类",
+      "codes": [
+        "09"
+      ],
+      "min_score": 615,
+      "min_rank": null
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "36"
+      ],
+      "min_score": 628,
+      "min_rank": null
+    },
+    {
+      "name": "数据科学与大数据技术(中外合作办学)",
+      "codes": [
+        "31"
+      ],
+      "min_score": 610,
+      "min_rank": null
+    },
+    {
+      "name": "新能源科学与工程",
+      "codes": [
+        "11",
+        "23"
+      ],
+      "min_score": 633,
+      "min_rank": null
+    },
+    {
+      "name": "新能源科学与工程(菁英班)",
+      "codes": [
+        "24"
+      ],
+      "min_score": 630,
+      "min_rank": null
+    },
+    {
+      "name": "智能感知工程",
+      "codes": [
+        "19"
+      ],
+      "min_score": 624,
+      "min_rank": null
+    },
+    {
+      "name": "智能科学与技术",
+      "codes": [
+        "35"
+      ],
+      "min_score": 628,
+      "min_rank": null
+    },
+    {
+      "name": "机械类",
+      "codes": [
+        "07"
+      ],
+      "min_score": 631,
+      "min_rank": null
+    },
+    {
+      "name": "机械类(智能装备工程)",
+      "codes": [
+        "16"
+      ],
+      "min_score": 622,
+      "min_rank": null
+    },
+    {
+      "name": "材料科学与工程",
+      "codes": [
+        "09"
+      ],
+      "min_score": 625,
+      "min_rank": null
+    },
+    {
+      "name": "材料类",
+      "codes": [
+        "20"
+      ],
+      "min_score": 615,
+      "min_rank": null
+    },
+    {
+      "name": "材料类(拔尖班)",
+      "codes": [
+        "21"
+      ],
+      "min_score": 624,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "02"
+      ],
+      "min_score": 616,
+      "min_rank": null
+    },
+    {
+      "name": "油气储运工程",
+      "codes": [
+        "23",
+        "48"
+      ],
+      "min_score": 625,
+      "min_rank": null
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "07"
+      ],
+      "min_score": 611,
+      "min_rank": null
+    },
+    {
+      "name": "测控技术与仪器",
+      "codes": [
+        "18"
+      ],
+      "min_score": 623,
+      "min_rank": null
+    },
+    {
+      "name": "测绘工程",
+      "codes": [
+        "37"
+      ],
+      "min_score": 612,
+      "min_rank": null
+    },
+    {
+      "name": "海洋油气工程",
+      "codes": [
+        "24",
+        "49"
+      ],
+      "min_score": 620,
+      "min_rank": null
+    },
+    {
+      "name": "环境工程",
+      "codes": [
+        "26"
+      ],
+      "min_score": 614,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "13",
+        "27"
+      ],
+      "min_score": 635,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "26"
+      ],
+      "min_score": 632,
+      "min_rank": null
+    },
+    {
+      "name": "石油工程",
+      "codes": [
+        "21",
+        "45"
+      ],
+      "min_score": 625,
+      "min_rank": null
+    },
+    {
+      "name": "石油工程(中外合作办学)",
+      "codes": [
+        "33"
+      ],
+      "min_score": 601,
+      "min_rank": null
+    },
+    {
+      "name": "石油工程(双学士学位)",
+      "codes": [
+        "47"
+      ],
+      "min_score": 622,
+      "min_rank": null
+    },
+    {
+      "name": "石油工程(未来能源创新班)",
+      "codes": [
+        "22"
+      ],
+      "min_score": 632,
+      "min_rank": null
+    },
+    {
+      "name": "石油工程(菁英班)",
+      "codes": [
+        "46"
+      ],
+      "min_score": 632,
+      "min_rank": null
+    },
+    {
+      "name": "碳储科学与工程",
+      "codes": [
+        "25",
+        "50"
+      ],
+      "min_score": 624,
+      "min_rank": null
+    },
+    {
+      "name": "管理科学与工程类",
+      "codes": [
+        "53"
+      ],
+      "min_score": 608,
+      "min_rank": null
+    },
+    {
+      "name": "经济学",
+      "codes": [
+        "01",
+        "06"
+      ],
+      "min_score": 618,
+      "min_rank": null
+    },
+    {
+      "name": "经济学类",
+      "codes": [
+        "03"
+      ],
+      "min_score": 614,
+      "min_rank": null
+    },
+    {
+      "name": "能源与动力工程",
+      "codes": [
+        "10",
+        "22"
+      ],
+      "min_score": 629,
+      "min_rank": null
+    },
+    {
+      "name": "能源化学工程",
+      "codes": [
+        "18"
+      ],
+      "min_score": 624,
+      "min_rank": null
+    },
+    {
+      "name": "能源经济(中外合作办学)",
+      "codes": [
+        "30"
+      ],
+      "min_score": 592,
+      "min_rank": null
+    },
+    {
+      "name": "能源经济(新能源工程双学士学位)",
+      "codes": [
+        "04"
+      ],
+      "min_score": 622,
+      "min_rank": null
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "15",
+        "32"
+      ],
+      "min_score": 636,
+      "min_rank": null
+    },
+    {
+      "name": "船舶与海洋工程",
+      "codes": [
+        "51"
+      ],
+      "min_score": 617,
+      "min_rank": null
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "02",
+        "03",
+        "08"
+      ],
+      "min_score": 614,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "16",
+        "33"
+      ],
+      "min_score": 637,
+      "min_rank": null
+    },
+    {
+      "name": "资源勘查工程",
+      "codes": [
+        "20",
+        "42"
+      ],
+      "min_score": 615,
+      "min_rank": null
+    },
+    {
+      "name": "资源勘查工程(拔尖班)",
+      "codes": [
+        "44"
+      ],
+      "min_score": 615,
+      "min_rank": null
+    },
+    {
+      "name": "资源勘查工程(菁英班)",
+      "codes": [
+        "43"
+      ],
+      "min_score": 623,
+      "min_rank": null
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "34"
+      ],
+      "min_score": 625,
+      "min_rank": null
+    },
+    {
+      "name": "过程装备与控制工程",
+      "codes": [
+        "08",
+        "17"
+      ],
+      "min_score": 624,
+      "min_rank": null
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "28"
+      ],
+      "min_score": 629,
+      "min_rank": null
+    },
+    {
+      "name": "遥感科学与技术",
+      "codes": [
+        "38"
+      ],
+      "min_score": 616,
+      "min_rank": null
+    },
+    {
+      "name": "集成电路设计与集成系统",
+      "codes": [
+        "30"
+      ],
+      "min_score": 629,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

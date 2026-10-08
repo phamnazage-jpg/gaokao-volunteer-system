@@ -1,0 +1,101 @@
+{
+  "name": "山东艺术学院",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "广东",
+    "江苏",
+    "河北",
+    "浙江",
+    "重庆"
+  ],
+  "major_count": 10,
+  "majors": [
+    {
+      "name": "广播电视编导",
+      "codes": [
+        "119",
+        "19"
+      ],
+      "min_score": 494,
+      "min_rank": 207005
+    },
+    {
+      "name": "戏剧影视文学",
+      "codes": [
+        "005",
+        "01",
+        "12"
+      ],
+      "min_score": 563,
+      "min_rank": 99583
+    },
+    {
+      "name": "戏剧影视文学(戏曲文化传播方向)",
+      "codes": [
+        "18"
+      ],
+      "min_score": null,
+      "min_rank": 206853
+    },
+    {
+      "name": "文化产业管理",
+      "codes": [
+        "14"
+      ],
+      "min_score": null,
+      "min_rank": 198564
+    },
+    {
+      "name": "电影学",
+      "codes": [
+        "20"
+      ],
+      "min_score": null,
+      "min_rank": 207926
+    },
+    {
+      "name": "美术学",
+      "codes": [
+        "11"
+      ],
+      "min_score": null,
+      "min_rank": 206979
+    },
+    {
+      "name": "艺术史论",
+      "codes": [
+        "15"
+      ],
+      "min_score": null,
+      "min_rank": 206254
+    },
+    {
+      "name": "艺术管理",
+      "codes": [
+        "16"
+      ],
+      "min_score": null,
+      "min_rank": 203577
+    },
+    {
+      "name": "艺术设计学",
+      "codes": [
+        "13"
+      ],
+      "min_score": null,
+      "min_rank": 204285
+    },
+    {
+      "name": "非物质文化遗产保护",
+      "codes": [
+        "17"
+      ],
+      "min_score": null,
+      "min_rank": 199159
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,116 @@
+{
+  "name": "西南政法大学(地方专项)",
+  "provinces": [
+    "重庆"
+  ],
+  "major_count": 12,
+  "majors": [
+    {
+      "name": "工商管理类(地方专项)",
+      "codes": [
+        "169",
+        "570"
+      ],
+      "min_score": 568,
+      "min_rank": null
+    },
+    {
+      "name": "思想政治教育(地方专项)",
+      "codes": [
+        "186",
+        "587"
+      ],
+      "min_score": 578,
+      "min_rank": null
+    },
+    {
+      "name": "政治学与行政学(地方专项)",
+      "codes": [
+        "180",
+        "581"
+      ],
+      "min_score": 578,
+      "min_rank": null
+    },
+    {
+      "name": "数字贸易(地方专项)",
+      "codes": [
+        "50A"
+      ],
+      "min_score": 560,
+      "min_rank": null
+    },
+    {
+      "name": "新闻传播学类(地方专项)",
+      "codes": [
+        "155",
+        "554"
+      ],
+      "min_score": 566,
+      "min_rank": null
+    },
+    {
+      "name": "法学(地方专项)",
+      "codes": [
+        "10J",
+        "50K"
+      ],
+      "min_score": 598,
+      "min_rank": null
+    },
+    {
+      "name": "社会工作(地方专项)",
+      "codes": [
+        "10P",
+        "50Q"
+      ],
+      "min_score": 570,
+      "min_rank": null
+    },
+    {
+      "name": "经济统计学(地方专项)",
+      "codes": [
+        "507"
+      ],
+      "min_score": 555,
+      "min_rank": null
+    },
+    {
+      "name": "英语(地方专项)",
+      "codes": [
+        "122",
+        "523"
+      ],
+      "min_score": 573,
+      "min_rank": null
+    },
+    {
+      "name": "行政管理(地方专项)",
+      "codes": [
+        "175",
+        "576"
+      ],
+      "min_score": 573,
+      "min_rank": null
+    },
+    {
+      "name": "金融学(地方专项)",
+      "codes": [
+        "160",
+        "561"
+      ],
+      "min_score": 563,
+      "min_rank": null
+    },
+    {
+      "name": "金融工程(地方专项)",
+      "codes": [
+        "537"
+      ],
+      "min_score": 552,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

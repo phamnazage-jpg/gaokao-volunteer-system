@@ -1,0 +1,34 @@
+{
+  "name": "遵义医科大学医学与科技学院",
+  "provinces": [
+    "山东",
+    "广东",
+    "广西",
+    "河北",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "临床医学",
+      "codes": [
+        "01"
+      ],
+      "min_score": 526,
+      "min_rank": 217389
+    },
+    {
+      "name": "麻醉学",
+      "codes": [
+        "02"
+      ],
+      "min_score": null,
+      "min_rank": 247881
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

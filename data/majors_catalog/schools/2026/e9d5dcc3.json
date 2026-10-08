@@ -1,0 +1,263 @@
+{
+  "name": "贵阳人文科技学院",
+  "provinces": [
+    "广东",
+    "江苏",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州"
+  ],
+  "major_count": 29,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "520"
+      ],
+      "min_score": 428,
+      "min_rank": 126341
+    },
+    {
+      "name": "农村区域发展",
+      "codes": [
+        "114",
+        "515"
+      ],
+      "min_score": 457,
+      "min_rank": 30653
+    },
+    {
+      "name": "农艺教育",
+      "codes": [
+        "527"
+      ],
+      "min_score": 417,
+      "min_rank": 137149
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "519"
+      ],
+      "min_score": 413,
+      "min_rank": 140572
+    },
+    {
+      "name": "城乡规划",
+      "codes": [
+        "103",
+        "503"
+      ],
+      "min_score": 468,
+      "min_rank": 26670
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "517"
+      ],
+      "min_score": 420,
+      "min_rank": 134158
+    },
+    {
+      "name": "工程造价",
+      "codes": [
+        "518"
+      ],
+      "min_score": 420,
+      "min_rank": 133884
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "104",
+        "505"
+      ],
+      "min_score": 457,
+      "min_rank": 30890
+    },
+    {
+      "name": "广播电视编导",
+      "codes": [
+        "111",
+        "512"
+      ],
+      "min_score": 452,
+      "min_rank": 32637
+    },
+    {
+      "name": "建筑学",
+      "codes": [
+        "102",
+        "502"
+      ],
+      "min_score": 462,
+      "min_rank": 28814
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "504"
+      ],
+      "min_score": 424,
+      "min_rank": 130470
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "526"
+      ],
+      "min_score": 425,
+      "min_rank": 129692
+    },
+    {
+      "name": "文化产业管理",
+      "codes": [
+        "113",
+        "514"
+      ],
+      "min_score": 458,
+      "min_rank": 30309
+    },
+    {
+      "name": "新闻学",
+      "codes": [
+        "108",
+        "509"
+      ],
+      "min_score": 464,
+      "min_rank": 28084
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "112",
+        "513"
+      ],
+      "min_score": 454,
+      "min_rank": 31993
+    },
+    {
+      "name": "植物科学与技术",
+      "codes": [
+        "528"
+      ],
+      "min_score": 418,
+      "min_rank": 135922
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "109",
+        "510"
+      ],
+      "min_score": 474,
+      "min_rank": 24419
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "101",
+        "501"
+      ],
+      "min_score": 469,
+      "min_rank": 26232
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "523"
+      ],
+      "min_score": 425,
+      "min_rank": 129534
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "524"
+      ],
+      "min_score": 425,
+      "min_rank": 129687
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "107",
+        "508"
+      ],
+      "min_score": 458,
+      "min_rank": 30277
+    },
+    {
+      "name": "种子科学与工程",
+      "codes": [
+        "529"
+      ],
+      "min_score": 417,
+      "min_rank": 137299
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "110",
+        "511"
+      ],
+      "min_score": 464,
+      "min_rank": 28289
+    },
+    {
+      "name": "行政管理",
+      "codes": [
+        "106",
+        "507"
+      ],
+      "min_score": 465,
+      "min_rank": 27780
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "525"
+      ],
+      "min_score": 437,
+      "min_rank": 117481
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "105",
+        "506"
+      ],
+      "min_score": 468,
+      "min_rank": 26719
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "521"
+      ],
+      "min_score": 427,
+      "min_rank": 127292
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "522"
+      ],
+      "min_score": 423,
+      "min_rank": 131040
+    },
+    {
+      "name": "非物质文化遗产保护",
+      "codes": [
+        "115",
+        "516"
+      ],
+      "min_score": 459,
+      "min_rank": 29998
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,493 @@
+{
+  "name": "佳木斯大学",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 55,
+  "majors": [
+    {
+      "name": "临床医学",
+      "codes": [
+        "02",
+        "15",
+        "521"
+      ],
+      "min_score": 540,
+      "min_rank": 49213
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "502"
+      ],
+      "min_score": 471,
+      "min_rank": 84785
+    },
+    {
+      "name": "俄语",
+      "codes": [
+        "05",
+        "101",
+        "11"
+      ],
+      "min_score": 485,
+      "min_rank": 20761
+    },
+    {
+      "name": "健康服务与管理",
+      "codes": [
+        "005"
+      ],
+      "min_score": 556,
+      "min_rank": 107922
+    },
+    {
+      "name": "农业智能装备工程",
+      "codes": [
+        "4T",
+        "54T"
+      ],
+      "min_score": 476,
+      "min_rank": 218616
+    },
+    {
+      "name": "农业机械化及其自动化",
+      "codes": [
+        "508"
+      ],
+      "min_score": 464,
+      "min_rank": 91373
+    },
+    {
+      "name": "冶金工程",
+      "codes": [
+        "09",
+        "515"
+      ],
+      "min_score": 517,
+      "min_rank": 103666
+    },
+    {
+      "name": "制药工程",
+      "codes": [
+        "520"
+      ],
+      "min_score": 456,
+      "min_rank": 98640
+    },
+    {
+      "name": "动植物检疫",
+      "codes": [
+        "513"
+      ],
+      "min_score": 452,
+      "min_rank": 103142
+    },
+    {
+      "name": "医学检验技术",
+      "codes": [
+        "001",
+        "17"
+      ],
+      "min_score": 521,
+      "min_rank": 167095
+    },
+    {
+      "name": "医学检验技术(拔尖人才计划)",
+      "codes": [
+        "5U"
+      ],
+      "min_score": null,
+      "min_rank": 200140
+    },
+    {
+      "name": "历史学",
+      "codes": [
+        "02"
+      ],
+      "min_score": 553,
+      "min_rank": null
+    },
+    {
+      "name": "历史学(师范)",
+      "codes": [
+        "007"
+      ],
+      "min_score": 563,
+      "min_rank": 99021
+    },
+    {
+      "name": "口腔医学",
+      "codes": [
+        "01"
+      ],
+      "min_score": null,
+      "min_rank": 114482
+    },
+    {
+      "name": "园林",
+      "codes": [
+        "522"
+      ],
+      "min_score": 445,
+      "min_rank": 110155
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "501"
+      ],
+      "min_score": 448,
+      "min_rank": 106895
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "1H",
+        "514"
+      ],
+      "min_score": 449,
+      "min_rank": 105777
+    },
+    {
+      "name": "地理科学",
+      "codes": [
+        "08"
+      ],
+      "min_score": 512,
+      "min_rank": null
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "504"
+      ],
+      "min_score": 451,
+      "min_rank": 103411
+    },
+    {
+      "name": "康复治疗学",
+      "codes": [
+        "002",
+        "04",
+        "18"
+      ],
+      "min_score": 523,
+      "min_rank": 160298
+    },
+    {
+      "name": "建筑学",
+      "codes": [
+        "505"
+      ],
+      "min_score": 451,
+      "min_rank": 103749
+    },
+    {
+      "name": "心理学",
+      "codes": [
+        "506",
+        "51F"
+      ],
+      "min_score": 473,
+      "min_rank": 86786
+    },
+    {
+      "name": "思想政治教育",
+      "codes": [
+        "01"
+      ],
+      "min_score": 556,
+      "min_rank": null
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "003",
+        "05",
+        "19"
+      ],
+      "min_score": 558,
+      "min_rank": 105243
+    },
+    {
+      "name": "教育技术学(师范类)",
+      "codes": [
+        "507"
+      ],
+      "min_score": 462,
+      "min_rank": 93028
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "06"
+      ],
+      "min_score": 522,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学(师范类)",
+      "codes": [
+        "0E"
+      ],
+      "min_score": null,
+      "min_rank": 235384
+    },
+    {
+      "name": "日语",
+      "codes": [
+        "12"
+      ],
+      "min_score": null,
+      "min_rank": 175876
+    },
+    {
+      "name": "智慧农业",
+      "codes": [
+        "2N"
+      ],
+      "min_score": null,
+      "min_rank": 246736
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "1Q",
+        "51Q"
+      ],
+      "min_score": 507,
+      "min_rank": 170180
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "0W"
+      ],
+      "min_score": null,
+      "min_rank": 167584
+    },
+    {
+      "name": "机器人工程(中外合作办学)",
+      "codes": [
+        "014",
+        "6A"
+      ],
+      "min_score": 494,
+      "min_rank": 291791
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "511"
+      ],
+      "min_score": 478,
+      "min_rank": 79134
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "008",
+        "512"
+      ],
+      "min_score": 527,
+      "min_rank": 76138
+    },
+    {
+      "name": "材料成型及控制工程",
+      "codes": [
+        "16",
+        "518"
+      ],
+      "min_score": 471,
+      "min_rank": 85173
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "03",
+        "103"
+      ],
+      "min_score": 532,
+      "min_rank": 16597
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "0J"
+      ],
+      "min_score": null,
+      "min_rank": 141811
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "0P"
+      ],
+      "min_score": null,
+      "min_rank": 113519
+    },
+    {
+      "name": "测控技术与仪器",
+      "codes": [
+        "519"
+      ],
+      "min_score": 474,
+      "min_rank": 82167
+    },
+    {
+      "name": "焊接技术与工程",
+      "codes": [
+        "17",
+        "517"
+      ],
+      "min_score": 469,
+      "min_rank": 87065
+    },
+    {
+      "name": "物业管理",
+      "codes": [
+        "1X"
+      ],
+      "min_score": null,
+      "min_rank": 191625
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "503",
+        "52Z"
+      ],
+      "min_score": 485,
+      "min_rank": 89361
+    },
+    {
+      "name": "物理学",
+      "codes": [
+        "07"
+      ],
+      "min_score": 519,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "12"
+      ],
+      "min_score": 560,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "11"
+      ],
+      "min_score": 561,
+      "min_rank": null
+    },
+    {
+      "name": "能源与动力工程",
+      "codes": [
+        "509"
+      ],
+      "min_score": 478,
+      "min_rank": 79139
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "13",
+        "510"
+      ],
+      "min_score": 558,
+      "min_rank": null
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "04",
+        "102"
+      ],
+      "min_score": 513,
+      "min_rank": 18700
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "13"
+      ],
+      "min_score": null,
+      "min_rank": 167373
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "006",
+        "09",
+        "16"
+      ],
+      "min_score": 523,
+      "min_rank": 162702
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "14",
+        "50X"
+      ],
+      "min_score": 557,
+      "min_rank": null
+    },
+    {
+      "name": "车辆工程",
+      "codes": [
+        "510"
+      ],
+      "min_score": 471,
+      "min_rank": 85178
+    },
+    {
+      "name": "金属材料工程",
+      "codes": [
+        "10",
+        "516"
+      ],
+      "min_score": 526,
+      "min_rank": 93597
+    },
+    {
+      "name": "金属材料工程(拔尖人才计划)",
+      "codes": [
+        "5W"
+      ],
+      "min_score": null,
+      "min_rank": 202353
+    },
+    {
+      "name": "预防医学",
+      "codes": [
+        "004",
+        "07"
+      ],
+      "min_score": 515,
+      "min_rank": 159406
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

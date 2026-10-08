@@ -1,0 +1,35 @@
+{
+  "name": "海南医科大学(中外合作)",
+  "provinces": [
+    "重庆"
+  ],
+  "major_count": 3,
+  "majors": [
+    {
+      "name": "医学影像技术(中外合作办学)",
+      "codes": [
+        "526"
+      ],
+      "min_score": 503,
+      "min_rank": null
+    },
+    {
+      "name": "康复治疗学(中外合作办学)",
+      "codes": [
+        "527"
+      ],
+      "min_score": 505,
+      "min_rank": null
+    },
+    {
+      "name": "护理学(中外合作办学)",
+      "codes": [
+        "528"
+      ],
+      "min_score": 505,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

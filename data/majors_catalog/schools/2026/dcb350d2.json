@@ -1,0 +1,67 @@
+{
+  "name": "浙江艺术职业学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 7,
+  "majors": [
+    {
+      "name": "公共文化服务与管理",
+      "codes": [
+        "518"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育(师范)",
+      "codes": [
+        "520"
+      ],
+      "min_score": 515,
+      "min_rank": 159970
+    },
+    {
+      "name": "影视多媒体技术",
+      "codes": [
+        "508"
+      ],
+      "min_score": 498,
+      "min_rank": 179273
+    },
+    {
+      "name": "影视编导",
+      "codes": [
+        "510"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "摄影摄像技术",
+      "codes": [
+        "509"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "文化创意与策划",
+      "codes": [
+        "515"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "音像技术",
+      "codes": [
+        "507"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

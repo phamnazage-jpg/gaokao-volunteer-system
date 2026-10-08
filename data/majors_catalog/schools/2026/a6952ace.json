@@ -1,0 +1,43 @@
+{
+  "name": "温州肯恩大学(中外合作)",
+  "provinces": [
+    "重庆"
+  ],
+  "major_count": 4,
+  "majors": [
+    {
+      "name": "会计学(中外合作办学)(国际会计方向)",
+      "codes": [
+        "102"
+      ],
+      "min_score": 508,
+      "min_rank": null
+    },
+    {
+      "name": "传播学(中外合作办学)",
+      "codes": [
+        "128"
+      ],
+      "min_score": 530,
+      "min_rank": null
+    },
+    {
+      "name": "英语(中外合作办学)",
+      "codes": [
+        "100"
+      ],
+      "min_score": 503,
+      "min_rank": null
+    },
+    {
+      "name": "金融学(中外合作办学)(国际金融方向)",
+      "codes": [
+        "104"
+      ],
+      "min_score": 518,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "南京工程学院(中外合作)",
+  "provinces": [
+    "重庆"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "土木工程(中外合作办学)",
+      "codes": [
+        "5A2"
+      ],
+      "min_score": 434,
+      "min_rank": null
+    },
+    {
+      "name": "软件工程(中外合作办学)",
+      "codes": [
+        "5A1"
+      ],
+      "min_score": 533,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

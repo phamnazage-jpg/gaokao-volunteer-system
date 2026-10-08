@@ -1,0 +1,52 @@
+{
+  "name": "贵州轻工职业大学",
+  "provinces": [
+    "贵州"
+  ],
+  "major_count": 5,
+  "majors": [
+    {
+      "name": "人工智能工程技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 457,
+      "min_rank": 98072
+    },
+    {
+      "name": "大数据工程技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 457,
+      "min_rank": 97570
+    },
+    {
+      "name": "新能源汽车工程技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 459,
+      "min_rank": 95738
+    },
+    {
+      "name": "现代物流管理",
+      "codes": [
+        "101",
+        "505"
+      ],
+      "min_score": 478,
+      "min_rank": 23113
+    },
+    {
+      "name": "食品工程技术",
+      "codes": [
+        "503"
+      ],
+      "min_score": 450,
+      "min_rank": 104684
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

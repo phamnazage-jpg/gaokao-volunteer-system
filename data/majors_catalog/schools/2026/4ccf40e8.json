@@ -1,0 +1,31 @@
+{
+  "name": "深圳信息职业技术大学",
+  "provinces": [
+    "山东",
+    "广东",
+    "广西",
+    "湖北",
+    "湖南"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "机器人技术(汇信精英班)",
+      "codes": [
+        "0Z"
+      ],
+      "min_score": null,
+      "min_rank": 88966
+    },
+    {
+      "name": "集成电路工程技术(芯火实验班)",
+      "codes": [
+        "0X"
+      ],
+      "min_score": null,
+      "min_rank": 90585
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

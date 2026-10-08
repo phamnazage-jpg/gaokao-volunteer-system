@@ -1,0 +1,35 @@
+{
+  "name": "深圳大学(中外合作)",
+  "provinces": [
+    "重庆"
+  ],
+  "major_count": 3,
+  "majors": [
+    {
+      "name": "信息管理与信息系统(中外合作办学)",
+      "codes": [
+        "580"
+      ],
+      "min_score": 587,
+      "min_rank": null
+    },
+    {
+      "name": "电子商务(中外合作办学)",
+      "codes": [
+        "581"
+      ],
+      "min_score": 581,
+      "min_rank": null
+    },
+    {
+      "name": "金融科技(中外合作办学)",
+      "codes": [
+        "579"
+      ],
+      "min_score": 600,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

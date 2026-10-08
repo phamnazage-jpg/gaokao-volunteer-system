@@ -1,0 +1,148 @@
+{
+  "name": "赤峰大学",
+  "provinces": [
+    "山东",
+    "山西",
+    "广西",
+    "江苏",
+    "河北",
+    "湖北",
+    "湖南",
+    "贵州",
+    "黑龙江"
+  ],
+  "major_count": 16,
+  "majors": [
+    {
+      "name": "化学(师范类)",
+      "codes": [
+        "48"
+      ],
+      "min_score": null,
+      "min_rank": 259398
+    },
+    {
+      "name": "医学检验技术",
+      "codes": [
+        "09"
+      ],
+      "min_score": 516,
+      "min_rank": null
+    },
+    {
+      "name": "历史学",
+      "codes": [
+        "01"
+      ],
+      "min_score": 396,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育",
+      "codes": [
+        "01"
+      ],
+      "min_score": 532,
+      "min_rank": null
+    },
+    {
+      "name": "小学教育(数学与科学方向)",
+      "codes": [
+        "03"
+      ],
+      "min_score": 505,
+      "min_rank": null
+    },
+    {
+      "name": "小学教育(语文与道法方向)",
+      "codes": [
+        "02"
+      ],
+      "min_score": 536,
+      "min_rank": null
+    },
+    {
+      "name": "应用心理学(师范类)",
+      "codes": [
+        "102"
+      ],
+      "min_score": 485,
+      "min_rank": 21072
+    },
+    {
+      "name": "应用统计学",
+      "codes": [
+        "06"
+      ],
+      "min_score": 512,
+      "min_rank": null
+    },
+    {
+      "name": "建筑环境与能源应用工程(供热、供燃气)",
+      "codes": [
+        "07"
+      ],
+      "min_score": 509,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "05"
+      ],
+      "min_score": 510,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学(师范类)",
+      "codes": [
+        "50"
+      ],
+      "min_score": null,
+      "min_rank": 256341
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "103"
+      ],
+      "min_score": 499,
+      "min_rank": 16781
+    },
+    {
+      "name": "物理学(师范类)",
+      "codes": [
+        "53"
+      ],
+      "min_score": null,
+      "min_rank": 255065
+    },
+    {
+      "name": "特殊教育",
+      "codes": [
+        "04"
+      ],
+      "min_score": 501,
+      "min_rank": null
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "101",
+        "37"
+      ],
+      "min_score": 471,
+      "min_rank": 25590
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "08"
+      ],
+      "min_score": 512,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

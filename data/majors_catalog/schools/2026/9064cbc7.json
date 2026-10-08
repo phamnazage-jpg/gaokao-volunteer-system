@@ -1,0 +1,27 @@
+{
+  "name": "湖南中医药高等专科学校",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "中医骨伤",
+      "codes": [
+        "502"
+      ],
+      "min_score": 505,
+      "min_rank": 171368
+    },
+    {
+      "name": "针灸推拿",
+      "codes": [
+        "501"
+      ],
+      "min_score": 510,
+      "min_rank": 165329
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

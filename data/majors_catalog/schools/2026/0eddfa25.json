@@ -1,0 +1,106 @@
+{
+  "name": "陇南师范学院",
+  "provinces": [
+    "山东",
+    "山西",
+    "贵州",
+    "重庆"
+  ],
+  "major_count": 11,
+  "majors": [
+    {
+      "name": "学前教育(师范类)",
+      "codes": [
+        "102",
+        "503"
+      ],
+      "min_score": 489,
+      "min_rank": 19490
+    },
+    {
+      "name": "小学教育(师范类)",
+      "codes": [
+        "101",
+        "501"
+      ],
+      "min_score": 496,
+      "min_rank": 17477
+    },
+    {
+      "name": "应用生物科学",
+      "codes": [
+        "549"
+      ],
+      "min_score": 481,
+      "min_rank": null
+    },
+    {
+      "name": "思想政治教育(师范类)",
+      "codes": [
+        "32"
+      ],
+      "min_score": null,
+      "min_rank": 186413
+    },
+    {
+      "name": "数学与应用数学(师范类)",
+      "codes": [
+        "01"
+      ],
+      "min_score": null,
+      "min_rank": 252780
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "553"
+      ],
+      "min_score": 503,
+      "min_rank": null
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "505",
+        "55"
+      ],
+      "min_score": 481,
+      "min_rank": 76501
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "127",
+        "27"
+      ],
+      "min_score": 505,
+      "min_rank": 171618
+    },
+    {
+      "name": "科学教育(师范类)",
+      "codes": [
+        "502"
+      ],
+      "min_score": 466,
+      "min_rank": 89974
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 482,
+      "min_rank": 75287
+    },
+    {
+      "name": "食品科学与工程",
+      "codes": [
+        "51"
+      ],
+      "min_score": null,
+      "min_rank": 255669
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

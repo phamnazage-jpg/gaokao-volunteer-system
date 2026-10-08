@@ -1,0 +1,135 @@
+{
+  "name": "广东理工学院",
+  "provinces": [
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "贵州",
+    "黑龙江"
+  ],
+  "major_count": 13,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "007"
+      ],
+      "min_score": 501,
+      "min_rank": 176014
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "003",
+        "101",
+        "13"
+      ],
+      "min_score": 535,
+      "min_rank": 32255
+    },
+    {
+      "name": "商务英语",
+      "codes": [
+        "004",
+        "15"
+      ],
+      "min_score": 526,
+      "min_rank": 145669
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "001",
+        "01"
+      ],
+      "min_score": 527,
+      "min_rank": 144680
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "010"
+      ],
+      "min_score": 499,
+      "min_rank": 178718
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "009"
+      ],
+      "min_score": 503,
+      "min_rank": 173632
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "008",
+        "25",
+        "503"
+      ],
+      "min_score": 507,
+      "min_rank": 110106
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "03"
+      ],
+      "min_score": null,
+      "min_rank": 295222
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "005",
+        "18",
+        "501"
+      ],
+      "min_score": 512,
+      "min_rank": 90878
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "17"
+      ],
+      "min_score": null,
+      "min_rank": 336034
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "006",
+        "21",
+        "502"
+      ],
+      "min_score": 509,
+      "min_rank": 114426
+    },
+    {
+      "name": "跨境电子商务",
+      "codes": [
+        "05"
+      ],
+      "min_score": null,
+      "min_rank": 286656
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "23"
+      ],
+      "min_score": null,
+      "min_rank": 343293
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,400 @@
+{
+  "name": "中华女子学院",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "河北",
+    "浙江",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 44,
+  "majors": [
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "10",
+        "15",
+        "16",
+        "516"
+      ],
+      "min_score": 568,
+      "min_rank": 106321
+    },
+    {
+      "name": "人力资源管理(招女生)",
+      "codes": [
+        "102",
+        "501"
+      ],
+      "min_score": 513,
+      "min_rank": 13005
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "12",
+        "26"
+      ],
+      "min_score": 560,
+      "min_rank": 115065
+    },
+    {
+      "name": "人工智能(限女)",
+      "codes": [
+        "015"
+      ],
+      "min_score": 560,
+      "min_rank": 102576
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "09",
+        "14",
+        "15",
+        "500"
+      ],
+      "min_score": 587,
+      "min_rank": 74467
+    },
+    {
+      "name": "会计学(招女生)",
+      "codes": [
+        "502"
+      ],
+      "min_score": 543,
+      "min_rank": 34401
+    },
+    {
+      "name": "会计学(招女生)(国家专项计划)",
+      "codes": [
+        "112"
+      ],
+      "min_score": 532,
+      "min_rank": 9046
+    },
+    {
+      "name": "会计学(限女)",
+      "codes": [
+        "008"
+      ],
+      "min_score": 584,
+      "min_rank": 73464
+    },
+    {
+      "name": "养老服务管理",
+      "codes": [
+        "16",
+        "17"
+      ],
+      "min_score": 549,
+      "min_rank": 100137
+    },
+    {
+      "name": "养老服务管理(限女)",
+      "codes": [
+        "009"
+      ],
+      "min_score": 582,
+      "min_rank": 75653
+    },
+    {
+      "name": "女性学",
+      "codes": [
+        "04",
+        "11",
+        "111"
+      ],
+      "min_score": 580,
+      "min_rank": 63109
+    },
+    {
+      "name": "女性学(招女生)",
+      "codes": [
+        "101"
+      ],
+      "min_score": 529,
+      "min_rank": 9529
+    },
+    {
+      "name": "女性学(限女)",
+      "codes": [
+        "005"
+      ],
+      "min_score": 580,
+      "min_rank": 78200
+    },
+    {
+      "name": "学前教育",
+      "codes": [
+        "06"
+      ],
+      "min_score": 562,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育(师范类)",
+      "codes": [
+        "19"
+      ],
+      "min_score": null,
+      "min_rank": 121143
+    },
+    {
+      "name": "学前教育(招女生)(师范类)",
+      "codes": [
+        "103"
+      ],
+      "min_score": 498,
+      "min_rank": 16976
+    },
+    {
+      "name": "学前教育(招女生)(师范类)(国家专项计划)",
+      "codes": [
+        "111"
+      ],
+      "min_score": 502,
+      "min_rank": 15660
+    },
+    {
+      "name": "学前教育(限女)(师范)",
+      "codes": [
+        "011"
+      ],
+      "min_score": 562,
+      "min_rank": 99921
+    },
+    {
+      "name": "家庭教育",
+      "codes": [
+        "121",
+        "21"
+      ],
+      "min_score": 540,
+      "min_rank": 116292
+    },
+    {
+      "name": "家庭教育(招女生)",
+      "codes": [
+        "106"
+      ],
+      "min_score": 501,
+      "min_rank": 16124
+    },
+    {
+      "name": "家政学",
+      "codes": [
+        "05",
+        "25"
+      ],
+      "min_score": 563,
+      "min_rank": 115829
+    },
+    {
+      "name": "家政学(招女生)",
+      "codes": [
+        "110"
+      ],
+      "min_score": 500,
+      "min_rank": 16348
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "08",
+        "20"
+      ],
+      "min_score": 572,
+      "min_rank": 105673
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "13",
+        "22",
+        "502"
+      ],
+      "min_score": 563,
+      "min_rank": 122772
+    },
+    {
+      "name": "数字媒体技术(招女生)",
+      "codes": [
+        "503"
+      ],
+      "min_score": 510,
+      "min_rank": 54554
+    },
+    {
+      "name": "数字媒体技术(限女)",
+      "codes": [
+        "012"
+      ],
+      "min_score": 558,
+      "min_rank": 105508
+    },
+    {
+      "name": "汉语国际教育",
+      "codes": [
+        "07"
+      ],
+      "min_score": 567,
+      "min_rank": null
+    },
+    {
+      "name": "汉语国际教育(师范类)",
+      "codes": [
+        "123",
+        "23"
+      ],
+      "min_score": 540,
+      "min_rank": 91553
+    },
+    {
+      "name": "汉语国际教育(招女生)(师范类)",
+      "codes": [
+        "109"
+      ],
+      "min_score": 528,
+      "min_rank": 9720
+    },
+    {
+      "name": "汉语国际教育(限女)(师范)",
+      "codes": [
+        "013"
+      ],
+      "min_score": 581,
+      "min_rank": 76953
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "01",
+        "114",
+        "14"
+      ],
+      "min_score": 592,
+      "min_rank": 56301
+    },
+    {
+      "name": "法学(招女生)",
+      "codes": [
+        "107"
+      ],
+      "min_score": 547,
+      "min_rank": 6577
+    },
+    {
+      "name": "法学(限女)",
+      "codes": [
+        "007"
+      ],
+      "min_score": 601,
+      "min_rank": 53117
+    },
+    {
+      "name": "社会学",
+      "codes": [
+        "02",
+        "113",
+        "13"
+      ],
+      "min_score": 573,
+      "min_rank": 96844
+    },
+    {
+      "name": "社会学(招女生)",
+      "codes": [
+        "105"
+      ],
+      "min_score": 537,
+      "min_rank": 8115
+    },
+    {
+      "name": "社会工作",
+      "codes": [
+        "03",
+        "112",
+        "12"
+      ],
+      "min_score": 569,
+      "min_rank": 89520
+    },
+    {
+      "name": "社会工作(招女生)",
+      "codes": [
+        "108"
+      ],
+      "min_score": 517,
+      "min_rank": 12106
+    },
+    {
+      "name": "社会工作(限女)",
+      "codes": [
+        "006"
+      ],
+      "min_score": 586,
+      "min_rank": 70245
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "24"
+      ],
+      "min_score": null,
+      "min_rank": 93319
+    },
+    {
+      "name": "网络与新媒体(招女生)",
+      "codes": [
+        "104"
+      ],
+      "min_score": 521,
+      "min_rank": 11237
+    },
+    {
+      "name": "网络与新媒体(限女)",
+      "codes": [
+        "014"
+      ],
+      "min_score": 582,
+      "min_rank": 75861
+    },
+    {
+      "name": "金融学",
+      "codes": [
+        "11",
+        "18"
+      ],
+      "min_score": 553,
+      "min_rank": 100358
+    },
+    {
+      "name": "金融学(招女生)(国家专项计划)",
+      "codes": [
+        "113"
+      ],
+      "min_score": 516,
+      "min_rank": 12307
+    },
+    {
+      "name": "金融学(限女)",
+      "codes": [
+        "010"
+      ],
+      "min_score": 581,
+      "min_rank": 77011
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,83 @@
+{
+  "name": "绍兴职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 9,
+  "majors": [
+    {
+      "name": "中医学",
+      "codes": [
+        "531"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "中药学",
+      "codes": [
+        "530"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "动漫设计",
+      "codes": [
+        "523"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "510"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "城市轨道交通机电技术",
+      "codes": [
+        "519"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "城市轨道交通运营管理",
+      "codes": [
+        "518"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "城市轨道交通通信信号技术",
+      "codes": [
+        "520"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "508"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "护理",
+      "codes": [
+        "528"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

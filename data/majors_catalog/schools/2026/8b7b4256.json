@@ -1,0 +1,98 @@
+{
+  "name": "内蒙古鸿德文理学院",
+  "provinces": [
+    "山东",
+    "山西",
+    "广西",
+    "河北",
+    "贵州"
+  ],
+  "major_count": 9,
+  "majors": [
+    {
+      "name": "养老服务管理",
+      "codes": [
+        "05",
+        "13"
+      ],
+      "min_score": 504,
+      "min_rank": null
+    },
+    {
+      "name": "审计学(智能审计方向)",
+      "codes": [
+        "04",
+        "12"
+      ],
+      "min_score": 512,
+      "min_rank": null
+    },
+    {
+      "name": "审计学(税收筹划方向)",
+      "codes": [
+        "03",
+        "11"
+      ],
+      "min_score": 512,
+      "min_rank": null
+    },
+    {
+      "name": "小学教育(师范类)",
+      "codes": [
+        "102"
+      ],
+      "min_score": 461,
+      "min_rank": 29160
+    },
+    {
+      "name": "广播电视学",
+      "codes": [
+        "01",
+        "07",
+        "08"
+      ],
+      "min_score": 499,
+      "min_rank": 263817
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "02",
+        "09",
+        "11"
+      ],
+      "min_score": 499,
+      "min_rank": 263523
+    },
+    {
+      "name": "新媒体技术",
+      "codes": [
+        "06",
+        "501"
+      ],
+      "min_score": 419,
+      "min_rank": 135079
+    },
+    {
+      "name": "新闻学",
+      "codes": [
+        "04",
+        "101"
+      ],
+      "min_score": 445,
+      "min_rank": 35245
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "10",
+        "24",
+        "502"
+      ],
+      "min_score": 484,
+      "min_rank": 130928
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,188 @@
+{
+  "name": "甘肃民族师范学院",
+  "provinces": [
+    "山东",
+    "山西",
+    "广西",
+    "河北",
+    "海南",
+    "湖北",
+    "湖南",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 20,
+  "majors": [
+    {
+      "name": "动植物检疫",
+      "codes": [
+        "32"
+      ],
+      "min_score": null,
+      "min_rank": 265163
+    },
+    {
+      "name": "化学",
+      "codes": [
+        "04"
+      ],
+      "min_score": 500,
+      "min_rank": null
+    },
+    {
+      "name": "化学(师范类)",
+      "codes": [
+        "29"
+      ],
+      "min_score": null,
+      "min_rank": 255286
+    },
+    {
+      "name": "地理科学(师范类)",
+      "codes": [
+        "16"
+      ],
+      "min_score": null,
+      "min_rank": 188531
+    },
+    {
+      "name": "学前教育",
+      "codes": [
+        "01"
+      ],
+      "min_score": 524,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育(师范类)",
+      "codes": [
+        "84"
+      ],
+      "min_score": null,
+      "min_rank": 204323
+    },
+    {
+      "name": "小学教育",
+      "codes": [
+        "02"
+      ],
+      "min_score": 495,
+      "min_rank": null
+    },
+    {
+      "name": "小学教育(师范类)",
+      "codes": [
+        "102",
+        "7M"
+      ],
+      "min_score": 494,
+      "min_rank": 18084
+    },
+    {
+      "name": "思想政治教育(师范类)",
+      "codes": [
+        "151"
+      ],
+      "min_score": 504,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "03"
+      ],
+      "min_score": 498,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学(师范类)",
+      "codes": [
+        "05",
+        "502"
+      ],
+      "min_score": 485,
+      "min_rank": 72645
+    },
+    {
+      "name": "水利水电工程",
+      "codes": [
+        "73"
+      ],
+      "min_score": null,
+      "min_rank": 260547
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "101",
+        "87"
+      ],
+      "min_score": 507,
+      "min_rank": 14508
+    },
+    {
+      "name": "物理学(师范类)",
+      "codes": [
+        "67"
+      ],
+      "min_score": null,
+      "min_rank": 262800
+    },
+    {
+      "name": "生物科学(师范类)",
+      "codes": [
+        "31",
+        "504",
+        "531"
+      ],
+      "min_score": 492,
+      "min_rank": 82709
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "05",
+        "503",
+        "76"
+      ],
+      "min_score": 534,
+      "min_rank": 57238
+    },
+    {
+      "name": "社会工作",
+      "codes": [
+        "158"
+      ],
+      "min_score": 498,
+      "min_rank": null
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "7B"
+      ],
+      "min_score": null,
+      "min_rank": 203464
+    },
+    {
+      "name": "计算机科学与技术(师范类)",
+      "codes": [
+        "585",
+        "85"
+      ],
+      "min_score": 501,
+      "min_rank": 241907
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "501"
+      ],
+      "min_score": 483,
+      "min_rank": 75023
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

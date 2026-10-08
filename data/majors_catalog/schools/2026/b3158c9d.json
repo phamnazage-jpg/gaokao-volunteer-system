@@ -1,0 +1,184 @@
+{
+  "name": "安庆师范大学",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 19,
+  "majors": [
+    {
+      "name": "信息与计算科学(中外合作办学)",
+      "codes": [
+        "002",
+        "2R"
+      ],
+      "min_score": 515,
+      "min_rank": 159104
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "12"
+      ],
+      "min_score": 530,
+      "min_rank": null
+    },
+    {
+      "name": "历史学(师范类)",
+      "codes": [
+        "102"
+      ],
+      "min_score": 530,
+      "min_rank": 9398
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "06"
+      ],
+      "min_score": 525,
+      "min_rank": null
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "02",
+        "12Q"
+      ],
+      "min_score": 552,
+      "min_rank": null
+    },
+    {
+      "name": "应用统计学",
+      "codes": [
+        "10"
+      ],
+      "min_score": 539,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "101"
+      ],
+      "min_score": 534,
+      "min_rank": 8659
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "01",
+        "0T"
+      ],
+      "min_score": 577,
+      "min_rank": 85707
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "04",
+        "0W"
+      ],
+      "min_score": 552,
+      "min_rank": 169540
+    },
+    {
+      "name": "环境工程",
+      "codes": [
+        "525"
+      ],
+      "min_score": 492,
+      "min_rank": null
+    },
+    {
+      "name": "生态学",
+      "codes": [
+        "09"
+      ],
+      "min_score": 515,
+      "min_rank": null
+    },
+    {
+      "name": "生物技术",
+      "codes": [
+        "08",
+        "2L"
+      ],
+      "min_score": 524,
+      "min_rank": 223654
+    },
+    {
+      "name": "生物科学(师范类)",
+      "codes": [
+        "2K"
+      ],
+      "min_score": null,
+      "min_rank": 227562
+    },
+    {
+      "name": "电子信息科学与技术",
+      "codes": [
+        "11",
+        "1T",
+        "51T"
+      ],
+      "min_score": 557,
+      "min_rank": 144751
+    },
+    {
+      "name": "科学教育(师范)",
+      "codes": [
+        "001"
+      ],
+      "min_score": 576,
+      "min_rank": 82392
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "07"
+      ],
+      "min_score": 532,
+      "min_rank": null
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "0N"
+      ],
+      "min_score": null,
+      "min_rank": 143467
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "03",
+        "111"
+      ],
+      "min_score": 566,
+      "min_rank": null
+    },
+    {
+      "name": "金融工程",
+      "codes": [
+        "05"
+      ],
+      "min_score": 526,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

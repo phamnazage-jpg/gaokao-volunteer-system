@@ -1,0 +1,27 @@
+{
+  "name": "四川文化产业职业学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "新闻采编与制作",
+      "codes": [
+        "501"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "融媒体技术与运营",
+      "codes": [
+        "502"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

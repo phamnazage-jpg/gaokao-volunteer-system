@@ -1,0 +1,164 @@
+{
+  "name": "重庆机电职业技术大学",
+  "provinces": [
+    "安徽",
+    "山西",
+    "广东",
+    "广西",
+    "河北",
+    "海南",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆"
+  ],
+  "major_count": 17,
+  "majors": [
+    {
+      "name": "人工智能工程技术",
+      "codes": [
+        "515"
+      ],
+      "min_score": 422,
+      "min_rank": null
+    },
+    {
+      "name": "具身智能工程技术",
+      "codes": [
+        "506"
+      ],
+      "min_score": 426,
+      "min_rank": null
+    },
+    {
+      "name": "大数据与财务管理",
+      "codes": [
+        "101",
+        "129",
+        "518"
+      ],
+      "min_score": 473,
+      "min_rank": 24739
+    },
+    {
+      "name": "大数据工程技术",
+      "codes": [
+        "512"
+      ],
+      "min_score": 417,
+      "min_rank": null
+    },
+    {
+      "name": "工业设计",
+      "codes": [
+        "501"
+      ],
+      "min_score": 418,
+      "min_rank": null
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "514"
+      ],
+      "min_score": 416,
+      "min_rank": null
+    },
+    {
+      "name": "新能源汽车工程技术",
+      "codes": [
+        "05",
+        "509"
+      ],
+      "min_score": 492,
+      "min_rank": null
+    },
+    {
+      "name": "智能制造工程技术",
+      "codes": [
+        "02",
+        "504"
+      ],
+      "min_score": 492,
+      "min_rank": null
+    },
+    {
+      "name": "机械电子工程技术",
+      "codes": [
+        "503"
+      ],
+      "min_score": 454,
+      "min_rank": null
+    },
+    {
+      "name": "机械设计制造及自动化",
+      "codes": [
+        "01",
+        "502"
+      ],
+      "min_score": 495,
+      "min_rank": null
+    },
+    {
+      "name": "材料成型及控制工程",
+      "codes": [
+        "03",
+        "505"
+      ],
+      "min_score": 488,
+      "min_rank": null
+    },
+    {
+      "name": "汽车工程技术",
+      "codes": [
+        "04",
+        "507"
+      ],
+      "min_score": 489,
+      "min_rank": null
+    },
+    {
+      "name": "物联网工程技术",
+      "codes": [
+        "513"
+      ],
+      "min_score": 419,
+      "min_rank": null
+    },
+    {
+      "name": "现代物流管理",
+      "codes": [
+        "128",
+        "527"
+      ],
+      "min_score": 441,
+      "min_rank": null
+    },
+    {
+      "name": "现代通信工程",
+      "codes": [
+        "511"
+      ],
+      "min_score": 423,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程及自动化",
+      "codes": [
+        "510"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "网络工程技术",
+      "codes": [
+        "516"
+      ],
+      "min_score": 413,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

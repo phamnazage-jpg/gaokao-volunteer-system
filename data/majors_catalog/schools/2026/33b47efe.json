@@ -1,0 +1,184 @@
+{
+  "name": "武汉工程大学邮电与信息工程学院",
+  "provinces": [
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "黑龙江"
+  ],
+  "major_count": 20,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "004"
+      ],
+      "min_score": 520,
+      "min_rank": 152889
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "04"
+      ],
+      "min_score": 523,
+      "min_rank": null
+    },
+    {
+      "name": "会计学(注册会计师方向)",
+      "codes": [
+        "05"
+      ],
+      "min_score": 523,
+      "min_rank": null
+    },
+    {
+      "name": "制药工程(生物医药方向)",
+      "codes": [
+        "0Y"
+      ],
+      "min_score": null,
+      "min_rank": 286079
+    },
+    {
+      "name": "化学工程与工艺(精化方向)",
+      "codes": [
+        "008"
+      ],
+      "min_score": 506,
+      "min_rank": 170238
+    },
+    {
+      "name": "商务英语",
+      "codes": [
+        "02"
+      ],
+      "min_score": 513,
+      "min_rank": null
+    },
+    {
+      "name": "国际经济与贸易(金融方向)",
+      "codes": [
+        "009"
+      ],
+      "min_score": 541,
+      "min_rank": 127454
+    },
+    {
+      "name": "土木工程(建筑机器人方向)",
+      "codes": [
+        "1C"
+      ],
+      "min_score": null,
+      "min_rank": 301509
+    },
+    {
+      "name": "土木工程(道路与桥梁工程方向)",
+      "codes": [
+        "1B"
+      ],
+      "min_score": null,
+      "min_rank": 311562
+    },
+    {
+      "name": "工商管理(数字运营管理方向)",
+      "codes": [
+        "03"
+      ],
+      "min_score": 513,
+      "min_rank": null
+    },
+    {
+      "name": "材料成型及控制工程(塑料成型及模具设计方向)",
+      "codes": [
+        "06"
+      ],
+      "min_score": 490,
+      "min_rank": null
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "010"
+      ],
+      "min_score": 550,
+      "min_rank": 115838
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "003"
+      ],
+      "min_score": 517,
+      "min_rank": 157355
+    },
+    {
+      "name": "自动化(AI方向)",
+      "codes": [
+        "07"
+      ],
+      "min_score": 508,
+      "min_rank": null
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "01",
+        "011"
+      ],
+      "min_score": 535,
+      "min_rank": 134357
+    },
+    {
+      "name": "软件工程(大数据与云计算方向)",
+      "codes": [
+        "005"
+      ],
+      "min_score": 509,
+      "min_rank": 166421
+    },
+    {
+      "name": "过程装备与控制工程(数字化制造方向)",
+      "codes": [
+        "002",
+        "08"
+      ],
+      "min_score": 509,
+      "min_rank": 166369
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "0M"
+      ],
+      "min_score": null,
+      "min_rank": 280517
+    },
+    {
+      "name": "通信工程(移动通信方向)",
+      "codes": [
+        "006",
+        "0N"
+      ],
+      "min_score": 514,
+      "min_rank": 160203
+    },
+    {
+      "name": "高分子材料与工程(光电信息材料方向)",
+      "codes": [
+        "007"
+      ],
+      "min_score": 509,
+      "min_rank": 166301
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "广东第二师范学院",
+  "provinces": [
+    "安徽",
+    "广东",
+    "湖南",
+    "贵州"
+  ],
+  "major_count": 1,
+  "majors": [
+    {
+      "name": "环境生态工程",
+      "codes": [
+        "501"
+      ],
+      "min_score": 514,
+      "min_rank": 51820
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

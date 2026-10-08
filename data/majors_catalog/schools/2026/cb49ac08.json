@@ -1,0 +1,142 @@
+{
+  "name": "贵州交通职业大学",
+  "provinces": [
+    "贵州",
+    "重庆"
+  ],
+  "major_count": 16,
+  "majors": [
+    {
+      "name": "安全工程技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 452,
+      "min_rank": 103301
+    },
+    {
+      "name": "市政工程",
+      "codes": [
+        "503"
+      ],
+      "min_score": 449,
+      "min_rank": 105313
+    },
+    {
+      "name": "建筑智能检测与修复",
+      "codes": [
+        "502"
+      ],
+      "min_score": 452,
+      "min_rank": 102504
+    },
+    {
+      "name": "新能源汽车工程技术",
+      "codes": [
+        "507"
+      ],
+      "min_score": 485,
+      "min_rank": 92480
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "101",
+        "513"
+      ],
+      "min_score": 477,
+      "min_rank": 23590
+    },
+    {
+      "name": "无人机系统应用技术",
+      "codes": [
+        "510"
+      ],
+      "min_score": 457,
+      "min_rank": 97626
+    },
+    {
+      "name": "智能网联汽车工程技术",
+      "codes": [
+        "508"
+      ],
+      "min_score": 458,
+      "min_rank": 97329
+    },
+    {
+      "name": "机械电子工程技术",
+      "codes": [
+        "516"
+      ],
+      "min_score": 467,
+      "min_rank": 88924
+    },
+    {
+      "name": "机械设计制造及自动化",
+      "codes": [
+        "515"
+      ],
+      "min_score": 468,
+      "min_rank": 87465
+    },
+    {
+      "name": "汽车服务工程技术",
+      "codes": [
+        "509"
+      ],
+      "min_score": 453,
+      "min_rank": 101615
+    },
+    {
+      "name": "物流工程技术",
+      "codes": [
+        "511"
+      ],
+      "min_score": 449,
+      "min_rank": 105605
+    },
+    {
+      "name": "现代物流管理",
+      "codes": [
+        "102",
+        "512"
+      ],
+      "min_score": 480,
+      "min_rank": 22522
+    },
+    {
+      "name": "网络工程技术",
+      "codes": [
+        "514"
+      ],
+      "min_score": 461,
+      "min_rank": 94239
+    },
+    {
+      "name": "轨道交通智能控制装备技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 465,
+      "min_rank": 90242
+    },
+    {
+      "name": "道路与桥梁工程",
+      "codes": [
+        "505"
+      ],
+      "min_score": 480,
+      "min_rank": 100347
+    },
+    {
+      "name": "道路工程智能检测",
+      "codes": [
+        "506"
+      ],
+      "min_score": 453,
+      "min_rank": 102244
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

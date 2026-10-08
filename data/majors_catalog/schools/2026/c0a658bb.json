@@ -1,0 +1,22 @@
+{
+  "name": "北京舞蹈学院",
+  "provinces": [
+    "北京",
+    "山东",
+    "河北"
+  ],
+  "major_count": 1,
+  "majors": [
+    {
+      "name": "艺术管理",
+      "codes": [
+        "01",
+        "16"
+      ],
+      "min_score": 567,
+      "min_rank": 73511
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

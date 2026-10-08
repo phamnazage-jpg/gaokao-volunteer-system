@@ -1,0 +1,338 @@
+{
+  "name": "江汉大学",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "新疆",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 38,
+  "majors": [
+    {
+      "name": "临床医学",
+      "codes": [
+        "511"
+      ],
+      "min_score": 559,
+      "min_rank": 26693
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "01",
+        "507"
+      ],
+      "min_score": 585,
+      "min_rank": 26456
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "010",
+        "103"
+      ],
+      "min_score": 599,
+      "min_rank": 5021
+    },
+    {
+      "name": "会计学(ACCA国际注册会计师)",
+      "codes": [
+        "1W"
+      ],
+      "min_score": null,
+      "min_rank": 65189
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "1S"
+      ],
+      "min_score": null,
+      "min_rank": 118331
+    },
+    {
+      "name": "化学工程与工艺(精细爆破)",
+      "codes": [
+        "2Q"
+      ],
+      "min_score": null,
+      "min_rank": 115461
+    },
+    {
+      "name": "医学影像技术",
+      "codes": [
+        "513"
+      ],
+      "min_score": 523,
+      "min_rank": 46021
+    },
+    {
+      "name": "历史学",
+      "codes": [
+        "110"
+      ],
+      "min_score": 549,
+      "min_rank": 6333
+    },
+    {
+      "name": "城乡规划(数智城市)",
+      "codes": [
+        "502"
+      ],
+      "min_score": 499,
+      "min_rank": 61948
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "102"
+      ],
+      "min_score": 530,
+      "min_rank": 9293
+    },
+    {
+      "name": "广告学(数字创意传播实验班)",
+      "codes": [
+        "109"
+      ],
+      "min_score": 534,
+      "min_rank": 8650
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "501"
+      ],
+      "min_score": 512,
+      "min_rank": 52679
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "512"
+      ],
+      "min_score": 477,
+      "min_rank": 79453
+    },
+    {
+      "name": "教育学(数智教育与教育服务)",
+      "codes": [
+        "107"
+      ],
+      "min_score": 533,
+      "min_rank": 8746
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "515"
+      ],
+      "min_score": 544,
+      "min_rank": 33728
+    },
+    {
+      "name": "数字贸易",
+      "codes": [
+        "504"
+      ],
+      "min_score": 506,
+      "min_rank": 56808
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "0J"
+      ],
+      "min_score": null,
+      "min_rank": 126934
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "508"
+      ],
+      "min_score": 557,
+      "min_rank": 27300
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "0P"
+      ],
+      "min_score": null,
+      "min_rank": 78565
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "108"
+      ],
+      "min_score": 566,
+      "min_rank": 4228
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "104"
+      ],
+      "min_score": 566,
+      "min_rank": 4253
+    },
+    {
+      "name": "法语(法英复语)",
+      "codes": [
+        "10F"
+      ],
+      "min_score": 527,
+      "min_rank": null
+    },
+    {
+      "name": "生物技术",
+      "codes": [
+        "510"
+      ],
+      "min_score": 515,
+      "min_rank": 51020
+    },
+    {
+      "name": "生物育种技术",
+      "codes": [
+        "18"
+      ],
+      "min_score": null,
+      "min_rank": 159020
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "505",
+        "50U"
+      ],
+      "min_score": 570,
+      "min_rank": 25730
+    },
+    {
+      "name": "社会工作",
+      "codes": [
+        "105"
+      ],
+      "min_score": 517,
+      "min_rank": 12078
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "02",
+        "509"
+      ],
+      "min_score": 584,
+      "min_rank": 21847
+    },
+    {
+      "name": "英语(数智语言应用)",
+      "codes": [
+        "0D",
+        "10D"
+      ],
+      "min_score": 543,
+      "min_rank": 84645
+    },
+    {
+      "name": "英语(涉外法治)",
+      "codes": [
+        "0E"
+      ],
+      "min_score": null,
+      "min_rank": 84737
+    },
+    {
+      "name": "英语(英西复语)",
+      "codes": [
+        "10C"
+      ],
+      "min_score": 534,
+      "min_rank": null
+    },
+    {
+      "name": "英语(英语教育)",
+      "codes": [
+        "10B"
+      ],
+      "min_score": 537,
+      "min_rank": null
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "514"
+      ],
+      "min_score": 516,
+      "min_rank": 50195
+    },
+    {
+      "name": "行政管理(数智城市治理)",
+      "codes": [
+        "106"
+      ],
+      "min_score": 530,
+      "min_rank": 9352
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "008",
+        "03"
+      ],
+      "min_score": 595,
+      "min_rank": 59515
+    },
+    {
+      "name": "计算机科学与技术(智能与软件实验班)",
+      "codes": [
+        "009",
+        "506"
+      ],
+      "min_score": 599,
+      "min_rank": 22660
+    },
+    {
+      "name": "金融学",
+      "codes": [
+        "011",
+        "101"
+      ],
+      "min_score": 591,
+      "min_rank": 7071
+    },
+    {
+      "name": "金融学(CFA特许分析师)",
+      "codes": [
+        "1V"
+      ],
+      "min_score": null,
+      "min_rank": 76122
+    },
+    {
+      "name": "针灸推拿学",
+      "codes": [
+        "503"
+      ],
+      "min_score": 539,
+      "min_rank": 36220
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

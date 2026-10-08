@@ -1,0 +1,141 @@
+{
+  "name": "湖南信息学院",
+  "provinces": [
+    "山东",
+    "山西",
+    "河北",
+    "湖北",
+    "贵州"
+  ],
+  "major_count": 15,
+  "majors": [
+    {
+      "name": "互联网金融",
+      "codes": [
+        "48"
+      ],
+      "min_score": null,
+      "min_rank": 269426
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "505"
+      ],
+      "min_score": 417,
+      "min_rank": 137052
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "103",
+        "40"
+      ],
+      "min_score": 454,
+      "min_rank": 31777
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "101"
+      ],
+      "min_score": 441,
+      "min_rank": 37010
+    },
+    {
+      "name": "审计学",
+      "codes": [
+        "01",
+        "104",
+        "41"
+      ],
+      "min_score": 497,
+      "min_rank": 36274
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "21"
+      ],
+      "min_score": null,
+      "min_rank": 298628
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "03",
+        "503"
+      ],
+      "min_score": 472,
+      "min_rank": 142490
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "501"
+      ],
+      "min_score": 411,
+      "min_rank": 142812
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "02",
+        "25"
+      ],
+      "min_score": 481,
+      "min_rank": 324327
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "30"
+      ],
+      "min_score": null,
+      "min_rank": 274666
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "11"
+      ],
+      "min_score": null,
+      "min_rank": 261452
+    },
+    {
+      "name": "网络空间安全",
+      "codes": [
+        "504"
+      ],
+      "min_score": 407,
+      "min_rank": 146494
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "27"
+      ],
+      "min_score": null,
+      "min_rank": 312345
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "04"
+      ],
+      "min_score": 473,
+      "min_rank": null
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "29",
+        "502"
+      ],
+      "min_score": 411,
+      "min_rank": 142523
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

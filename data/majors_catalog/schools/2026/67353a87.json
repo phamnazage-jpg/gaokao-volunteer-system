@@ -1,0 +1,27 @@
+{
+  "name": "开封大学",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "建筑工程技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 503,
+      "min_rank": 174446
+    },
+    {
+      "name": "金融科技应用",
+      "codes": [
+        "502"
+      ],
+      "min_score": 498,
+      "min_rank": 179456
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

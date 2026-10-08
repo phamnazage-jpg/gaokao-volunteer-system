@@ -1,0 +1,725 @@
+{
+  "name": "中国地质大学",
+  "provinces": [
+    "广东",
+    "广西",
+    "河北"
+  ],
+  "major_count": 86,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "28",
+        "30"
+      ],
+      "min_score": 635,
+      "min_rank": null
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "04"
+      ],
+      "min_score": 625,
+      "min_rank": null
+    },
+    {
+      "name": "信息管理与信息系统",
+      "codes": [
+        "50"
+      ],
+      "min_score": 622,
+      "min_rank": null
+    },
+    {
+      "name": "勘查技术与工程",
+      "codes": [
+        "39"
+      ],
+      "min_score": 612,
+      "min_rank": null
+    },
+    {
+      "name": "土地整治工程",
+      "codes": [
+        "46"
+      ],
+      "min_score": 604,
+      "min_rank": null
+    },
+    {
+      "name": "土地资源管理",
+      "codes": [
+        "05",
+        "52",
+        "53"
+      ],
+      "min_score": 615,
+      "min_rank": null
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "38"
+      ],
+      "min_score": 596,
+      "min_rank": null
+    },
+    {
+      "name": "地下水科学与工程",
+      "codes": [
+        "42",
+        "44"
+      ],
+      "min_score": 611,
+      "min_rank": null
+    },
+    {
+      "name": "地下水科学与工程(中外合作办学)",
+      "codes": [
+        "59"
+      ],
+      "min_score": 574,
+      "min_rank": null
+    },
+    {
+      "name": "地球物理学",
+      "codes": [
+        "17"
+      ],
+      "min_score": 617,
+      "min_rank": null
+    },
+    {
+      "name": "地球物理学(国家拔尖计划)",
+      "codes": [
+        "16"
+      ],
+      "min_score": 622,
+      "min_rank": null
+    },
+    {
+      "name": "地球物理学类(地球物理与空间信息类)",
+      "codes": [
+        "15"
+      ],
+      "min_score": 605,
+      "min_rank": null
+    },
+    {
+      "name": "地理信息科学",
+      "codes": [
+        "14"
+      ],
+      "min_score": 623,
+      "min_rank": null
+    },
+    {
+      "name": "地理科学类",
+      "codes": [
+        "13"
+      ],
+      "min_score": 611,
+      "min_rank": null
+    },
+    {
+      "name": "地理空间信息工程(中外合作办学)",
+      "codes": [
+        "58"
+      ],
+      "min_score": 567,
+      "min_rank": null
+    },
+    {
+      "name": "地质学(燕山书院创新班)",
+      "codes": [
+        "19"
+      ],
+      "min_score": 622,
+      "min_rank": null
+    },
+    {
+      "name": "地质学(理科基地班)",
+      "codes": [
+        "20"
+      ],
+      "min_score": 635,
+      "min_rank": null
+    },
+    {
+      "name": "地质学类",
+      "codes": [
+        "18",
+        "19"
+      ],
+      "min_score": 612,
+      "min_rank": null
+    },
+    {
+      "name": "地质学类(国家拔尖计划、国家理科基地班)",
+      "codes": [
+        "18"
+      ],
+      "min_score": 625,
+      "min_rank": null
+    },
+    {
+      "name": "地质学类(菁英班)",
+      "codes": [
+        "20"
+      ],
+      "min_score": 619,
+      "min_rank": null
+    },
+    {
+      "name": "地质工程",
+      "codes": [
+        "38",
+        "42"
+      ],
+      "min_score": 615,
+      "min_rank": null
+    },
+    {
+      "name": "地质工程(工科基地班)",
+      "codes": [
+        "37"
+      ],
+      "min_score": 619,
+      "min_rank": null
+    },
+    {
+      "name": "城市地下空间工程",
+      "codes": [
+        "32",
+        "39"
+      ],
+      "min_score": 607,
+      "min_rank": null
+    },
+    {
+      "name": "大数据管理与应用",
+      "codes": [
+        "51"
+      ],
+      "min_score": 626,
+      "min_rank": null
+    },
+    {
+      "name": "大数据管理与应用(中外合作办学)",
+      "codes": [
+        "56"
+      ],
+      "min_score": 576,
+      "min_rank": null
+    },
+    {
+      "name": "大气科学",
+      "codes": [
+        "14"
+      ],
+      "min_score": 611,
+      "min_rank": null
+    },
+    {
+      "name": "安全工程",
+      "codes": [
+        "48",
+        "49"
+      ],
+      "min_score": 615,
+      "min_rank": null
+    },
+    {
+      "name": "宝石及材料工艺学",
+      "codes": [
+        "24",
+        "25"
+      ],
+      "min_score": 605,
+      "min_rank": null
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "52"
+      ],
+      "min_score": 611,
+      "min_rank": null
+    },
+    {
+      "name": "工商管理类",
+      "codes": [
+        "07"
+      ],
+      "min_score": 613,
+      "min_rank": null
+    },
+    {
+      "name": "广播电视学",
+      "codes": [
+        "06"
+      ],
+      "min_score": 611,
+      "min_rank": null
+    },
+    {
+      "name": "应急技术与管理",
+      "codes": [
+        "49"
+      ],
+      "min_score": 601,
+      "min_rank": null
+    },
+    {
+      "name": "应急管理",
+      "codes": [
+        "51"
+      ],
+      "min_score": 607,
+      "min_rank": null
+    },
+    {
+      "name": "应用化学",
+      "codes": [
+        "12"
+      ],
+      "min_score": 608,
+      "min_rank": null
+    },
+    {
+      "name": "思想政治教育",
+      "codes": [
+        "04"
+      ],
+      "min_score": 614,
+      "min_rank": null
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "09",
+        "10"
+      ],
+      "min_score": 614,
+      "min_rank": null
+    },
+    {
+      "name": "数字经济(中外合作办学)",
+      "codes": [
+        "55"
+      ],
+      "min_score": 570,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "12"
+      ],
+      "min_score": 625,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学(中外合作办学)(数据智能)",
+      "codes": [
+        "54"
+      ],
+      "min_score": 582,
+      "min_rank": null
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "31",
+        "37"
+      ],
+      "min_score": 634,
+      "min_rank": null
+    },
+    {
+      "name": "数据计算及应用",
+      "codes": [
+        "13"
+      ],
+      "min_score": 627,
+      "min_rank": null
+    },
+    {
+      "name": "新能源科学与工程",
+      "codes": [
+        "25",
+        "26"
+      ],
+      "min_score": 624,
+      "min_rank": null
+    },
+    {
+      "name": "智慧城市与空间规划",
+      "codes": [
+        "53"
+      ],
+      "min_score": 609,
+      "min_rank": null
+    },
+    {
+      "name": "智能地球探测",
+      "codes": [
+        "43"
+      ],
+      "min_score": 610,
+      "min_rank": null
+    },
+    {
+      "name": "智能建造",
+      "codes": [
+        "33"
+      ],
+      "min_score": 615,
+      "min_rank": null
+    },
+    {
+      "name": "智能科学与技术",
+      "codes": [
+        "35"
+      ],
+      "min_score": 633,
+      "min_rank": null
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "32"
+      ],
+      "min_score": 630,
+      "min_rank": null
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "21",
+        "22"
+      ],
+      "min_score": 634,
+      "min_rank": null
+    },
+    {
+      "name": "机械设计制造及其自动化(中外合作办学)",
+      "codes": [
+        "55"
+      ],
+      "min_score": 598,
+      "min_rank": null
+    },
+    {
+      "name": "材料类",
+      "codes": [
+        "23",
+        "24"
+      ],
+      "min_score": 615,
+      "min_rank": null
+    },
+    {
+      "name": "水文与水资源工程",
+      "codes": [
+        "34",
+        "40"
+      ],
+      "min_score": 615,
+      "min_rank": null
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "02",
+        "03",
+        "10"
+      ],
+      "min_score": 627,
+      "min_rank": null
+    },
+    {
+      "name": "测控技术与仪器",
+      "codes": [
+        "22",
+        "23"
+      ],
+      "min_score": 627,
+      "min_rank": null
+    },
+    {
+      "name": "测绘工程",
+      "codes": [
+        "35"
+      ],
+      "min_score": 614,
+      "min_rank": null
+    },
+    {
+      "name": "测绘类(测绘与信息类)",
+      "codes": [
+        "41"
+      ],
+      "min_score": 618,
+      "min_rank": null
+    },
+    {
+      "name": "海洋工程与技术",
+      "codes": [
+        "45"
+      ],
+      "min_score": 608,
+      "min_rank": null
+    },
+    {
+      "name": "海洋科学",
+      "codes": [
+        "15"
+      ],
+      "min_score": 609,
+      "min_rank": null
+    },
+    {
+      "name": "海洋资源与环境",
+      "codes": [
+        "16"
+      ],
+      "min_score": 607,
+      "min_rank": null
+    },
+    {
+      "name": "物理学",
+      "codes": [
+        "11"
+      ],
+      "min_score": 614,
+      "min_rank": null
+    },
+    {
+      "name": "环境工程",
+      "codes": [
+        "47"
+      ],
+      "min_score": 605,
+      "min_rank": null
+    },
+    {
+      "name": "环境生态工程",
+      "codes": [
+        "48"
+      ],
+      "min_score": 606,
+      "min_rank": null
+    },
+    {
+      "name": "生物科学",
+      "codes": [
+        "21"
+      ],
+      "min_score": 601,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "27",
+        "28"
+      ],
+      "min_score": 637,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息类(未来技术学院)",
+      "codes": [
+        "27"
+      ],
+      "min_score": 632,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "26"
+      ],
+      "min_score": 636,
+      "min_rank": null
+    },
+    {
+      "name": "石油工程",
+      "codes": [
+        "46"
+      ],
+      "min_score": 612,
+      "min_rank": null
+    },
+    {
+      "name": "碳储科学与工程",
+      "codes": [
+        "44"
+      ],
+      "min_score": 616,
+      "min_rank": null
+    },
+    {
+      "name": "空间信息与数字技术",
+      "codes": [
+        "36"
+      ],
+      "min_score": 631,
+      "min_rank": null
+    },
+    {
+      "name": "管理科学与工程类",
+      "codes": [
+        "50"
+      ],
+      "min_score": 604,
+      "min_rank": null
+    },
+    {
+      "name": "经济学(与资勘专业双学士学位)",
+      "codes": [
+        "08"
+      ],
+      "min_score": 614,
+      "min_rank": null
+    },
+    {
+      "name": "经济学类",
+      "codes": [
+        "02"
+      ],
+      "min_score": 615,
+      "min_rank": null
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "31"
+      ],
+      "min_score": 628,
+      "min_rank": null
+    },
+    {
+      "name": "自动化(中外合作办学)",
+      "codes": [
+        "56"
+      ],
+      "min_score": 602,
+      "min_rank": null
+    },
+    {
+      "name": "自然资源登记与管理",
+      "codes": [
+        "06",
+        "54"
+      ],
+      "min_score": 612,
+      "min_rank": null
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "03",
+        "05",
+        "11"
+      ],
+      "min_score": 614,
+      "min_rank": null
+    },
+    {
+      "name": "行政管理",
+      "codes": [
+        "08"
+      ],
+      "min_score": 610,
+      "min_rank": null
+    },
+    {
+      "name": "行星科学",
+      "codes": [
+        "17"
+      ],
+      "min_score": 606,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "29",
+        "33"
+      ],
+      "min_score": 640,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术(中外合作办学)(智能方向)",
+      "codes": [
+        "57"
+      ],
+      "min_score": 601,
+      "min_rank": null
+    },
+    {
+      "name": "资源勘查工程",
+      "codes": [
+        "43"
+      ],
+      "min_score": 603,
+      "min_rank": null
+    },
+    {
+      "name": "资源勘查工程(新能源地质与工程)",
+      "codes": [
+        "41"
+      ],
+      "min_score": 610,
+      "min_rank": null
+    },
+    {
+      "name": "资源勘查工程(能源)",
+      "codes": [
+        "40"
+      ],
+      "min_score": 615,
+      "min_rank": null
+    },
+    {
+      "name": "资源环境大数据工程",
+      "codes": [
+        "45"
+      ],
+      "min_score": 607,
+      "min_rank": null
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "30",
+        "34"
+      ],
+      "min_score": 638,
+      "min_rank": null
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "29"
+      ],
+      "min_score": 628,
+      "min_rank": null
+    },
+    {
+      "name": "遥感科学与技术",
+      "codes": [
+        "36"
+      ],
+      "min_score": 629,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

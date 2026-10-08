@@ -1,0 +1,146 @@
+{
+  "name": "张家界学院",
+  "provinces": [
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "湖南",
+    "贵州"
+  ],
+  "major_count": 14,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "009",
+        "14",
+        "508"
+      ],
+      "min_score": 494,
+      "min_rank": 143813
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "006",
+        "01",
+        "102",
+        "18",
+        "505"
+      ],
+      "min_score": 538,
+      "min_rank": 36562
+    },
+    {
+      "name": "医学影像技术",
+      "codes": [
+        "16",
+        "511"
+      ],
+      "min_score": 462,
+      "min_rank": 139019
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "008",
+        "103",
+        "504"
+      ],
+      "min_score": 531,
+      "min_rank": 34775
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "17",
+        "510"
+      ],
+      "min_score": 467,
+      "min_rank": 142973
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "502"
+      ],
+      "min_score": 412,
+      "min_rank": 141917
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "007",
+        "02",
+        "101",
+        "19",
+        "506"
+      ],
+      "min_score": 528,
+      "min_rank": 35954
+    },
+    {
+      "name": "无人机系统应用技术",
+      "codes": [
+        "010",
+        "20",
+        "501"
+      ],
+      "min_score": 494,
+      "min_rank": 147328
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "105"
+      ],
+      "min_score": 453,
+      "min_rank": 32411
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "104",
+        "503"
+      ],
+      "min_score": 462,
+      "min_rank": 28754
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "507"
+      ],
+      "min_score": 407,
+      "min_rank": 145976
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "106"
+      ],
+      "min_score": 439,
+      "min_rank": 37746
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "509"
+      ],
+      "min_score": 408,
+      "min_rank": 145302
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "15"
+      ],
+      "min_score": 470,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

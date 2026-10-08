@@ -1,0 +1,52 @@
+{
+  "name": "湖北三峡职业技术大学",
+  "provinces": [
+    "浙江",
+    "湖北"
+  ],
+  "major_count": 5,
+  "majors": [
+    {
+      "name": "临床医学",
+      "codes": [
+        "507"
+      ],
+      "min_score": 495,
+      "min_rank": 183158
+    },
+    {
+      "name": "口腔医学",
+      "codes": [
+        "508"
+      ],
+      "min_score": 530,
+      "min_rank": 140570
+    },
+    {
+      "name": "电气自动化技术",
+      "codes": [
+        "505"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "畜牧兽医",
+      "codes": [
+        "501"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "509"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

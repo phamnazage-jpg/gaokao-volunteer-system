@@ -1,0 +1,35 @@
+{
+  "name": "江西应用技术职业学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 3,
+  "majors": [
+    {
+      "name": "国土资源调查与管理",
+      "codes": [
+        "501"
+      ],
+      "min_score": 514,
+      "min_rank": 160798
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "517"
+      ],
+      "min_score": 507,
+      "min_rank": 169059
+    },
+    {
+      "name": "现代物流管理",
+      "codes": [
+        "515"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

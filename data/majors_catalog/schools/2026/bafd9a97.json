@@ -1,0 +1,634 @@
+{
+  "name": "桂林理工大学",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 68,
+  "majors": [
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "003",
+        "141",
+        "41"
+      ],
+      "min_score": 563,
+      "min_rank": 99508
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "17",
+        "26",
+        "510"
+      ],
+      "min_score": 580,
+      "min_rank": 24778
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "004",
+        "02",
+        "42"
+      ],
+      "min_score": 575,
+      "min_rank": 84539
+    },
+    {
+      "name": "信息与计算科学",
+      "codes": [
+        "12",
+        "519",
+        "59"
+      ],
+      "min_score": 565,
+      "min_rank": 29128
+    },
+    {
+      "name": "储能材料技术",
+      "codes": [
+        "511"
+      ],
+      "min_score": 502,
+      "min_rank": 175285
+    },
+    {
+      "name": "光电信息科学与工程",
+      "codes": [
+        "38",
+        "516"
+      ],
+      "min_score": 560,
+      "min_rank": 26134
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "23"
+      ],
+      "min_score": 545,
+      "min_rank": null
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "520"
+      ],
+      "min_score": 507,
+      "min_rank": 169567
+    },
+    {
+      "name": "地下水科学与工程",
+      "codes": [
+        "26",
+        "508"
+      ],
+      "min_score": 524,
+      "min_rank": null
+    },
+    {
+      "name": "地球化学",
+      "codes": [
+        "505"
+      ],
+      "min_score": 500,
+      "min_rank": 61444
+    },
+    {
+      "name": "地理信息科学",
+      "codes": [
+        "13",
+        "24",
+        "521"
+      ],
+      "min_score": 552,
+      "min_rank": 41581
+    },
+    {
+      "name": "地质工程",
+      "codes": [
+        "24",
+        "501",
+        "504"
+      ],
+      "min_score": 533,
+      "min_rank": 50144
+    },
+    {
+      "name": "城乡规划",
+      "codes": [
+        "011"
+      ],
+      "min_score": 563,
+      "min_rank": 99573
+    },
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "522"
+      ],
+      "min_score": 509,
+      "min_rank": 167159
+    },
+    {
+      "name": "大数据与财务管理",
+      "codes": [
+        "523"
+      ],
+      "min_score": 497,
+      "min_rank": 181214
+    },
+    {
+      "name": "大数据技术",
+      "codes": [
+        "514"
+      ],
+      "min_score": 501,
+      "min_rank": 176567
+    },
+    {
+      "name": "宝石及材料工艺学",
+      "codes": [
+        "15"
+      ],
+      "min_score": 526,
+      "min_rank": null
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "002",
+        "01",
+        "140",
+        "40",
+        "501"
+      ],
+      "min_score": 564,
+      "min_rank": 56717
+    },
+    {
+      "name": "工程测量技术",
+      "codes": [
+        "516"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "21",
+        "28"
+      ],
+      "min_score": 528,
+      "min_rank": 233410
+    },
+    {
+      "name": "市政工程技术",
+      "codes": [
+        "519"
+      ],
+      "min_score": 496,
+      "min_rank": 181796
+    },
+    {
+      "name": "应用化工技术",
+      "codes": [
+        "510"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "应用物理学",
+      "codes": [
+        "39",
+        "520"
+      ],
+      "min_score": 517,
+      "min_rank": 49723
+    },
+    {
+      "name": "应用电子技术",
+      "codes": [
+        "503"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "应用统计学",
+      "codes": [
+        "14"
+      ],
+      "min_score": 556,
+      "min_rank": null
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "006",
+        "11",
+        "44",
+        "503"
+      ],
+      "min_score": 534,
+      "min_rank": 53742
+    },
+    {
+      "name": "数控技术",
+      "codes": [
+        "508"
+      ],
+      "min_score": 495,
+      "min_rank": 182913
+    },
+    {
+      "name": "新能源材料与器件",
+      "codes": [
+        "15"
+      ],
+      "min_score": null,
+      "min_rank": 133329
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "008",
+        "46",
+        "524"
+      ],
+      "min_score": 559,
+      "min_rank": 103820
+    },
+    {
+      "name": "无人机测绘技术",
+      "codes": [
+        "518"
+      ],
+      "min_score": 507,
+      "min_rank": 168775
+    },
+    {
+      "name": "无机非金属材料工程",
+      "codes": [
+        "513"
+      ],
+      "min_score": 524,
+      "min_rank": null
+    },
+    {
+      "name": "智能制造装备技术",
+      "codes": [
+        "509"
+      ],
+      "min_score": 509,
+      "min_rank": 166554
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "34",
+        "513"
+      ],
+      "min_score": 560,
+      "min_rank": 25949
+    },
+    {
+      "name": "机械制造及自动化",
+      "codes": [
+        "506"
+      ],
+      "min_score": 511,
+      "min_rank": 163940
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "515"
+      ],
+      "min_score": 563,
+      "min_rank": 24654
+    },
+    {
+      "name": "机械设计与制造",
+      "codes": [
+        "507"
+      ],
+      "min_score": 504,
+      "min_rank": 172670
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "31",
+        "514"
+      ],
+      "min_score": 566,
+      "min_rank": 23456
+    },
+    {
+      "name": "机械设计制造及其自动化(中外合作办学)",
+      "codes": [
+        "001",
+        "29",
+        "35",
+        "522"
+      ],
+      "min_score": 531,
+      "min_rank": 59756
+    },
+    {
+      "name": "机电一体化技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 508,
+      "min_rank": 167686
+    },
+    {
+      "name": "水利科学与工程",
+      "codes": [
+        "22",
+        "508"
+      ],
+      "min_score": 545,
+      "min_rank": 39949
+    },
+    {
+      "name": "测绘地理信息技术",
+      "codes": [
+        "515"
+      ],
+      "min_score": 507,
+      "min_rank": 169251
+    },
+    {
+      "name": "测绘工程",
+      "codes": [
+        "511",
+        "523"
+      ],
+      "min_score": 523,
+      "min_rank": 49364
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "21",
+        "29",
+        "512"
+      ],
+      "min_score": 577,
+      "min_rank": 25496
+    },
+    {
+      "name": "环境工程",
+      "codes": [
+        "506"
+      ],
+      "min_score": 514,
+      "min_rank": 51461
+    },
+    {
+      "name": "现代通信技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 494,
+      "min_rank": 184666
+    },
+    {
+      "name": "生物工程",
+      "codes": [
+        "27"
+      ],
+      "min_score": 541,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "16",
+        "36",
+        "517"
+      ],
+      "min_score": 582,
+      "min_rank": 23216
+    },
+    {
+      "name": "电子信息工程技术",
+      "codes": [
+        "505"
+      ],
+      "min_score": 506,
+      "min_rank": 170578
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "005",
+        "143",
+        "43"
+      ],
+      "min_score": 564,
+      "min_rank": 97850
+    },
+    {
+      "name": "电气自动化技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 518,
+      "min_rank": 155340
+    },
+    {
+      "name": "网络工程",
+      "codes": [
+        "20",
+        "28",
+        "528"
+      ],
+      "min_score": 578,
+      "min_rank": 104578
+    },
+    {
+      "name": "网络工程(中外合作办学)",
+      "codes": [
+        "017",
+        "32",
+        "525",
+        "70"
+      ],
+      "min_score": 524,
+      "min_rank": 116558
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "18"
+      ],
+      "min_score": 579,
+      "min_rank": null
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "014",
+        "102",
+        "56"
+      ],
+      "min_score": 564,
+      "min_rank": 11260
+    },
+    {
+      "name": "行政管理",
+      "codes": [
+        "007",
+        "03",
+        "45",
+        "502"
+      ],
+      "min_score": 563,
+      "min_rank": 62902
+    },
+    {
+      "name": "计算机应用技术",
+      "codes": [
+        "512"
+      ],
+      "min_score": 535,
+      "min_rank": 134204
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "19",
+        "527"
+      ],
+      "min_score": 582,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术(中外合作办学)",
+      "codes": [
+        "015",
+        "30",
+        "523",
+        "68"
+      ],
+      "min_score": 536,
+      "min_rank": 67543
+    },
+    {
+      "name": "计算机网络技术",
+      "codes": [
+        "513"
+      ],
+      "min_score": 506,
+      "min_rank": 170830
+    },
+    {
+      "name": "资源勘查工程",
+      "codes": [
+        "04",
+        "25",
+        "504",
+        "507"
+      ],
+      "min_score": 540,
+      "min_rank": 48660
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "30"
+      ],
+      "min_score": null,
+      "min_rank": 87442
+    },
+    {
+      "name": "软件工程(中外合作办学)",
+      "codes": [
+        "016",
+        "31",
+        "524",
+        "69"
+      ],
+      "min_score": 537,
+      "min_rank": 99025
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "518",
+        "537"
+      ],
+      "min_score": 565,
+      "min_rank": 24058
+    },
+    {
+      "name": "遥感科学与技术",
+      "codes": [
+        "25"
+      ],
+      "min_score": null,
+      "min_rank": 153757
+    },
+    {
+      "name": "酒店管理",
+      "codes": [
+        "009",
+        "04",
+        "101"
+      ],
+      "min_score": 561,
+      "min_rank": 17983
+    },
+    {
+      "name": "酒店管理与数字化运营",
+      "codes": [
+        "521"
+      ],
+      "min_score": 498,
+      "min_rank": 180318
+    },
+    {
+      "name": "风景园林",
+      "codes": [
+        "010",
+        "103",
+        "48"
+      ],
+      "min_score": 560,
+      "min_rank": 14634
+    },
+    {
+      "name": "高分子材料与工程",
+      "codes": [
+        "509",
+        "512"
+      ],
+      "min_score": 528,
+      "min_rank": 45251
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

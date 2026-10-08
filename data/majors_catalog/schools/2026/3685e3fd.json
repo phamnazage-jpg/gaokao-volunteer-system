@@ -1,0 +1,102 @@
+{
+  "name": "北京第二外国语学院中瑞酒店管理学院",
+  "provinces": [
+    "山东",
+    "广东",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "黑龙江"
+  ],
+  "major_count": 10,
+  "majors": [
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "004"
+      ],
+      "min_score": 516,
+      "min_rank": 158510
+    },
+    {
+      "name": "健康服务与管理",
+      "codes": [
+        "005"
+      ],
+      "min_score": 516,
+      "min_rank": 157945
+    },
+    {
+      "name": "创业管理",
+      "codes": [
+        "008",
+        "17"
+      ],
+      "min_score": 517,
+      "min_rank": 156964
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "007"
+      ],
+      "min_score": 519,
+      "min_rank": 155236
+    },
+    {
+      "name": "市场营销(就业定向班)",
+      "codes": [
+        "13"
+      ],
+      "min_score": 453,
+      "min_rank": null
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "003",
+        "03",
+        "04",
+        "14"
+      ],
+      "min_score": 520,
+      "min_rank": 153061
+    },
+    {
+      "name": "酒店管理(酒店运营管理)",
+      "codes": [
+        "001"
+      ],
+      "min_score": 514,
+      "min_rank": 160998
+    },
+    {
+      "name": "酒店管理(高端餐饮管理)",
+      "codes": [
+        "002"
+      ],
+      "min_score": 516,
+      "min_rank": 158546
+    },
+    {
+      "name": "金融学(国际班)",
+      "codes": [
+        "12"
+      ],
+      "min_score": 465,
+      "min_rank": null
+    },
+    {
+      "name": "金融学(酒店资产管理)",
+      "codes": [
+        "006",
+        "01"
+      ],
+      "min_score": 519,
+      "min_rank": 154802
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

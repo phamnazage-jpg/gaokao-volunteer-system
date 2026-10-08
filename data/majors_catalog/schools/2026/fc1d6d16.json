@@ -1,0 +1,91 @@
+{
+  "name": "武汉警官职业学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 10,
+  "majors": [
+    {
+      "name": "刑事侦查技术",
+      "codes": [
+        "509"
+      ],
+      "min_score": 508,
+      "min_rank": 168198
+    },
+    {
+      "name": "刑事执行",
+      "codes": [
+        "504"
+      ],
+      "min_score": 504,
+      "min_rank": 172921
+    },
+    {
+      "name": "司法警务",
+      "codes": [
+        "507"
+      ],
+      "min_score": 512,
+      "min_rank": 162856
+    },
+    {
+      "name": "司法鉴定技术",
+      "codes": [
+        "510"
+      ],
+      "min_score": 511,
+      "min_rank": 164481
+    },
+    {
+      "name": "安全技术与管理",
+      "codes": [
+        "501"
+      ],
+      "min_score": 507,
+      "min_rank": 169393
+    },
+    {
+      "name": "心理咨询",
+      "codes": [
+        "503"
+      ],
+      "min_score": 494,
+      "min_rank": 184476
+    },
+    {
+      "name": "民事执行",
+      "codes": [
+        "505"
+      ],
+      "min_score": 507,
+      "min_rank": 169146
+    },
+    {
+      "name": "消防救援技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 505,
+      "min_rank": 171792
+    },
+    {
+      "name": "社区矫正",
+      "codes": [
+        "508"
+      ],
+      "min_score": 498,
+      "min_rank": 179405
+    },
+    {
+      "name": "行政执行",
+      "codes": [
+        "506"
+      ],
+      "min_score": 505,
+      "min_rank": 171223
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

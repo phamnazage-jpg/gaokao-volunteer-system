@@ -1,0 +1,143 @@
+{
+  "name": "苏州大学应用技术学院",
+  "provinces": [
+    "安徽",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "贵州"
+  ],
+  "major_count": 14,
+  "majors": [
+    {
+      "name": "会计学",
+      "codes": [
+        "04",
+        "09"
+      ],
+      "min_score": 551,
+      "min_rank": null
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "001",
+        "01",
+        "06",
+        "107"
+      ],
+      "min_score": 549,
+      "min_rank": 32781
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "03",
+        "08",
+        "103"
+      ],
+      "min_score": 529,
+      "min_rank": 35192
+    },
+    {
+      "name": "广告学",
+      "codes": [
+        "02",
+        "07",
+        "105"
+      ],
+      "min_score": 542,
+      "min_rank": 33950
+    },
+    {
+      "name": "投资学",
+      "codes": [
+        "002",
+        "102"
+      ],
+      "min_score": 546,
+      "min_rank": 34043
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "104"
+      ],
+      "min_score": 445,
+      "min_rank": 35581
+    },
+    {
+      "name": "机械工程",
+      "codes": [
+        "006"
+      ],
+      "min_score": 523,
+      "min_rank": 149378
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "004",
+        "109"
+      ],
+      "min_score": 547,
+      "min_rank": 34616
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "007"
+      ],
+      "min_score": 520,
+      "min_rank": 153280
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "003",
+        "05",
+        "10",
+        "106"
+      ],
+      "min_score": 549,
+      "min_rank": 34074
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "005"
+      ],
+      "min_score": 527,
+      "min_rank": 145027
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "101"
+      ],
+      "min_score": 463,
+      "min_rank": 28635
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "008"
+      ],
+      "min_score": 512,
+      "min_rank": 162645
+    },
+    {
+      "name": "酒店管理",
+      "codes": [
+        "108"
+      ],
+      "min_score": 444,
+      "min_rank": 35731
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

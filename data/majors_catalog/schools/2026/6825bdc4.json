@@ -1,0 +1,166 @@
+{
+  "name": "兰州资源环境职业技术大学",
+  "provinces": [
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "黑龙江"
+  ],
+  "major_count": 17,
+  "majors": [
+    {
+      "name": "人工智能工程技术",
+      "codes": [
+        "002"
+      ],
+      "min_score": 518,
+      "min_rank": 155461
+    },
+    {
+      "name": "储能材料工程技术",
+      "codes": [
+        "BG"
+      ],
+      "min_score": null,
+      "min_rank": 254447
+    },
+    {
+      "name": "地理信息技术",
+      "codes": [
+        "03"
+      ],
+      "min_score": 509,
+      "min_rank": null
+    },
+    {
+      "name": "大数据与财务管理",
+      "codes": [
+        "BP"
+      ],
+      "min_score": null,
+      "min_rank": 189382
+    },
+    {
+      "name": "安全工程技术",
+      "codes": [
+        "B1"
+      ],
+      "min_score": null,
+      "min_rank": 254262
+    },
+    {
+      "name": "应急管理",
+      "codes": [
+        "B2"
+      ],
+      "min_score": null,
+      "min_rank": 268073
+    },
+    {
+      "name": "应用化工技术",
+      "codes": [
+        "005",
+        "BN"
+      ],
+      "min_score": 518,
+      "min_rank": 155657
+    },
+    {
+      "name": "文物修复与保护",
+      "codes": [
+        "008",
+        "BT"
+      ],
+      "min_score": 551,
+      "min_rank": 114632
+    },
+    {
+      "name": "智慧气象技术",
+      "codes": [
+        "001",
+        "04",
+        "B5"
+      ],
+      "min_score": 517,
+      "min_rank": 159415
+    },
+    {
+      "name": "智能制造工程技术",
+      "codes": [
+        "B6"
+      ],
+      "min_score": null,
+      "min_rank": 250523
+    },
+    {
+      "name": "智能电网工程技术",
+      "codes": [
+        "05",
+        "B9"
+      ],
+      "min_score": 516,
+      "min_rank": 234263
+    },
+    {
+      "name": "智能采矿技术",
+      "codes": [
+        "B0"
+      ],
+      "min_score": null,
+      "min_rank": 268394
+    },
+    {
+      "name": "测绘工程技术",
+      "codes": [
+        "02"
+      ],
+      "min_score": 508,
+      "min_rank": null
+    },
+    {
+      "name": "现代精细化工技术",
+      "codes": [
+        "004",
+        "BM"
+      ],
+      "min_score": 519,
+      "min_rank": 154733
+    },
+    {
+      "name": "生态环境工程技术",
+      "codes": [
+        "003",
+        "BL"
+      ],
+      "min_score": 513,
+      "min_rank": 161456
+    },
+    {
+      "name": "电气工程及自动化",
+      "codes": [
+        "06",
+        "BA"
+      ],
+      "min_score": 520,
+      "min_rank": 172732
+    },
+    {
+      "name": "跨境电子商务",
+      "codes": [
+        "BQ"
+      ],
+      "min_score": null,
+      "min_rank": 202600
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

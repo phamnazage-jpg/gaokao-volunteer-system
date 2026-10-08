@@ -1,0 +1,261 @@
+{
+  "name": "张家口学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广西",
+    "江苏",
+    "河北",
+    "湖北",
+    "湖南",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 29,
+  "majors": [
+    {
+      "name": "会计学",
+      "codes": [
+        "11",
+        "34"
+      ],
+      "min_score": 546,
+      "min_rank": null
+    },
+    {
+      "name": "健康服务与管理",
+      "codes": [
+        "14"
+      ],
+      "min_score": 522,
+      "min_rank": null
+    },
+    {
+      "name": "助产学",
+      "codes": [
+        "32"
+      ],
+      "min_score": 493,
+      "min_rank": null
+    },
+    {
+      "name": "医学影像技术",
+      "codes": [
+        "27"
+      ],
+      "min_score": 513,
+      "min_rank": null
+    },
+    {
+      "name": "口腔医学技术",
+      "codes": [
+        "30"
+      ],
+      "min_score": 512,
+      "min_rank": null
+    },
+    {
+      "name": "地理科学",
+      "codes": [
+        "09"
+      ],
+      "min_score": 534,
+      "min_rank": null
+    },
+    {
+      "name": "大数据管理与应用",
+      "codes": [
+        "33"
+      ],
+      "min_score": 511,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育",
+      "codes": [
+        "03"
+      ],
+      "min_score": 524,
+      "min_rank": null
+    },
+    {
+      "name": "审计学",
+      "codes": [
+        "13",
+        "36"
+      ],
+      "min_score": 545,
+      "min_rank": null
+    },
+    {
+      "name": "小学教育",
+      "codes": [
+        "04",
+        "18"
+      ],
+      "min_score": 530,
+      "min_rank": null
+    },
+    {
+      "name": "康复治疗学",
+      "codes": [
+        "29"
+      ],
+      "min_score": 507,
+      "min_rank": null
+    },
+    {
+      "name": "心理学",
+      "codes": [
+        "10",
+        "21"
+      ],
+      "min_score": 527,
+      "min_rank": null
+    },
+    {
+      "name": "思想政治教育",
+      "codes": [
+        "01"
+      ],
+      "min_score": 540,
+      "min_rank": null
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "31"
+      ],
+      "min_score": 516,
+      "min_rank": null
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "24"
+      ],
+      "min_score": 517,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "19"
+      ],
+      "min_score": 505,
+      "min_rank": null
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "25"
+      ],
+      "min_score": 519,
+      "min_rank": null
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "15",
+        "16C"
+      ],
+      "min_score": 523,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "06"
+      ],
+      "min_score": 543,
+      "min_rank": null
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "23"
+      ],
+      "min_score": 515,
+      "min_rank": null
+    },
+    {
+      "name": "生态学",
+      "codes": [
+        "20"
+      ],
+      "min_score": 493,
+      "min_rank": null
+    },
+    {
+      "name": "眼视光学",
+      "codes": [
+        "28"
+      ],
+      "min_score": 512,
+      "min_rank": null
+    },
+    {
+      "name": "网络工程",
+      "codes": [
+        "22"
+      ],
+      "min_score": 516,
+      "min_rank": null
+    },
+    {
+      "name": "翻译",
+      "codes": [
+        "08"
+      ],
+      "min_score": 524,
+      "min_rank": null
+    },
+    {
+      "name": "艺术教育",
+      "codes": [
+        "02"
+      ],
+      "min_score": 521,
+      "min_rank": null
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "07"
+      ],
+      "min_score": 531,
+      "min_rank": null
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "26",
+        "4A"
+      ],
+      "min_score": 508,
+      "min_rank": 247554
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "12",
+        "35",
+        "501"
+      ],
+      "min_score": 544,
+      "min_rank": 74948
+    },
+    {
+      "name": "运动康复",
+      "codes": [
+        "05"
+      ],
+      "min_score": 522,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

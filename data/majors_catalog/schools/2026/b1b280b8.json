@@ -1,0 +1,56 @@
+{
+  "name": "江西警察学院",
+  "provinces": [
+    "安徽",
+    "广东",
+    "江苏",
+    "福建",
+    "重庆"
+  ],
+  "major_count": 5,
+  "majors": [
+    {
+      "name": "信息安全",
+      "codes": [
+        "50F"
+      ],
+      "min_score": 543,
+      "min_rank": null
+    },
+    {
+      "name": "应急技术与管理",
+      "codes": [
+        "51F"
+      ],
+      "min_score": 519,
+      "min_rank": null
+    },
+    {
+      "name": "无人驾驶航空器系统工程",
+      "codes": [
+        "51E"
+      ],
+      "min_score": 538,
+      "min_rank": null
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "100",
+        "501"
+      ],
+      "min_score": 551,
+      "min_rank": null
+    },
+    {
+      "name": "网络空间安全",
+      "codes": [
+        "51D"
+      ],
+      "min_score": 539,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,127 @@
+{
+  "name": "山西能源学院",
+  "provinces": [
+    "山东",
+    "山西",
+    "河北",
+    "湖北"
+  ],
+  "major_count": 13,
+  "majors": [
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "08",
+        "19"
+      ],
+      "min_score": 520,
+      "min_rank": 250641
+    },
+    {
+      "name": "安全工程",
+      "codes": [
+        "05",
+        "13"
+      ],
+      "min_score": 516,
+      "min_rank": 243612
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "02",
+        "08"
+      ],
+      "min_score": 541,
+      "min_rank": 221814
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "01"
+      ],
+      "min_score": 548,
+      "min_rank": null
+    },
+    {
+      "name": "油气储运工程",
+      "codes": [
+        "03",
+        "11"
+      ],
+      "min_score": 534,
+      "min_rank": 243732
+    },
+    {
+      "name": "测绘工程",
+      "codes": [
+        "07",
+        "28"
+      ],
+      "min_score": 511,
+      "min_rank": 251449
+    },
+    {
+      "name": "环保设备工程",
+      "codes": [
+        "12"
+      ],
+      "min_score": 513,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "06"
+      ],
+      "min_score": 559,
+      "min_rank": null
+    },
+    {
+      "name": "能源与动力工程",
+      "codes": [
+        "04",
+        "11"
+      ],
+      "min_score": 544,
+      "min_rank": 200673
+    },
+    {
+      "name": "能源与环境系统工程",
+      "codes": [
+        "05",
+        "24"
+      ],
+      "min_score": 521,
+      "min_rank": 240101
+    },
+    {
+      "name": "资源勘查工程",
+      "codes": [
+        "09",
+        "27"
+      ],
+      "min_score": 509,
+      "min_rank": 255253
+    },
+    {
+      "name": "车辆工程",
+      "codes": [
+        "03"
+      ],
+      "min_score": 532,
+      "min_rank": null
+    },
+    {
+      "name": "采矿工程",
+      "codes": [
+        "01",
+        "10"
+      ],
+      "min_score": 510,
+      "min_rank": 252827
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

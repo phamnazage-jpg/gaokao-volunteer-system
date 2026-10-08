@@ -1,0 +1,274 @@
+{
+  "name": "河北民族师范学院",
+  "provinces": [
+    "山东",
+    "河北",
+    "黑龙江"
+  ],
+  "major_count": 31,
+  "majors": [
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "11",
+        "34"
+      ],
+      "min_score": 531,
+      "min_rank": null
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "28"
+      ],
+      "min_score": 504,
+      "min_rank": null
+    },
+    {
+      "name": "储能科学与工程",
+      "codes": [
+        "27"
+      ],
+      "min_score": 513,
+      "min_rank": null
+    },
+    {
+      "name": "化学",
+      "codes": [
+        "24"
+      ],
+      "min_score": 510,
+      "min_rank": null
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "03"
+      ],
+      "min_score": 474,
+      "min_rank": null
+    },
+    {
+      "name": "历史学",
+      "codes": [
+        "09"
+      ],
+      "min_score": 538,
+      "min_rank": null
+    },
+    {
+      "name": "历史学(师范类)",
+      "codes": [
+        "0H"
+      ],
+      "min_score": null,
+      "min_rank": 181651
+    },
+    {
+      "name": "地理科学",
+      "codes": [
+        "10",
+        "25"
+      ],
+      "min_score": 536,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育",
+      "codes": [
+        "04",
+        "17"
+      ],
+      "min_score": 524,
+      "min_rank": null
+    },
+    {
+      "name": "小学教育",
+      "codes": [
+        "05",
+        "18"
+      ],
+      "min_score": 534,
+      "min_rank": null
+    },
+    {
+      "name": "思想政治教育",
+      "codes": [
+        "03"
+      ],
+      "min_score": 543,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "22"
+      ],
+      "min_score": 524,
+      "min_rank": null
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "30"
+      ],
+      "min_score": 505,
+      "min_rank": null
+    },
+    {
+      "name": "文化产业管理",
+      "codes": [
+        "12",
+        "35"
+      ],
+      "min_score": 526,
+      "min_rank": null
+    },
+    {
+      "name": "新能源科学与工程",
+      "codes": [
+        "02"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "新闻学",
+      "codes": [
+        "08",
+        "21"
+      ],
+      "min_score": 532,
+      "min_rank": null
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "14",
+        "37"
+      ],
+      "min_score": 524,
+      "min_rank": null
+    },
+    {
+      "name": "民族学",
+      "codes": [
+        "02"
+      ],
+      "min_score": 526,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "06",
+        "19"
+      ],
+      "min_score": 552,
+      "min_rank": null
+    },
+    {
+      "name": "物理学",
+      "codes": [
+        "23"
+      ],
+      "min_score": 512,
+      "min_rank": null
+    },
+    {
+      "name": "环境生态工程",
+      "codes": [
+        "31"
+      ],
+      "min_score": 495,
+      "min_rank": null
+    },
+    {
+      "name": "生物工程",
+      "codes": [
+        "33"
+      ],
+      "min_score": 498,
+      "min_rank": null
+    },
+    {
+      "name": "生物科学",
+      "codes": [
+        "26"
+      ],
+      "min_score": 500,
+      "min_rank": null
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "13",
+        "36"
+      ],
+      "min_score": 526,
+      "min_rank": null
+    },
+    {
+      "name": "科学教育",
+      "codes": [
+        "16"
+      ],
+      "min_score": 497,
+      "min_rank": null
+    },
+    {
+      "name": "经济与金融",
+      "codes": [
+        "01",
+        "15"
+      ],
+      "min_score": 539,
+      "min_rank": null
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "07",
+        "20"
+      ],
+      "min_score": 532,
+      "min_rank": null
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "0D"
+      ],
+      "min_score": null,
+      "min_rank": 184572
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "29"
+      ],
+      "min_score": 531,
+      "min_rank": null
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "01",
+        "04",
+        "12"
+      ],
+      "min_score": 520,
+      "min_rank": 201824
+    },
+    {
+      "name": "食品质量与安全",
+      "codes": [
+        "32"
+      ],
+      "min_score": 502,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

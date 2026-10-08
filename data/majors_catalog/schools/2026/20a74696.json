@@ -1,0 +1,262 @@
+{
+  "name": "广西民族师范学院",
+  "provinces": [
+    "山西",
+    "广西",
+    "江苏",
+    "河北",
+    "海南",
+    "湖南",
+    "福建",
+    "贵州"
+  ],
+  "major_count": 30,
+  "majors": [
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "104"
+      ],
+      "min_score": 492,
+      "min_rank": 18764
+    },
+    {
+      "name": "供应链管理",
+      "codes": [
+        "07"
+      ],
+      "min_score": 524,
+      "min_rank": null
+    },
+    {
+      "name": "制药工程",
+      "codes": [
+        "506"
+      ],
+      "min_score": 479,
+      "min_rank": 78381
+    },
+    {
+      "name": "化学(师范类)",
+      "codes": [
+        "508"
+      ],
+      "min_score": 488,
+      "min_rank": 70641
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "507"
+      ],
+      "min_score": 478,
+      "min_rank": 79016
+    },
+    {
+      "name": "历史学(师范类)",
+      "codes": [
+        "108"
+      ],
+      "min_score": 510,
+      "min_rank": 13679
+    },
+    {
+      "name": "商务英语",
+      "codes": [
+        "03"
+      ],
+      "min_score": 526,
+      "min_rank": null
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "110"
+      ],
+      "min_score": 489,
+      "min_rank": 19495
+    },
+    {
+      "name": "城市管理",
+      "codes": [
+        "06"
+      ],
+      "min_score": 523,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育(师范类)",
+      "codes": [
+        "107"
+      ],
+      "min_score": 490,
+      "min_rank": 19257
+    },
+    {
+      "name": "小学教育(师范类)",
+      "codes": [
+        "111"
+      ],
+      "min_score": 503,
+      "min_rank": 15439
+    },
+    {
+      "name": "思想政治教育(师范类)",
+      "codes": [
+        "112"
+      ],
+      "min_score": 512,
+      "min_rank": 13299
+    },
+    {
+      "name": "数学与应用数学(师范类)",
+      "codes": [
+        "501"
+      ],
+      "min_score": 498,
+      "min_rank": 62532
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "11"
+      ],
+      "min_score": 515,
+      "min_rank": null
+    },
+    {
+      "name": "新能源科学与工程",
+      "codes": [
+        "510"
+      ],
+      "min_score": 488,
+      "min_rank": 70557
+    },
+    {
+      "name": "新闻学",
+      "codes": [
+        "04",
+        "102"
+      ],
+      "min_score": 529,
+      "min_rank": 15962
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "109"
+      ],
+      "min_score": 490,
+      "min_rank": 19418
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "101"
+      ],
+      "min_score": 523,
+      "min_rank": 10874
+    },
+    {
+      "name": "物理学(师范类)",
+      "codes": [
+        "503"
+      ],
+      "min_score": 491,
+      "min_rank": 67954
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "10"
+      ],
+      "min_score": 515,
+      "min_rank": null
+    },
+    {
+      "name": "生物科学(师范类)",
+      "codes": [
+        "509"
+      ],
+      "min_score": 483,
+      "min_rank": 74615
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "08",
+        "505"
+      ],
+      "min_score": 520,
+      "min_rank": 62743
+    },
+    {
+      "name": "社会工作",
+      "codes": [
+        "01"
+      ],
+      "min_score": 526,
+      "min_rank": null
+    },
+    {
+      "name": "网络工程",
+      "codes": [
+        "09",
+        "502"
+      ],
+      "min_score": 513,
+      "min_rank": 67948
+    },
+    {
+      "name": "翻译",
+      "codes": [
+        "02"
+      ],
+      "min_score": 522,
+      "min_rank": null
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "105"
+      ],
+      "min_score": 511,
+      "min_rank": 13526
+    },
+    {
+      "name": "行政管理",
+      "codes": [
+        "05",
+        "106"
+      ],
+      "min_score": 529,
+      "min_rank": 17203
+    },
+    {
+      "name": "越南语",
+      "codes": [
+        "103"
+      ],
+      "min_score": 484,
+      "min_rank": 21153
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "504"
+      ],
+      "min_score": 501,
+      "min_rank": 60548
+    },
+    {
+      "name": "食品科学与工程",
+      "codes": [
+        "12"
+      ],
+      "min_score": 500,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "湖南环境生物职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "医学美容技术",
+      "codes": [
+        "503"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "口腔医学",
+      "codes": [
+        "506"
+      ],
+      "min_score": 525,
+      "min_rank": 147646
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

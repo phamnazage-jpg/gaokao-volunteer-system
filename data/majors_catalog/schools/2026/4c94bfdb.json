@@ -1,0 +1,640 @@
+{
+  "name": "广西民族大学",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 69,
+  "majors": [
+    {
+      "name": "中国共产党历史",
+      "codes": [
+        "10"
+      ],
+      "min_score": null,
+      "min_rank": 123337
+    },
+    {
+      "name": "中药制药",
+      "codes": [
+        "27",
+        "509"
+      ],
+      "min_score": 512,
+      "min_rank": 69697
+    },
+    {
+      "name": "人工智能(中澳2+2学分互认联合培养项目)",
+      "codes": [
+        "016",
+        "20",
+        "D6"
+      ],
+      "min_score": 518,
+      "min_rank": 155625
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "5F1"
+      ],
+      "min_score": 527,
+      "min_rank": null
+    },
+    {
+      "name": "会计学(中外合作办学)",
+      "codes": [
+        "29",
+        "F5"
+      ],
+      "min_score": 474,
+      "min_rank": 181516
+    },
+    {
+      "name": "信息安全",
+      "codes": [
+        "5D5"
+      ],
+      "min_score": 531,
+      "min_rank": null
+    },
+    {
+      "name": "光电信息科学与工程",
+      "codes": [
+        "E4"
+      ],
+      "min_score": null,
+      "min_rank": 159122
+    },
+    {
+      "name": "制药工程",
+      "codes": [
+        "24",
+        "B6"
+      ],
+      "min_score": 534,
+      "min_rank": 220462
+    },
+    {
+      "name": "化学",
+      "codes": [
+        "15"
+      ],
+      "min_score": 526,
+      "min_rank": null
+    },
+    {
+      "name": "化学(师范类)",
+      "codes": [
+        "B0"
+      ],
+      "min_score": null,
+      "min_rank": 220598
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "507"
+      ],
+      "min_score": 512,
+      "min_rank": 52832
+    },
+    {
+      "name": "化学工程与工艺(中澳2+2学分互认联合培养项目)",
+      "codes": [
+        "014",
+        "23",
+        "B9"
+      ],
+      "min_score": 500,
+      "min_rank": 177132
+    },
+    {
+      "name": "区域国别学",
+      "codes": [
+        "97"
+      ],
+      "min_score": null,
+      "min_rank": 157342
+    },
+    {
+      "name": "印度尼西亚语",
+      "codes": [
+        "012",
+        "06",
+        "195",
+        "95"
+      ],
+      "min_score": 566,
+      "min_rank": 95841
+    },
+    {
+      "name": "国际事务与国际关系",
+      "codes": [
+        "01",
+        "03"
+      ],
+      "min_score": 550,
+      "min_rank": 174686
+    },
+    {
+      "name": "国际新闻与传播",
+      "codes": [
+        "024",
+        "H3"
+      ],
+      "min_score": 564,
+      "min_rank": 97646
+    },
+    {
+      "name": "国际法",
+      "codes": [
+        "33"
+      ],
+      "min_score": null,
+      "min_rank": 98887
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "101",
+        "501",
+        "503"
+      ],
+      "min_score": 517,
+      "min_rank": 66605
+    },
+    {
+      "name": "国际经济与贸易(中澳3+2学分互认联合培养项目)",
+      "codes": [
+        "004",
+        "01",
+        "11",
+        "26"
+      ],
+      "min_score": 552,
+      "min_rank": 113221
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "21"
+      ],
+      "min_score": 515,
+      "min_rank": null
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "018",
+        "28",
+        "F0"
+      ],
+      "min_score": 564,
+      "min_rank": 98258
+    },
+    {
+      "name": "广播电视编导",
+      "codes": [
+        "02",
+        "023",
+        "1H1",
+        "H1"
+      ],
+      "min_score": 566,
+      "min_rank": 95771
+    },
+    {
+      "name": "应用化学",
+      "codes": [
+        "16"
+      ],
+      "min_score": 530,
+      "min_rank": null
+    },
+    {
+      "name": "应用心理学(师范类)",
+      "codes": [
+        "50"
+      ],
+      "min_score": null,
+      "min_rank": 153549
+    },
+    {
+      "name": "政治学与行政学",
+      "codes": [
+        "00",
+        "100"
+      ],
+      "min_score": 525,
+      "min_rank": 128761
+    },
+    {
+      "name": "教育学(师范类)",
+      "codes": [
+        "52"
+      ],
+      "min_score": null,
+      "min_rank": 169853
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "09",
+        "21",
+        "521"
+      ],
+      "min_score": 530,
+      "min_rank": 220761
+    },
+    {
+      "name": "数理基础科学",
+      "codes": [
+        "506"
+      ],
+      "min_score": 513,
+      "min_rank": 52461
+    },
+    {
+      "name": "文物保护技术",
+      "codes": [
+        "14"
+      ],
+      "min_score": 519,
+      "min_rank": null
+    },
+    {
+      "name": "新闻学",
+      "codes": [
+        "H2"
+      ],
+      "min_score": null,
+      "min_rank": 142993
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "019",
+        "107",
+        "F4"
+      ],
+      "min_score": 564,
+      "min_rank": 17318
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "18",
+        "K2"
+      ],
+      "min_score": 553,
+      "min_rank": 156899
+    },
+    {
+      "name": "智能建造",
+      "codes": [
+        "22"
+      ],
+      "min_score": 518,
+      "min_rank": null
+    },
+    {
+      "name": "智能材料与结构",
+      "codes": [
+        "K0"
+      ],
+      "min_score": null,
+      "min_rank": 201477
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "D4"
+      ],
+      "min_score": null,
+      "min_rank": 148624
+    },
+    {
+      "name": "柬埔寨语",
+      "codes": [
+        "011",
+        "193",
+        "93"
+      ],
+      "min_score": 561,
+      "min_rank": 101708
+    },
+    {
+      "name": "档案学",
+      "codes": [
+        "1F2",
+        "504",
+        "F2"
+      ],
+      "min_score": 533,
+      "min_rank": 53550
+    },
+    {
+      "name": "民族学",
+      "codes": [
+        "102"
+      ],
+      "min_score": 528,
+      "min_rank": 9675
+    },
+    {
+      "name": "汉语国际教育",
+      "codes": [
+        "05",
+        "72"
+      ],
+      "min_score": 553,
+      "min_rank": 239768
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "04",
+        "71"
+      ],
+      "min_score": 574,
+      "min_rank": 89115
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "170"
+      ],
+      "min_score": 556,
+      "min_rank": null
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "005",
+        "02",
+        "31"
+      ],
+      "min_score": 589,
+      "min_rank": 66900
+    },
+    {
+      "name": "法语",
+      "codes": [
+        "009"
+      ],
+      "min_score": 566,
+      "min_rank": 95832
+    },
+    {
+      "name": "泰语",
+      "codes": [
+        "010",
+        "104",
+        "191",
+        "91"
+      ],
+      "min_score": 568,
+      "min_rank": 8980
+    },
+    {
+      "name": "海洋科学",
+      "codes": [
+        "17"
+      ],
+      "min_score": 517,
+      "min_rank": null
+    },
+    {
+      "name": "环境工程",
+      "codes": [
+        "26"
+      ],
+      "min_score": 515,
+      "min_rank": null
+    },
+    {
+      "name": "生物工程",
+      "codes": [
+        "015"
+      ],
+      "min_score": 515,
+      "min_rank": 159080
+    },
+    {
+      "name": "生物技术(师范类)",
+      "codes": [
+        "5C0",
+        "C0"
+      ],
+      "min_score": 511,
+      "min_rank": 244083
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "E2"
+      ],
+      "min_score": null,
+      "min_rank": 151824
+    },
+    {
+      "name": "电子信息工程(中澳3+2学分互认联合培养项目)",
+      "codes": [
+        "017",
+        "19"
+      ],
+      "min_score": 514,
+      "min_rank": 160293
+    },
+    {
+      "name": "知识产权",
+      "codes": [
+        "101",
+        "32",
+        "532"
+      ],
+      "min_score": 535,
+      "min_rank": 8354
+    },
+    {
+      "name": "社会学",
+      "codes": [
+        "006",
+        "12",
+        "42"
+      ],
+      "min_score": 574,
+      "min_rank": 85401
+    },
+    {
+      "name": "经济学",
+      "codes": [
+        "002",
+        "20"
+      ],
+      "min_score": 570,
+      "min_rank": 90523
+    },
+    {
+      "name": "缅甸语",
+      "codes": [
+        "105",
+        "194"
+      ],
+      "min_score": 499,
+      "min_rank": 16652
+    },
+    {
+      "name": "翻译",
+      "codes": [
+        "008",
+        "503"
+      ],
+      "min_score": 562,
+      "min_rank": 89710
+    },
+    {
+      "name": "翻译(中澳3+2学分互认联合培养项目)",
+      "codes": [
+        "07",
+        "13",
+        "186",
+        "86"
+      ],
+      "min_score": 506,
+      "min_rank": 237994
+    },
+    {
+      "name": "老挝语",
+      "codes": [
+        "103",
+        "192"
+      ],
+      "min_score": 504,
+      "min_rank": 15362
+    },
+    {
+      "name": "能源化学工程",
+      "codes": [
+        "25"
+      ],
+      "min_score": 537,
+      "min_rank": null
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "5E5",
+        "E5"
+      ],
+      "min_score": 543,
+      "min_rank": 145399
+    },
+    {
+      "name": "艺术与科技",
+      "codes": [
+        "505"
+      ],
+      "min_score": 453,
+      "min_rank": 102294
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "582"
+      ],
+      "min_score": 509,
+      "min_rank": null
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "80"
+      ],
+      "min_score": null,
+      "min_rank": 167322
+    },
+    {
+      "name": "行政管理",
+      "codes": [
+        "001",
+        "02",
+        "08",
+        "102"
+      ],
+      "min_score": 567,
+      "min_rank": 94259
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "5D1",
+        "D1"
+      ],
+      "min_score": 539,
+      "min_rank": 125267
+    },
+    {
+      "name": "越南语",
+      "codes": [
+        "190"
+      ],
+      "min_score": 509,
+      "min_rank": null
+    },
+    {
+      "name": "金融学(中澳2+2学分互认联合培养项目)",
+      "codes": [
+        "003",
+        "104",
+        "502",
+        "505"
+      ],
+      "min_score": 558,
+      "min_rank": 105927
+    },
+    {
+      "name": "金融学(中澳3+2学分互认联合培养项目)",
+      "codes": [
+        "10",
+        "25"
+      ],
+      "min_score": 489,
+      "min_rank": 219434
+    },
+    {
+      "name": "非物质文化遗产保护",
+      "codes": [
+        "01",
+        "022",
+        "106",
+        "GN"
+      ],
+      "min_score": 565,
+      "min_rank": 16114
+    },
+    {
+      "name": "马来语",
+      "codes": [
+        "013"
+      ],
+      "min_score": 568,
+      "min_rank": 93271
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

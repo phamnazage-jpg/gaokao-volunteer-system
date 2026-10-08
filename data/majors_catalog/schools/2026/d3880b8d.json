@@ -1,0 +1,129 @@
+{
+  "name": "佛山大学",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 13,
+  "majors": [
+    {
+      "name": "人文地理与城乡规划",
+      "codes": [
+        "5H3"
+      ],
+      "min_score": 508,
+      "min_rank": null
+    },
+    {
+      "name": "动物科学",
+      "codes": [
+        "503"
+      ],
+      "min_score": 501,
+      "min_rank": 60746
+    },
+    {
+      "name": "园艺",
+      "codes": [
+        "504"
+      ],
+      "min_score": 488,
+      "min_rank": 70650
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "502"
+      ],
+      "min_score": 504,
+      "min_rank": 58221
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "501",
+        "Q1"
+      ],
+      "min_score": 498,
+      "min_rank": 62787
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "5U1"
+      ],
+      "min_score": 511,
+      "min_rank": null
+    },
+    {
+      "name": "教育技术学",
+      "codes": [
+        "L3"
+      ],
+      "min_score": null,
+      "min_rank": 197185
+    },
+    {
+      "name": "生物工程",
+      "codes": [
+        "T2"
+      ],
+      "min_score": null,
+      "min_rank": 190575
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "505",
+        "5U3",
+        "U3"
+      ],
+      "min_score": 517,
+      "min_rank": 59223
+    },
+    {
+      "name": "金融学",
+      "codes": [
+        "5P2"
+      ],
+      "min_score": 515,
+      "min_rank": null
+    },
+    {
+      "name": "风景园林",
+      "codes": [
+        "5H1"
+      ],
+      "min_score": 507,
+      "min_rank": null
+    },
+    {
+      "name": "食品科学与工程",
+      "codes": [
+        "S1"
+      ],
+      "min_score": null,
+      "min_rank": 158682
+    },
+    {
+      "name": "食品质量与安全",
+      "codes": [
+        "S2"
+      ],
+      "min_score": null,
+      "min_rank": 179843
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

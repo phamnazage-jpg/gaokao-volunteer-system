@@ -1,0 +1,230 @@
+{
+  "name": "浙江药科职业大学",
+  "provinces": [
+    "安徽",
+    "广西",
+    "河北",
+    "浙江",
+    "湖南",
+    "贵州",
+    "黑龙江"
+  ],
+  "major_count": 25,
+  "majors": [
+    {
+      "name": "中药制药",
+      "codes": [
+        "009"
+      ],
+      "min_score": 564,
+      "min_rank": 97845
+    },
+    {
+      "name": "中药学",
+      "codes": [
+        "019"
+      ],
+      "min_score": 564,
+      "min_rank": 97900
+    },
+    {
+      "name": "中药材生产与加工",
+      "codes": [
+        "020"
+      ],
+      "min_score": 562,
+      "min_rank": 100350
+    },
+    {
+      "name": "企业数字化管理",
+      "codes": [
+        "007",
+        "01",
+        "08",
+        "101"
+      ],
+      "min_score": 563,
+      "min_rank": 19456
+    },
+    {
+      "name": "制药工程技术",
+      "codes": [
+        "002",
+        "03",
+        "502"
+      ],
+      "min_score": 531,
+      "min_rank": 75619
+    },
+    {
+      "name": "化妆品工程技术",
+      "codes": [
+        "004",
+        "02"
+      ],
+      "min_score": 529,
+      "min_rank": 141484
+    },
+    {
+      "name": "医疗器械工程技术",
+      "codes": [
+        "013"
+      ],
+      "min_score": 531,
+      "min_rank": 139886
+    },
+    {
+      "name": "医疗器械经营与服务",
+      "codes": [
+        "501"
+      ],
+      "min_score": 514,
+      "min_rank": 160999
+    },
+    {
+      "name": "合成生物技术",
+      "codes": [
+        "003"
+      ],
+      "min_score": 524,
+      "min_rank": 148284
+    },
+    {
+      "name": "应用英语",
+      "codes": [
+        "008",
+        "102"
+      ],
+      "min_score": 563,
+      "min_rank": 20456
+    },
+    {
+      "name": "康复工程技术",
+      "codes": [
+        "021",
+        "05",
+        "503"
+      ],
+      "min_score": 529,
+      "min_rank": 87808
+    },
+    {
+      "name": "护理",
+      "codes": [
+        "016"
+      ],
+      "min_score": 562,
+      "min_rank": 100473
+    },
+    {
+      "name": "新材料与应用技术",
+      "codes": [
+        "014"
+      ],
+      "min_score": 532,
+      "min_rank": 138272
+    },
+    {
+      "name": "智慧健康养老管理",
+      "codes": [
+        "022"
+      ],
+      "min_score": 566,
+      "min_rank": 95590
+    },
+    {
+      "name": "生物制药技术",
+      "codes": [
+        "015",
+        "06"
+      ],
+      "min_score": 526,
+      "min_rank": 145331
+    },
+    {
+      "name": "药事服务与管理",
+      "codes": [
+        "006"
+      ],
+      "min_score": 522,
+      "min_rank": 150838
+    },
+    {
+      "name": "药品质量与安全(药事管理)",
+      "codes": [
+        "502"
+      ],
+      "min_score": 523,
+      "min_rank": 150363
+    },
+    {
+      "name": "药品质量管理",
+      "codes": [
+        "005",
+        "04"
+      ],
+      "min_score": 527,
+      "min_rank": 144401
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "001",
+        "07",
+        "501"
+      ],
+      "min_score": 533,
+      "min_rank": 73089
+    },
+    {
+      "name": "药物分析",
+      "codes": [
+        "017"
+      ],
+      "min_score": 523,
+      "min_rank": 149668
+    },
+    {
+      "name": "药物制剂",
+      "codes": [
+        "018"
+      ],
+      "min_score": 523,
+      "min_rank": 149470
+    },
+    {
+      "name": "药物制剂技术(中外合作办学)",
+      "codes": [
+        "503"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "食品工程技术",
+      "codes": [
+        "011"
+      ],
+      "min_score": 528,
+      "min_rank": 143163
+    },
+    {
+      "name": "食品营养与健康",
+      "codes": [
+        "012"
+      ],
+      "min_score": 524,
+      "min_rank": 148740
+    },
+    {
+      "name": "食品质量与安全",
+      "codes": [
+        "010"
+      ],
+      "min_score": 527,
+      "min_rank": 144361
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

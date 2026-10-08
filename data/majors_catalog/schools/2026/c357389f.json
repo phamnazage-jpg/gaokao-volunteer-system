@@ -1,0 +1,110 @@
+{
+  "name": "山东体育学院",
+  "provinces": [
+    "山东",
+    "湖北",
+    "贵州"
+  ],
+  "major_count": 12,
+  "majors": [
+    {
+      "name": "休闲体育(中外合作办学)",
+      "codes": [
+        "0V"
+      ],
+      "min_score": null,
+      "min_rank": 279682
+    },
+    {
+      "name": "体育经济与管理",
+      "codes": [
+        "08"
+      ],
+      "min_score": null,
+      "min_rank": 198948
+    },
+    {
+      "name": "健康服务与管理(中外合作办学)",
+      "codes": [
+        "0W"
+      ],
+      "min_score": null,
+      "min_rank": 263299
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "0R"
+      ],
+      "min_score": null,
+      "min_rank": 191802
+    },
+    {
+      "name": "康复治疗学",
+      "codes": [
+        "0S"
+      ],
+      "min_score": null,
+      "min_rank": 222482
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "06"
+      ],
+      "min_score": null,
+      "min_rank": 218399
+    },
+    {
+      "name": "新闻学",
+      "codes": [
+        "0U"
+      ],
+      "min_score": null,
+      "min_rank": 181886
+    },
+    {
+      "name": "智能体育工程",
+      "codes": [
+        "07"
+      ],
+      "min_score": null,
+      "min_rank": 199741
+    },
+    {
+      "name": "特殊教育(师范类)",
+      "codes": [
+        "02",
+        "501"
+      ],
+      "min_score": 459,
+      "min_rank": 96446
+    },
+    {
+      "name": "电子竞技运动与管理",
+      "codes": [
+        "05"
+      ],
+      "min_score": null,
+      "min_rank": 200892
+    },
+    {
+      "name": "运动人体科学",
+      "codes": [
+        "03"
+      ],
+      "min_score": null,
+      "min_rank": 200509
+    },
+    {
+      "name": "运动康复",
+      "codes": [
+        "04"
+      ],
+      "min_score": null,
+      "min_rank": 182225
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

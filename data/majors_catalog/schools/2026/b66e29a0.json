@@ -1,0 +1,51 @@
+{
+  "name": "重庆三峡医药高等专科学校",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 5,
+  "majors": [
+    {
+      "name": "中医学",
+      "codes": [
+        "503"
+      ],
+      "min_score": 552,
+      "min_rank": 112831
+    },
+    {
+      "name": "中医骨伤",
+      "codes": [
+        "505"
+      ],
+      "min_score": 535,
+      "min_rank": 135074
+    },
+    {
+      "name": "临床医学",
+      "codes": [
+        "501"
+      ],
+      "min_score": 533,
+      "min_rank": 137145
+    },
+    {
+      "name": "口腔医学",
+      "codes": [
+        "502"
+      ],
+      "min_score": 537,
+      "min_rank": 132404
+    },
+    {
+      "name": "针灸推拿",
+      "codes": [
+        "504"
+      ],
+      "min_score": 543,
+      "min_rank": 124620
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

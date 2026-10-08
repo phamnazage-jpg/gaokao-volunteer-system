@@ -1,0 +1,387 @@
+{
+  "name": "九江学院",
+  "provinces": [
+    "上海",
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 40,
+  "majors": [
+    {
+      "name": "临床医学",
+      "codes": [
+        "015",
+        "18",
+        "1R",
+        "505"
+      ],
+      "min_score": 544,
+      "min_rank": 38122
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "15"
+      ],
+      "min_score": 552,
+      "min_rank": null
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "108",
+        "1Y"
+      ],
+      "min_score": 517,
+      "min_rank": 12035
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "17",
+        "507"
+      ],
+      "min_score": 513,
+      "min_rank": 78327
+    },
+    {
+      "name": "口腔医学",
+      "codes": [
+        "014",
+        "19",
+        "1Q"
+      ],
+      "min_score": 569,
+      "min_rank": 91872
+    },
+    {
+      "name": "商务英语",
+      "codes": [
+        "010",
+        "103",
+        "10S"
+      ],
+      "min_score": 566,
+      "min_rank": 19385
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "007",
+        "01",
+        "0D",
+        "102"
+      ],
+      "min_score": 567,
+      "min_rank": 18994
+    },
+    {
+      "name": "复合材料与工程",
+      "codes": [
+        "16",
+        "506"
+      ],
+      "min_score": 475,
+      "min_rank": 81291
+    },
+    {
+      "name": "学前教育",
+      "codes": [
+        "03"
+      ],
+      "min_score": 530,
+      "min_rank": null
+    },
+    {
+      "name": "审计学",
+      "codes": [
+        "018",
+        "1Z"
+      ],
+      "min_score": 575,
+      "min_rank": 83769
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "019",
+        "105",
+        "120"
+      ],
+      "min_score": 566,
+      "min_rank": 18231
+    },
+    {
+      "name": "工程造价",
+      "codes": [
+        "502"
+      ],
+      "min_score": 484,
+      "min_rank": 73856
+    },
+    {
+      "name": "应用化学",
+      "codes": [
+        "0Z"
+      ],
+      "min_score": null,
+      "min_rank": 240970
+    },
+    {
+      "name": "康复治疗学",
+      "codes": [
+        "51N"
+      ],
+      "min_score": 502,
+      "min_rank": null
+    },
+    {
+      "name": "微电子科学与工程",
+      "codes": [
+        "14"
+      ],
+      "min_score": 546,
+      "min_rank": null
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "016",
+        "1T"
+      ],
+      "min_score": 539,
+      "min_rank": 129509
+    },
+    {
+      "name": "教育技术学",
+      "codes": [
+        "503"
+      ],
+      "min_score": 442,
+      "min_rank": 113025
+    },
+    {
+      "name": "数学与应用数学(中外合作办学)",
+      "codes": [
+        "020"
+      ],
+      "min_score": 515,
+      "min_rank": 159924
+    },
+    {
+      "name": "数学与应用数学(师范类)",
+      "codes": [
+        "0U",
+        "504",
+        "50U"
+      ],
+      "min_score": 496,
+      "min_rank": 71867
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "16",
+        "29"
+      ],
+      "min_score": 541,
+      "min_rank": 331649
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "523"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "日语",
+      "codes": [
+        "0T"
+      ],
+      "min_score": null,
+      "min_rank": 199494
+    },
+    {
+      "name": "智慧建筑与建造",
+      "codes": [
+        "07",
+        "106",
+        "1J"
+      ],
+      "min_score": 531,
+      "min_rank": 20952
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "10",
+        "11"
+      ],
+      "min_score": 551,
+      "min_rank": 178224
+    },
+    {
+      "name": "材料成型及控制工程",
+      "codes": [
+        "11"
+      ],
+      "min_score": 529,
+      "min_rank": null
+    },
+    {
+      "name": "汉语国际教育",
+      "codes": [
+        "009",
+        "10P"
+      ],
+      "min_score": 566,
+      "min_rank": 95134
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "04",
+        "101"
+      ],
+      "min_score": 559,
+      "min_rank": 12741
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "02",
+        "0G"
+      ],
+      "min_score": 567,
+      "min_rank": 111941
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "08",
+        "104",
+        "22"
+      ],
+      "min_score": 535,
+      "min_rank": 20614
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "013",
+        "1C"
+      ],
+      "min_score": 541,
+      "min_rank": 126806
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "011",
+        "13",
+        "17",
+        "511"
+      ],
+      "min_score": 551,
+      "min_rank": 58127
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "06",
+        "107"
+      ],
+      "min_score": 550,
+      "min_rank": 17238
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "05",
+        "0R"
+      ],
+      "min_score": 538,
+      "min_rank": 192944
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "20",
+        "508"
+      ],
+      "min_score": 522,
+      "min_rank": 67912
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "01",
+        "012",
+        "1A"
+      ],
+      "min_score": 541,
+      "min_rank": 126488
+    },
+    {
+      "name": "跨境电子商务",
+      "codes": [
+        "09"
+      ],
+      "min_score": 539,
+      "min_rank": null
+    },
+    {
+      "name": "车辆工程",
+      "codes": [
+        "12",
+        "509"
+      ],
+      "min_score": 539,
+      "min_rank": 56886
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "1B",
+        "510",
+        "51B"
+      ],
+      "min_score": 518,
+      "min_rank": 48602
+    },
+    {
+      "name": "金融工程",
+      "codes": [
+        "501"
+      ],
+      "min_score": 472,
+      "min_rank": 84380
+    },
+    {
+      "name": "食品质量与安全",
+      "codes": [
+        "017"
+      ],
+      "min_score": 524,
+      "min_rank": 148570
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

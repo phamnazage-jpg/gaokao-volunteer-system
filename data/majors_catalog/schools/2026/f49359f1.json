@@ -1,0 +1,91 @@
+{
+  "name": "南京旅游职业学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 10,
+  "majors": [
+    {
+      "name": "中西面点工艺",
+      "codes": [
+        "510"
+      ],
+      "min_score": 533,
+      "min_rank": 137360
+    },
+    {
+      "name": "人工智能技术应用",
+      "codes": [
+        "504"
+      ],
+      "min_score": 514,
+      "min_rank": 161175
+    },
+    {
+      "name": "大数据与财务管理",
+      "codes": [
+        "502"
+      ],
+      "min_score": 510,
+      "min_rank": 166027
+    },
+    {
+      "name": "应用西班牙语",
+      "codes": [
+        "518"
+      ],
+      "min_score": 520,
+      "min_rank": 153946
+    },
+    {
+      "name": "应用韩语",
+      "codes": [
+        "517"
+      ],
+      "min_score": 503,
+      "min_rank": 174449
+    },
+    {
+      "name": "旅游日语",
+      "codes": [
+        "516"
+      ],
+      "min_score": 509,
+      "min_rank": 167416
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "505"
+      ],
+      "min_score": 507,
+      "min_rank": 168649
+    },
+    {
+      "name": "旅游英语",
+      "codes": [
+        "515"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "烹饪工艺与营养",
+      "codes": [
+        "509"
+      ],
+      "min_score": 518,
+      "min_rank": 155820
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "506"
+      ],
+      "min_score": 503,
+      "min_rank": 174517
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

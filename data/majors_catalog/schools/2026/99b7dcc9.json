@@ -1,0 +1,175 @@
+{
+  "name": "海南科技职业大学",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "福建",
+    "贵州"
+  ],
+  "major_count": 17,
+  "majors": [
+    {
+      "name": "人工智能工程技术",
+      "codes": [
+        "503"
+      ],
+      "min_score": 393,
+      "min_rank": 158188
+    },
+    {
+      "name": "企业数字化管理",
+      "codes": [
+        "0T"
+      ],
+      "min_score": null,
+      "min_rank": 304958
+    },
+    {
+      "name": "口腔医学技术",
+      "codes": [
+        "106",
+        "515"
+      ],
+      "min_score": 443,
+      "min_rank": 36270
+    },
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "004",
+        "104",
+        "17",
+        "513"
+      ],
+      "min_score": 517,
+      "min_rank": 36031
+    },
+    {
+      "name": "大数据与财务管理",
+      "codes": [
+        "107",
+        "516"
+      ],
+      "min_score": 448,
+      "min_rank": 34220
+    },
+    {
+      "name": "大数据工程技术",
+      "codes": [
+        "0G",
+        "505"
+      ],
+      "min_score": 394,
+      "min_rank": 158057
+    },
+    {
+      "name": "学前教育",
+      "codes": [
+        "10",
+        "509"
+      ],
+      "min_score": 396,
+      "min_rank": 156116
+    },
+    {
+      "name": "康复治疗",
+      "codes": [
+        "105",
+        "511"
+      ],
+      "min_score": 447,
+      "min_rank": 34598
+    },
+    {
+      "name": "护理",
+      "codes": [
+        "002",
+        "03",
+        "0J",
+        "103",
+        "512"
+      ],
+      "min_score": 509,
+      "min_rank": 34635
+    },
+    {
+      "name": "新能源汽车工程技术",
+      "codes": [
+        "06",
+        "508"
+      ],
+      "min_score": 393,
+      "min_rank": 158728
+    },
+    {
+      "name": "机械设计制造及自动化",
+      "codes": [
+        "001",
+        "507"
+      ],
+      "min_score": 494,
+      "min_rank": 156773
+    },
+    {
+      "name": "水路运输与海事管理",
+      "codes": [
+        "0D"
+      ],
+      "min_score": null,
+      "min_rank": 315312
+    },
+    {
+      "name": "汽车服务工程技术",
+      "codes": [
+        "0A"
+      ],
+      "min_score": null,
+      "min_rank": 317970
+    },
+    {
+      "name": "物联网工程技术",
+      "codes": [
+        "0E"
+      ],
+      "min_score": null,
+      "min_rank": 354952
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "0K",
+        "15",
+        "514"
+      ],
+      "min_score": 466,
+      "min_rank": 154774
+    },
+    {
+      "name": "软件工程技术",
+      "codes": [
+        "506"
+      ],
+      "min_score": 397,
+      "min_rank": 155590
+    },
+    {
+      "name": "金融管理",
+      "codes": [
+        "003",
+        "510"
+      ],
+      "min_score": 516,
+      "min_rank": 157964
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,100 @@
+{
+  "name": "山西医药学院",
+  "provinces": [
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "河北",
+    "湖北",
+    "黑龙江"
+  ],
+  "major_count": 10,
+  "majors": [
+    {
+      "name": "临床医学",
+      "codes": [
+        "01"
+      ],
+      "min_score": 549,
+      "min_rank": 161576
+    },
+    {
+      "name": "健康服务与管理",
+      "codes": [
+        "09",
+        "10"
+      ],
+      "min_score": 533,
+      "min_rank": 242841
+    },
+    {
+      "name": "医学实验技术",
+      "codes": [
+        "05"
+      ],
+      "min_score": null,
+      "min_rank": 220369
+    },
+    {
+      "name": "医学影像技术",
+      "codes": [
+        "05"
+      ],
+      "min_score": 553,
+      "min_rank": null
+    },
+    {
+      "name": "医学检验技术",
+      "codes": [
+        "04"
+      ],
+      "min_score": 536,
+      "min_rank": 205689
+    },
+    {
+      "name": "康复治疗学",
+      "codes": [
+        "07"
+      ],
+      "min_score": 545,
+      "min_rank": null
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "08",
+        "09"
+      ],
+      "min_score": 536,
+      "min_rank": 244414
+    },
+    {
+      "name": "眼视光学",
+      "codes": [
+        "06",
+        "07"
+      ],
+      "min_score": 530,
+      "min_rank": 213524
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "03"
+      ],
+      "min_score": 575,
+      "min_rank": null
+    },
+    {
+      "name": "预防医学",
+      "codes": [
+        "02"
+      ],
+      "min_score": 526,
+      "min_rank": 232812
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

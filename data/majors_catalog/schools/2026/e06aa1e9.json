@@ -1,0 +1,121 @@
+{
+  "name": "大连艺术学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "广东",
+    "河北",
+    "黑龙江"
+  ],
+  "major_count": 13,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "T5"
+      ],
+      "min_score": null,
+      "min_rank": 350900
+    },
+    {
+      "name": "广播电视编导",
+      "codes": [
+        "TE"
+      ],
+      "min_score": null,
+      "min_rank": 320732
+    },
+    {
+      "name": "戏剧影视文学",
+      "codes": [
+        "TD"
+      ],
+      "min_score": null,
+      "min_rank": 323274
+    },
+    {
+      "name": "文化产业管理",
+      "codes": [
+        "T9"
+      ],
+      "min_score": null,
+      "min_rank": 318085
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "TC"
+      ],
+      "min_score": null,
+      "min_rank": 319625
+    },
+    {
+      "name": "日语",
+      "codes": [
+        "T2"
+      ],
+      "min_score": null,
+      "min_rank": 320651
+    },
+    {
+      "name": "智能交互设计",
+      "codes": [
+        "18",
+        "T4"
+      ],
+      "min_score": 444,
+      "min_rank": 355198
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "TA"
+      ],
+      "min_score": null,
+      "min_rank": 314722
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "03",
+        "T3"
+      ],
+      "min_score": 487,
+      "min_rank": 307733
+    },
+    {
+      "name": "网络空间安全",
+      "codes": [
+        "T6"
+      ],
+      "min_score": null,
+      "min_rank": 308571
+    },
+    {
+      "name": "艺术教育",
+      "codes": [
+        "T1"
+      ],
+      "min_score": null,
+      "min_rank": 323186
+    },
+    {
+      "name": "跨境电子商务",
+      "codes": [
+        "TB"
+      ],
+      "min_score": null,
+      "min_rank": 314885
+    },
+    {
+      "name": "风景园林",
+      "codes": [
+        "T7"
+      ],
+      "min_score": null,
+      "min_rank": 303707
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

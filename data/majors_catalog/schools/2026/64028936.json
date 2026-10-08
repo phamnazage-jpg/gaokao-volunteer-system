@@ -1,0 +1,51 @@
+{
+  "name": "海南政法职业学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 5,
+  "majors": [
+    {
+      "name": "司法警务",
+      "codes": [
+        "501"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "大数据与会计(司法会计方向)",
+      "codes": [
+        "514"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "法律事务",
+      "codes": [
+        "507"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "法律事务(商事仲裁与人民调解方向)",
+      "codes": [
+        "510"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "法律事务(自贸港法务方向)",
+      "codes": [
+        "508"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

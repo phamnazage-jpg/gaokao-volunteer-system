@@ -1,0 +1,79 @@
+{
+  "name": "广东工商职业技术大学",
+  "provinces": [
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "重庆"
+  ],
+  "major_count": 7,
+  "majors": [
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "10U"
+      ],
+      "min_score": 432,
+      "min_rank": null
+    },
+    {
+      "name": "新能源汽车工程技术",
+      "codes": [
+        "07",
+        "509"
+      ],
+      "min_score": 444,
+      "min_rank": null
+    },
+    {
+      "name": "机械设计制造及自动化",
+      "codes": [
+        "06"
+      ],
+      "min_score": 444,
+      "min_rank": null
+    },
+    {
+      "name": "法律",
+      "codes": [
+        "03",
+        "0W"
+      ],
+      "min_score": 508,
+      "min_rank": 310240
+    },
+    {
+      "name": "物联网工程技术",
+      "codes": [
+        "50B"
+      ],
+      "min_score": 418,
+      "min_rank": null
+    },
+    {
+      "name": "网络工程技术",
+      "codes": [
+        "50F"
+      ],
+      "min_score": 408,
+      "min_rank": null
+    },
+    {
+      "name": "软件工程技术",
+      "codes": [
+        "09"
+      ],
+      "min_score": 446,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

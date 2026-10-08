@@ -1,0 +1,481 @@
+{
+  "name": "海口经济学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 50,
+  "majors": [
+    {
+      "name": "交通运输(民航运输)",
+      "codes": [
+        "1X",
+        "89"
+      ],
+      "min_score": 460,
+      "min_rank": 354471
+    },
+    {
+      "name": "交通运输(民航飞机维修管理)",
+      "codes": [
+        "509",
+        "9T"
+      ],
+      "min_score": 397,
+      "min_rank": 155104
+    },
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "4A"
+      ],
+      "min_score": null,
+      "min_rank": 317700
+    },
+    {
+      "name": "人力资源管理(数字化人力)",
+      "codes": [
+        "11",
+        "111"
+      ],
+      "min_score": 489,
+      "min_rank": 36861
+    },
+    {
+      "name": "人力资源管理(现代服务业管理)",
+      "codes": [
+        "1R"
+      ],
+      "min_score": null,
+      "min_rank": 302733
+    },
+    {
+      "name": "人工智能(车路云与智能交通)",
+      "codes": [
+        "514",
+        "C4"
+      ],
+      "min_score": 394,
+      "min_rank": 157659
+    },
+    {
+      "name": "会展经济与管理(含数字会展方向)",
+      "codes": [
+        "4F"
+      ],
+      "min_score": null,
+      "min_rank": 314712
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "012",
+        "07",
+        "11L",
+        "1L"
+      ],
+      "min_score": 523,
+      "min_rank": 149302
+    },
+    {
+      "name": "会计学(大数据会计)",
+      "codes": [
+        "08",
+        "110",
+        "5D6",
+        "96"
+      ],
+      "min_score": 485,
+      "min_rank": 35354
+    },
+    {
+      "name": "健康服务与管理",
+      "codes": [
+        "102",
+        "BJ"
+      ],
+      "min_score": 418,
+      "min_rank": 315481
+    },
+    {
+      "name": "国际新闻与传播",
+      "codes": [
+        "023",
+        "BY"
+      ],
+      "min_score": 518,
+      "min_rank": 156384
+    },
+    {
+      "name": "国际经济与贸易(跨境电商)",
+      "codes": [
+        "116",
+        "5DB"
+      ],
+      "min_score": 446,
+      "min_rank": 37858
+    },
+    {
+      "name": "地理空间信息工程",
+      "codes": [
+        "517",
+        "BD"
+      ],
+      "min_score": 410,
+      "min_rank": 143430
+    },
+    {
+      "name": "外国语言文学类",
+      "codes": [
+        "1W"
+      ],
+      "min_score": null,
+      "min_rank": 324192
+    },
+    {
+      "name": "大数据管理与应用",
+      "codes": [
+        "502",
+        "BE"
+      ],
+      "min_score": 396,
+      "min_rank": 156080
+    },
+    {
+      "name": "审计学",
+      "codes": [
+        "12",
+        "9S",
+        "A0"
+      ],
+      "min_score": 497,
+      "min_rank": 256058
+    },
+    {
+      "name": "工程造价",
+      "codes": [
+        "503",
+        "BC"
+      ],
+      "min_score": 405,
+      "min_rank": 147959
+    },
+    {
+      "name": "市场营销(数智营销)",
+      "codes": [
+        "1M"
+      ],
+      "min_score": null,
+      "min_rank": 275054
+    },
+    {
+      "name": "市场营销(网络营销)",
+      "codes": [
+        "115",
+        "1D1"
+      ],
+      "min_score": 441,
+      "min_rank": 36762
+    },
+    {
+      "name": "建筑类",
+      "codes": [
+        "011",
+        "11B",
+        "1B"
+      ],
+      "min_score": 514,
+      "min_rank": 161149
+    },
+    {
+      "name": "影视技术",
+      "codes": [
+        "BK"
+      ],
+      "min_score": null,
+      "min_rank": 315494
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "020",
+        "508",
+        "9K"
+      ],
+      "min_score": 494,
+      "min_rank": 157890
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "515",
+        "86"
+      ],
+      "min_score": 443,
+      "min_rank": 156931
+    },
+    {
+      "name": "数据科学与大数据技术(AI应用)",
+      "codes": [
+        "519",
+        "87"
+      ],
+      "min_score": 462,
+      "min_rank": 153380
+    },
+    {
+      "name": "文化产业管理",
+      "codes": [
+        "13",
+        "4D"
+      ],
+      "min_score": 485,
+      "min_rank": 307678
+    },
+    {
+      "name": "新能源汽车工程",
+      "codes": [
+        "510",
+        "75",
+        "BZ"
+      ],
+      "min_score": 470,
+      "min_rank": 157889
+    },
+    {
+      "name": "新闻学(融媒体)",
+      "codes": [
+        "010",
+        "1A"
+      ],
+      "min_score": 519,
+      "min_rank": 154943
+    },
+    {
+      "name": "旅游管理(智慧旅游)",
+      "codes": [
+        "117"
+      ],
+      "min_score": 440,
+      "min_rank": 37454
+    },
+    {
+      "name": "旅游管理类",
+      "codes": [
+        "101",
+        "1F"
+      ],
+      "min_score": 448,
+      "min_rank": 34468
+    },
+    {
+      "name": "智能人居设计",
+      "codes": [
+        "505",
+        "C8"
+      ],
+      "min_score": 396,
+      "min_rank": 155989
+    },
+    {
+      "name": "智能测控工程",
+      "codes": [
+        "C2"
+      ],
+      "min_score": null,
+      "min_rank": 354124
+    },
+    {
+      "name": "智能电网信息工程",
+      "codes": [
+        "511",
+        "77",
+        "C0"
+      ],
+      "min_score": 450,
+      "min_rank": 155270
+    },
+    {
+      "name": "智能电网工程技术",
+      "codes": [
+        "501",
+        "A7"
+      ],
+      "min_score": 447,
+      "min_rank": 155506
+    },
+    {
+      "name": "智能科学与技术",
+      "codes": [
+        "516",
+        "BH"
+      ],
+      "min_score": 395,
+      "min_rank": 156728
+    },
+    {
+      "name": "智能科学与技术(智能网联汽车)",
+      "codes": [
+        "506"
+      ],
+      "min_score": 401,
+      "min_rank": 151532
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "027",
+        "513",
+        "C3"
+      ],
+      "min_score": 495,
+      "min_rank": 155071
+    },
+    {
+      "name": "物流管理(智慧物流)",
+      "codes": [
+        "11N",
+        "1N"
+      ],
+      "min_score": 417,
+      "min_rank": 307759
+    },
+    {
+      "name": "电子信息类",
+      "codes": [
+        "520",
+        "F8"
+      ],
+      "min_score": 393,
+      "min_rank": 158187
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "107",
+        "4C"
+      ],
+      "min_score": 440,
+      "min_rank": 37430
+    },
+    {
+      "name": "电子商务(创业与商业管理)",
+      "codes": [
+        "9M"
+      ],
+      "min_score": null,
+      "min_rank": 309295
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "2C",
+        "52C",
+        "76"
+      ],
+      "min_score": 451,
+      "min_rank": 332288
+    },
+    {
+      "name": "经济学类",
+      "codes": [
+        "1A7",
+        "68",
+        "A7"
+      ],
+      "min_score": 444,
+      "min_rank": 292610
+    },
+    {
+      "name": "网络与新媒体(AI媒介应用)",
+      "codes": [
+        "015",
+        "49"
+      ],
+      "min_score": 521,
+      "min_rank": 151972
+    },
+    {
+      "name": "网络与新媒体(自媒体运营)",
+      "codes": [
+        "118",
+        "1DC",
+        "DC"
+      ],
+      "min_score": 448,
+      "min_rank": 34277
+    },
+    {
+      "name": "艺术教育",
+      "codes": [
+        "14"
+      ],
+      "min_score": null,
+      "min_rank": 286504
+    },
+    {
+      "name": "英语(教育、翻译、商务方向)",
+      "codes": [
+        "019",
+        "108",
+        "9C"
+      ],
+      "min_score": 521,
+      "min_rank": 35863
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "2A",
+        "507",
+        "82"
+      ],
+      "min_score": 458,
+      "min_rank": 151971
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "1K"
+      ],
+      "min_score": null,
+      "min_rank": 280645
+    },
+    {
+      "name": "跨境电子商务",
+      "codes": [
+        "028",
+        "1C7",
+        "A8",
+        "C7"
+      ],
+      "min_score": 519,
+      "min_rank": 154688
+    },
+    {
+      "name": "金融工程",
+      "codes": [
+        "2B",
+        "504",
+        "69"
+      ],
+      "min_score": 460,
+      "min_rank": 143369
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

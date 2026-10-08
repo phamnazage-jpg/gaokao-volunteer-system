@@ -1,0 +1,179 @@
+{
+  "name": "北京金融科技学院",
+  "provinces": [
+    "北京",
+    "山西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "黑龙江"
+  ],
+  "major_count": 18,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "19"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "005",
+        "05",
+        "25"
+      ],
+      "min_score": 520,
+      "min_rank": 154017
+    },
+    {
+      "name": "会计学(卓青班)",
+      "codes": [
+        "023",
+        "06"
+      ],
+      "min_score": 520,
+      "min_rank": 153424
+    },
+    {
+      "name": "国际商务(跨境财税)",
+      "codes": [
+        "008",
+        "09",
+        "29"
+      ],
+      "min_score": 518,
+      "min_rank": 156447
+    },
+    {
+      "name": "大数据管理与应用",
+      "codes": [
+        "24"
+      ],
+      "min_score": 449,
+      "min_rank": null
+    },
+    {
+      "name": "审计学",
+      "codes": [
+        "007",
+        "10",
+        "30"
+      ],
+      "min_score": 520,
+      "min_rank": 154001
+    },
+    {
+      "name": "审计学(卓青班)",
+      "codes": [
+        "025"
+      ],
+      "min_score": 520,
+      "min_rank": 153803
+    },
+    {
+      "name": "广播电视编导",
+      "codes": [
+        "016"
+      ],
+      "min_score": 515,
+      "min_rank": 159522
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "009"
+      ],
+      "min_score": 520,
+      "min_rank": 154097
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "013",
+        "23"
+      ],
+      "min_score": 496,
+      "min_rank": 181849
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "03",
+        "030"
+      ],
+      "min_score": 519,
+      "min_rank": 155278
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "20"
+      ],
+      "min_score": 446,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术(卓青班)",
+      "codes": [
+        "21"
+      ],
+      "min_score": 457,
+      "min_rank": null
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "006",
+        "07",
+        "27"
+      ],
+      "min_score": 520,
+      "min_rank": 153264
+    },
+    {
+      "name": "财务管理(卓青班)",
+      "codes": [
+        "024",
+        "08"
+      ],
+      "min_score": 520,
+      "min_rank": 153914
+    },
+    {
+      "name": "金融学",
+      "codes": [
+        "004",
+        "01",
+        "14"
+      ],
+      "min_score": 518,
+      "min_rank": 156331
+    },
+    {
+      "name": "金融学(卓青班)",
+      "codes": [
+        "02",
+        "022",
+        "15"
+      ],
+      "min_score": 519,
+      "min_rank": 154966
+    },
+    {
+      "name": "金融科技",
+      "codes": [
+        "002",
+        "17"
+      ],
+      "min_score": 506,
+      "min_rank": 169969
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

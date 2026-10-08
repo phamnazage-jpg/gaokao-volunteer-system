@@ -1,0 +1,294 @@
+{
+  "name": "清华大学",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "新疆",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 32,
+  "majors": [
+    {
+      "name": "临床医学类",
+      "codes": [
+        "001",
+        "07",
+        "1A",
+        "51A",
+        "524"
+      ],
+      "min_score": 700,
+      "min_rank": 57
+    },
+    {
+      "name": "临床医学类(协和)(国家专项计划)",
+      "codes": [
+        "535"
+      ],
+      "min_score": 685,
+      "min_rank": 93
+    },
+    {
+      "name": "临床医学类(卓越医师科学家，高校专项计划)",
+      "codes": [
+        "12"
+      ],
+      "min_score": null,
+      "min_rank": 370
+    },
+    {
+      "name": "工科试验班(为先书院，高校专项计划)",
+      "codes": [
+        "18"
+      ],
+      "min_score": null,
+      "min_rank": 119
+    },
+    {
+      "name": "工科试验班(建筑、规划、景观，高校专项计划)",
+      "codes": [
+        "01"
+      ],
+      "min_score": null,
+      "min_rank": 419
+    },
+    {
+      "name": "工科试验班(无穹书院)(国家专项计划)",
+      "codes": [
+        "537"
+      ],
+      "min_score": 688,
+      "min_rank": 76
+    },
+    {
+      "name": "工科试验班(无穹书院，高校专项计划)",
+      "codes": [
+        "22"
+      ],
+      "min_score": null,
+      "min_rank": 126
+    },
+    {
+      "name": "工科试验班(智能制造与装备类，高校专项计划)",
+      "codes": [
+        "02"
+      ],
+      "min_score": null,
+      "min_rank": 223
+    },
+    {
+      "name": "工科试验班(水木书院)(国家专项计划)",
+      "codes": [
+        "538"
+      ],
+      "min_score": 684,
+      "min_rank": 109
+    },
+    {
+      "name": "工科试验班(水木书院，高校专项计划)",
+      "codes": [
+        "23"
+      ],
+      "min_score": null,
+      "min_rank": 240
+    },
+    {
+      "name": "工科试验班(秀钟书院)(国家专项计划)",
+      "codes": [
+        "534"
+      ],
+      "min_score": 682,
+      "min_rank": 130
+    },
+    {
+      "name": "工科试验班(秀钟书院，高校专项计划)",
+      "codes": [
+        "19"
+      ],
+      "min_score": null,
+      "min_rank": 277
+    },
+    {
+      "name": "工科试验班(笃实书院)(国家专项计划)",
+      "codes": [
+        "533"
+      ],
+      "min_score": 693,
+      "min_rank": 29
+    },
+    {
+      "name": "工科试验班(笃实书院，高校专项计划)",
+      "codes": [
+        "20"
+      ],
+      "min_score": null,
+      "min_rank": 208
+    },
+    {
+      "name": "工科试验班(紫荆书院，高校专项计划)",
+      "codes": [
+        "24"
+      ],
+      "min_score": null,
+      "min_rank": 248
+    },
+    {
+      "name": "工科试验班(自强书院)(国家专项计划)",
+      "codes": [
+        "536"
+      ],
+      "min_score": 683,
+      "min_rank": 113
+    },
+    {
+      "name": "工科试验班(自强书院，高校专项计划)",
+      "codes": [
+        "21"
+      ],
+      "min_score": null,
+      "min_rank": 202
+    },
+    {
+      "name": "文科试验班类(文科各专业)",
+      "codes": [
+        "003",
+        "04",
+        "107",
+        "1C"
+      ],
+      "min_score": 700,
+      "min_rank": 9
+    },
+    {
+      "name": "法学类(国家专项计划)",
+      "codes": [
+        "108"
+      ],
+      "min_score": 663,
+      "min_rank": 24
+    },
+    {
+      "name": "法学类(高校专项计划)",
+      "codes": [
+        "26"
+      ],
+      "min_score": null,
+      "min_rank": 266
+    },
+    {
+      "name": "理科试验班(化生类)(国家专项计划)",
+      "codes": [
+        "531"
+      ],
+      "min_score": 685,
+      "min_rank": 101
+    },
+    {
+      "name": "理科试验班(化生类，高校专项计划)",
+      "codes": [
+        "07"
+      ],
+      "min_score": null,
+      "min_rank": 228
+    },
+    {
+      "name": "理科试验班(数理类)(国家专项计划)",
+      "codes": [
+        "532"
+      ],
+      "min_score": 684,
+      "min_rank": 103
+    },
+    {
+      "name": "理科试验班(数理类，高校专项计划)",
+      "codes": [
+        "06"
+      ],
+      "min_score": null,
+      "min_rank": 255
+    },
+    {
+      "name": "理科试验班(理科各专业)",
+      "codes": [
+        "002",
+        "06",
+        "1B",
+        "51B",
+        "523"
+      ],
+      "min_score": 701,
+      "min_rank": 56
+    },
+    {
+      "name": "理科试验班(经济、金融与管理，高校专项计划)",
+      "codes": [
+        "14"
+      ],
+      "min_score": null,
+      "min_rank": 242
+    },
+    {
+      "name": "理科试验班(至善书院，高校专项计划)",
+      "codes": [
+        "28"
+      ],
+      "min_score": null,
+      "min_rank": 343
+    },
+    {
+      "name": "电子信息类(国家专项计划)",
+      "codes": [
+        "526"
+      ],
+      "min_score": 690,
+      "min_rank": 59
+    },
+    {
+      "name": "电子信息类(高校专项计划)",
+      "codes": [
+        "03"
+      ],
+      "min_score": null,
+      "min_rank": 190
+    },
+    {
+      "name": "自动化类(国家专项计划)",
+      "codes": [
+        "529"
+      ],
+      "min_score": 689,
+      "min_rank": 65
+    },
+    {
+      "name": "自动化类(高校专项计划)",
+      "codes": [
+        "05"
+      ],
+      "min_score": null,
+      "min_rank": 113
+    },
+    {
+      "name": "计算机类(国家专项计划)",
+      "codes": [
+        "527"
+      ],
+      "min_score": 689,
+      "min_rank": 66
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

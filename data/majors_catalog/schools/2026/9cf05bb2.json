@@ -1,0 +1,163 @@
+{
+  "name": "重庆医科大学(地方专项)",
+  "provinces": [
+    "重庆"
+  ],
+  "major_count": 19,
+  "majors": [
+    {
+      "name": "中西医临床医学(地方专项)",
+      "codes": [
+        "579"
+      ],
+      "min_score": 574,
+      "min_rank": null
+    },
+    {
+      "name": "临床医学(地方专项)",
+      "codes": [
+        "568"
+      ],
+      "min_score": 599,
+      "min_rank": null
+    },
+    {
+      "name": "临床药学(地方专项)",
+      "codes": [
+        "562"
+      ],
+      "min_score": 572,
+      "min_rank": null
+    },
+    {
+      "name": "信息管理与信息系统(地方专项)",
+      "codes": [
+        "552"
+      ],
+      "min_score": 560,
+      "min_rank": null
+    },
+    {
+      "name": "儿科学(地方专项)",
+      "codes": [
+        "534"
+      ],
+      "min_score": 584,
+      "min_rank": null
+    },
+    {
+      "name": "医学信息工程(地方专项)",
+      "codes": [
+        "530"
+      ],
+      "min_score": 571,
+      "min_rank": null
+    },
+    {
+      "name": "医学影像学(地方专项)",
+      "codes": [
+        "541"
+      ],
+      "min_score": 586,
+      "min_rank": null
+    },
+    {
+      "name": "医学影像技术(地方专项)",
+      "codes": [
+        "572"
+      ],
+      "min_score": 575,
+      "min_rank": null
+    },
+    {
+      "name": "卫生检验与检疫(地方专项)",
+      "codes": [
+        "550"
+      ],
+      "min_score": 561,
+      "min_rank": null
+    },
+    {
+      "name": "口腔医学技术(地方专项)",
+      "codes": [
+        "559"
+      ],
+      "min_score": 585,
+      "min_rank": null
+    },
+    {
+      "name": "听力与言语康复学(地方专项)",
+      "codes": [
+        "554"
+      ],
+      "min_score": 554,
+      "min_rank": null
+    },
+    {
+      "name": "基础医学(地方专项)",
+      "codes": [
+        "524"
+      ],
+      "min_score": 557,
+      "min_rank": null
+    },
+    {
+      "name": "康复治疗学(地方专项)",
+      "codes": [
+        "565"
+      ],
+      "min_score": 568,
+      "min_rank": null
+    },
+    {
+      "name": "护理学(地方专项)",
+      "codes": [
+        "539"
+      ],
+      "min_score": 538,
+      "min_rank": null
+    },
+    {
+      "name": "智能医学工程(地方专项)",
+      "codes": [
+        "574"
+      ],
+      "min_score": 568,
+      "min_rank": null
+    },
+    {
+      "name": "生物医学工程(地方专项)",
+      "codes": [
+        "526"
+      ],
+      "min_score": 579,
+      "min_rank": null
+    },
+    {
+      "name": "药学(地方专项)",
+      "codes": [
+        "557"
+      ],
+      "min_score": 571,
+      "min_rank": null
+    },
+    {
+      "name": "预防医学(地方专项)",
+      "codes": [
+        "577"
+      ],
+      "min_score": 553,
+      "min_rank": null
+    },
+    {
+      "name": "麻醉学(地方专项)",
+      "codes": [
+        "548"
+      ],
+      "min_score": 592,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

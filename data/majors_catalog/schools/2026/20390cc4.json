@@ -1,0 +1,40 @@
+{
+  "name": "新疆工程职业大学",
+  "provinces": [
+    "山东",
+    "河北",
+    "福建"
+  ],
+  "major_count": 3,
+  "majors": [
+    {
+      "name": "建筑工程",
+      "codes": [
+        "27",
+        "K1"
+      ],
+      "min_score": 488,
+      "min_rank": 275495
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "29",
+        "K2"
+      ],
+      "min_score": 495,
+      "min_rank": 268392
+    },
+    {
+      "name": "电气工程及自动化",
+      "codes": [
+        "28",
+        "K3"
+      ],
+      "min_score": 508,
+      "min_rank": 254042
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

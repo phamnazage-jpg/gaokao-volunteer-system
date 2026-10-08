@@ -1,0 +1,87 @@
+{
+  "name": "首都师范大学科德学院",
+  "provinces": [
+    "北京",
+    "山西",
+    "广东",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖南",
+    "黑龙江"
+  ],
+  "major_count": 8,
+  "majors": [
+    {
+      "name": "会计学",
+      "codes": [
+        "004"
+      ],
+      "min_score": 515,
+      "min_rank": 159432
+    },
+    {
+      "name": "审计学",
+      "codes": [
+        "005",
+        "06"
+      ],
+      "min_score": 515,
+      "min_rank": 160139
+    },
+    {
+      "name": "小学教育",
+      "codes": [
+        "008"
+      ],
+      "min_score": 514,
+      "min_rank": 161047
+    },
+    {
+      "name": "广播电视编导",
+      "codes": [
+        "010",
+        "07"
+      ],
+      "min_score": 515,
+      "min_rank": 159261
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "007"
+      ],
+      "min_score": 516,
+      "min_rank": 158858
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "003",
+        "02",
+        "09"
+      ],
+      "min_score": 516,
+      "min_rank": 158833
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "009"
+      ],
+      "min_score": 517,
+      "min_rank": 156717
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "13"
+      ],
+      "min_score": 452,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

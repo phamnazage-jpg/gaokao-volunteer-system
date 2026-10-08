@@ -1,0 +1,27 @@
+{
+  "name": "长沙职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "跨境电子商务",
+      "codes": [
+        "502"
+      ],
+      "min_score": 506,
+      "min_rank": 170434
+    },
+    {
+      "name": "软件技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 545,
+      "min_rank": 121298
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

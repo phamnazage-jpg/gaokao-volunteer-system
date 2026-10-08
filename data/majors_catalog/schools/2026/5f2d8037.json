@@ -1,0 +1,116 @@
+{
+  "name": "安徽信息工程学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "湖北",
+    "湖南",
+    "福建",
+    "黑龙江"
+  ],
+  "major_count": 11,
+  "majors": [
+    {
+      "name": "供应链管理",
+      "codes": [
+        "007",
+        "0M"
+      ],
+      "min_score": 540,
+      "min_rank": 127895
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "005",
+        "0K"
+      ],
+      "min_score": 542,
+      "min_rank": 126049
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "008"
+      ],
+      "min_score": 505,
+      "min_rank": 171414
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "0A"
+      ],
+      "min_score": null,
+      "min_rank": 315373
+    },
+    {
+      "name": "材料成型及控制工程",
+      "codes": [
+        "01"
+      ],
+      "min_score": 475,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "003",
+        "06"
+      ],
+      "min_score": 514,
+      "min_rank": 160709
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "004"
+      ],
+      "min_score": 508,
+      "min_rank": 167453
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "001",
+        "01",
+        "03"
+      ],
+      "min_score": 510,
+      "min_rank": 165548
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "006",
+        "0L"
+      ],
+      "min_score": 544,
+      "min_rank": 123179
+    },
+    {
+      "name": "车辆工程",
+      "codes": [
+        "02"
+      ],
+      "min_score": 477,
+      "min_rank": null
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "002"
+      ],
+      "min_score": 506,
+      "min_rank": 169998
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

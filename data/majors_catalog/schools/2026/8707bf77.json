@@ -1,0 +1,77 @@
+{
+  "name": "国防科技大学",
+  "provinces": [
+    "北京",
+    "山东",
+    "湖南",
+    "贵州"
+  ],
+  "major_count": 7,
+  "majors": [
+    {
+      "name": "大气科学类",
+      "codes": [
+        "05",
+        "554"
+      ],
+      "min_score": 638,
+      "min_rank": 3012
+    },
+    {
+      "name": "理论与应用力学(航天力学拔尖班)",
+      "codes": [
+        "09",
+        "551"
+      ],
+      "min_score": 656,
+      "min_rank": 1174
+    },
+    {
+      "name": "电子信息类",
+      "codes": [
+        "02",
+        "548"
+      ],
+      "min_score": 649,
+      "min_rank": 1727
+    },
+    {
+      "name": "自动化类",
+      "codes": [
+        "04",
+        "553"
+      ],
+      "min_score": 648,
+      "min_rank": 1819
+    },
+    {
+      "name": "航空航天类",
+      "codes": [
+        "03",
+        "550"
+      ],
+      "min_score": 648,
+      "min_rank": 1849
+    },
+    {
+      "name": "计算机科学与技术(天河拔尖班)",
+      "codes": [
+        "08",
+        "552"
+      ],
+      "min_score": 661,
+      "min_rank": 837
+    },
+    {
+      "name": "计算机类",
+      "codes": [
+        "01",
+        "549"
+      ],
+      "min_score": 653,
+      "min_rank": 1421
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,273 @@
+{
+  "name": "长春科技学院",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 26,
+  "majors": [
+    {
+      "name": "中医学",
+      "codes": [
+        "017",
+        "07",
+        "101",
+        "22",
+        "34",
+        "500",
+        "501"
+      ],
+      "min_score": 537,
+      "min_rank": 33627
+    },
+    {
+      "name": "中药学",
+      "codes": [
+        "011",
+        "35"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "10",
+        "40"
+      ],
+      "min_score": 496,
+      "min_rank": null
+    },
+    {
+      "name": "动物医学",
+      "codes": [
+        "32"
+      ],
+      "min_score": 472,
+      "min_rank": null
+    },
+    {
+      "name": "口腔医学",
+      "codes": [
+        "014",
+        "19",
+        "33",
+        "502",
+        "505",
+        "519"
+      ],
+      "min_score": 504,
+      "min_rank": 126214
+    },
+    {
+      "name": "学前教育",
+      "codes": [
+        "025"
+      ],
+      "min_score": 514,
+      "min_rank": 160481
+    },
+    {
+      "name": "小学教育",
+      "codes": [
+        "024",
+        "03",
+        "102",
+        "17",
+        "503"
+      ],
+      "min_score": 515,
+      "min_rank": 33061
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "019",
+        "24"
+      ],
+      "min_score": 517,
+      "min_rank": 157110
+    },
+    {
+      "name": "应用化学",
+      "codes": [
+        "21"
+      ],
+      "min_score": 444,
+      "min_rank": null
+    },
+    {
+      "name": "康复治疗学",
+      "codes": [
+        "013",
+        "36"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "016",
+        "21",
+        "37",
+        "506",
+        "521"
+      ],
+      "min_score": 526,
+      "min_rank": 145940
+    },
+    {
+      "name": "新能源汽车工程",
+      "codes": [
+        "005",
+        "23"
+      ],
+      "min_score": 494,
+      "min_rank": 184397
+    },
+    {
+      "name": "无人机系统应用技术",
+      "codes": [
+        "006"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "003",
+        "27"
+      ],
+      "min_score": 497,
+      "min_rank": 181184
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "002",
+        "22",
+        "504"
+      ],
+      "min_score": 496,
+      "min_rank": 181901
+    },
+    {
+      "name": "汉语国际教育",
+      "codes": [
+        "026",
+        "04"
+      ],
+      "min_score": 520,
+      "min_rank": 153584
+    },
+    {
+      "name": "生物医学工程",
+      "codes": [
+        "015",
+        "29"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "生物工程",
+      "codes": [
+        "31"
+      ],
+      "min_score": 444,
+      "min_rank": null
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "020",
+        "11"
+      ],
+      "min_score": 515,
+      "min_rank": 159454
+    },
+    {
+      "name": "眼视光学",
+      "codes": [
+        "012"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "022",
+        "06",
+        "20"
+      ],
+      "min_score": 522,
+      "min_rank": 151230
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "26"
+      ],
+      "min_score": 450,
+      "min_rank": null
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "023",
+        "05",
+        "19"
+      ],
+      "min_score": 516,
+      "min_rank": 158707
+    },
+    {
+      "name": "计算机类",
+      "codes": [
+        "004",
+        "28",
+        "504"
+      ],
+      "min_score": 494,
+      "min_rank": 147148
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "018",
+        "09",
+        "123",
+        "39",
+        "502"
+      ],
+      "min_score": 518,
+      "min_rank": 148816
+    },
+    {
+      "name": "金融学",
+      "codes": [
+        "021",
+        "15"
+      ],
+      "min_score": 518,
+      "min_rank": 155775
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

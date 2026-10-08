@@ -1,0 +1,240 @@
+{
+  "name": "浙江理工大学科技与艺术学院",
+  "provinces": [
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "湖南",
+    "福建"
+  ],
+  "major_count": 26,
+  "majors": [
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "006",
+        "15"
+      ],
+      "min_score": 551,
+      "min_rank": 114623
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "002",
+        "14"
+      ],
+      "min_score": 556,
+      "min_rank": 107547
+    },
+    {
+      "name": "信息管理与信息系统",
+      "codes": [
+        "004"
+      ],
+      "min_score": 528,
+      "min_rank": 143108
+    },
+    {
+      "name": "公共事业管理",
+      "codes": [
+        "012"
+      ],
+      "min_score": 551,
+      "min_rank": 114567
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "001",
+        "01"
+      ],
+      "min_score": 546,
+      "min_rank": 120873
+    },
+    {
+      "name": "大数据管理与应用",
+      "codes": [
+        "031",
+        "12"
+      ],
+      "min_score": 521,
+      "min_rank": 151690
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "005",
+        "13"
+      ],
+      "min_score": 546,
+      "min_rank": 120240
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "027",
+        "11"
+      ],
+      "min_score": 514,
+      "min_rank": 160284
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "007"
+      ],
+      "min_score": 549,
+      "min_rank": 116507
+    },
+    {
+      "name": "应用化学",
+      "codes": [
+        "030",
+        "05"
+      ],
+      "min_score": 516,
+      "min_rank": 158011
+    },
+    {
+      "name": "建筑学",
+      "codes": [
+        "019"
+      ],
+      "min_score": 544,
+      "min_rank": 123578
+    },
+    {
+      "name": "日语",
+      "codes": [
+        "010",
+        "04"
+      ],
+      "min_score": 545,
+      "min_rank": 121977
+    },
+    {
+      "name": "智能建造",
+      "codes": [
+        "032",
+        "10"
+      ],
+      "min_score": 516,
+      "min_rank": 158141
+    },
+    {
+      "name": "服装设计与工程",
+      "codes": [
+        "029"
+      ],
+      "min_score": 545,
+      "min_rank": 121383
+    },
+    {
+      "name": "材料科学与工程",
+      "codes": [
+        "033",
+        "06"
+      ],
+      "min_score": 524,
+      "min_rank": 148592
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "011",
+        "02"
+      ],
+      "min_score": 563,
+      "min_rank": 98765
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "015",
+        "07"
+      ],
+      "min_score": 522,
+      "min_rank": 151064
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "003",
+        "16"
+      ],
+      "min_score": 546,
+      "min_rank": 120820
+    },
+    {
+      "name": "纺织工程",
+      "codes": [
+        "028"
+      ],
+      "min_score": 515,
+      "min_rank": 159418
+    },
+    {
+      "name": "经济学",
+      "codes": [
+        "008"
+      ],
+      "min_score": 554,
+      "min_rank": 110368
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "018"
+      ],
+      "min_score": 526,
+      "min_rank": 145869
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "009",
+        "03"
+      ],
+      "min_score": 546,
+      "min_rank": 120486
+    },
+    {
+      "name": "行政管理",
+      "codes": [
+        "014"
+      ],
+      "min_score": 552,
+      "min_rank": 113556
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "017",
+        "09"
+      ],
+      "min_score": 520,
+      "min_rank": 152957
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "016",
+        "08"
+      ],
+      "min_score": 520,
+      "min_rank": 152890
+    },
+    {
+      "name": "酒店管理",
+      "codes": [
+        "013"
+      ],
+      "min_score": 548,
+      "min_rank": 118528
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

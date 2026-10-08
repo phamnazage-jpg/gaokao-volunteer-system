@@ -1,0 +1,61 @@
+{
+  "name": "湖南中医药大学湘杏学院",
+  "provinces": [
+    "安徽",
+    "广东",
+    "广西",
+    "浙江",
+    "湖北",
+    "湖南",
+    "福建",
+    "重庆"
+  ],
+  "major_count": 5,
+  "majors": [
+    {
+      "name": "中医学",
+      "codes": [
+        "001",
+        "501"
+      ],
+      "min_score": 575,
+      "min_rank": 84428
+    },
+    {
+      "name": "中西医临床医学",
+      "codes": [
+        "002",
+        "502"
+      ],
+      "min_score": 520,
+      "min_rank": 153363
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "004"
+      ],
+      "min_score": 524,
+      "min_rank": 148461
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "505"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "针灸推拿学",
+      "codes": [
+        "003",
+        "503"
+      ],
+      "min_score": 576,
+      "min_rank": 82801
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

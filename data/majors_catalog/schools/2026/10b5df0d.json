@@ -1,0 +1,59 @@
+{
+  "name": "重庆医药高等专科学校",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 6,
+  "majors": [
+    {
+      "name": "中医学",
+      "codes": [
+        "505"
+      ],
+      "min_score": 560,
+      "min_rank": 102835
+    },
+    {
+      "name": "临床医学",
+      "codes": [
+        "501"
+      ],
+      "min_score": 545,
+      "min_rank": 121413
+    },
+    {
+      "name": "医学检验技术",
+      "codes": [
+        "507"
+      ],
+      "min_score": 544,
+      "min_rank": 122826
+    },
+    {
+      "name": "口腔医学",
+      "codes": [
+        "502"
+      ],
+      "min_score": 555,
+      "min_rank": 109126
+    },
+    {
+      "name": "护理",
+      "codes": [
+        "503"
+      ],
+      "min_score": 539,
+      "min_rank": 129986
+    },
+    {
+      "name": "针灸推拿",
+      "codes": [
+        "506"
+      ],
+      "min_score": 550,
+      "min_rank": 115370
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

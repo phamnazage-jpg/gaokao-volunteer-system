@@ -1,0 +1,51 @@
+{
+  "name": "山东科技职业大学",
+  "provinces": [
+    "山东"
+  ],
+  "major_count": 5,
+  "majors": [
+    {
+      "name": "新能源汽车工程技术",
+      "codes": [
+        "WK"
+      ],
+      "min_score": null,
+      "min_rank": 240224
+    },
+    {
+      "name": "服装工程技术",
+      "codes": [
+        "WL"
+      ],
+      "min_score": null,
+      "min_rank": 201484
+    },
+    {
+      "name": "机器人技术",
+      "codes": [
+        "WJ"
+      ],
+      "min_score": null,
+      "min_rank": 232882
+    },
+    {
+      "name": "机械设计制造及自动化",
+      "codes": [
+        "WH"
+      ],
+      "min_score": null,
+      "min_rank": 220936
+    },
+    {
+      "name": "软件工程技术",
+      "codes": [
+        "WM"
+      ],
+      "min_score": null,
+      "min_rank": 239885
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

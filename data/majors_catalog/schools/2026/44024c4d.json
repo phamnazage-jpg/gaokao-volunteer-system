@@ -1,0 +1,77 @@
+{
+  "name": "陆军工程大学",
+  "provinces": [
+    "北京",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "海南",
+    "湖北",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 7,
+  "majors": [
+    {
+      "name": "土木工程(全国人防工程建筑结构设计与施工工程师)",
+      "codes": [
+        "D2"
+      ],
+      "min_score": null,
+      "min_rank": 48362
+    },
+    {
+      "name": "工程管理(全国人防建筑施工组织管理与监理工程师)",
+      "codes": [
+        "D3"
+      ],
+      "min_score": null,
+      "min_rank": 46149
+    },
+    {
+      "name": "建筑学(全国人防工程建筑设计工程师)",
+      "codes": [
+        "D4"
+      ],
+      "min_score": null,
+      "min_rank": 40396
+    },
+    {
+      "name": "建筑环境与能源应用工程(全国人防通风空调与给排水工程师)",
+      "codes": [
+        "D1"
+      ],
+      "min_score": null,
+      "min_rank": 33298
+    },
+    {
+      "name": "电气工程及其自动化(全国人防电力工程及自动化技术工程师)",
+      "codes": [
+        "D5"
+      ],
+      "min_score": null,
+      "min_rank": 20944
+    },
+    {
+      "name": "网络工程(全国人防指挥自动化技术工程师)",
+      "codes": [
+        "D6"
+      ],
+      "min_score": null,
+      "min_rank": 21060
+    },
+    {
+      "name": "通信工程(全国人防通信领域工程师)",
+      "codes": [
+        "535",
+        "D7"
+      ],
+      "min_score": 603,
+      "min_rank": 21396
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

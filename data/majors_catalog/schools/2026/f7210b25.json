@@ -1,0 +1,167 @@
+{
+  "name": "山西应用科技学院",
+  "provinces": [
+    "山东",
+    "山西",
+    "广东",
+    "江苏",
+    "河北",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 17,
+  "majors": [
+    {
+      "name": "交通工程",
+      "codes": [
+        "17"
+      ],
+      "min_score": null,
+      "min_rank": 293007
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "10"
+      ],
+      "min_score": 481,
+      "min_rank": null
+    },
+    {
+      "name": "大数据管理与应用",
+      "codes": [
+        "05"
+      ],
+      "min_score": null,
+      "min_rank": 299139
+    },
+    {
+      "name": "学前教育",
+      "codes": [
+        "01",
+        "07",
+        "128"
+      ],
+      "min_score": 513,
+      "min_rank": null
+    },
+    {
+      "name": "审计学",
+      "codes": [
+        "04",
+        "14",
+        "25"
+      ],
+      "min_score": 521,
+      "min_rank": 219247
+    },
+    {
+      "name": "工程审计",
+      "codes": [
+        "12"
+      ],
+      "min_score": 482,
+      "min_rank": null
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "10"
+      ],
+      "min_score": null,
+      "min_rank": 301317
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "27"
+      ],
+      "min_score": null,
+      "min_rank": 239503
+    },
+    {
+      "name": "新能源科学与工程",
+      "codes": [
+        "18"
+      ],
+      "min_score": null,
+      "min_rank": 280882
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "06",
+        "506"
+      ],
+      "min_score": 447,
+      "min_rank": 275401
+    },
+    {
+      "name": "汽车服务工程",
+      "codes": [
+        "08"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "05",
+        "15",
+        "29"
+      ],
+      "min_score": 515,
+      "min_rank": 231916
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "06",
+        "16"
+      ],
+      "min_score": 514,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "09"
+      ],
+      "min_score": 491,
+      "min_rank": null
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "03",
+        "100",
+        "13",
+        "23",
+        "501"
+      ],
+      "min_score": 524,
+      "min_rank": 219264
+    },
+    {
+      "name": "酒店管理",
+      "codes": [
+        "26"
+      ],
+      "min_score": null,
+      "min_rank": 234094
+    },
+    {
+      "name": "风景园林",
+      "codes": [
+        "02",
+        "11",
+        "13"
+      ],
+      "min_score": 513,
+      "min_rank": 249738
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

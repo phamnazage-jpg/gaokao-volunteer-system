@@ -1,0 +1,101 @@
+{
+  "name": "广州理工学院",
+  "provinces": [
+    "安徽",
+    "山西",
+    "广东",
+    "广西",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "黑龙江"
+  ],
+  "major_count": 10,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "006"
+      ],
+      "min_score": 503,
+      "min_rank": 173987
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "007",
+        "011"
+      ],
+      "min_score": 547,
+      "min_rank": 119787
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "005"
+      ],
+      "min_score": 507,
+      "min_rank": 169354
+    },
+    {
+      "name": "无人驾驶航空器系统工程",
+      "codes": [
+        "003"
+      ],
+      "min_score": 504,
+      "min_rank": 172316
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "010"
+      ],
+      "min_score": 505,
+      "min_rank": 171072
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "008"
+      ],
+      "min_score": 537,
+      "min_rank": 131510
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "001"
+      ],
+      "min_score": 512,
+      "min_rank": 162789
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "002"
+      ],
+      "min_score": 508,
+      "min_rank": 167499
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "012"
+      ],
+      "min_score": 530,
+      "min_rank": 141167
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "009"
+      ],
+      "min_score": 507,
+      "min_rank": 169137
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

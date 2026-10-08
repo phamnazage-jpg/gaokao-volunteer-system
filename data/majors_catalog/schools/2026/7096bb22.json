@@ -1,0 +1,240 @@
+{
+  "name": "南宁理工学院",
+  "provinces": [
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 23,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "29",
+        "5D1"
+      ],
+      "min_score": 447,
+      "min_rank": null
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "011",
+        "102",
+        "11",
+        "1S1",
+        "43",
+        "S1"
+      ],
+      "min_score": 528,
+      "min_rank": 37419
+    },
+    {
+      "name": "会计学(国际班)",
+      "codes": [
+        "12",
+        "S8"
+      ],
+      "min_score": 485,
+      "min_rank": 295900
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "01",
+        "013",
+        "17"
+      ],
+      "min_score": 525,
+      "min_rank": 147769
+    },
+    {
+      "name": "地理信息科学",
+      "codes": [
+        "08",
+        "23"
+      ],
+      "min_score": 490,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育",
+      "codes": [
+        "019"
+      ],
+      "min_score": 522,
+      "min_rank": 151145
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "014"
+      ],
+      "min_score": 524,
+      "min_rank": 148950
+    },
+    {
+      "name": "广告学",
+      "codes": [
+        "009"
+      ],
+      "min_score": 525,
+      "min_rank": 147753
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "017",
+        "09",
+        "1W2",
+        "W2"
+      ],
+      "min_score": 522,
+      "min_rank": 151286
+    },
+    {
+      "name": "建筑电气与智能化",
+      "codes": [
+        "503"
+      ],
+      "min_score": 409,
+      "min_rank": 144810
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "35"
+      ],
+      "min_score": 445,
+      "min_rank": null
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "31",
+        "5D4"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "016",
+        "03",
+        "101",
+        "19",
+        "1W1",
+        "W1"
+      ],
+      "min_score": 524,
+      "min_rank": 35705
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "27"
+      ],
+      "min_score": 447,
+      "min_rank": null
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "015",
+        "14"
+      ],
+      "min_score": 523,
+      "min_rank": 149279
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "25",
+        "501",
+        "5X1"
+      ],
+      "min_score": 463,
+      "min_rank": 133102
+    },
+    {
+      "name": "电气工程及其自动化(国际班)",
+      "codes": [
+        "26",
+        "X6"
+      ],
+      "min_score": 447,
+      "min_rank": 326806
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "010",
+        "06",
+        "1D2",
+        "22"
+      ],
+      "min_score": 520,
+      "min_rank": 153235
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "018",
+        "04"
+      ],
+      "min_score": 521,
+      "min_rank": 152584
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "33",
+        "502",
+        "5X4"
+      ],
+      "min_score": 452,
+      "min_rank": 136521
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "012",
+        "13",
+        "1S2",
+        "44"
+      ],
+      "min_score": 524,
+      "min_rank": 148412
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "28"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "遥感科学与技术",
+      "codes": [
+        "40"
+      ],
+      "min_score": 487,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

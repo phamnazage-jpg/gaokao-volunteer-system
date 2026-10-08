@@ -1,0 +1,323 @@
+{
+  "name": "北京物资学院",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "新疆",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 31,
+  "majors": [
+    {
+      "name": "交通运输",
+      "codes": [
+        "16",
+        "35",
+        "535"
+      ],
+      "min_score": 571,
+      "min_rank": 79021
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "005",
+        "13",
+        "17"
+      ],
+      "min_score": 589,
+      "min_rank": 71097
+    },
+    {
+      "name": "会计学(智能会计)",
+      "codes": [
+        "101",
+        "25",
+        "502",
+        "525"
+      ],
+      "min_score": 560,
+      "min_rank": 5731
+    },
+    {
+      "name": "会计学(注册会计师)",
+      "codes": [
+        "04",
+        "102",
+        "107",
+        "18",
+        "24",
+        "504",
+        "506"
+      ],
+      "min_score": 603,
+      "min_rank": 5578
+    },
+    {
+      "name": "供应链管理",
+      "codes": [
+        "103",
+        "504"
+      ],
+      "min_score": 566,
+      "min_rank": null
+    },
+    {
+      "name": "劳动与社会保障",
+      "codes": [
+        "20"
+      ],
+      "min_score": null,
+      "min_rank": 71843
+    },
+    {
+      "name": "商务英语(实验班)",
+      "codes": [
+        "03"
+      ],
+      "min_score": 586,
+      "min_rank": null
+    },
+    {
+      "name": "大数据管理与应用(中外合作办学)",
+      "codes": [
+        "004",
+        "16",
+        "21"
+      ],
+      "min_score": 572,
+      "min_rank": 110412
+    },
+    {
+      "name": "审计学",
+      "codes": [
+        "19"
+      ],
+      "min_score": 586,
+      "min_rank": null
+    },
+    {
+      "name": "少数民族预科",
+      "codes": [
+        "103",
+        "507",
+        "508"
+      ],
+      "min_score": 545,
+      "min_rank": 6861
+    },
+    {
+      "name": "应急技术与管理",
+      "codes": [
+        "17",
+        "536"
+      ],
+      "min_score": 575,
+      "min_rank": null
+    },
+    {
+      "name": "应用统计学",
+      "codes": [
+        "006",
+        "11",
+        "28",
+        "505",
+        "528"
+      ],
+      "min_score": 580,
+      "min_rank": 36649
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "07",
+        "534"
+      ],
+      "min_score": 578,
+      "min_rank": null
+    },
+    {
+      "name": "数据科学",
+      "codes": [
+        "12",
+        "30",
+        "530"
+      ],
+      "min_score": 581,
+      "min_rank": 100936
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "15",
+        "27",
+        "527"
+      ],
+      "min_score": 591,
+      "min_rank": 67549
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "02",
+        "10"
+      ],
+      "min_score": 601,
+      "min_rank": null
+    },
+    {
+      "name": "物流工程",
+      "codes": [
+        "508"
+      ],
+      "min_score": 548,
+      "min_rank": null
+    },
+    {
+      "name": "物流工程(京东科技实验班)",
+      "codes": [
+        "20"
+      ],
+      "min_score": 589,
+      "min_rank": null
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "003",
+        "07",
+        "100",
+        "501",
+        "503"
+      ],
+      "min_score": 598,
+      "min_rank": 24210
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "14",
+        "514"
+      ],
+      "min_score": 568,
+      "min_rank": 59156
+    },
+    {
+      "name": "经济学",
+      "codes": [
+        "502"
+      ],
+      "min_score": 535,
+      "min_rank": null
+    },
+    {
+      "name": "经济学(实验班)",
+      "codes": [
+        "001",
+        "01"
+      ],
+      "min_score": 595,
+      "min_rank": 59746
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "13"
+      ],
+      "min_score": null,
+      "min_rank": 59213
+    },
+    {
+      "name": "计算机科学与技术(实验班)",
+      "codes": [
+        "12",
+        "14",
+        "506",
+        "512"
+      ],
+      "min_score": 589,
+      "min_rank": 27829
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "05",
+        "26"
+      ],
+      "min_score": 601,
+      "min_rank": 52378
+    },
+    {
+      "name": "跨境电子商务",
+      "codes": [
+        "06",
+        "137"
+      ],
+      "min_score": 591,
+      "min_rank": null
+    },
+    {
+      "name": "采购管理",
+      "codes": [
+        "109"
+      ],
+      "min_score": 558,
+      "min_rank": null
+    },
+    {
+      "name": "金融学",
+      "codes": [
+        "05",
+        "09",
+        "501",
+        "505"
+      ],
+      "min_score": 583,
+      "min_rank": 39541
+    },
+    {
+      "name": "金融学(期货与证券实验班)",
+      "codes": [
+        "002",
+        "04",
+        "08"
+      ],
+      "min_score": 587,
+      "min_rank": 52379
+    },
+    {
+      "name": "金融科技",
+      "codes": [
+        "06"
+      ],
+      "min_score": null,
+      "min_rank": 92818
+    },
+    {
+      "name": "预科班",
+      "codes": [
+        "111",
+        "116",
+        "510",
+        "513"
+      ],
+      "min_score": 536,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

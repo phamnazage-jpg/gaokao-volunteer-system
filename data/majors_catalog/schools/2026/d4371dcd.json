@@ -1,0 +1,75 @@
+{
+  "name": "南宁师范大学师园学院",
+  "provinces": [
+    "安徽",
+    "广东",
+    "广西",
+    "河北",
+    "海南",
+    "湖南",
+    "福建",
+    "重庆"
+  ],
+  "major_count": 7,
+  "majors": [
+    {
+      "name": "小学教育",
+      "codes": [
+        "01"
+      ],
+      "min_score": 486,
+      "min_rank": null
+    },
+    {
+      "name": "小学教育(师范类)",
+      "codes": [
+        "100",
+        "501"
+      ],
+      "min_score": 489,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "02"
+      ],
+      "min_score": 489,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学(师范类)",
+      "codes": [
+        "515"
+      ],
+      "min_score": 473,
+      "min_rank": null
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "519"
+      ],
+      "min_score": 473,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "110"
+      ],
+      "min_score": 488,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "03"
+      ],
+      "min_score": 491,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

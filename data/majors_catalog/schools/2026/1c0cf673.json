@@ -1,0 +1,35 @@
+{
+  "name": "重庆师范大学(地方专项)",
+  "provinces": [
+    "重庆"
+  ],
+  "major_count": 3,
+  "majors": [
+    {
+      "name": "地理科学类(地方专项)",
+      "codes": [
+        "177"
+      ],
+      "min_score": 561,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学(地方专项)(师范类)",
+      "codes": [
+        "174"
+      ],
+      "min_score": 568,
+      "min_rank": null
+    },
+    {
+      "name": "英语(地方专项)(师范类)",
+      "codes": [
+        "165"
+      ],
+      "min_score": 551,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

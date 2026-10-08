@@ -1,0 +1,19 @@
+{
+  "name": "宁波东方理工大学",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 1,
+  "majors": [
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "001"
+      ],
+      "min_score": 662,
+      "min_rank": 7155
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

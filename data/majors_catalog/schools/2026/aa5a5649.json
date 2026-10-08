@@ -1,0 +1,67 @@
+{
+  "name": "江苏卫生健康职业学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 7,
+  "majors": [
+    {
+      "name": "中医学",
+      "codes": [
+        "502"
+      ],
+      "min_score": 523,
+      "min_rank": 150315
+    },
+    {
+      "name": "医学影像技术",
+      "codes": [
+        "508"
+      ],
+      "min_score": 514,
+      "min_rank": 160542
+    },
+    {
+      "name": "医学检验技术",
+      "codes": [
+        "506"
+      ],
+      "min_score": 508,
+      "min_rank": 168396
+    },
+    {
+      "name": "护理",
+      "codes": [
+        "504"
+      ],
+      "min_score": 502,
+      "min_rank": 175101
+    },
+    {
+      "name": "智能医疗装备技术",
+      "codes": [
+        "509"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "老年保健与管理",
+      "codes": [
+        "507"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "505"
+      ],
+      "min_score": 508,
+      "min_rank": 168531
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

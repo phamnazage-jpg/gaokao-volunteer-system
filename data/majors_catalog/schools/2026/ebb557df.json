@@ -1,0 +1,489 @@
+{
+  "name": "内蒙古工业大学",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 53,
+  "majors": [
+    {
+      "name": "交通运输",
+      "codes": [
+        "2E",
+        "34"
+      ],
+      "min_score": 555,
+      "min_rank": 168333
+    },
+    {
+      "name": "信息与计算科学",
+      "codes": [
+        "04",
+        "1A"
+      ],
+      "min_score": 558,
+      "min_rank": 157062
+    },
+    {
+      "name": "储能科学与工程",
+      "codes": [
+        "19"
+      ],
+      "min_score": 567,
+      "min_rank": null
+    },
+    {
+      "name": "冶金工程",
+      "codes": [
+        "11",
+        "14"
+      ],
+      "min_score": 542,
+      "min_rank": 188364
+    },
+    {
+      "name": "功能材料",
+      "codes": [
+        "16",
+        "505"
+      ],
+      "min_score": 548,
+      "min_rank": 98483
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "0A",
+        "506"
+      ],
+      "min_score": 475,
+      "min_rank": 81706
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "0D",
+        "27",
+        "504"
+      ],
+      "min_score": 523,
+      "min_rank": 104484
+    },
+    {
+      "name": "地质工程",
+      "codes": [
+        "20",
+        "32"
+      ],
+      "min_score": 531,
+      "min_rank": 205893
+    },
+    {
+      "name": "城乡规划",
+      "codes": [
+        "38"
+      ],
+      "min_score": 518,
+      "min_rank": null
+    },
+    {
+      "name": "安全工程",
+      "codes": [
+        "519"
+      ],
+      "min_score": 493,
+      "min_rank": null
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "502"
+      ],
+      "min_score": 459,
+      "min_rank": 96090
+    },
+    {
+      "name": "工程力学",
+      "codes": [
+        "05",
+        "1Q"
+      ],
+      "min_score": 549,
+      "min_rank": 184771
+    },
+    {
+      "name": "建筑学",
+      "codes": [
+        "0C"
+      ],
+      "min_score": null,
+      "min_rank": 232941
+    },
+    {
+      "name": "建筑环境与能源应用工程",
+      "codes": [
+        "28",
+        "51J"
+      ],
+      "min_score": 529,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "03",
+        "65"
+      ],
+      "min_score": 549,
+      "min_rank": 187040
+    },
+    {
+      "name": "新能源材料与器件",
+      "codes": [
+        "17",
+        "5X"
+      ],
+      "min_score": 561,
+      "min_rank": 144740
+    },
+    {
+      "name": "新能源科学与工程",
+      "codes": [
+        "1D"
+      ],
+      "min_score": null,
+      "min_rank": 129345
+    },
+    {
+      "name": "智慧交通",
+      "codes": [
+        "35",
+        "566"
+      ],
+      "min_score": 554,
+      "min_rank": null
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "11",
+        "57"
+      ],
+      "min_score": 568,
+      "min_rank": 131583
+    },
+    {
+      "name": "智能建造",
+      "codes": [
+        "30",
+        "5B"
+      ],
+      "min_score": 528,
+      "min_rank": 225167
+    },
+    {
+      "name": "智能电网信息工程",
+      "codes": [
+        "21"
+      ],
+      "min_score": 582,
+      "min_rank": null
+    },
+    {
+      "name": "服装设计与工程",
+      "codes": [
+        "1T",
+        "501"
+      ],
+      "min_score": 449,
+      "min_rank": 106001
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "25",
+        "2P"
+      ],
+      "min_score": 569,
+      "min_rank": 124917
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "08",
+        "0T"
+      ],
+      "min_score": 572,
+      "min_rank": 120796
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "05",
+        "06"
+      ],
+      "min_score": 575,
+      "min_rank": 116452
+    },
+    {
+      "name": "材料成型及控制工程",
+      "codes": [
+        "07",
+        "509"
+      ],
+      "min_score": 558,
+      "min_rank": 71844
+    },
+    {
+      "name": "材料物理",
+      "codes": [
+        "13",
+        "508"
+      ],
+      "min_score": 543,
+      "min_rank": 89445
+    },
+    {
+      "name": "测控技术与仪器",
+      "codes": [
+        "12"
+      ],
+      "min_score": 567,
+      "min_rank": null
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "0Y",
+        "26"
+      ],
+      "min_score": 563,
+      "min_rank": 124523
+    },
+    {
+      "name": "环境科学与工程",
+      "codes": [
+        "37",
+        "510",
+        "548"
+      ],
+      "min_score": 526,
+      "min_rank": 103418
+    },
+    {
+      "name": "生物工程",
+      "codes": [
+        "39",
+        "512"
+      ],
+      "min_score": 532,
+      "min_rank": 99884
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "07",
+        "22"
+      ],
+      "min_score": 577,
+      "min_rank": 118830
+    },
+    {
+      "name": "电子信息科学与技术",
+      "codes": [
+        "24",
+        "5W"
+      ],
+      "min_score": 572,
+      "min_rank": 131269
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "20",
+        "60"
+      ],
+      "min_score": 587,
+      "min_rank": 75954
+    },
+    {
+      "name": "社会工作",
+      "codes": [
+        "01",
+        "10Q"
+      ],
+      "min_score": 550,
+      "min_rank": null
+    },
+    {
+      "name": "纺织工程",
+      "codes": [
+        "1U"
+      ],
+      "min_score": null,
+      "min_rank": 236793
+    },
+    {
+      "name": "给排水科学与工程",
+      "codes": [
+        "51H"
+      ],
+      "min_score": 488,
+      "min_rank": null
+    },
+    {
+      "name": "能源与动力工程",
+      "codes": [
+        "18"
+      ],
+      "min_score": 576,
+      "min_rank": null
+    },
+    {
+      "name": "能源化学工程",
+      "codes": [
+        "31",
+        "58"
+      ],
+      "min_score": 552,
+      "min_rank": 169149
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "5Z"
+      ],
+      "min_score": null,
+      "min_rank": 101893
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "002",
+        "0M"
+      ],
+      "min_score": 557,
+      "min_rank": 107213
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "0J"
+      ],
+      "min_score": null,
+      "min_rank": 115753
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "001"
+      ],
+      "min_score": 561,
+      "min_rank": 102059
+    },
+    {
+      "name": "资源与环境经济学",
+      "codes": [
+        "02",
+        "1P"
+      ],
+      "min_score": 522,
+      "min_rank": 251405
+    },
+    {
+      "name": "车辆工程",
+      "codes": [
+        "10",
+        "51E"
+      ],
+      "min_score": 567,
+      "min_rank": null
+    },
+    {
+      "name": "过程装备与控制工程",
+      "codes": [
+        "09"
+      ],
+      "min_score": 558,
+      "min_rank": null
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "08",
+        "23"
+      ],
+      "min_score": 574,
+      "min_rank": 131775
+    },
+    {
+      "name": "道路桥梁与渡河工程",
+      "codes": [
+        "29",
+        "503",
+        "50E"
+      ],
+      "min_score": 524,
+      "min_rank": 102908
+    },
+    {
+      "name": "采矿工程",
+      "codes": [
+        "33"
+      ],
+      "min_score": 537,
+      "min_rank": null
+    },
+    {
+      "name": "金属材料工程",
+      "codes": [
+        "0Z",
+        "15",
+        "511"
+      ],
+      "min_score": 543,
+      "min_rank": 84641
+    },
+    {
+      "name": "金融学",
+      "codes": [
+        "50F"
+      ],
+      "min_score": 487,
+      "min_rank": null
+    },
+    {
+      "name": "风景园林",
+      "codes": [
+        "1G"
+      ],
+      "min_score": null,
+      "min_rank": 252410
+    },
+    {
+      "name": "飞行器设计与工程",
+      "codes": [
+        "36",
+        "507",
+        "5C"
+      ],
+      "min_score": 563,
+      "min_rank": 58403
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,43 @@
+{
+  "name": "山东商业职业技术大学",
+  "provinces": [
+    "山东"
+  ],
+  "major_count": 4,
+  "majors": [
+    {
+      "name": "大数据与财务管理",
+      "codes": [
+        "B4"
+      ],
+      "min_score": null,
+      "min_rank": 166770
+    },
+    {
+      "name": "大数据工程技术",
+      "codes": [
+        "B1"
+      ],
+      "min_score": null,
+      "min_rank": 239500
+    },
+    {
+      "name": "物流工程技术",
+      "codes": [
+        "B2"
+      ],
+      "min_score": null,
+      "min_rank": 188417
+    },
+    {
+      "name": "生物制药技术",
+      "codes": [
+        "B3"
+      ],
+      "min_score": null,
+      "min_rank": 257197
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

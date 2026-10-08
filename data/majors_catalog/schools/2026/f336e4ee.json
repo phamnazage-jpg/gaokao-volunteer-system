@@ -1,0 +1,124 @@
+{
+  "name": "景德镇艺术职业大学",
+  "provinces": [
+    "安徽",
+    "山西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 12,
+  "majors": [
+    {
+      "name": "人工智能工程技术",
+      "codes": [
+        "011"
+      ],
+      "min_score": 506,
+      "min_rank": 170164
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "005"
+      ],
+      "min_score": 538,
+      "min_rank": 130588
+    },
+    {
+      "name": "大数据与财务管理",
+      "codes": [
+        "014"
+      ],
+      "min_score": 541,
+      "min_rank": 127316
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "006"
+      ],
+      "min_score": 537,
+      "min_rank": 131723
+    },
+    {
+      "name": "应用日语",
+      "codes": [
+        "012"
+      ],
+      "min_score": 538,
+      "min_rank": 131153
+    },
+    {
+      "name": "应用英语",
+      "codes": [
+        "102"
+      ],
+      "min_score": 454,
+      "min_rank": 32084
+    },
+    {
+      "name": "智能制造工程技术",
+      "codes": [
+        "07"
+      ],
+      "min_score": 490,
+      "min_rank": null
+    },
+    {
+      "name": "机械设计制造及自动化",
+      "codes": [
+        "003",
+        "06",
+        "502",
+        "534"
+      ],
+      "min_score": 517,
+      "min_rank": 113242
+    },
+    {
+      "name": "法律",
+      "codes": [
+        "013"
+      ],
+      "min_score": 541,
+      "min_rank": 126672
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "007",
+        "101"
+      ],
+      "min_score": 539,
+      "min_rank": 29534
+    },
+    {
+      "name": "虚拟现实技术",
+      "codes": [
+        "503"
+      ],
+      "min_score": 430,
+      "min_rank": 124166
+    },
+    {
+      "name": "计算机应用工程",
+      "codes": [
+        "004",
+        "08",
+        "501",
+        "537"
+      ],
+      "min_score": 513,
+      "min_rank": 115314
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

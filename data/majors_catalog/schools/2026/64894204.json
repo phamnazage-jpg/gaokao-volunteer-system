@@ -1,0 +1,33 @@
+{
+  "name": "长沙工业学院",
+  "provinces": [
+    "山西",
+    "广东",
+    "广西",
+    "海南",
+    "湖南",
+    "福建",
+    "贵州"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "501"
+      ],
+      "min_score": 539,
+      "min_rank": 36662
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 541,
+      "min_rank": 35106
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

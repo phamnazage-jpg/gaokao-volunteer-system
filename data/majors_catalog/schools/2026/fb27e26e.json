@@ -1,0 +1,172 @@
+{
+  "name": "苏州职业技术大学",
+  "provinces": [
+    "江苏",
+    "浙江"
+  ],
+  "major_count": 20,
+  "majors": [
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "515"
+      ],
+      "min_score": 506,
+      "min_rank": 170222
+    },
+    {
+      "name": "动漫制作技术",
+      "codes": [
+        "509"
+      ],
+      "min_score": 504,
+      "min_rank": 173379
+    },
+    {
+      "name": "商务英语",
+      "codes": [
+        "513"
+      ],
+      "min_score": 520,
+      "min_rank": 153790
+    },
+    {
+      "name": "大数据与财务管理",
+      "codes": [
+        "510"
+      ],
+      "min_score": 512,
+      "min_rank": 163126
+    },
+    {
+      "name": "新能源汽车技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 497,
+      "min_rank": 180721
+    },
+    {
+      "name": "无人机应用技术",
+      "codes": [
+        "519"
+      ],
+      "min_score": 507,
+      "min_rank": 168881
+    },
+    {
+      "name": "智能控制技术",
+      "codes": [
+        "518"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "智能网联汽车技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "服装设计与工艺",
+      "codes": [
+        "503"
+      ],
+      "min_score": 498,
+      "min_rank": 179579
+    },
+    {
+      "name": "机电一体化技术",
+      "codes": [
+        "517"
+      ],
+      "min_score": 511,
+      "min_rank": 164640
+    },
+    {
+      "name": "法律事务",
+      "codes": [
+        "514"
+      ],
+      "min_score": 524,
+      "min_rank": 148764
+    },
+    {
+      "name": "物联网应用技术",
+      "codes": [
+        "506"
+      ],
+      "min_score": 529,
+      "min_rank": 142628
+    },
+    {
+      "name": "现代文秘",
+      "codes": [
+        "516"
+      ],
+      "min_score": 505,
+      "min_rank": 171853
+    },
+    {
+      "name": "现代物流管理",
+      "codes": [
+        "512"
+      ],
+      "min_score": 506,
+      "min_rank": 171053
+    },
+    {
+      "name": "电子信息工程技术",
+      "codes": [
+        "505"
+      ],
+      "min_score": 495,
+      "min_rank": 183173
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "511"
+      ],
+      "min_score": 506,
+      "min_rank": 170825
+    },
+    {
+      "name": "网络新闻与传播",
+      "codes": [
+        "520"
+      ],
+      "min_score": 538,
+      "min_rank": 130915
+    },
+    {
+      "name": "计算机应用技术",
+      "codes": [
+        "507"
+      ],
+      "min_score": 512,
+      "min_rank": 163312
+    },
+    {
+      "name": "软件技术",
+      "codes": [
+        "508"
+      ],
+      "min_score": 508,
+      "min_rank": 167536
+    },
+    {
+      "name": "食品检验检测技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 509,
+      "min_rank": 166990
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "常州纺织服装职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "大数据与财务管理",
+      "codes": [
+        "512"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "智慧健康养老服务与管理",
+      "codes": [
+        "507"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

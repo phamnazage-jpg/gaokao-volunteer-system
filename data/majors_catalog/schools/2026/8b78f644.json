@@ -1,0 +1,160 @@
+{
+  "name": "湘潭理工学院",
+  "provinces": [
+    "安徽",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建"
+  ],
+  "major_count": 17,
+  "majors": [
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "003"
+      ],
+      "min_score": 535,
+      "min_rank": 134358
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "006"
+      ],
+      "min_score": 514,
+      "min_rank": 160449
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "01"
+      ],
+      "min_score": 508,
+      "min_rank": null
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "001",
+        "03",
+        "13"
+      ],
+      "min_score": 537,
+      "min_rank": 132175
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "12"
+      ],
+      "min_score": 483,
+      "min_rank": null
+    },
+    {
+      "name": "新能源汽车工程",
+      "codes": [
+        "07"
+      ],
+      "min_score": 487,
+      "min_rank": null
+    },
+    {
+      "name": "新能源科学与工程",
+      "codes": [
+        "09"
+      ],
+      "min_score": 488,
+      "min_rank": null
+    },
+    {
+      "name": "智能感知工程",
+      "codes": [
+        "08"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "05"
+      ],
+      "min_score": 490,
+      "min_rank": null
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "004"
+      ],
+      "min_score": 536,
+      "min_rank": 132876
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "04",
+        "14"
+      ],
+      "min_score": 507,
+      "min_rank": null
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "02"
+      ],
+      "min_score": 508,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "10"
+      ],
+      "min_score": 488,
+      "min_rank": null
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "002"
+      ],
+      "min_score": 542,
+      "min_rank": 125639
+    },
+    {
+      "name": "跨境电子商务",
+      "codes": [
+        "005"
+      ],
+      "min_score": 546,
+      "min_rank": 120237
+    },
+    {
+      "name": "车辆工程",
+      "codes": [
+        "06"
+      ],
+      "min_score": 488,
+      "min_rank": null
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "11"
+      ],
+      "min_score": 483,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

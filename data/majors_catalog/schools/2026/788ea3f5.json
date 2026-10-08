@@ -1,0 +1,203 @@
+{
+  "name": "南通大学杏林学院",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "浙江",
+    "湖北",
+    "湖南",
+    "贵州"
+  ],
+  "major_count": 21,
+  "majors": [
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "101"
+      ],
+      "min_score": 451,
+      "min_rank": 32977
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "32"
+      ],
+      "min_score": null,
+      "min_rank": 282512
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "504"
+      ],
+      "min_score": 416,
+      "min_rank": 138123
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "512"
+      ],
+      "min_score": 408,
+      "min_rank": 145904
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "011",
+        "501"
+      ],
+      "min_score": 507,
+      "min_rank": 140072
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "002"
+      ],
+      "min_score": 551,
+      "min_rank": 114518
+    },
+    {
+      "name": "微电子科学与工程",
+      "codes": [
+        "510"
+      ],
+      "min_score": 418,
+      "min_rank": 135709
+    },
+    {
+      "name": "数字人文",
+      "codes": [
+        "001",
+        "08",
+        "102"
+      ],
+      "min_score": 552,
+      "min_rank": 32258
+    },
+    {
+      "name": "服装设计与工程",
+      "codes": [
+        "012",
+        "104"
+      ],
+      "min_score": 540,
+      "min_rank": 37815
+    },
+    {
+      "name": "机械工程",
+      "codes": [
+        "26",
+        "513"
+      ],
+      "min_score": 423,
+      "min_rank": 131296
+    },
+    {
+      "name": "海洋技术",
+      "codes": [
+        "004",
+        "12"
+      ],
+      "min_score": 506,
+      "min_rank": 170220
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "007",
+        "503"
+      ],
+      "min_score": 546,
+      "min_rank": 120786
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "009",
+        "506"
+      ],
+      "min_score": 513,
+      "min_rank": 138457
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "008",
+        "20",
+        "507"
+      ],
+      "min_score": 516,
+      "min_rank": 136713
+    },
+    {
+      "name": "经济统计学",
+      "codes": [
+        "003",
+        "508"
+      ],
+      "min_score": 507,
+      "min_rank": 135754
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "505"
+      ],
+      "min_score": 422,
+      "min_rank": 132745
+    },
+    {
+      "name": "行政管理",
+      "codes": [
+        "006",
+        "103"
+      ],
+      "min_score": 547,
+      "min_rank": 32653
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "010",
+        "24"
+      ],
+      "min_score": 514,
+      "min_rank": 160572
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "509"
+      ],
+      "min_score": 423,
+      "min_rank": 131619
+    },
+    {
+      "name": "酒店管理",
+      "codes": [
+        "005",
+        "502"
+      ],
+      "min_score": 543,
+      "min_rank": 124443
+    },
+    {
+      "name": "集成电路设计与集成系统",
+      "codes": [
+        "511"
+      ],
+      "min_score": 416,
+      "min_rank": 138411
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

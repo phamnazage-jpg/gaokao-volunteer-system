@@ -1,0 +1,43 @@
+{
+  "name": "长春医学高等专科学校",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 4,
+  "majors": [
+    {
+      "name": "中医学",
+      "codes": [
+        "504"
+      ],
+      "min_score": 499,
+      "min_rank": 179185
+    },
+    {
+      "name": "临床医学",
+      "codes": [
+        "501"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "口腔医学",
+      "codes": [
+        "502"
+      ],
+      "min_score": 523,
+      "min_rank": 149525
+    },
+    {
+      "name": "护理",
+      "codes": [
+        "503"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

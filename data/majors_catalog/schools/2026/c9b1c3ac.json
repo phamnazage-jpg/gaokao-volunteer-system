@@ -1,0 +1,44 @@
+{
+  "name": "福州职业技术大学",
+  "provinces": [
+    "浙江",
+    "福建"
+  ],
+  "major_count": 4,
+  "majors": [
+    {
+      "name": "城市轨道交通运营管理",
+      "codes": [
+        "508"
+      ],
+      "min_score": 503,
+      "min_rank": 174660
+    },
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "513"
+      ],
+      "min_score": 499,
+      "min_rank": 178981
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "514"
+      ],
+      "min_score": 514,
+      "min_rank": 160937
+    },
+    {
+      "name": "财富管理",
+      "codes": [
+        "512"
+      ],
+      "min_score": 501,
+      "min_rank": 176189
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

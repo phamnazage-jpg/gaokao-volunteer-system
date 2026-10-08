@@ -1,0 +1,103 @@
+{
+  "name": "保山学院",
+  "provinces": [
+    "山东",
+    "山西",
+    "广西",
+    "湖南",
+    "贵州",
+    "重庆"
+  ],
+  "major_count": 10,
+  "majors": [
+    {
+      "name": "化学",
+      "codes": [
+        "0G",
+        "503",
+        "50G"
+      ],
+      "min_score": 490,
+      "min_rank": 83397
+    },
+    {
+      "name": "思想政治教育(师范类)",
+      "codes": [
+        "103"
+      ],
+      "min_score": 505,
+      "min_rank": 14853
+    },
+    {
+      "name": "数学与应用数学(师范类)",
+      "codes": [
+        "0E",
+        "50E"
+      ],
+      "min_score": 491,
+      "min_rank": 263001
+    },
+    {
+      "name": "植物保护",
+      "codes": [
+        "50X"
+      ],
+      "min_score": 488,
+      "min_rank": null
+    },
+    {
+      "name": "水利水电工程",
+      "codes": [
+        "502",
+        "50S"
+      ],
+      "min_score": 499,
+      "min_rank": 75255
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "101"
+      ],
+      "min_score": 506,
+      "min_rank": 14799
+    },
+    {
+      "name": "物理学(师范类)",
+      "codes": [
+        "0F"
+      ],
+      "min_score": null,
+      "min_rank": 261959
+    },
+    {
+      "name": "生物科学",
+      "codes": [
+        "0H",
+        "504",
+        "50H"
+      ],
+      "min_score": 489,
+      "min_rank": 89178
+    },
+    {
+      "name": "计算机科学与技术(师范类)",
+      "codes": [
+        "501",
+        "50P"
+      ],
+      "min_score": 498,
+      "min_rank": 64701
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "102"
+      ],
+      "min_score": 499,
+      "min_rank": 16600
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

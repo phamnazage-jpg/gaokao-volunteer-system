@@ -1,0 +1,149 @@
+{
+  "name": "辽宁何氏医学院",
+  "provinces": [
+    "北京",
+    "山西",
+    "广东",
+    "广西",
+    "河北",
+    "湖北",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 15,
+  "majors": [
+    {
+      "name": "临床医学",
+      "codes": [
+        "10",
+        "501"
+      ],
+      "min_score": 509,
+      "min_rank": 114787
+    },
+    {
+      "name": "健康服务与管理",
+      "codes": [
+        "20"
+      ],
+      "min_score": 447,
+      "min_rank": null
+    },
+    {
+      "name": "动物医学",
+      "codes": [
+        "09"
+      ],
+      "min_score": 478,
+      "min_rank": null
+    },
+    {
+      "name": "医学影像学",
+      "codes": [
+        "11",
+        "503"
+      ],
+      "min_score": 501,
+      "min_rank": 112634
+    },
+    {
+      "name": "医学影像技术",
+      "codes": [
+        "16",
+        "502"
+      ],
+      "min_score": 452,
+      "min_rank": 137592
+    },
+    {
+      "name": "医学检验技术",
+      "codes": [
+        "15"
+      ],
+      "min_score": 471,
+      "min_rank": null
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "02"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "19",
+        "505"
+      ],
+      "min_score": 450,
+      "min_rank": 140167
+    },
+    {
+      "name": "生物医学工程",
+      "codes": [
+        "07"
+      ],
+      "min_score": 448,
+      "min_rank": null
+    },
+    {
+      "name": "生物医药数据科学",
+      "codes": [
+        "509"
+      ],
+      "min_score": 396,
+      "min_rank": 155741
+    },
+    {
+      "name": "眼视光医学",
+      "codes": [
+        "12",
+        "505",
+        "507"
+      ],
+      "min_score": 507,
+      "min_rank": 119079
+    },
+    {
+      "name": "眼视光学",
+      "codes": [
+        "17",
+        "508"
+      ],
+      "min_score": 464,
+      "min_rank": 148696
+    },
+    {
+      "name": "老年医学与健康",
+      "codes": [
+        "18"
+      ],
+      "min_score": 447,
+      "min_rank": null
+    },
+    {
+      "name": "药事管理",
+      "codes": [
+        "14",
+        "504"
+      ],
+      "min_score": 446,
+      "min_rank": 147753
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "13",
+        "506"
+      ],
+      "min_score": 443,
+      "min_rank": 136966
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

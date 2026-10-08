@@ -1,0 +1,105 @@
+{
+  "name": "西安财经大学行知学院",
+  "provinces": [
+    "安徽",
+    "山西",
+    "江苏",
+    "浙江",
+    "海南",
+    "贵州"
+  ],
+  "major_count": 11,
+  "majors": [
+    {
+      "name": "会计学",
+      "codes": [
+        "012",
+        "102"
+      ],
+      "min_score": 546,
+      "min_rank": 29326
+    },
+    {
+      "name": "供应链管理",
+      "codes": [
+        "011"
+      ],
+      "min_score": 542,
+      "min_rank": 125997
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "006"
+      ],
+      "min_score": 501,
+      "min_rank": 176199
+    },
+    {
+      "name": "新媒体技术",
+      "codes": [
+        "013"
+      ],
+      "min_score": 503,
+      "min_rank": 174347
+    },
+    {
+      "name": "服务科学与工程",
+      "codes": [
+        "008"
+      ],
+      "min_score": 499,
+      "min_rank": 178373
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "009"
+      ],
+      "min_score": 535,
+      "min_rank": 134890
+    },
+    {
+      "name": "税收学",
+      "codes": [
+        "007"
+      ],
+      "min_score": 548,
+      "min_rank": 118045
+    },
+    {
+      "name": "经济统计学",
+      "codes": [
+        "003"
+      ],
+      "min_score": 500,
+      "min_rank": 177403
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "101"
+      ],
+      "min_score": 451,
+      "min_rank": 32954
+    },
+    {
+      "name": "财政学",
+      "codes": [
+        "001"
+      ],
+      "min_score": 539,
+      "min_rank": 129628
+    },
+    {
+      "name": "金融学",
+      "codes": [
+        "002"
+      ],
+      "min_score": 538,
+      "min_rank": 130856
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

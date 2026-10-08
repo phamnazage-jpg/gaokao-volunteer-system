@@ -1,0 +1,253 @@
+{
+  "name": "银川科技学院",
+  "provinces": [
+    "山东",
+    "山西",
+    "广西",
+    "河北",
+    "浙江",
+    "湖北",
+    "湖南",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 25,
+  "majors": [
+    {
+      "name": "互联网金融",
+      "codes": [
+        "01"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "50"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "104",
+        "11",
+        "13",
+        "56"
+      ],
+      "min_score": 488,
+      "min_rank": 32730
+    },
+    {
+      "name": "会计学(创新实验班)",
+      "codes": [
+        "12"
+      ],
+      "min_score": 487,
+      "min_rank": null
+    },
+    {
+      "name": "健康服务与管理",
+      "codes": [
+        "15",
+        "59"
+      ],
+      "min_score": 487,
+      "min_rank": null
+    },
+    {
+      "name": "小学教育",
+      "codes": [
+        "03",
+        "101",
+        "118",
+        "18",
+        "35"
+      ],
+      "min_score": 486,
+      "min_rank": 33103
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "10"
+      ],
+      "min_score": 487,
+      "min_rank": null
+    },
+    {
+      "name": "工程造价",
+      "codes": [
+        "54"
+      ],
+      "min_score": 446,
+      "min_rank": null
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "09",
+        "103",
+        "28",
+        "40"
+      ],
+      "min_score": 488,
+      "min_rank": 31815
+    },
+    {
+      "name": "思想政治教育",
+      "codes": [
+        "02",
+        "105",
+        "31",
+        "34"
+      ],
+      "min_score": 485,
+      "min_rank": 31487
+    },
+    {
+      "name": "数字人文",
+      "codes": [
+        "06"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "新能源科学与工程",
+      "codes": [
+        "05",
+        "45"
+      ],
+      "min_score": 443,
+      "min_rank": 306843
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "06",
+        "43"
+      ],
+      "min_score": 444,
+      "min_rank": 309967
+    },
+    {
+      "name": "智能电网信息工程",
+      "codes": [
+        "07",
+        "49"
+      ],
+      "min_score": 445,
+      "min_rank": 306016
+    },
+    {
+      "name": "机械工程",
+      "codes": [
+        "41"
+      ],
+      "min_score": 445,
+      "min_rank": null
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "29",
+        "42",
+        "501"
+      ],
+      "min_score": 444,
+      "min_rank": 141920
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "04",
+        "102",
+        "116",
+        "16",
+        "36"
+      ],
+      "min_score": 491,
+      "min_rank": 31310
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "02",
+        "46",
+        "502"
+      ],
+      "min_score": 452,
+      "min_rank": 114410
+    },
+    {
+      "name": "电气工程及其自动化(电力系统自动化)",
+      "codes": [
+        "47"
+      ],
+      "min_score": 455,
+      "min_rank": null
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "08",
+        "19",
+        "39"
+      ],
+      "min_score": 485,
+      "min_rank": 268653
+    },
+    {
+      "name": "能源与动力工程",
+      "codes": [
+        "04",
+        "44",
+        "503"
+      ],
+      "min_score": 446,
+      "min_rank": 108710
+    },
+    {
+      "name": "计算机应用技术(创新实验班)",
+      "codes": [
+        "509"
+      ],
+      "min_score": 504,
+      "min_rank": 172547
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "08",
+        "504",
+        "508",
+        "51"
+      ],
+      "min_score": 449,
+      "min_rank": 105490
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "13",
+        "57"
+      ],
+      "min_score": 486,
+      "min_rank": null
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "53"
+      ],
+      "min_score": 444,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

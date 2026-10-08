@@ -1,0 +1,194 @@
+{
+  "name": "连云港师范学院",
+  "provinces": [
+    "安徽",
+    "广东",
+    "江苏",
+    "浙江",
+    "贵州"
+  ],
+  "major_count": 22,
+  "majors": [
+    {
+      "name": "中文",
+      "codes": [
+        "510"
+      ],
+      "min_score": 510,
+      "min_rank": 166062
+    },
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "512"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "507"
+      ],
+      "min_score": 497,
+      "min_rank": 181121
+    },
+    {
+      "name": "婴幼儿托育服务与管理",
+      "codes": [
+        "505"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育(师范类)",
+      "codes": [
+        "101",
+        "501"
+      ],
+      "min_score": 487,
+      "min_rank": 20280
+    },
+    {
+      "name": "小学教育(师范)",
+      "codes": [
+        "001"
+      ],
+      "min_score": 572,
+      "min_rank": 88084
+    },
+    {
+      "name": "小学教育(师范类)",
+      "codes": [
+        "102",
+        "502"
+      ],
+      "min_score": 498,
+      "min_rank": 16825
+    },
+    {
+      "name": "应用英语",
+      "codes": [
+        "509"
+      ],
+      "min_score": 500,
+      "min_rank": 177683
+    },
+    {
+      "name": "心理咨询",
+      "codes": [
+        "506"
+      ],
+      "min_score": 509,
+      "min_rank": 167357
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学(师范)",
+      "codes": [
+        "004"
+      ],
+      "min_score": 540,
+      "min_rank": 128155
+    },
+    {
+      "name": "数学与应用数学(师范类)",
+      "codes": [
+        "504"
+      ],
+      "min_score": 474,
+      "min_rank": 82322
+    },
+    {
+      "name": "智慧健康养老服务与管理",
+      "codes": [
+        "513"
+      ],
+      "min_score": 501,
+      "min_rank": 175903
+    },
+    {
+      "name": "机电一体化技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学(师范)",
+      "codes": [
+        "003"
+      ],
+      "min_score": 577,
+      "min_rank": 82025
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "103",
+        "503"
+      ],
+      "min_score": 516,
+      "min_rank": 12240
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "508"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "104"
+      ],
+      "min_score": 503,
+      "min_rank": 15647
+    },
+    {
+      "name": "药品质量与安全",
+      "codes": [
+        "503"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "505"
+      ],
+      "min_score": 492,
+      "min_rank": 67637
+    },
+    {
+      "name": "青少年工作与管理",
+      "codes": [
+        "511"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "食品营养与健康",
+      "codes": [
+        "502"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

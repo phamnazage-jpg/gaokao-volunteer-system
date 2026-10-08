@@ -1,0 +1,35 @@
+{
+  "name": "漯河医学高等专科学校",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 3,
+  "majors": [
+    {
+      "name": "中医学",
+      "codes": [
+        "503"
+      ],
+      "min_score": 506,
+      "min_rank": 170610
+    },
+    {
+      "name": "临床医学",
+      "codes": [
+        "502"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "口腔医学",
+      "codes": [
+        "501"
+      ],
+      "min_score": 508,
+      "min_rank": 167567
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

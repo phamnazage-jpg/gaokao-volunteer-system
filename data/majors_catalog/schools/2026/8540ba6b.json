@@ -1,0 +1,47 @@
+{
+  "name": "黄冈职业技术大学",
+  "provinces": [
+    "广东",
+    "浙江",
+    "湖北",
+    "重庆"
+  ],
+  "major_count": 4,
+  "majors": [
+    {
+      "name": "中药制药",
+      "codes": [
+        "5B4"
+      ],
+      "min_score": 482,
+      "min_rank": null
+    },
+    {
+      "name": "口腔医学",
+      "codes": [
+        "505"
+      ],
+      "min_score": 508,
+      "min_rank": 168074
+    },
+    {
+      "name": "智能建造工程",
+      "codes": [
+        "5B1"
+      ],
+      "min_score": 476,
+      "min_rank": null
+    },
+    {
+      "name": "物流工程技术",
+      "codes": [
+        "105",
+        "504"
+      ],
+      "min_score": 488,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

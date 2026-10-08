@@ -1,0 +1,221 @@
+{
+  "name": "中国计量大学现代科技学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "湖南",
+    "福建",
+    "黑龙江"
+  ],
+  "major_count": 23,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "006",
+        "08"
+      ],
+      "min_score": 524,
+      "min_rank": 148330
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "016"
+      ],
+      "min_score": 547,
+      "min_rank": 119816
+    },
+    {
+      "name": "安全工程",
+      "codes": [
+        "007",
+        "11"
+      ],
+      "min_score": 520,
+      "min_rank": 153080
+    },
+    {
+      "name": "工业设计",
+      "codes": [
+        "019",
+        "04"
+      ],
+      "min_score": 518,
+      "min_rank": 155385
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "013"
+      ],
+      "min_score": 546,
+      "min_rank": 120265
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "015"
+      ],
+      "min_score": 546,
+      "min_rank": 120473
+    },
+    {
+      "name": "广告学",
+      "codes": [
+        "021"
+      ],
+      "min_score": 554,
+      "min_rank": 110190
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "005",
+        "03"
+      ],
+      "min_score": 526,
+      "min_rank": 145999
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "004",
+        "02"
+      ],
+      "min_score": 526,
+      "min_rank": 145398
+    },
+    {
+      "name": "标准化工程",
+      "codes": [
+        "018",
+        "13"
+      ],
+      "min_score": 524,
+      "min_rank": 147894
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "022"
+      ],
+      "min_score": 565,
+      "min_rank": 96984
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "020"
+      ],
+      "min_score": 566,
+      "min_rank": 95801
+    },
+    {
+      "name": "测控技术与仪器",
+      "codes": [
+        "008",
+        "05",
+        "08"
+      ],
+      "min_score": 528,
+      "min_rank": 143185
+    },
+    {
+      "name": "生物工程",
+      "codes": [
+        "009",
+        "12"
+      ],
+      "min_score": 515,
+      "min_rank": 159153
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "010"
+      ],
+      "min_score": 522,
+      "min_rank": 150596
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "002",
+        "06"
+      ],
+      "min_score": 528,
+      "min_rank": 142786
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "001",
+        "01",
+        "09"
+      ],
+      "min_score": 525,
+      "min_rank": 146903
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "023"
+      ],
+      "min_score": 554,
+      "min_rank": 110975
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "012",
+        "10"
+      ],
+      "min_score": 519,
+      "min_rank": 154171
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "014"
+      ],
+      "min_score": 553,
+      "min_rank": 111616
+    },
+    {
+      "name": "质量管理工程",
+      "codes": [
+        "003",
+        "14"
+      ],
+      "min_score": 526,
+      "min_rank": 146202
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "011",
+        "07"
+      ],
+      "min_score": 520,
+      "min_rank": 153269
+    },
+    {
+      "name": "金融工程",
+      "codes": [
+        "01",
+        "017"
+      ],
+      "min_score": 514,
+      "min_rank": 160560
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

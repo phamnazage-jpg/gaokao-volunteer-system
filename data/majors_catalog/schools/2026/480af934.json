@@ -1,0 +1,219 @@
+{
+  "name": "西昌学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 23,
+  "majors": [
+    {
+      "name": "冶金工程",
+      "codes": [
+        "07"
+      ],
+      "min_score": 498,
+      "min_rank": null
+    },
+    {
+      "name": "商务英语",
+      "codes": [
+        "143"
+      ],
+      "min_score": 500,
+      "min_rank": null
+    },
+    {
+      "name": "土地资源管理",
+      "codes": [
+        "102",
+        "161"
+      ],
+      "min_score": 500,
+      "min_rank": 20284
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "38"
+      ],
+      "min_score": null,
+      "min_rank": 264289
+    },
+    {
+      "name": "城乡规划",
+      "codes": [
+        "03",
+        "125"
+      ],
+      "min_score": 526,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育(师范类)",
+      "codes": [
+        "10",
+        "110"
+      ],
+      "min_score": 500,
+      "min_rank": 201831
+    },
+    {
+      "name": "小学教育",
+      "codes": [
+        "01"
+      ],
+      "min_score": 530,
+      "min_rank": null
+    },
+    {
+      "name": "小学教育(师范类)",
+      "codes": [
+        "109"
+      ],
+      "min_score": 504,
+      "min_rank": null
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "101"
+      ],
+      "min_score": 491,
+      "min_rank": 18849
+    },
+    {
+      "name": "应用心理学(师范类)",
+      "codes": [
+        "111"
+      ],
+      "min_score": 502,
+      "min_rank": null
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "24"
+      ],
+      "min_score": null,
+      "min_rank": 203587
+    },
+    {
+      "name": "水利水电工程",
+      "codes": [
+        "501"
+      ],
+      "min_score": 503,
+      "min_rank": 59473
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "146",
+        "46"
+      ],
+      "min_score": 515,
+      "min_rank": 178999
+    },
+    {
+      "name": "烟草",
+      "codes": [
+        "502"
+      ],
+      "min_score": 518,
+      "min_rank": 48889
+    },
+    {
+      "name": "环境科学与工程",
+      "codes": [
+        "09"
+      ],
+      "min_score": 499,
+      "min_rank": null
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "001",
+        "06"
+      ],
+      "min_score": 559,
+      "min_rank": 103503
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "145"
+      ],
+      "min_score": 504,
+      "min_rank": null
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "02"
+      ],
+      "min_score": 530,
+      "min_rank": null
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "142",
+        "42"
+      ],
+      "min_score": 502,
+      "min_rank": 193234
+    },
+    {
+      "name": "行政管理",
+      "codes": [
+        "103",
+        "123"
+      ],
+      "min_score": 502,
+      "min_rank": 19277
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "002",
+        "08",
+        "47"
+      ],
+      "min_score": 537,
+      "min_rank": 136490
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "05",
+        "112"
+      ],
+      "min_score": 543,
+      "min_rank": null
+    },
+    {
+      "name": "风景园林",
+      "codes": [
+        "04",
+        "126"
+      ],
+      "min_score": 522,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

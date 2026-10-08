@@ -1,0 +1,30 @@
+{
+  "name": "芜湖职业技术大学",
+  "provinces": [
+    "安徽",
+    "广东",
+    "浙江",
+    "湖北"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "智能焊接技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "智能物流技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

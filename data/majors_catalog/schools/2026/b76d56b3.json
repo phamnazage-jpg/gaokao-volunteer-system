@@ -1,0 +1,91 @@
+{
+  "name": "湖南高速铁路职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 10,
+  "majors": [
+    {
+      "name": "动车组检修技术",
+      "codes": [
+        "505"
+      ],
+      "min_score": 496,
+      "min_rank": 182162
+    },
+    {
+      "name": "城市轨道交通工程技术",
+      "codes": [
+        "510"
+      ],
+      "min_score": 497,
+      "min_rank": 181325
+    },
+    {
+      "name": "城市轨道交通运营管理",
+      "codes": [
+        "511"
+      ],
+      "min_score": 507,
+      "min_rank": 169282
+    },
+    {
+      "name": "城市轨道交通通信信号技术",
+      "codes": [
+        "512"
+      ],
+      "min_score": 502,
+      "min_rank": 175640
+    },
+    {
+      "name": "铁道交通运营管理",
+      "codes": [
+        "508"
+      ],
+      "min_score": 507,
+      "min_rank": 169281
+    },
+    {
+      "name": "铁道供电技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 498,
+      "min_rank": 179649
+    },
+    {
+      "name": "铁道信号自动控制",
+      "codes": [
+        "506"
+      ],
+      "min_score": 520,
+      "min_rank": 153300
+    },
+    {
+      "name": "铁道工程技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 501,
+      "min_rank": 176341
+    },
+    {
+      "name": "铁道车辆技术",
+      "codes": [
+        "503"
+      ],
+      "min_score": 504,
+      "min_rank": 173408
+    },
+    {
+      "name": "铁道通信与信息化技术",
+      "codes": [
+        "507"
+      ],
+      "min_score": 513,
+      "min_rank": 161666
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

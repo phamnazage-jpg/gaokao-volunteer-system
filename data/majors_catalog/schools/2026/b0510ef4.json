@@ -1,0 +1,405 @@
+{
+  "name": "复旦大学",
+  "provinces": [
+    "上海",
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "新疆",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 44,
+  "majors": [
+    {
+      "name": "人文科学试验班",
+      "codes": [
+        "001",
+        "01",
+        "02",
+        "102",
+        "107"
+      ],
+      "min_score": 691,
+      "min_rank": 52
+    },
+    {
+      "name": "光电信息科学与工程(高校专项计划)",
+      "codes": [
+        "70"
+      ],
+      "min_score": null,
+      "min_rank": 762
+    },
+    {
+      "name": "化学类(英才班)",
+      "codes": [
+        "39"
+      ],
+      "min_score": null,
+      "min_rank": 550
+    },
+    {
+      "name": "化学类(高校专项计划)",
+      "codes": [
+        "41"
+      ],
+      "min_score": null,
+      "min_rank": 1690
+    },
+    {
+      "name": "哲学类(高校专项计划)",
+      "codes": [
+        "15"
+      ],
+      "min_score": null,
+      "min_rank": 5759
+    },
+    {
+      "name": "大气科学",
+      "codes": [
+        "514"
+      ],
+      "min_score": 667,
+      "min_rank": 566
+    },
+    {
+      "name": "工科试验班(具身智能机器人班)",
+      "codes": [
+        "007"
+      ],
+      "min_score": 694,
+      "min_rank": 292
+    },
+    {
+      "name": "工科试验班(变革性材料与能源)",
+      "codes": [
+        "72"
+      ],
+      "min_score": null,
+      "min_rank": 642
+    },
+    {
+      "name": "工科试验班(智能机器人与先进制造创新学院)",
+      "codes": [
+        "64"
+      ],
+      "min_score": null,
+      "min_rank": 516
+    },
+    {
+      "name": "工科试验班(智能材料与未来能源创新学院，高校专项计划)",
+      "codes": [
+        "73"
+      ],
+      "min_score": null,
+      "min_rank": 998
+    },
+    {
+      "name": "工科试验班(智能电子信息班)",
+      "codes": [
+        "568"
+      ],
+      "min_score": 677,
+      "min_rank": null
+    },
+    {
+      "name": "工科试验班(未来信息创新学院)",
+      "codes": [
+        "08",
+        "69"
+      ],
+      "min_score": 686,
+      "min_rank": 514
+    },
+    {
+      "name": "工科试验班(未来信息领军人才班)",
+      "codes": [
+        "008",
+        "07"
+      ],
+      "min_score": 696,
+      "min_rank": 214
+    },
+    {
+      "name": "工科试验班(未来生物智造领军人才班)",
+      "codes": [
+        "522",
+        "74"
+      ],
+      "min_score": 675,
+      "min_rank": 275
+    },
+    {
+      "name": "工科试验班(生物医学工程领军人才班)",
+      "codes": [
+        "65"
+      ],
+      "min_score": null,
+      "min_rank": 378
+    },
+    {
+      "name": "工科试验班(相辉学堂香农计划)",
+      "codes": [
+        "006",
+        "04",
+        "53",
+        "553"
+      ],
+      "min_score": 698,
+      "min_rank": 159
+    },
+    {
+      "name": "工科试验班(计算与智能创新学院)",
+      "codes": [
+        "557",
+        "57"
+      ],
+      "min_score": 677,
+      "min_rank": 449
+    },
+    {
+      "name": "工科试验班(计算与智能领军人才班)",
+      "codes": [
+        "06",
+        "556"
+      ],
+      "min_score": 688,
+      "min_rank": null
+    },
+    {
+      "name": "工科试验班(集成电路与微纳电子创新学院)",
+      "codes": [
+        "05",
+        "55"
+      ],
+      "min_score": 690,
+      "min_rank": 347
+    },
+    {
+      "name": "工科试验班(集成电路领军人才班)",
+      "codes": [
+        "54"
+      ],
+      "min_score": null,
+      "min_rank": 262
+    },
+    {
+      "name": "数学类(数学智能英才班)",
+      "codes": [
+        "33",
+        "533"
+      ],
+      "min_score": 685,
+      "min_rank": 397
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "517"
+      ],
+      "min_score": 677,
+      "min_rank": 233
+    },
+    {
+      "name": "数据科学与大数据技术(国家专项计划)",
+      "codes": [
+        "527"
+      ],
+      "min_score": 672,
+      "min_rank": 354
+    },
+    {
+      "name": "数据科学与大数据技术(数字孪生)",
+      "codes": [
+        "11",
+        "51"
+      ],
+      "min_score": 685,
+      "min_rank": 484
+    },
+    {
+      "name": "数据科学与大数据技术(英才班)",
+      "codes": [
+        "550"
+      ],
+      "min_score": 683,
+      "min_rank": null
+    },
+    {
+      "name": "文物与博物馆学(国家专项计划)",
+      "codes": [
+        "108"
+      ],
+      "min_score": 643,
+      "min_rank": 153
+    },
+    {
+      "name": "新闻传播学类",
+      "codes": [
+        "16"
+      ],
+      "min_score": null,
+      "min_rank": 1097
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "03",
+        "106",
+        "122",
+        "22"
+      ],
+      "min_score": 661,
+      "min_rank": 50
+    },
+    {
+      "name": "物理学类(国家专项计划)",
+      "codes": [
+        "523"
+      ],
+      "min_score": 673,
+      "min_rank": 329
+    },
+    {
+      "name": "物理学类(物理英才班)",
+      "codes": [
+        "36",
+        "536"
+      ],
+      "min_score": 681,
+      "min_rank": 520
+    },
+    {
+      "name": "物理学类(高校专项计划)",
+      "codes": [
+        "38"
+      ],
+      "min_score": null,
+      "min_rank": 818
+    },
+    {
+      "name": "环境科学",
+      "codes": [
+        "515"
+      ],
+      "min_score": 665,
+      "min_rank": 643
+    },
+    {
+      "name": "环境科学(国家专项计划)",
+      "codes": [
+        "526"
+      ],
+      "min_score": 658,
+      "min_rank": 979
+    },
+    {
+      "name": "环境科学(高校专项计划)",
+      "codes": [
+        "48"
+      ],
+      "min_score": null,
+      "min_rank": 5949
+    },
+    {
+      "name": "理科试验班(相辉学堂相辉计划)",
+      "codes": [
+        "005",
+        "09",
+        "31"
+      ],
+      "min_score": 697,
+      "min_rank": 164
+    },
+    {
+      "name": "生物科学类",
+      "codes": [
+        "513"
+      ],
+      "min_score": 670,
+      "min_rank": 397
+    },
+    {
+      "name": "生物科学类(英才班)",
+      "codes": [
+        "42"
+      ],
+      "min_score": null,
+      "min_rank": 665
+    },
+    {
+      "name": "社会科学试验班(国务学院)",
+      "codes": [
+        "104",
+        "91"
+      ],
+      "min_score": 654,
+      "min_rank": 65
+    },
+    {
+      "name": "社会科学试验班(国务学院，高校专项计划)",
+      "codes": [
+        "92"
+      ],
+      "min_score": null,
+      "min_rank": 2269
+    },
+    {
+      "name": "社会科学试验班(社政学院，高校专项计划)",
+      "codes": [
+        "19"
+      ],
+      "min_score": null,
+      "min_rank": 3818
+    },
+    {
+      "name": "经济学类",
+      "codes": [
+        "004",
+        "02",
+        "105",
+        "124",
+        "24"
+      ],
+      "min_score": 692,
+      "min_rank": 55
+    },
+    {
+      "name": "计算机科学与技术(拔尖人才试验班)",
+      "codes": [
+        "10"
+      ],
+      "min_score": 687,
+      "min_rank": null
+    },
+    {
+      "name": "软件工程(国家示范性软件学院，高校专项计划)",
+      "codes": [
+        "59"
+      ],
+      "min_score": null,
+      "min_rank": 780
+    },
+    {
+      "name": "高分子材料与工程(智能穿戴于同隐班)",
+      "codes": [
+        "516"
+      ],
+      "min_score": 674,
+      "min_rank": 301
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,51 @@
+{
+  "name": "中国农业大学(中外合作)",
+  "provinces": [
+    "重庆"
+  ],
+  "major_count": 5,
+  "majors": [
+    {
+      "name": "人工智能(中外合作办学)",
+      "codes": [
+        "559"
+      ],
+      "min_score": 617,
+      "min_rank": null
+    },
+    {
+      "name": "传播学(中外合作办学)",
+      "codes": [
+        "131"
+      ],
+      "min_score": 582,
+      "min_rank": null
+    },
+    {
+      "name": "农林经济管理(中外合作办学)",
+      "codes": [
+        "532"
+      ],
+      "min_score": 578,
+      "min_rank": null
+    },
+    {
+      "name": "国际经济与贸易(中外合作办学)",
+      "codes": [
+        "530"
+      ],
+      "min_score": 598,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术(中外合作办学)",
+      "codes": [
+        "560"
+      ],
+      "min_score": 617,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

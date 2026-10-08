@@ -1,0 +1,113 @@
+{
+  "name": "鄂尔多斯应用技术学院",
+  "provinces": [
+    "安徽",
+    "山西",
+    "广西",
+    "河北",
+    "湖南",
+    "贵州"
+  ],
+  "major_count": 12,
+  "majors": [
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "10"
+      ],
+      "min_score": 507,
+      "min_rank": null
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "09"
+      ],
+      "min_score": 518,
+      "min_rank": null
+    },
+    {
+      "name": "旅游管理与服务教育",
+      "codes": [
+        "01",
+        "101"
+      ],
+      "min_score": 523,
+      "min_rank": 23589
+    },
+    {
+      "name": "机械工程",
+      "codes": [
+        "02"
+      ],
+      "min_score": 519,
+      "min_rank": null
+    },
+    {
+      "name": "材料化学",
+      "codes": [
+        "04"
+      ],
+      "min_score": 503,
+      "min_rank": null
+    },
+    {
+      "name": "汽车服务工程",
+      "codes": [
+        "03"
+      ],
+      "min_score": 508,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息科学与技术",
+      "codes": [
+        "05"
+      ],
+      "min_score": 516,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息科学与技术(电子系统与机载设备方向)",
+      "codes": [
+        "06"
+      ],
+      "min_score": 517,
+      "min_rank": null
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "07"
+      ],
+      "min_score": 523,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "08"
+      ],
+      "min_score": 523,
+      "min_rank": null
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "12"
+      ],
+      "min_score": 519,
+      "min_rank": null
+    },
+    {
+      "name": "飞行器运维工程",
+      "codes": [
+        "11"
+      ],
+      "min_score": 521,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

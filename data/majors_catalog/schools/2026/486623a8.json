@@ -1,0 +1,576 @@
+{
+  "name": "郑州航空工业管理学院",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 61,
+  "majors": [
+    {
+      "name": "交通运输",
+      "codes": [
+        "29"
+      ],
+      "min_score": 566,
+      "min_rank": null
+    },
+    {
+      "name": "交通运输(空管与签派)",
+      "codes": [
+        "29"
+      ],
+      "min_score": null,
+      "min_rank": 111019
+    },
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "43"
+      ],
+      "min_score": 540,
+      "min_rank": null
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "005",
+        "19",
+        "23",
+        "519"
+      ],
+      "min_score": 565,
+      "min_rank": 112471
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "36"
+      ],
+      "min_score": null,
+      "min_rank": 139954
+    },
+    {
+      "name": "会计学(注册会计师方向)",
+      "codes": [
+        "41"
+      ],
+      "min_score": 565,
+      "min_rank": null
+    },
+    {
+      "name": "低空技术与工程",
+      "codes": [
+        "508"
+      ],
+      "min_score": 549,
+      "min_rank": null
+    },
+    {
+      "name": "供应链管理",
+      "codes": [
+        "46"
+      ],
+      "min_score": 541,
+      "min_rank": null
+    },
+    {
+      "name": "信息管理与信息系统",
+      "codes": [
+        "47"
+      ],
+      "min_score": null,
+      "min_rank": 149794
+    },
+    {
+      "name": "信息管理与信息系统(中外合作办学)",
+      "codes": [
+        "52",
+        "73"
+      ],
+      "min_score": 516,
+      "min_rank": 265653
+    },
+    {
+      "name": "功能材料",
+      "codes": [
+        "18",
+        "31"
+      ],
+      "min_score": 542,
+      "min_rank": 192337
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "01",
+        "106"
+      ],
+      "min_score": 556,
+      "min_rank": 18329
+    },
+    {
+      "name": "图书馆学",
+      "codes": [
+        "105"
+      ],
+      "min_score": 495,
+      "min_rank": 17664
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "27",
+        "34",
+        "534"
+      ],
+      "min_score": 519,
+      "min_rank": 240918
+    },
+    {
+      "name": "城乡规划",
+      "codes": [
+        "36"
+      ],
+      "min_score": 520,
+      "min_rank": null
+    },
+    {
+      "name": "大数据管理与应用",
+      "codes": [
+        "38",
+        "48",
+        "548"
+      ],
+      "min_score": 556,
+      "min_rank": 153695
+    },
+    {
+      "name": "审计学",
+      "codes": [
+        "006",
+        "44",
+        "538"
+      ],
+      "min_score": 558,
+      "min_rank": 118676
+    },
+    {
+      "name": "工业工程",
+      "codes": [
+        "009",
+        "47",
+        "543"
+      ],
+      "min_score": 545,
+      "min_rank": 121663
+    },
+    {
+      "name": "工业设计",
+      "codes": [
+        "16",
+        "26",
+        "526"
+      ],
+      "min_score": 547,
+      "min_rank": 161895
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "008",
+        "39"
+      ],
+      "min_score": 535,
+      "min_rank": 134167
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "37",
+        "49"
+      ],
+      "min_score": 524,
+      "min_rank": 200168
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "40",
+        "42",
+        "542"
+      ],
+      "min_score": 517,
+      "min_rank": 238801
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "12",
+        "20",
+        "520"
+      ],
+      "min_score": 542,
+      "min_rank": 174842
+    },
+    {
+      "name": "数据计算及应用",
+      "codes": [
+        "13"
+      ],
+      "min_score": 555,
+      "min_rank": null
+    },
+    {
+      "name": "无人驾驶航空器系统工程",
+      "codes": [
+        "33"
+      ],
+      "min_score": 575,
+      "min_rank": null
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "14",
+        "23",
+        "523"
+      ],
+      "min_score": 566,
+      "min_rank": 118510
+    },
+    {
+      "name": "机械设计制造及其自动化(中外合作办学)",
+      "codes": [
+        "48",
+        "72"
+      ],
+      "min_score": 536,
+      "min_rank": 196122
+    },
+    {
+      "name": "材料成型及控制工程",
+      "codes": [
+        "15"
+      ],
+      "min_score": 555,
+      "min_rank": null
+    },
+    {
+      "name": "材料成型及控制工程(中外合作办学)",
+      "codes": [
+        "49",
+        "75"
+      ],
+      "min_score": 528,
+      "min_rank": 254754
+    },
+    {
+      "name": "材料科学与工程",
+      "codes": [
+        "17",
+        "30",
+        "530"
+      ],
+      "min_score": 545,
+      "min_rank": 156304
+    },
+    {
+      "name": "汉语国际教育",
+      "codes": [
+        "88"
+      ],
+      "min_score": null,
+      "min_rank": 158015
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "04",
+        "104",
+        "187",
+        "87"
+      ],
+      "min_score": 565,
+      "min_rank": 10883
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "03",
+        "101",
+        "11"
+      ],
+      "min_score": 578,
+      "min_rank": 9763
+    },
+    {
+      "name": "法语",
+      "codes": [
+        "06",
+        "108"
+      ],
+      "min_score": 547,
+      "min_rank": 18109
+    },
+    {
+      "name": "环境工程",
+      "codes": [
+        "35"
+      ],
+      "min_score": 525,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "001",
+        "10",
+        "21",
+        "510"
+      ],
+      "min_score": 564,
+      "min_rank": 120501
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "20",
+        "513"
+      ],
+      "min_score": 574,
+      "min_rank": null
+    },
+    {
+      "name": "经济统计学",
+      "codes": [
+        "08",
+        "51",
+        "551"
+      ],
+      "min_score": 547,
+      "min_rank": 190766
+    },
+    {
+      "name": "给排水科学与工程",
+      "codes": [
+        "28"
+      ],
+      "min_score": 521,
+      "min_rank": null
+    },
+    {
+      "name": "网络工程",
+      "codes": [
+        "26"
+      ],
+      "min_score": 566,
+      "min_rank": null
+    },
+    {
+      "name": "翻译",
+      "codes": [
+        "07",
+        "107",
+        "189"
+      ],
+      "min_score": 547,
+      "min_rank": 18227
+    },
+    {
+      "name": "能源与动力工程",
+      "codes": [
+        "19",
+        "22"
+      ],
+      "min_score": 565,
+      "min_rank": 127218
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "24"
+      ],
+      "min_score": 574,
+      "min_rank": null
+    },
+    {
+      "name": "自动化(中外合作办学)",
+      "codes": [
+        "50",
+        "76"
+      ],
+      "min_score": 534,
+      "min_rank": 227603
+    },
+    {
+      "name": "航空航天工程",
+      "codes": [
+        "04"
+      ],
+      "min_score": null,
+      "min_rank": 102390
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "010",
+        "05",
+        "102",
+        "190"
+      ],
+      "min_score": 562,
+      "min_rank": 18234
+    },
+    {
+      "name": "行政管理",
+      "codes": [
+        "103",
+        "45"
+      ],
+      "min_score": 518,
+      "min_rank": 17836
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "003",
+        "16",
+        "516"
+      ],
+      "min_score": 546,
+      "min_rank": 120956
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "007",
+        "42",
+        "539"
+      ],
+      "min_score": 559,
+      "min_rank": 125612
+    },
+    {
+      "name": "质量管理工程(中外合作办学)",
+      "codes": [
+        "53",
+        "74"
+      ],
+      "min_score": 509,
+      "min_rank": 273359
+    },
+    {
+      "name": "贸易经济",
+      "codes": [
+        "02",
+        "10"
+      ],
+      "min_score": 552,
+      "min_rank": null
+    },
+    {
+      "name": "车辆工程",
+      "codes": [
+        "24",
+        "524"
+      ],
+      "min_score": 533,
+      "min_rank": 145610
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "004",
+        "25"
+      ],
+      "min_score": 566,
+      "min_rank": 121468
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "002",
+        "22"
+      ],
+      "min_score": 564,
+      "min_rank": 112667
+    },
+    {
+      "name": "金融学",
+      "codes": [
+        "09",
+        "52",
+        "552"
+      ],
+      "min_score": 542,
+      "min_rank": 193766
+    },
+    {
+      "name": "飞行器制造工程",
+      "codes": [
+        "30"
+      ],
+      "min_score": 570,
+      "min_rank": null
+    },
+    {
+      "name": "飞行器动力工程",
+      "codes": [
+        "31",
+        "501"
+      ],
+      "min_score": 572,
+      "min_rank": null
+    },
+    {
+      "name": "飞行器设计与工程(中外合作办学)",
+      "codes": [
+        "51",
+        "71"
+      ],
+      "min_score": 537,
+      "min_rank": 192196
+    },
+    {
+      "name": "飞行器质量与可靠性",
+      "codes": [
+        "02",
+        "32"
+      ],
+      "min_score": 566,
+      "min_rank": 109644
+    },
+    {
+      "name": "飞行器运维工程",
+      "codes": [
+        "34"
+      ],
+      "min_score": 566,
+      "min_rank": null
+    },
+    {
+      "name": "飞行器适航技术",
+      "codes": [
+        "09"
+      ],
+      "min_score": null,
+      "min_rank": 112567
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

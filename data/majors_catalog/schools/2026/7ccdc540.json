@@ -1,0 +1,94 @@
+{
+  "name": "襄阳职业技术大学",
+  "provinces": [
+    "广东",
+    "浙江",
+    "湖北",
+    "重庆"
+  ],
+  "major_count": 10,
+  "majors": [
+    {
+      "name": "中医学",
+      "codes": [
+        "521"
+      ],
+      "min_score": 506,
+      "min_rank": 169954
+    },
+    {
+      "name": "医学检验技术",
+      "codes": [
+        "505"
+      ],
+      "min_score": 492,
+      "min_rank": null
+    },
+    {
+      "name": "口腔医学",
+      "codes": [
+        "520"
+      ],
+      "min_score": 520,
+      "min_rank": 153658
+    },
+    {
+      "name": "宠物医疗技术",
+      "codes": [
+        "511"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "工业互联网工程",
+      "codes": [
+        "501"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "新能源汽车工程技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 490,
+      "min_rank": null
+    },
+    {
+      "name": "智慧农业技术",
+      "codes": [
+        "503"
+      ],
+      "min_score": 482,
+      "min_rank": null
+    },
+    {
+      "name": "机电一体化技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "物联网应用技术",
+      "codes": [
+        "515"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "现代畜牧",
+      "codes": [
+        "504"
+      ],
+      "min_score": 476,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,233 @@
+{
+  "name": "贵州工程应用技术学院",
+  "provinces": [
+    "安徽",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆"
+  ],
+  "major_count": 26,
+  "majors": [
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "101"
+      ],
+      "min_score": 490,
+      "min_rank": 19163
+    },
+    {
+      "name": "地理信息科学",
+      "codes": [
+        "108",
+        "10Q"
+      ],
+      "min_score": 503,
+      "min_rank": 18480
+    },
+    {
+      "name": "学前教育(师范类)",
+      "codes": [
+        "104"
+      ],
+      "min_score": 488,
+      "min_rank": 20000
+    },
+    {
+      "name": "安全工程",
+      "codes": [
+        "07"
+      ],
+      "min_score": 514,
+      "min_rank": null
+    },
+    {
+      "name": "少数民族预科",
+      "codes": [
+        "110"
+      ],
+      "min_score": 470,
+      "min_rank": 25949
+    },
+    {
+      "name": "少数民族预科(民汉双语)",
+      "codes": [
+        "109"
+      ],
+      "min_score": 457,
+      "min_rank": 30858
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "502"
+      ],
+      "min_score": 483,
+      "min_rank": null
+    },
+    {
+      "name": "广播电视学",
+      "codes": [
+        "103"
+      ],
+      "min_score": 488,
+      "min_rank": 20071
+    },
+    {
+      "name": "思想政治教育",
+      "codes": [
+        "01"
+      ],
+      "min_score": 538,
+      "min_rank": null
+    },
+    {
+      "name": "思想政治教育(师范类)",
+      "codes": [
+        "107"
+      ],
+      "min_score": 500,
+      "min_rank": 16355
+    },
+    {
+      "name": "数学与应用数学(师范)",
+      "codes": [
+        "004"
+      ],
+      "min_score": 516,
+      "min_rank": 157885
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "007",
+        "51A"
+      ],
+      "min_score": 527,
+      "min_rank": 144223
+    },
+    {
+      "name": "智能建造",
+      "codes": [
+        "504"
+      ],
+      "min_score": 496,
+      "min_rank": null
+    },
+    {
+      "name": "智能采矿工程",
+      "codes": [
+        "003",
+        "50G"
+      ],
+      "min_score": 514,
+      "min_rank": 160968
+    },
+    {
+      "name": "水利水电工程",
+      "codes": [
+        "001"
+      ],
+      "min_score": 521,
+      "min_rank": 151895
+    },
+    {
+      "name": "水务工程",
+      "codes": [
+        "05"
+      ],
+      "min_score": 497,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "02"
+      ],
+      "min_score": 545,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学(师范)",
+      "codes": [
+        "006"
+      ],
+      "min_score": 565,
+      "min_rank": 97094
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "106"
+      ],
+      "min_score": 505,
+      "min_rank": 14888
+    },
+    {
+      "name": "物理学(师范)",
+      "codes": [
+        "005"
+      ],
+      "min_score": 515,
+      "min_rank": 159111
+    },
+    {
+      "name": "特殊教育(师范类)",
+      "codes": [
+        "105"
+      ],
+      "min_score": 496,
+      "min_rank": 17613
+    },
+    {
+      "name": "环境生态工程",
+      "codes": [
+        "06"
+      ],
+      "min_score": 497,
+      "min_rank": null
+    },
+    {
+      "name": "电子科学与技术",
+      "codes": [
+        "03"
+      ],
+      "min_score": 519,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "04"
+      ],
+      "min_score": 533,
+      "min_rank": null
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "102"
+      ],
+      "min_score": 497,
+      "min_rank": 17120
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "002"
+      ],
+      "min_score": 527,
+      "min_rank": 145070
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

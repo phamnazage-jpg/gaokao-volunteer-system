@@ -1,0 +1,27 @@
+{
+  "name": "厦门海洋职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "机械设计与制造",
+      "codes": [
+        "503"
+      ],
+      "min_score": 496,
+      "min_rank": 181615
+    },
+    {
+      "name": "航海技术",
+      "codes": [
+        "509"
+      ],
+      "min_score": 503,
+      "min_rank": 173934
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

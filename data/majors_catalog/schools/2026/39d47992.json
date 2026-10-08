@@ -1,0 +1,479 @@
+{
+  "name": "山东第一医科大学",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 50,
+  "majors": [
+    {
+      "name": "中药学",
+      "codes": [
+        "3C",
+        "503"
+      ],
+      "min_score": 525,
+      "min_rank": 44472
+    },
+    {
+      "name": "临床医学",
+      "codes": [
+        "005",
+        "10",
+        "506",
+        "57B",
+        "7B"
+      ],
+      "min_score": 616,
+      "min_rank": 12999
+    },
+    {
+      "name": "临床医学(创新班)",
+      "codes": [
+        "7A"
+      ],
+      "min_score": null,
+      "min_rank": 16180
+    },
+    {
+      "name": "临床药学",
+      "codes": [
+        "3A"
+      ],
+      "min_score": null,
+      "min_rank": 133415
+    },
+    {
+      "name": "健康与医疗保障",
+      "codes": [
+        "18",
+        "6B"
+      ],
+      "min_score": 546,
+      "min_rank": 165702
+    },
+    {
+      "name": "公共事业管理",
+      "codes": [
+        "02",
+        "1G2",
+        "G2"
+      ],
+      "min_score": 554,
+      "min_rank": 135164
+    },
+    {
+      "name": "制药工程",
+      "codes": [
+        "010",
+        "06",
+        "511",
+        "5F1",
+        "Q1"
+      ],
+      "min_score": 563,
+      "min_rank": 47745
+    },
+    {
+      "name": "制药工程(地方专项计划)",
+      "codes": [
+        "Q2"
+      ],
+      "min_score": null,
+      "min_rank": 161798
+    },
+    {
+      "name": "医学信息工程",
+      "codes": [
+        "05",
+        "E3"
+      ],
+      "min_score": 567,
+      "min_rank": 135591
+    },
+    {
+      "name": "医学实验技术",
+      "codes": [
+        "003",
+        "16",
+        "55A"
+      ],
+      "min_score": 558,
+      "min_rank": 105749
+    },
+    {
+      "name": "医学影像学",
+      "codes": [
+        "8A"
+      ],
+      "min_score": null,
+      "min_rank": 63711
+    },
+    {
+      "name": "医学影像技术",
+      "codes": [
+        "006",
+        "508",
+        "8B"
+      ],
+      "min_score": 574,
+      "min_rank": 30179
+    },
+    {
+      "name": "医学检验技术",
+      "codes": [
+        "15",
+        "516",
+        "C2"
+      ],
+      "min_score": 566,
+      "min_rank": 33060
+    },
+    {
+      "name": "医疗保险",
+      "codes": [
+        "6A"
+      ],
+      "min_score": null,
+      "min_rank": 120392
+    },
+    {
+      "name": "医疗器械与装备工程",
+      "codes": [
+        "E1"
+      ],
+      "min_score": null,
+      "min_rank": 97139
+    },
+    {
+      "name": "卫生检验与检疫",
+      "codes": [
+        "009",
+        "514",
+        "C3"
+      ],
+      "min_score": 541,
+      "min_rank": 55601
+    },
+    {
+      "name": "口腔医学",
+      "codes": [
+        "A1"
+      ],
+      "min_score": null,
+      "min_rank": 56731
+    },
+    {
+      "name": "口腔医学技术",
+      "codes": [
+        "5A2",
+        "A2"
+      ],
+      "min_score": 548,
+      "min_rank": 104749
+    },
+    {
+      "name": "实验动物学",
+      "codes": [
+        "004"
+      ],
+      "min_score": 542,
+      "min_rank": 126127
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "013",
+        "K3"
+      ],
+      "min_score": 581,
+      "min_rank": 76484
+    },
+    {
+      "name": "康复治疗学",
+      "codes": [
+        "505"
+      ],
+      "min_score": 501,
+      "min_rank": 60842
+    },
+    {
+      "name": "康复治疗学(OT国际认证班)",
+      "codes": [
+        "008",
+        "17"
+      ],
+      "min_score": 557,
+      "min_rank": 117647
+    },
+    {
+      "name": "康复治疗学(地方专项计划)",
+      "codes": [
+        "B2"
+      ],
+      "min_score": null,
+      "min_rank": 190885
+    },
+    {
+      "name": "康复物理治疗",
+      "codes": [
+        "5B3",
+        "B3"
+      ],
+      "min_score": 533,
+      "min_rank": 142972
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "007",
+        "19",
+        "510",
+        "59A"
+      ],
+      "min_score": 552,
+      "min_rank": 73152
+    },
+    {
+      "name": "护理学(中外合作办学)",
+      "codes": [
+        "PY"
+      ],
+      "min_score": null,
+      "min_rank": 237640
+    },
+    {
+      "name": "护理学(地方专项计划)",
+      "codes": [
+        "9A"
+      ],
+      "min_score": null,
+      "min_rank": 187165
+    },
+    {
+      "name": "护理学(麻醉护理与重症监护方向)",
+      "codes": [
+        "507"
+      ],
+      "min_score": 492,
+      "min_rank": 67092
+    },
+    {
+      "name": "放射医学",
+      "codes": [
+        "2A"
+      ],
+      "min_score": null,
+      "min_rank": 65490
+    },
+    {
+      "name": "智能医学工程",
+      "codes": [
+        "20",
+        "E2"
+      ],
+      "min_score": 569,
+      "min_rank": 131300
+    },
+    {
+      "name": "智能影像工程",
+      "codes": [
+        "22",
+        "8C"
+      ],
+      "min_score": 571,
+      "min_rank": 119783
+    },
+    {
+      "name": "法医学",
+      "codes": [
+        "14",
+        "7D"
+      ],
+      "min_score": 591,
+      "min_rank": 87538
+    },
+    {
+      "name": "生物制药",
+      "codes": [
+        "08",
+        "512",
+        "PZ"
+      ],
+      "min_score": 565,
+      "min_rank": 53522
+    },
+    {
+      "name": "生物制药(地方专项计划)",
+      "codes": [
+        "Q0"
+      ],
+      "min_score": null,
+      "min_rank": 171061
+    },
+    {
+      "name": "生物医学工程",
+      "codes": [
+        "07",
+        "509",
+        "8D"
+      ],
+      "min_score": 571,
+      "min_rank": 50584
+    },
+    {
+      "name": "生物医学科学",
+      "codes": [
+        "002",
+        "09",
+        "4A",
+        "504",
+        "54A"
+      ],
+      "min_score": 567,
+      "min_rank": 61464
+    },
+    {
+      "name": "生物医药数据科学",
+      "codes": [
+        "21",
+        "5E8",
+        "E8"
+      ],
+      "min_score": 573,
+      "min_rank": 109403
+    },
+    {
+      "name": "生物技术",
+      "codes": [
+        "04"
+      ],
+      "min_score": 563,
+      "min_rank": null
+    },
+    {
+      "name": "生物技术(地方专项计划)",
+      "codes": [
+        "4B"
+      ],
+      "min_score": null,
+      "min_rank": 193070
+    },
+    {
+      "name": "眼视光医学",
+      "codes": [
+        "1A"
+      ],
+      "min_score": null,
+      "min_rank": 58360
+    },
+    {
+      "name": "眼视光学",
+      "codes": [
+        "1B"
+      ],
+      "min_score": null,
+      "min_rank": 126301
+    },
+    {
+      "name": "社会工作",
+      "codes": [
+        "01",
+        "G1"
+      ],
+      "min_score": 556,
+      "min_rank": 129380
+    },
+    {
+      "name": "精神医学(创新班)",
+      "codes": [
+        "012",
+        "K1"
+      ],
+      "min_score": 607,
+      "min_rank": 26818
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "011",
+        "101",
+        "H1"
+      ],
+      "min_score": 575,
+      "min_rank": 15146
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "001",
+        "12",
+        "3B",
+        "502"
+      ],
+      "min_score": 572,
+      "min_rank": 33401
+    },
+    {
+      "name": "药物制剂",
+      "codes": [
+        "13",
+        "F2"
+      ],
+      "min_score": 566,
+      "min_rank": 126055
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "513",
+        "E4"
+      ],
+      "min_score": 532,
+      "min_rank": 40632
+    },
+    {
+      "name": "运动康复",
+      "codes": [
+        "03",
+        "501"
+      ],
+      "min_score": 545,
+      "min_rank": 58987
+    },
+    {
+      "name": "预防医学",
+      "codes": [
+        "11",
+        "515",
+        "C1"
+      ],
+      "min_score": 558,
+      "min_rank": 78677
+    },
+    {
+      "name": "麻醉学",
+      "codes": [
+        "7C"
+      ],
+      "min_score": null,
+      "min_rank": 55161
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

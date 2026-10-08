@@ -1,0 +1,106 @@
+{
+  "name": "中国科学院大学",
+  "provinces": [
+    "北京",
+    "山东",
+    "山西",
+    "广东",
+    "江苏",
+    "河北",
+    "浙江",
+    "湖北",
+    "湖南",
+    "福建",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 9,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "001",
+        "04",
+        "0U",
+        "50D"
+      ],
+      "min_score": 697,
+      "min_rank": 174
+    },
+    {
+      "name": "化学",
+      "codes": [
+        "0N"
+      ],
+      "min_score": null,
+      "min_rank": 410
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "01",
+        "0J",
+        "501"
+      ],
+      "min_score": 687,
+      "min_rank": 389
+    },
+    {
+      "name": "物理学",
+      "codes": [
+        "02",
+        "0L",
+        "502"
+      ],
+      "min_score": 687,
+      "min_rank": 400
+    },
+    {
+      "name": "生物科学",
+      "codes": [
+        "0Q"
+      ],
+      "min_score": null,
+      "min_rank": 298
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "03"
+      ],
+      "min_score": 689,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息工程(集成电路方向)",
+      "codes": [
+        "0S",
+        "50C"
+      ],
+      "min_score": 678,
+      "min_rank": 371
+    },
+    {
+      "name": "航空航天工程",
+      "codes": [
+        "06",
+        "0Y"
+      ],
+      "min_score": 687,
+      "min_rank": 402
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "002",
+        "05",
+        "0W",
+        "50E"
+      ],
+      "min_score": 694,
+      "min_rank": 307
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

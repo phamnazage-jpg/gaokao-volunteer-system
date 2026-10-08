@@ -1,0 +1,580 @@
+{
+  "name": "潍坊学院",
+  "provinces": [
+    "上海",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 62,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "62"
+      ],
+      "min_score": null,
+      "min_rank": 188262
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "20",
+        "38",
+        "504"
+      ],
+      "min_score": 553,
+      "min_rank": 54401
+    },
+    {
+      "name": "供应链管理",
+      "codes": [
+        "005",
+        "42",
+        "503"
+      ],
+      "min_score": 563,
+      "min_rank": 94250
+    },
+    {
+      "name": "储能科学与工程",
+      "codes": [
+        "009",
+        "10",
+        "511",
+        "64"
+      ],
+      "min_score": 555,
+      "min_rank": 64868
+    },
+    {
+      "name": "光电信息科学与工程",
+      "codes": [
+        "06"
+      ],
+      "min_score": null,
+      "min_rank": 197481
+    },
+    {
+      "name": "光电信息科学与工程(量子科技创新实验班)",
+      "codes": [
+        "68"
+      ],
+      "min_score": null,
+      "min_rank": 171159
+    },
+    {
+      "name": "农业机械化及其自动化",
+      "codes": [
+        "21",
+        "517"
+      ],
+      "min_score": 478,
+      "min_rank": 78948
+    },
+    {
+      "name": "制药工程",
+      "codes": [
+        "14",
+        "514"
+      ],
+      "min_score": 469,
+      "min_rank": 86418
+    },
+    {
+      "name": "化学",
+      "codes": [
+        "04"
+      ],
+      "min_score": 529,
+      "min_rank": null
+    },
+    {
+      "name": "化学(师范类)",
+      "codes": [
+        "10",
+        "506"
+      ],
+      "min_score": 471,
+      "min_rank": 85229
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "11",
+        "14",
+        "515"
+      ],
+      "min_score": 535,
+      "min_rank": 82369
+    },
+    {
+      "name": "历史学(师范类)",
+      "codes": [
+        "47"
+      ],
+      "min_score": null,
+      "min_rank": 145625
+    },
+    {
+      "name": "园林",
+      "codes": [
+        "18",
+        "521"
+      ],
+      "min_score": 512,
+      "min_rank": 101946
+    },
+    {
+      "name": "国际新闻与传播",
+      "codes": [
+        "92"
+      ],
+      "min_score": null,
+      "min_rank": 175454
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "40"
+      ],
+      "min_score": null,
+      "min_rank": 161316
+    },
+    {
+      "name": "土木、水利与交通工程",
+      "codes": [
+        "96"
+      ],
+      "min_score": null,
+      "min_rank": 245936
+    },
+    {
+      "name": "学前教育(师范类)",
+      "codes": [
+        "106",
+        "55"
+      ],
+      "min_score": 482,
+      "min_rank": 22015
+    },
+    {
+      "name": "小学教育(师范类)",
+      "codes": [
+        "102",
+        "152",
+        "52"
+      ],
+      "min_score": 503,
+      "min_rank": 16947
+    },
+    {
+      "name": "工业设计",
+      "codes": [
+        "08",
+        "23",
+        "509"
+      ],
+      "min_score": 547,
+      "min_rank": 77942
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "19",
+        "32",
+        "502"
+      ],
+      "min_score": 522,
+      "min_rank": 95663
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "104",
+        "54"
+      ],
+      "min_score": 497,
+      "min_rank": 17261
+    },
+    {
+      "name": "应用统计学",
+      "codes": [
+        "002",
+        "03",
+        "06"
+      ],
+      "min_score": 548,
+      "min_rank": 143221
+    },
+    {
+      "name": "建筑学",
+      "codes": [
+        "31",
+        "501"
+      ],
+      "min_score": 456,
+      "min_rank": 98920
+    },
+    {
+      "name": "思想政治教育(师范类)",
+      "codes": [
+        "109",
+        "43"
+      ],
+      "min_score": 510,
+      "min_rank": 13711
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "67"
+      ],
+      "min_score": null,
+      "min_rank": 205166
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "91"
+      ],
+      "min_score": null,
+      "min_rank": 228323
+    },
+    {
+      "name": "数学与应用数学(师范)",
+      "codes": [
+        "001"
+      ],
+      "min_score": 525,
+      "min_rank": 147116
+    },
+    {
+      "name": "数学与应用数学(师范类)",
+      "codes": [
+        "01"
+      ],
+      "min_score": null,
+      "min_rank": 222731
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "93"
+      ],
+      "min_score": null,
+      "min_rank": 194636
+    },
+    {
+      "name": "数据计算及应用",
+      "codes": [
+        "011",
+        "97"
+      ],
+      "min_score": 523,
+      "min_rank": 149449
+    },
+    {
+      "name": "新能源汽车工程",
+      "codes": [
+        "98"
+      ],
+      "min_score": null,
+      "min_rank": 199926
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "105",
+        "48"
+      ],
+      "min_score": 484,
+      "min_rank": 21211
+    },
+    {
+      "name": "日语",
+      "codes": [
+        "34"
+      ],
+      "min_score": null,
+      "min_rank": 191532
+    },
+    {
+      "name": "智慧农业",
+      "codes": [
+        "008",
+        "17",
+        "520",
+        "63"
+      ],
+      "min_score": 523,
+      "min_rank": 99517
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "508",
+        "90"
+      ],
+      "min_score": 497,
+      "min_rank": 63305
+    },
+    {
+      "name": "智能制造工程(潍柴产业学院)",
+      "codes": [
+        "66"
+      ],
+      "min_score": null,
+      "min_rank": 160982
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "12",
+        "25",
+        "513"
+      ],
+      "min_score": 560,
+      "min_rank": 58076
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "07",
+        "507",
+        "70"
+      ],
+      "min_score": 564,
+      "min_rank": 48089
+    },
+    {
+      "name": "机械设计制造及其自动化(潍柴产业学院)",
+      "codes": [
+        "20"
+      ],
+      "min_score": null,
+      "min_rank": 150062
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "101",
+        "50"
+      ],
+      "min_score": 519,
+      "min_rank": 11516
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "006",
+        "01",
+        "108",
+        "45"
+      ],
+      "min_score": 576,
+      "min_rank": 10513
+    },
+    {
+      "name": "物理学",
+      "codes": [
+        "03"
+      ],
+      "min_score": 533,
+      "min_rank": null
+    },
+    {
+      "name": "物理学(师范)",
+      "codes": [
+        "003"
+      ],
+      "min_score": 519,
+      "min_rank": 154402
+    },
+    {
+      "name": "物理学(师范类)",
+      "codes": [
+        "04"
+      ],
+      "min_score": null,
+      "min_rank": 238310
+    },
+    {
+      "name": "特殊教育(师范类)",
+      "codes": [
+        "107",
+        "56"
+      ],
+      "min_score": 487,
+      "min_rank": 20175
+    },
+    {
+      "name": "环境工程",
+      "codes": [
+        "13",
+        "15",
+        "516"
+      ],
+      "min_score": 516,
+      "min_rank": 97126
+    },
+    {
+      "name": "生物科学",
+      "codes": [
+        "05"
+      ],
+      "min_score": 536,
+      "min_rank": null
+    },
+    {
+      "name": "生物科学(师范类)",
+      "codes": [
+        "15",
+        "505"
+      ],
+      "min_score": 471,
+      "min_rank": 85228
+    },
+    {
+      "name": "电子信息材料",
+      "codes": [
+        "007",
+        "09",
+        "510",
+        "61"
+      ],
+      "min_score": 547,
+      "min_rank": 69409
+    },
+    {
+      "name": "电子科学与技术",
+      "codes": [
+        "05"
+      ],
+      "min_score": null,
+      "min_rank": 185538
+    },
+    {
+      "name": "种子科学与工程",
+      "codes": [
+        "19",
+        "518"
+      ],
+      "min_score": 458,
+      "min_rank": 96631
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "24"
+      ],
+      "min_score": null,
+      "min_rank": 169118
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "02"
+      ],
+      "min_score": 555,
+      "min_rank": null
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "103",
+        "133",
+        "33"
+      ],
+      "min_score": 501,
+      "min_rank": 16083
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "13",
+        "26",
+        "512"
+      ],
+      "min_score": 568,
+      "min_rank": 38587
+    },
+    {
+      "name": "计算机科学与技术(图灵创新实验班)",
+      "codes": [
+        "69"
+      ],
+      "min_score": null,
+      "min_rank": 148224
+    },
+    {
+      "name": "设施农业科学与工程",
+      "codes": [
+        "004",
+        "17",
+        "519"
+      ],
+      "min_score": 521,
+      "min_rank": 101551
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "010",
+        "595",
+        "95"
+      ],
+      "min_score": 533,
+      "min_rank": 136794
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "09",
+        "11"
+      ],
+      "min_score": 559,
+      "min_rank": 180009
+    },
+    {
+      "name": "金融科技",
+      "codes": [
+        "65"
+      ],
+      "min_score": null,
+      "min_rank": 232121
+    },
+    {
+      "name": "金融科技(中外合作办学)",
+      "codes": [
+        "57"
+      ],
+      "min_score": null,
+      "min_rank": 352658
+    },
+    {
+      "name": "食品营养与健康",
+      "codes": [
+        "16",
+        "522",
+        "99"
+      ],
+      "min_score": 524,
+      "min_rank": 100455
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

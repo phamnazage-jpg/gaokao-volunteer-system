@@ -1,0 +1,59 @@
+{
+  "name": "南京科技职业学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 6,
+  "majors": [
+    {
+      "name": "工业机器人技术",
+      "codes": [
+        "506"
+      ],
+      "min_score": 494,
+      "min_rank": 184391
+    },
+    {
+      "name": "无人机应用技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 507,
+      "min_rank": 168728
+    },
+    {
+      "name": "机电一体化技术",
+      "codes": [
+        "505"
+      ],
+      "min_score": 501,
+      "min_rank": 176606
+    },
+    {
+      "name": "环境监测技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "509"
+      ],
+      "min_score": 498,
+      "min_rank": 180256
+    },
+    {
+      "name": "软件技术",
+      "codes": [
+        "507"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,92 @@
+{
+  "name": "新疆昆仑科技学院",
+  "provinces": [
+    "山东",
+    "河北"
+  ],
+  "major_count": 9,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "02",
+        "06"
+      ],
+      "min_score": 443,
+      "min_rank": 347906
+    },
+    {
+      "name": "低空技术与工程",
+      "codes": [
+        "08",
+        "11"
+      ],
+      "min_score": 445,
+      "min_rank": 350734
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "04"
+      ],
+      "min_score": null,
+      "min_rank": 348647
+    },
+    {
+      "name": "无人驾驶航空器系统工程",
+      "codes": [
+        "07",
+        "09"
+      ],
+      "min_score": 458,
+      "min_rank": 353526
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "01",
+        "03",
+        "09"
+      ],
+      "min_score": 489,
+      "min_rank": 274279
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "03",
+        "05"
+      ],
+      "min_score": 451,
+      "min_rank": 353600
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "04",
+        "05"
+      ],
+      "min_score": 445,
+      "min_rank": 353620
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "01"
+      ],
+      "min_score": null,
+      "min_rank": 352464
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "02",
+        "06"
+      ],
+      "min_score": 487,
+      "min_rank": 281758
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

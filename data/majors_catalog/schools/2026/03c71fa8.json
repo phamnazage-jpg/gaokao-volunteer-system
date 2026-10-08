@@ -1,0 +1,131 @@
+{
+  "name": "广州民航职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 15,
+  "majors": [
+    {
+      "name": "会展策划与管理(航空会展与酒店管理)",
+      "codes": [
+        "505"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "低空智联网技术",
+      "codes": [
+        "517"
+      ],
+      "min_score": 494,
+      "min_rank": 184232
+    },
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "510"
+      ],
+      "min_score": 520,
+      "min_rank": 153648
+    },
+    {
+      "name": "无人机应用技术",
+      "codes": [
+        "518"
+      ],
+      "min_score": 505,
+      "min_rank": 171093
+    },
+    {
+      "name": "民航安全技术管理(民航旅客安全检查)",
+      "codes": [
+        "511"
+      ],
+      "min_score": 524,
+      "min_rank": 149014
+    },
+    {
+      "name": "民航空中安全保卫",
+      "codes": [
+        "506"
+      ],
+      "min_score": 500,
+      "min_rank": 178028
+    },
+    {
+      "name": "民航运输服务",
+      "codes": [
+        "507"
+      ],
+      "min_score": 528,
+      "min_rank": 143041
+    },
+    {
+      "name": "民航通信技术",
+      "codes": [
+        "514"
+      ],
+      "min_score": 503,
+      "min_rank": 173595
+    },
+    {
+      "name": "物联网应用技术",
+      "codes": [
+        "516"
+      ],
+      "min_score": 496,
+      "min_rank": 181775
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "508"
+      ],
+      "min_score": 512,
+      "min_rank": 163749
+    },
+    {
+      "name": "空中乘务(中外合作办学)",
+      "codes": [
+        "522"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "航空发动机维修技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "航空物流管理",
+      "codes": [
+        "509"
+      ],
+      "min_score": 518,
+      "min_rank": 156472
+    },
+    {
+      "name": "飞机机电设备维修",
+      "codes": [
+        "501"
+      ],
+      "min_score": 506,
+      "min_rank": 170335
+    },
+    {
+      "name": "飞机部件修理",
+      "codes": [
+        "502"
+      ],
+      "min_score": 506,
+      "min_rank": 170850
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

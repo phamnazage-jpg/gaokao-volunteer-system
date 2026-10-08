@@ -1,0 +1,323 @@
+{
+  "name": "荆楚理工学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆"
+  ],
+  "major_count": 35,
+  "majors": [
+    {
+      "name": "临床医学",
+      "codes": [
+        "512"
+      ],
+      "min_score": 526,
+      "min_rank": 43799
+    },
+    {
+      "name": "光电信息材料与器件",
+      "codes": [
+        "523"
+      ],
+      "min_score": 495,
+      "min_rank": 65051
+    },
+    {
+      "name": "制药工程",
+      "codes": [
+        "06",
+        "50J",
+        "520"
+      ],
+      "min_score": 523,
+      "min_rank": 82127
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "002",
+        "0H",
+        "50H",
+        "517"
+      ],
+      "min_score": 530,
+      "min_rank": 81901
+    },
+    {
+      "name": "印刷工程",
+      "codes": [
+        "0E",
+        "522"
+      ],
+      "min_score": 461,
+      "min_rank": 93851
+    },
+    {
+      "name": "口腔医学",
+      "codes": [
+        "50U",
+        "519"
+      ],
+      "min_score": 560,
+      "min_rank": 33056
+    },
+    {
+      "name": "商务英语",
+      "codes": [
+        "105"
+      ],
+      "min_score": 490,
+      "min_rank": 19412
+    },
+    {
+      "name": "园艺",
+      "codes": [
+        "08",
+        "516"
+      ],
+      "min_score": 509,
+      "min_rank": 98537
+    },
+    {
+      "name": "复合材料与工程",
+      "codes": [
+        "515"
+      ],
+      "min_score": 474,
+      "min_rank": 82072
+    },
+    {
+      "name": "广播电视编导",
+      "codes": [
+        "004",
+        "104"
+      ],
+      "min_score": 560,
+      "min_rank": 23576
+    },
+    {
+      "name": "应用物理学",
+      "codes": [
+        "001",
+        "03",
+        "502"
+      ],
+      "min_score": 526,
+      "min_rank": 80217
+    },
+    {
+      "name": "数字人文",
+      "codes": [
+        "101"
+      ],
+      "min_score": 498,
+      "min_rank": 16923
+    },
+    {
+      "name": "数字媒体技术(中外合作办学)",
+      "codes": [
+        "005",
+        "525"
+      ],
+      "min_score": 504,
+      "min_rank": 98350
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "501"
+      ],
+      "min_score": 479,
+      "min_rank": 78240
+    },
+    {
+      "name": "数学与应用数学(师范类)",
+      "codes": [
+        "505"
+      ],
+      "min_score": 486,
+      "min_rank": 72186
+    },
+    {
+      "name": "新能源材料与器件",
+      "codes": [
+        "03"
+      ],
+      "min_score": 529,
+      "min_rank": null
+    },
+    {
+      "name": "新能源科学与工程",
+      "codes": [
+        "514"
+      ],
+      "min_score": 512,
+      "min_rank": 52659
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "506"
+      ],
+      "min_score": 506,
+      "min_rank": 57112
+    },
+    {
+      "name": "智能科学与技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 498,
+      "min_rank": 63094
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "05",
+        "503"
+      ],
+      "min_score": 554,
+      "min_rank": 59202
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "510"
+      ],
+      "min_score": 513,
+      "min_rank": 52056
+    },
+    {
+      "name": "材料成型及控制工程",
+      "codes": [
+        "507"
+      ],
+      "min_score": 483,
+      "min_rank": 74993
+    },
+    {
+      "name": "植物科学与技术",
+      "codes": [
+        "0P",
+        "50P",
+        "513"
+      ],
+      "min_score": 502,
+      "min_rank": 96541
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "103"
+      ],
+      "min_score": 518,
+      "min_rank": 11935
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "508"
+      ],
+      "min_score": 492,
+      "min_rank": 67067
+    },
+    {
+      "name": "生物工程",
+      "codes": [
+        "518"
+      ],
+      "min_score": 463,
+      "min_rank": 92072
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "04",
+        "521"
+      ],
+      "min_score": 561,
+      "min_rank": 41289
+    },
+    {
+      "name": "科学教育",
+      "codes": [
+        "02"
+      ],
+      "min_score": 505,
+      "min_rank": null
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "12"
+      ],
+      "min_score": null,
+      "min_rank": 177868
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "01"
+      ],
+      "min_score": 539,
+      "min_rank": null
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "102",
+        "18"
+      ],
+      "min_score": 503,
+      "min_rank": 15499
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "511"
+      ],
+      "min_score": 509,
+      "min_rank": 55229
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "15"
+      ],
+      "min_score": null,
+      "min_rank": 160175
+    },
+    {
+      "name": "飞行器制造工程",
+      "codes": [
+        "07",
+        "508",
+        "509"
+      ],
+      "min_score": 548,
+      "min_rank": 60682
+    },
+    {
+      "name": "食品科学与工程",
+      "codes": [
+        "524"
+      ],
+      "min_score": 471,
+      "min_rank": 85111
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

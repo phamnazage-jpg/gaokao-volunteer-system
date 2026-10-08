@@ -1,0 +1,90 @@
+{
+  "name": "湖南交通工程学院",
+  "provinces": [
+    "山东",
+    "山西",
+    "广东",
+    "湖北",
+    "福建",
+    "贵州"
+  ],
+  "major_count": 9,
+  "majors": [
+    {
+      "name": "交通工程",
+      "codes": [
+        "19"
+      ],
+      "min_score": null,
+      "min_rank": 322879
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "503"
+      ],
+      "min_score": 410,
+      "min_rank": 143362
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "505"
+      ],
+      "min_score": 436,
+      "min_rank": 119075
+    },
+    {
+      "name": "智能医学工程",
+      "codes": [
+        "504"
+      ],
+      "min_score": 407,
+      "min_rank": 146244
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "05",
+        "501"
+      ],
+      "min_score": 439,
+      "min_rank": 115793
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "502"
+      ],
+      "min_score": 443,
+      "min_rank": 112100
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "102",
+        "24"
+      ],
+      "min_score": 447,
+      "min_rank": 34510
+    },
+    {
+      "name": "轨道交通信号与控制",
+      "codes": [
+        "12"
+      ],
+      "min_score": null,
+      "min_rank": 303424
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "506"
+      ],
+      "min_score": 418,
+      "min_rank": 136358
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

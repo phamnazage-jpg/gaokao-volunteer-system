@@ -1,0 +1,83 @@
+{
+  "name": "上海东海职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 9,
+  "majors": [
+    {
+      "name": "关务与外贸服务(高本贯通)",
+      "codes": [
+        "508"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "503"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "大数据与会计(高本贯通)",
+      "codes": [
+        "504"
+      ],
+      "min_score": 504,
+      "min_rank": 172496
+    },
+    {
+      "name": "广播影视节目制作(高本贯通)",
+      "codes": [
+        "534"
+      ],
+      "min_score": 501,
+      "min_rank": 176525
+    },
+    {
+      "name": "护理(高本贯通)",
+      "codes": [
+        "519"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "汽车检测与维修技术(高本贯通)",
+      "codes": [
+        "517"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "电子商务(高本贯通)",
+      "codes": [
+        "510"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "计算机应用技术(高本贯通)",
+      "codes": [
+        "526"
+      ],
+      "min_score": 497,
+      "min_rank": 181118
+    },
+    {
+      "name": "财税大数据应用(高本贯通)",
+      "codes": [
+        "506"
+      ],
+      "min_score": 508,
+      "min_rank": 168441
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

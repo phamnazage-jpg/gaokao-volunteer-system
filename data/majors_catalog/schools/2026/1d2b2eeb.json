@@ -1,0 +1,27 @@
+{
+  "name": "合肥幼儿师范高等专科学校",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "学前教育(师范)",
+      "codes": [
+        "501"
+      ],
+      "min_score": 505,
+      "min_rank": 172097
+    },
+    {
+      "name": "特殊教育(师范)",
+      "codes": [
+        "502"
+      ],
+      "min_score": 503,
+      "min_rank": 174647
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

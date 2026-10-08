@@ -1,0 +1,73 @@
+{
+  "name": "云南工商学院",
+  "provinces": [
+    "山西",
+    "广西",
+    "江苏",
+    "浙江",
+    "海南",
+    "湖北",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 6,
+  "majors": [
+    {
+      "name": "会计学",
+      "codes": [
+        "002",
+        "102",
+        "501",
+        "504"
+      ],
+      "min_score": 535,
+      "min_rank": 102223
+    },
+    {
+      "name": "小学教育",
+      "codes": [
+        "10A"
+      ],
+      "min_score": 454,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "003",
+        "101",
+        "108"
+      ],
+      "min_score": 537,
+      "min_rank": 24651
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "004",
+        "50K"
+      ],
+      "min_score": 498,
+      "min_rank": 179475
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "50R"
+      ],
+      "min_score": 454,
+      "min_rank": null
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "001"
+      ],
+      "min_score": 534,
+      "min_rank": 136373
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,52 @@
+{
+  "name": "贵州大学(中外合作)",
+  "provinces": [
+    "重庆"
+  ],
+  "major_count": 5,
+  "majors": [
+    {
+      "name": "信息管理与信息系统(中外合作办学)",
+      "codes": [
+        "5Z7"
+      ],
+      "min_score": 549,
+      "min_rank": null
+    },
+    {
+      "name": "化学工程与工艺(中外合作办学)",
+      "codes": [
+        "5Z5"
+      ],
+      "min_score": 540,
+      "min_rank": null
+    },
+    {
+      "name": "旅游管理(中外合作办学)",
+      "codes": [
+        "106",
+        "507"
+      ],
+      "min_score": 544,
+      "min_rank": null
+    },
+    {
+      "name": "机械设计制造及其自动化(中外合作办学)",
+      "codes": [
+        "5Z4"
+      ],
+      "min_score": 573,
+      "min_rank": null
+    },
+    {
+      "name": "环境科学(中外合作办学)",
+      "codes": [
+        "5Z6"
+      ],
+      "min_score": 537,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

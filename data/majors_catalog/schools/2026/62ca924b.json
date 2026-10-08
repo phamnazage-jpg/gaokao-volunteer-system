@@ -1,0 +1,27 @@
+{
+  "name": "成都艺术职业大学",
+  "provinces": [
+    "河北"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "大数据与财务管理",
+      "codes": [
+        "01"
+      ],
+      "min_score": 510,
+      "min_rank": null
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "02"
+      ],
+      "min_score": 481,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

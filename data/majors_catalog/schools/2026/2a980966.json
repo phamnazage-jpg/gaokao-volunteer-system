@@ -1,0 +1,154 @@
+{
+  "name": "荆州学院",
+  "provinces": [
+    "山东",
+    "广西",
+    "河北",
+    "海南",
+    "湖北",
+    "湖南",
+    "贵州"
+  ],
+  "major_count": 16,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "15"
+      ],
+      "min_score": 488,
+      "min_rank": null
+    },
+    {
+      "name": "医学检验技术",
+      "codes": [
+        "12",
+        "19"
+      ],
+      "min_score": 485,
+      "min_rank": 314094
+    },
+    {
+      "name": "小学教育",
+      "codes": [
+        "01"
+      ],
+      "min_score": 510,
+      "min_rank": null
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "03",
+        "101"
+      ],
+      "min_score": 511,
+      "min_rank": 28043
+    },
+    {
+      "name": "康复工程",
+      "codes": [
+        "18"
+      ],
+      "min_score": 483,
+      "min_rank": null
+    },
+    {
+      "name": "康复治疗学",
+      "codes": [
+        "11"
+      ],
+      "min_score": null,
+      "min_rank": 292199
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "10",
+        "20"
+      ],
+      "min_score": 485,
+      "min_rank": 293103
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "11",
+        "501"
+      ],
+      "min_score": 477,
+      "min_rank": 125156
+    },
+    {
+      "name": "新能源科学与工程",
+      "codes": [
+        "14"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "13"
+      ],
+      "min_score": 487,
+      "min_rank": null
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "12",
+        "502"
+      ],
+      "min_score": 489,
+      "min_rank": 108592
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "503"
+      ],
+      "min_score": 434,
+      "min_rank": 121051
+    },
+    {
+      "name": "石油工程",
+      "codes": [
+        "14",
+        "17"
+      ],
+      "min_score": 486,
+      "min_rank": 291443
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "02",
+        "29"
+      ],
+      "min_score": 511,
+      "min_rank": 231526
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "16"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "04",
+        "102",
+        "27"
+      ],
+      "min_score": 514,
+      "min_rank": 29899
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

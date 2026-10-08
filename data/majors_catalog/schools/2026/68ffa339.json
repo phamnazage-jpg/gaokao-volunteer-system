@@ -1,0 +1,117 @@
+{
+  "name": "山西电子科技学院",
+  "provinces": [
+    "山东",
+    "山西",
+    "广东",
+    "河北",
+    "湖北",
+    "重庆"
+  ],
+  "major_count": 12,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "02",
+        "504"
+      ],
+      "min_score": 540,
+      "min_rank": null
+    },
+    {
+      "name": "光电信息科学与工程",
+      "codes": [
+        "506"
+      ],
+      "min_score": 504,
+      "min_rank": null
+    },
+    {
+      "name": "微电子科学与工程",
+      "codes": [
+        "505"
+      ],
+      "min_score": 504,
+      "min_rank": null
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "05",
+        "511"
+      ],
+      "min_score": 537,
+      "min_rank": null
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "01"
+      ],
+      "min_score": 541,
+      "min_rank": null
+    },
+    {
+      "name": "智能科学与技术",
+      "codes": [
+        "04"
+      ],
+      "min_score": 534,
+      "min_rank": null
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "513"
+      ],
+      "min_score": 505,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "01",
+        "501"
+      ],
+      "min_score": 511,
+      "min_rank": 115636
+    },
+    {
+      "name": "网络工程",
+      "codes": [
+        "03"
+      ],
+      "min_score": 538,
+      "min_rank": null
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "12",
+        "512"
+      ],
+      "min_score": 509,
+      "min_rank": 136619
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "08",
+        "508"
+      ],
+      "min_score": 509,
+      "min_rank": 181673
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "503"
+      ],
+      "min_score": 504,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

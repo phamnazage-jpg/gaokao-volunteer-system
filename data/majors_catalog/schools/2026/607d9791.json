@@ -1,0 +1,59 @@
+{
+  "name": "陕西警察学院",
+  "provinces": [
+    "山东",
+    "广西",
+    "重庆"
+  ],
+  "major_count": 5,
+  "majors": [
+    {
+      "name": "应急管理",
+      "codes": [
+        "5C4",
+        "C4"
+      ],
+      "min_score": 524,
+      "min_rank": 236416
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "100",
+        "501",
+        "C1"
+      ],
+      "min_score": 535,
+      "min_rank": 109139
+    },
+    {
+      "name": "海外安全管理",
+      "codes": [
+        "1C5",
+        "C5"
+      ],
+      "min_score": 523,
+      "min_rank": 123680
+    },
+    {
+      "name": "监狱学",
+      "codes": [
+        "102",
+        "503"
+      ],
+      "min_score": 544,
+      "min_rank": null
+    },
+    {
+      "name": "网络空间安全",
+      "codes": [
+        "5C3",
+        "C3"
+      ],
+      "min_score": 529,
+      "min_rank": 125190
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

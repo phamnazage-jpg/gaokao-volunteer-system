@@ -1,0 +1,51 @@
+{
+  "name": "上海农林职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 5,
+  "majors": [
+    {
+      "name": "农业生物技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "农产品加工与质量检测(高本贯通)",
+      "codes": [
+        "508"
+      ],
+      "min_score": 511,
+      "min_rank": 164389
+    },
+    {
+      "name": "动物医学",
+      "codes": [
+        "505"
+      ],
+      "min_score": 528,
+      "min_rank": 143830
+    },
+    {
+      "name": "宠物养护与驯导",
+      "codes": [
+        "504"
+      ],
+      "min_score": 512,
+      "min_rank": 163666
+    },
+    {
+      "name": "软件技术(高本贯通)",
+      "codes": [
+        "513"
+      ],
+      "min_score": 516,
+      "min_rank": 158034
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

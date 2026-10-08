@@ -1,0 +1,24 @@
+{
+  "name": "鲁迅美术学院",
+  "provinces": [
+    "山东",
+    "河北",
+    "浙江"
+  ],
+  "major_count": 1,
+  "majors": [
+    {
+      "name": "艺术管理",
+      "codes": [
+        "01",
+        "02",
+        "023",
+        "25"
+      ],
+      "min_score": 568,
+      "min_rank": 92365
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

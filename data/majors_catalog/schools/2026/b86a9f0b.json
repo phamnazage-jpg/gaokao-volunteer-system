@@ -1,0 +1,213 @@
+{
+  "name": "西安建筑科技大学华清学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "黑龙江"
+  ],
+  "major_count": 22,
+  "majors": [
+    {
+      "name": "会计学",
+      "codes": [
+        "05",
+        "41"
+      ],
+      "min_score": 521,
+      "min_rank": 214233
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "10",
+        "19"
+      ],
+      "min_score": 480,
+      "min_rank": 321658
+    },
+    {
+      "name": "城乡规划",
+      "codes": [
+        "006",
+        "04",
+        "15",
+        "38"
+      ],
+      "min_score": 538,
+      "min_rank": 130554
+    },
+    {
+      "name": "城市地下空间工程",
+      "codes": [
+        "13"
+      ],
+      "min_score": 478,
+      "min_rank": null
+    },
+    {
+      "name": "大数据管理与应用",
+      "codes": [
+        "18"
+      ],
+      "min_score": 487,
+      "min_rank": null
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "17",
+        "28"
+      ],
+      "min_score": 475,
+      "min_rank": 291752
+    },
+    {
+      "name": "建筑学",
+      "codes": [
+        "14",
+        "37"
+      ],
+      "min_score": 476,
+      "min_rank": 232148
+    },
+    {
+      "name": "建筑环境与能源应用工程",
+      "codes": [
+        "003",
+        "11"
+      ],
+      "min_score": 494,
+      "min_rank": 183726
+    },
+    {
+      "name": "建筑电气与智能化",
+      "codes": [
+        "12"
+      ],
+      "min_score": 484,
+      "min_rank": null
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "27"
+      ],
+      "min_score": null,
+      "min_rank": 309413
+    },
+    {
+      "name": "新能源材料与器件",
+      "codes": [
+        "07"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "18"
+      ],
+      "min_score": null,
+      "min_rank": 294222
+    },
+    {
+      "name": "智能建造",
+      "codes": [
+        "23"
+      ],
+      "min_score": null,
+      "min_rank": 317705
+    },
+    {
+      "name": "材料科学与工程",
+      "codes": [
+        "06",
+        "25"
+      ],
+      "min_score": 491,
+      "min_rank": 284112
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "02",
+        "42"
+      ],
+      "min_score": 523,
+      "min_rank": 218026
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "08"
+      ],
+      "min_score": 506,
+      "min_rank": null
+    },
+    {
+      "name": "经济学",
+      "codes": [
+        "01",
+        "40"
+      ],
+      "min_score": 514,
+      "min_rank": 243173
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "002"
+      ],
+      "min_score": 507,
+      "min_rank": 168597
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "03"
+      ],
+      "min_score": 517,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "001",
+        "10"
+      ],
+      "min_score": 502,
+      "min_rank": 174994
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "09",
+        "11"
+      ],
+      "min_score": 495,
+      "min_rank": 296127
+    },
+    {
+      "name": "风景园林",
+      "codes": [
+        "007",
+        "16"
+      ],
+      "min_score": 531,
+      "min_rank": 139073
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

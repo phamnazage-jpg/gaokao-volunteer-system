@@ -1,0 +1,122 @@
+{
+  "name": "湖北工程学院新技术学院",
+  "provinces": [
+    "安徽",
+    "山西",
+    "广西",
+    "河北",
+    "湖北",
+    "湖南",
+    "福建"
+  ],
+  "major_count": 13,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "16"
+      ],
+      "min_score": 498,
+      "min_rank": null
+    },
+    {
+      "name": "工程造价",
+      "codes": [
+        "20"
+      ],
+      "min_score": 488,
+      "min_rank": null
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "15"
+      ],
+      "min_score": 501,
+      "min_rank": null
+    },
+    {
+      "name": "智能科学与技术",
+      "codes": [
+        "19"
+      ],
+      "min_score": 493,
+      "min_rank": null
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "14"
+      ],
+      "min_score": 503,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "03",
+        "13"
+      ],
+      "min_score": 526,
+      "min_rank": null
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "02"
+      ],
+      "min_score": 538,
+      "min_rank": null
+    },
+    {
+      "name": "经济学",
+      "codes": [
+        "01"
+      ],
+      "min_score": 521,
+      "min_rank": null
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "17"
+      ],
+      "min_score": 498,
+      "min_rank": null
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "04"
+      ],
+      "min_score": 516,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "18"
+      ],
+      "min_score": 498,
+      "min_rank": null
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "05"
+      ],
+      "min_score": 524,
+      "min_rank": null
+    },
+    {
+      "name": "金融科技",
+      "codes": [
+        "12"
+      ],
+      "min_score": 478,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

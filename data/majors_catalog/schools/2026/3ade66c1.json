@@ -1,0 +1,217 @@
+{
+  "name": "石家庄铁道大学四方学院",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 21,
+  "majors": [
+    {
+      "name": "交通工程",
+      "codes": [
+        "15",
+        "18"
+      ],
+      "min_score": 497,
+      "min_rank": 227750
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "005",
+        "05",
+        "120",
+        "20",
+        "23"
+      ],
+      "min_score": 554,
+      "min_rank": 110391
+    },
+    {
+      "name": "信息管理与信息系统",
+      "codes": [
+        "19"
+      ],
+      "min_score": 499,
+      "min_rank": null
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "003",
+        "12",
+        "15",
+        "512"
+      ],
+      "min_score": 494,
+      "min_rank": 275914
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "004",
+        "17",
+        "20",
+        "517"
+      ],
+      "min_score": 503,
+      "min_rank": 173549
+    },
+    {
+      "name": "工程造价",
+      "codes": [
+        "18",
+        "21"
+      ],
+      "min_score": 491,
+      "min_rank": 268858
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "04",
+        "22"
+      ],
+      "min_score": 518,
+      "min_rank": null
+    },
+    {
+      "name": "建筑环境与能源应用工程",
+      "codes": [
+        "16"
+      ],
+      "min_score": 489,
+      "min_rank": null
+    },
+    {
+      "name": "无机非金属材料工程",
+      "codes": [
+        "06",
+        "09"
+      ],
+      "min_score": 491,
+      "min_rank": 260798
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "05",
+        "08"
+      ],
+      "min_score": 510,
+      "min_rank": 151337
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "02"
+      ],
+      "min_score": 529,
+      "min_rank": null
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "01"
+      ],
+      "min_score": 532,
+      "min_rank": null
+    },
+    {
+      "name": "测绘工程",
+      "codes": [
+        "14",
+        "17"
+      ],
+      "min_score": 490,
+      "min_rank": 265634
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "002",
+        "11"
+      ],
+      "min_score": 511,
+      "min_rank": 164031
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "001",
+        "07",
+        "10",
+        "507"
+      ],
+      "min_score": 527,
+      "min_rank": 154406
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "12"
+      ],
+      "min_score": 516,
+      "min_rank": null
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "03"
+      ],
+      "min_score": 517,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "11",
+        "14"
+      ],
+      "min_score": 508,
+      "min_rank": 238830
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "06",
+        "21",
+        "24"
+      ],
+      "min_score": 530,
+      "min_rank": 197727
+    },
+    {
+      "name": "轨道交通信号与控制",
+      "codes": [
+        "10",
+        "13"
+      ],
+      "min_score": 513,
+      "min_rank": 234217
+    },
+    {
+      "name": "金融学",
+      "codes": [
+        "07"
+      ],
+      "min_score": 498,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "临沂工学院",
+  "provinces": [
+    "山东"
+  ],
+  "major_count": 6,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "42"
+      ],
+      "min_score": null,
+      "min_rank": 318719
+    },
+    {
+      "name": "大数据管理与应用",
+      "codes": [
+        "71"
+      ],
+      "min_score": null,
+      "min_rank": 318533
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "61"
+      ],
+      "min_score": null,
+      "min_rank": 311991
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "31"
+      ],
+      "min_score": null,
+      "min_rank": 305606
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "51"
+      ],
+      "min_score": null,
+      "min_rank": 313827
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "41"
+      ],
+      "min_score": null,
+      "min_rank": 303503
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

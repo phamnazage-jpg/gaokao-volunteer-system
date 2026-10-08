@@ -1,0 +1,27 @@
+{
+  "name": "淮南联合大学",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "口腔医学技术",
+      "codes": [
+        "512"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "护理",
+      "codes": [
+        "510"
+      ],
+      "min_score": 517,
+      "min_rank": 157411
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

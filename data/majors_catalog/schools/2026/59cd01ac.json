@@ -1,0 +1,78 @@
+{
+  "name": "陆军军医大学",
+  "provinces": [
+    "安徽",
+    "广东",
+    "广西",
+    "湖北",
+    "湖南",
+    "贵州",
+    "重庆"
+  ],
+  "major_count": 7,
+  "majors": [
+    {
+      "name": "临床医学",
+      "codes": [
+        "501",
+        "507"
+      ],
+      "min_score": 607,
+      "min_rank": 9407
+    },
+    {
+      "name": "医学影像技术",
+      "codes": [
+        "506"
+      ],
+      "min_score": 592,
+      "min_rank": null
+    },
+    {
+      "name": "医学检验技术",
+      "codes": [
+        "505",
+        "511"
+      ],
+      "min_score": 591,
+      "min_rank": 14554
+    },
+    {
+      "name": "口腔医学",
+      "codes": [
+        "502",
+        "508"
+      ],
+      "min_score": 618,
+      "min_rank": 6746
+    },
+    {
+      "name": "生物医学工程",
+      "codes": [
+        "507"
+      ],
+      "min_score": 594,
+      "min_rank": null
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "504",
+        "510"
+      ],
+      "min_score": 588,
+      "min_rank": 16189
+    },
+    {
+      "name": "预防医学",
+      "codes": [
+        "503",
+        "509"
+      ],
+      "min_score": 587,
+      "min_rank": 16483
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

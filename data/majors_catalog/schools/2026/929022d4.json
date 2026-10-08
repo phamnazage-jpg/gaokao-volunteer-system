@@ -1,0 +1,30 @@
+{
+  "name": "漯河食品工程职业大学",
+  "provinces": [
+    "山东",
+    "河北"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "计算机应用工程",
+      "codes": [
+        "04",
+        "10"
+      ],
+      "min_score": 492,
+      "min_rank": 285916
+    },
+    {
+      "name": "食品质量与安全",
+      "codes": [
+        "03",
+        "04"
+      ],
+      "min_score": 486,
+      "min_rank": 277852
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

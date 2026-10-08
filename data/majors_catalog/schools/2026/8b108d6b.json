@@ -1,0 +1,120 @@
+{
+  "name": "泰州学院",
+  "provinces": [
+    "安徽",
+    "山西",
+    "广西",
+    "江苏",
+    "贵州"
+  ],
+  "major_count": 13,
+  "majors": [
+    {
+      "name": "制药工程",
+      "codes": [
+        "507"
+      ],
+      "min_score": 468,
+      "min_rank": 87814
+    },
+    {
+      "name": "应用化学",
+      "codes": [
+        "508"
+      ],
+      "min_score": 470,
+      "min_rank": 85681
+    },
+    {
+      "name": "数学与应用数学(师范类)",
+      "codes": [
+        "503"
+      ],
+      "min_score": 473,
+      "min_rank": 82863
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "506"
+      ],
+      "min_score": 489,
+      "min_rank": 69490
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "101"
+      ],
+      "min_score": 513,
+      "min_rank": 12974
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "502"
+      ],
+      "min_score": 470,
+      "min_rank": 85973
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "505"
+      ],
+      "min_score": 486,
+      "min_rank": 72343
+    },
+    {
+      "name": "环境工程",
+      "codes": [
+        "509"
+      ],
+      "min_score": 461,
+      "min_rank": 94482
+    },
+    {
+      "name": "生物制药",
+      "codes": [
+        "510"
+      ],
+      "min_score": 463,
+      "min_rank": 92647
+    },
+    {
+      "name": "知识产权",
+      "codes": [
+        "102"
+      ],
+      "min_score": 510,
+      "min_rank": 13788
+    },
+    {
+      "name": "秘书学",
+      "codes": [
+        "103"
+      ],
+      "min_score": 494,
+      "min_rank": 18245
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 493,
+      "min_rank": 66509
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "104",
+        "501"
+      ],
+      "min_score": 503,
+      "min_rank": 15601
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

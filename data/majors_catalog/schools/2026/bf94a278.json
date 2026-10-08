@@ -1,0 +1,61 @@
+{
+  "name": "河北体育学院",
+  "provinces": [
+    "河北"
+  ],
+  "major_count": 6,
+  "majors": [
+    {
+      "name": "体育康养",
+      "codes": [
+        "07"
+      ],
+      "min_score": 490,
+      "min_rank": null
+    },
+    {
+      "name": "体育旅游",
+      "codes": [
+        "02"
+      ],
+      "min_score": 519,
+      "min_rank": null
+    },
+    {
+      "name": "体育经济与管理",
+      "codes": [
+        "03",
+        "08"
+      ],
+      "min_score": 522,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育",
+      "codes": [
+        "01",
+        "04"
+      ],
+      "min_score": 524,
+      "min_rank": null
+    },
+    {
+      "name": "运动人体科学",
+      "codes": [
+        "05"
+      ],
+      "min_score": 490,
+      "min_rank": null
+    },
+    {
+      "name": "运动康复",
+      "codes": [
+        "06"
+      ],
+      "min_score": 491,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

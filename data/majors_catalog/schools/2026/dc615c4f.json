@@ -1,0 +1,71 @@
+{
+  "name": "铜仁职业技术大学",
+  "provinces": [
+    "贵州"
+  ],
+  "major_count": 7,
+  "majors": [
+    {
+      "name": "中药学",
+      "codes": [
+        "102",
+        "505"
+      ],
+      "min_score": 487,
+      "min_rank": 20152
+    },
+    {
+      "name": "制药工程技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 448,
+      "min_rank": 106755
+    },
+    {
+      "name": "动物医学",
+      "codes": [
+        "502"
+      ],
+      "min_score": 453,
+      "min_rank": 101807
+    },
+    {
+      "name": "现代畜牧",
+      "codes": [
+        "503"
+      ],
+      "min_score": 445,
+      "min_rank": 110158
+    },
+    {
+      "name": "茶叶生产与应用技术",
+      "codes": [
+        "103",
+        "506"
+      ],
+      "min_score": 476,
+      "min_rank": 23953
+    },
+    {
+      "name": "设施园艺",
+      "codes": [
+        "101",
+        "501"
+      ],
+      "min_score": 476,
+      "min_rank": 23816
+    },
+    {
+      "name": "跨境电子商务",
+      "codes": [
+        "104",
+        "507"
+      ],
+      "min_score": 476,
+      "min_rank": 23925
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

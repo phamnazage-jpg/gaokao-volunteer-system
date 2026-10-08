@@ -1,0 +1,99 @@
+{
+  "name": "上海科学技术职业学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 11,
+  "majors": [
+    {
+      "name": "人工智能技术应用",
+      "codes": [
+        "505"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "516"
+      ],
+      "min_score": 494,
+      "min_rank": 183991
+    },
+    {
+      "name": "工业机器人技术(高本贯通)",
+      "codes": [
+        "523"
+      ],
+      "min_score": 508,
+      "min_rank": 168169
+    },
+    {
+      "name": "旅游管理(高本贯通)",
+      "codes": [
+        "526"
+      ],
+      "min_score": 507,
+      "min_rank": 169682
+    },
+    {
+      "name": "机电一体化技术",
+      "codes": [
+        "510"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "汽车检测与维修技术(高本贯通)",
+      "codes": [
+        "522"
+      ],
+      "min_score": 497,
+      "min_rank": 180987
+    },
+    {
+      "name": "物联网应用技术(高本贯通)",
+      "codes": [
+        "524"
+      ],
+      "min_score": 504,
+      "min_rank": 173233
+    },
+    {
+      "name": "现代物流管理(高本贯通)",
+      "codes": [
+        "525"
+      ],
+      "min_score": 511,
+      "min_rank": 164387
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "517"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "社会工作(高本贯通)",
+      "codes": [
+        "527"
+      ],
+      "min_score": 524,
+      "min_rank": 149055
+    },
+    {
+      "name": "移动互联应用技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

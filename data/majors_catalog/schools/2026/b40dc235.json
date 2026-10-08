@@ -1,0 +1,35 @@
+{
+  "name": "成都大学(中外合作)",
+  "provinces": [
+    "重庆"
+  ],
+  "major_count": 3,
+  "majors": [
+    {
+      "name": "数据科学与大数据技术(中外合作办学)",
+      "codes": [
+        "52D"
+      ],
+      "min_score": 527,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程及其自动化(中外合作办学)",
+      "codes": [
+        "52C"
+      ],
+      "min_score": 543,
+      "min_rank": null
+    },
+    {
+      "name": "网络与新媒体(中外合作办学)",
+      "codes": [
+        "12B"
+      ],
+      "min_score": 519,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

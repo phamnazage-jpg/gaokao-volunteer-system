@@ -1,0 +1,462 @@
+{
+  "name": "兰州城市学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 46,
+  "majors": [
+    {
+      "name": "会计学",
+      "codes": [
+        "022",
+        "08",
+        "38",
+        "K5"
+      ],
+      "min_score": 564,
+      "min_rank": 98317
+    },
+    {
+      "name": "化学(师范)",
+      "codes": [
+        "007"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "化学(师范类)",
+      "codes": [
+        "501",
+        "JQ"
+      ],
+      "min_score": 463,
+      "min_rank": 92210
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "008",
+        "502",
+        "JR"
+      ],
+      "min_score": 496,
+      "min_rank": 92724
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "32",
+        "510"
+      ],
+      "min_score": 491,
+      "min_rank": 107211
+    },
+    {
+      "name": "地理科学",
+      "codes": [
+        "05",
+        "19"
+      ],
+      "min_score": 541,
+      "min_rank": null
+    },
+    {
+      "name": "城乡规划",
+      "codes": [
+        "07",
+        "37"
+      ],
+      "min_score": 537,
+      "min_rank": null
+    },
+    {
+      "name": "城市管理",
+      "codes": [
+        "103",
+        "11",
+        "41"
+      ],
+      "min_score": 522,
+      "min_rank": 21684
+    },
+    {
+      "name": "学前教育",
+      "codes": [
+        "01",
+        "14"
+      ],
+      "min_score": 531,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育(师范类)",
+      "codes": [
+        "K7"
+      ],
+      "min_score": null,
+      "min_rank": 201359
+    },
+    {
+      "name": "审计学",
+      "codes": [
+        "020",
+        "10",
+        "101",
+        "40",
+        "K3"
+      ],
+      "min_score": 563,
+      "min_rank": 15492
+    },
+    {
+      "name": "小学教育",
+      "codes": [
+        "02",
+        "15"
+      ],
+      "min_score": 529,
+      "min_rank": null
+    },
+    {
+      "name": "小学教育(师范类)",
+      "codes": [
+        "KA"
+      ],
+      "min_score": null,
+      "min_rank": 198029
+    },
+    {
+      "name": "广播电视编导",
+      "codes": [
+        "13",
+        "43",
+        "K8"
+      ],
+      "min_score": 519,
+      "min_rank": 204352
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "06",
+        "20"
+      ],
+      "min_score": 528,
+      "min_rank": null
+    },
+    {
+      "name": "应用心理学(师范类)",
+      "codes": [
+        "K6"
+      ],
+      "min_score": null,
+      "min_rank": 199476
+    },
+    {
+      "name": "微电子科学与工程",
+      "codes": [
+        "014",
+        "27",
+        "505",
+        "JX"
+      ],
+      "min_score": 522,
+      "min_rank": 84027
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "17"
+      ],
+      "min_score": 508,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学(师范)",
+      "codes": [
+        "009"
+      ],
+      "min_score": 518,
+      "min_rank": 156151
+    },
+    {
+      "name": "数学与应用数学(师范类)",
+      "codes": [
+        "JS"
+      ],
+      "min_score": null,
+      "min_rank": 256884
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "004",
+        "31",
+        "JM"
+      ],
+      "min_score": 524,
+      "min_rank": 153792
+    },
+    {
+      "name": "新能源汽车工程",
+      "codes": [
+        "017",
+        "23",
+        "5AZ",
+        "K0"
+      ],
+      "min_score": 528,
+      "min_rank": 147559
+    },
+    {
+      "name": "新能源科学与工程",
+      "codes": [
+        "25",
+        "509"
+      ],
+      "min_score": 529,
+      "min_rank": 67265
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "019",
+        "22",
+        "514",
+        "5B1",
+        "K2"
+      ],
+      "min_score": 519,
+      "min_rank": 78143
+    },
+    {
+      "name": "智能科学与技术",
+      "codes": [
+        "011",
+        "30",
+        "JU"
+      ],
+      "min_score": 519,
+      "min_rank": 175110
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "016",
+        "28",
+        "5AY",
+        "JZ"
+      ],
+      "min_score": 527,
+      "min_rank": 144184
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "002",
+        "21",
+        "511",
+        "5AW",
+        "JK"
+      ],
+      "min_score": 532,
+      "min_rank": 66532
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "03"
+      ],
+      "min_score": 549,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学(师范)",
+      "codes": [
+        "001"
+      ],
+      "min_score": 557,
+      "min_rank": 106624
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "JJ"
+      ],
+      "min_score": null,
+      "min_rank": 139813
+    },
+    {
+      "name": "油气储运工程",
+      "codes": [
+        "003",
+        "35",
+        "507",
+        "JL"
+      ],
+      "min_score": 520,
+      "min_rank": 56771
+    },
+    {
+      "name": "焊接技术与工程",
+      "codes": [
+        "015",
+        "24",
+        "512",
+        "5AX",
+        "JY"
+      ],
+      "min_score": 519,
+      "min_rank": 88068
+    },
+    {
+      "name": "物理学",
+      "codes": [
+        "18"
+      ],
+      "min_score": 500,
+      "min_rank": null
+    },
+    {
+      "name": "物理学(师范)",
+      "codes": [
+        "012"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "物理学(师范类)",
+      "codes": [
+        "503",
+        "JV"
+      ],
+      "min_score": 468,
+      "min_rank": 87511
+    },
+    {
+      "name": "环境工程",
+      "codes": [
+        "018",
+        "36",
+        "513",
+        "5B0",
+        "K1"
+      ],
+      "min_score": 515,
+      "min_rank": 104632
+    },
+    {
+      "name": "石油工程",
+      "codes": [
+        "34",
+        "506"
+      ],
+      "min_score": 529,
+      "min_rank": 87198
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "04",
+        "16",
+        "K9"
+      ],
+      "min_score": 541,
+      "min_rank": 181689
+    },
+    {
+      "name": "翻译",
+      "codes": [
+        "006",
+        "JP"
+      ],
+      "min_score": 556,
+      "min_rank": 108053
+    },
+    {
+      "name": "英语(师范)",
+      "codes": [
+        "005"
+      ],
+      "min_score": 556,
+      "min_rank": 108265
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "JN"
+      ],
+      "min_score": null,
+      "min_rank": 200964
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "021",
+        "09",
+        "102",
+        "39",
+        "K4"
+      ],
+      "min_score": 562,
+      "min_rank": 17424
+    },
+    {
+      "name": "资源勘查工程",
+      "codes": [
+        "33",
+        "508"
+      ],
+      "min_score": 507,
+      "min_rank": 99931
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "010",
+        "29",
+        "JT"
+      ],
+      "min_score": 527,
+      "min_rank": 156578
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "013",
+        "26",
+        "504",
+        "JW"
+      ],
+      "min_score": 525,
+      "min_rank": 74881
+    },
+    {
+      "name": "酒店管理",
+      "codes": [
+        "104",
+        "12",
+        "42"
+      ],
+      "min_score": 523,
+      "min_rank": 22720
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,50 @@
+{
+  "name": "安徽外国语学院",
+  "provinces": [
+    "安徽",
+    "广东",
+    "江苏",
+    "河北",
+    "福建"
+  ],
+  "major_count": 4,
+  "majors": [
+    {
+      "name": "日语",
+      "codes": [
+        "03",
+        "07"
+      ],
+      "min_score": 506,
+      "min_rank": null
+    },
+    {
+      "name": "朝鲜语",
+      "codes": [
+        "04"
+      ],
+      "min_score": 486,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "01",
+        "05"
+      ],
+      "min_score": 513,
+      "min_rank": null
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "02",
+        "06"
+      ],
+      "min_score": 511,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

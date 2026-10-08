@@ -1,0 +1,25 @@
+{
+  "name": "广东警官学院",
+  "provinces": [
+    "广东",
+    "广西",
+    "海南",
+    "湖北",
+    "湖南",
+    "贵州"
+  ],
+  "major_count": 1,
+  "majors": [
+    {
+      "name": "法学",
+      "codes": [
+        "101",
+        "501"
+      ],
+      "min_score": 546,
+      "min_rank": 6730
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

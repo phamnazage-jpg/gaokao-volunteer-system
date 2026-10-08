@@ -1,0 +1,311 @@
+{
+  "name": "长春工业大学人文信息学院",
+  "provinces": [
+    "山东",
+    "山西",
+    "广东",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "福建",
+    "黑龙江"
+  ],
+  "major_count": 32,
+  "majors": [
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "013",
+        "07",
+        "24"
+      ],
+      "min_score": 516,
+      "min_rank": 158702
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "006",
+        "18"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "014",
+        "05",
+        "27"
+      ],
+      "min_score": 525,
+      "min_rank": 147754
+    },
+    {
+      "name": "制药工程",
+      "codes": [
+        "16",
+        "25"
+      ],
+      "min_score": 444,
+      "min_rank": 315870
+    },
+    {
+      "name": "商务英语",
+      "codes": [
+        "022"
+      ],
+      "min_score": 518,
+      "min_rank": 156065
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "019",
+        "31"
+      ],
+      "min_score": 517,
+      "min_rank": 157526
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "011",
+        "04"
+      ],
+      "min_score": 517,
+      "min_rank": 156941
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "018"
+      ],
+      "min_score": 513,
+      "min_rank": 161906
+    },
+    {
+      "name": "思想政治教育",
+      "codes": [
+        "025",
+        "03",
+        "37"
+      ],
+      "min_score": 523,
+      "min_rank": 149569
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "008",
+        "15",
+        "24"
+      ],
+      "min_score": 494,
+      "min_rank": 298344
+    },
+    {
+      "name": "新能源汽车工程",
+      "codes": [
+        "05",
+        "15"
+      ],
+      "min_score": 465,
+      "min_rank": 305700
+    },
+    {
+      "name": "日语",
+      "codes": [
+        "023"
+      ],
+      "min_score": 513,
+      "min_rank": 161880
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "03",
+        "13"
+      ],
+      "min_score": 452,
+      "min_rank": 319894
+    },
+    {
+      "name": "智能车辆工程",
+      "codes": [
+        "003",
+        "14"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "21"
+      ],
+      "min_score": 448,
+      "min_rank": null
+    },
+    {
+      "name": "机械工程",
+      "codes": [
+        "01",
+        "10"
+      ],
+      "min_score": 467,
+      "min_rank": 323987
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "001",
+        "02",
+        "11"
+      ],
+      "min_score": 499,
+      "min_rank": 178709
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "02",
+        "024",
+        "09",
+        "36"
+      ],
+      "min_score": 538,
+      "min_rank": 130850
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "012",
+        "08"
+      ],
+      "min_score": 516,
+      "min_rank": 158601
+    },
+    {
+      "name": "生物制药",
+      "codes": [
+        "17",
+        "26"
+      ],
+      "min_score": 443,
+      "min_rank": 335008
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "11",
+        "17"
+      ],
+      "min_score": 454,
+      "min_rank": 315823
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "016"
+      ],
+      "min_score": 518,
+      "min_rank": 156189
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "004",
+        "08",
+        "16"
+      ],
+      "min_score": 498,
+      "min_rank": 179585
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "19"
+      ],
+      "min_score": 473,
+      "min_rank": null
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "021"
+      ],
+      "min_score": 516,
+      "min_rank": 158729
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "007",
+        "13",
+        "22"
+      ],
+      "min_score": 494,
+      "min_rank": 326069
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "015",
+        "06",
+        "28"
+      ],
+      "min_score": 521,
+      "min_rank": 152357
+    },
+    {
+      "name": "跨境电子商务",
+      "codes": [
+        "017"
+      ],
+      "min_score": 518,
+      "min_rank": 156235
+    },
+    {
+      "name": "车辆工程",
+      "codes": [
+        "04",
+        "12"
+      ],
+      "min_score": 450,
+      "min_rank": 302652
+    },
+    {
+      "name": "轨道交通信号与控制",
+      "codes": [
+        "005",
+        "09",
+        "20"
+      ],
+      "min_score": 494,
+      "min_rank": 322780
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "23"
+      ],
+      "min_score": 449,
+      "min_rank": null
+    },
+    {
+      "name": "金融学",
+      "codes": [
+        "01",
+        "020",
+        "32"
+      ],
+      "min_score": 515,
+      "min_rank": 159158
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

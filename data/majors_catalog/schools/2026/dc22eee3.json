@@ -1,0 +1,59 @@
+{
+  "name": "长沙电力职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 6,
+  "majors": [
+    {
+      "name": "供用电技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 527,
+      "min_rank": 144589
+    },
+    {
+      "name": "分布式发电与智能微电网技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 513,
+      "min_rank": 162360
+    },
+    {
+      "name": "发电运行技术",
+      "codes": [
+        "506"
+      ],
+      "min_score": 506,
+      "min_rank": 169888
+    },
+    {
+      "name": "热能动力工程技术",
+      "codes": [
+        "505"
+      ],
+      "min_score": 496,
+      "min_rank": 182244
+    },
+    {
+      "name": "电力系统自动化技术(新型电力系统方向)",
+      "codes": [
+        "502"
+      ],
+      "min_score": 530,
+      "min_rank": 140665
+    },
+    {
+      "name": "输配电工程技术",
+      "codes": [
+        "503"
+      ],
+      "min_score": 511,
+      "min_rank": 164668
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

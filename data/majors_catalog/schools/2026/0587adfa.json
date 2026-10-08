@@ -1,0 +1,590 @@
+{
+  "name": "北京联合大学",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "新疆",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 65,
+  "majors": [
+    {
+      "name": "交通工程",
+      "codes": [
+        "20",
+        "2G",
+        "507"
+      ],
+      "min_score": 581,
+      "min_rank": 35657
+    },
+    {
+      "name": "交通工程(中外合作办学)",
+      "codes": [
+        "25"
+      ],
+      "min_score": 523,
+      "min_rank": null
+    },
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "111",
+        "2X"
+      ],
+      "min_score": 526,
+      "min_rank": 10221
+    },
+    {
+      "name": "人力资源管理(少数民族预科)",
+      "codes": [
+        "116"
+      ],
+      "min_score": 501,
+      "min_rank": 16117
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "508"
+      ],
+      "min_score": 553,
+      "min_rank": 29343
+    },
+    {
+      "name": "人工智能(京津冀职教改革项目)",
+      "codes": [
+        "01"
+      ],
+      "min_score": 575,
+      "min_rank": null
+    },
+    {
+      "name": "人工智能(全栈式创新实验班)",
+      "codes": [
+        "20",
+        "509"
+      ],
+      "min_score": 555,
+      "min_rank": 28189
+    },
+    {
+      "name": "人文地理与城乡规划",
+      "codes": [
+        "1M",
+        "515"
+      ],
+      "min_score": 515,
+      "min_rank": 50565
+    },
+    {
+      "name": "会展经济与管理",
+      "codes": [
+        "005",
+        "114",
+        "135",
+        "17",
+        "35"
+      ],
+      "min_score": 589,
+      "min_rank": 12532
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "003",
+        "2T",
+        "503"
+      ],
+      "min_score": 612,
+      "min_rank": 27217
+    },
+    {
+      "name": "信息安全",
+      "codes": [
+        "2A"
+      ],
+      "min_score": null,
+      "min_rank": 44985
+    },
+    {
+      "name": "地理信息科学(时空智能创新实验班)",
+      "codes": [
+        "1P"
+      ],
+      "min_score": null,
+      "min_rank": 58774
+    },
+    {
+      "name": "大数据管理与应用",
+      "codes": [
+        "22",
+        "2R"
+      ],
+      "min_score": 586,
+      "min_rank": 65022
+    },
+    {
+      "name": "大数据管理与应用(少数民族预科)",
+      "codes": [
+        "516"
+      ],
+      "min_score": 510,
+      "min_rank": 53993
+    },
+    {
+      "name": "学前教育(师范)",
+      "codes": [
+        "02"
+      ],
+      "min_score": 566,
+      "min_rank": null
+    },
+    {
+      "name": "小学教育(师范)",
+      "codes": [
+        "03"
+      ],
+      "min_score": 576,
+      "min_rank": null
+    },
+    {
+      "name": "小学教育(师范类)",
+      "codes": [
+        "109",
+        "19"
+      ],
+      "min_score": 525,
+      "min_rank": 10275
+    },
+    {
+      "name": "工业设计",
+      "codes": [
+        "513"
+      ],
+      "min_score": 522,
+      "min_rank": 46210
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "101",
+        "12",
+        "2S"
+      ],
+      "min_score": 593,
+      "min_rank": 10734
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "108",
+        "11"
+      ],
+      "min_score": 578,
+      "min_rank": 10049
+    },
+    {
+      "name": "建筑环境与能源应用工程",
+      "codes": [
+        "512"
+      ],
+      "min_score": 517,
+      "min_rank": 49261
+    },
+    {
+      "name": "数字经济(少数民族预科)",
+      "codes": [
+        "517"
+      ],
+      "min_score": 495,
+      "min_rank": 64966
+    },
+    {
+      "name": "文化产业管理",
+      "codes": [
+        "104",
+        "13",
+        "2Y"
+      ],
+      "min_score": 576,
+      "min_rank": 10997
+    },
+    {
+      "name": "文物与博物馆学",
+      "codes": [
+        "10",
+        "106"
+      ],
+      "min_score": 582,
+      "min_rank": 8761
+    },
+    {
+      "name": "新闻学",
+      "codes": [
+        "09",
+        "105",
+        "1G"
+      ],
+      "min_score": 584,
+      "min_rank": 9209
+    },
+    {
+      "name": "新闻学(少数民族预科)",
+      "codes": [
+        "117"
+      ],
+      "min_score": 517,
+      "min_rank": 12134
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "15",
+        "33"
+      ],
+      "min_score": 575,
+      "min_rank": 84661
+    },
+    {
+      "name": "日语",
+      "codes": [
+        "08",
+        "112"
+      ],
+      "min_score": 577,
+      "min_rank": 13695
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "24"
+      ],
+      "min_score": null,
+      "min_rank": 51150
+    },
+    {
+      "name": "机器人工程(京津冀职教改革项目)",
+      "codes": [
+        "02"
+      ],
+      "min_score": 568,
+      "min_rank": null
+    },
+    {
+      "name": "机械工程",
+      "codes": [
+        "1S",
+        "511"
+      ],
+      "min_score": 554,
+      "min_rank": 28672
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "05",
+        "110",
+        "1C"
+      ],
+      "min_score": 594,
+      "min_rank": 7553
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "01",
+        "107",
+        "16"
+      ],
+      "min_score": 603,
+      "min_rank": 4729
+    },
+    {
+      "name": "烹饪与营养教育",
+      "codes": [
+        "21",
+        "2L"
+      ],
+      "min_score": 553,
+      "min_rank": 126293
+    },
+    {
+      "name": "物流工程",
+      "codes": [
+        "004",
+        "501"
+      ],
+      "min_score": 592,
+      "min_rank": 51592
+    },
+    {
+      "name": "物流工程(中外合作办学)",
+      "codes": [
+        "27"
+      ],
+      "min_score": 510,
+      "min_rank": null
+    },
+    {
+      "name": "物流工程(京津冀职教改革项目)",
+      "codes": [
+        "04"
+      ],
+      "min_score": 549,
+      "min_rank": null
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "002"
+      ],
+      "min_score": 604,
+      "min_rank": 49799
+    },
+    {
+      "name": "物联网工程(京津冀职教改革项目)",
+      "codes": [
+        "03"
+      ],
+      "min_score": 571,
+      "min_rank": null
+    },
+    {
+      "name": "物联网工程(少数民族预科)",
+      "codes": [
+        "518"
+      ],
+      "min_score": 505,
+      "min_rank": 57722
+    },
+    {
+      "name": "特殊教育(师范)",
+      "codes": [
+        "04"
+      ],
+      "min_score": 574,
+      "min_rank": null
+    },
+    {
+      "name": "特殊教育(师范类)",
+      "codes": [
+        "1A"
+      ],
+      "min_score": null,
+      "min_rank": 79336
+    },
+    {
+      "name": "生物工程(中外合作办学)",
+      "codes": [
+        "26"
+      ],
+      "min_score": 514,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息工程(智能电子创新实验班)",
+      "codes": [
+        "18",
+        "1X",
+        "510"
+      ],
+      "min_score": 599,
+      "min_rank": 28407
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "102",
+        "14"
+      ],
+      "min_score": 579,
+      "min_rank": 11771
+    },
+    {
+      "name": "电子商务(少数民族预科)",
+      "codes": [
+        "118"
+      ],
+      "min_score": 492,
+      "min_rank": 18833
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "506"
+      ],
+      "min_score": 558,
+      "min_rank": 26847
+    },
+    {
+      "name": "电气工程及其自动化(中外合作办学)",
+      "codes": [
+        "23"
+      ],
+      "min_score": 549,
+      "min_rank": null
+    },
+    {
+      "name": "考古学",
+      "codes": [
+        "1K"
+      ],
+      "min_score": null,
+      "min_rank": 71800
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "06",
+        "1D"
+      ],
+      "min_score": 596,
+      "min_rank": 58919
+    },
+    {
+      "name": "西班牙语",
+      "codes": [
+        "07",
+        "1E"
+      ],
+      "min_score": 580,
+      "min_rank": 82876
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "25",
+        "505"
+      ],
+      "min_score": 561,
+      "min_rank": 25650
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "103",
+        "2U"
+      ],
+      "min_score": 545,
+      "min_rank": 6851
+    },
+    {
+      "name": "财务管理(数智财管实验班)",
+      "codes": [
+        "502"
+      ],
+      "min_score": 548,
+      "min_rank": 31699
+    },
+    {
+      "name": "轨道交通信号与控制",
+      "codes": [
+        "22"
+      ],
+      "min_score": null,
+      "min_rank": 60113
+    },
+    {
+      "name": "轨道交通信号与控制(中外合作办学)",
+      "codes": [
+        "24"
+      ],
+      "min_score": 535,
+      "min_rank": null
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "28"
+      ],
+      "min_score": null,
+      "min_rank": 46328
+    },
+    {
+      "name": "软件工程(机器人创新实验班)",
+      "codes": [
+        "19",
+        "29"
+      ],
+      "min_score": 599,
+      "min_rank": 46347
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "1Y"
+      ],
+      "min_score": null,
+      "min_rank": 52513
+    },
+    {
+      "name": "通信工程(少数民族预科)",
+      "codes": [
+        "519"
+      ],
+      "min_score": 541,
+      "min_rank": 35344
+    },
+    {
+      "name": "酒店管理",
+      "codes": [
+        "113",
+        "16",
+        "34"
+      ],
+      "min_score": 568,
+      "min_rank": 13474
+    },
+    {
+      "name": "金融学(数智金融实验班)",
+      "codes": [
+        "13",
+        "504"
+      ],
+      "min_score": 546,
+      "min_rank": 32708
+    },
+    {
+      "name": "非物质文化遗产保护",
+      "codes": [
+        "006",
+        "115",
+        "36"
+      ],
+      "min_score": 599,
+      "min_rank": 12653
+    },
+    {
+      "name": "预科班",
+      "codes": [
+        "1K1"
+      ],
+      "min_score": 515,
+      "min_rank": null
+    },
+    {
+      "name": "食品科学与工程",
+      "codes": [
+        "514"
+      ],
+      "min_score": 520,
+      "min_rank": 47332
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

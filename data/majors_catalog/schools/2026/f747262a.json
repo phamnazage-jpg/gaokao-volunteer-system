@@ -1,0 +1,198 @@
+{
+  "name": "肇庆学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆"
+  ],
+  "major_count": 21,
+  "majors": [
+    {
+      "name": "会计学",
+      "codes": [
+        "101"
+      ],
+      "min_score": 517,
+      "min_rank": 12119
+    },
+    {
+      "name": "历史学(师范)",
+      "codes": [
+        "144"
+      ],
+      "min_score": 512,
+      "min_rank": null
+    },
+    {
+      "name": "历史学(师范类)",
+      "codes": [
+        "103"
+      ],
+      "min_score": 503,
+      "min_rank": 15415
+    },
+    {
+      "name": "商务英语",
+      "codes": [
+        "15"
+      ],
+      "min_score": null,
+      "min_rank": 181875
+    },
+    {
+      "name": "地理科学(师范)",
+      "codes": [
+        "004"
+      ],
+      "min_score": 568,
+      "min_rank": 93248
+    },
+    {
+      "name": "地理科学(师范类)",
+      "codes": [
+        "43"
+      ],
+      "min_score": null,
+      "min_rank": 191070
+    },
+    {
+      "name": "应用心理学(师范类)",
+      "codes": [
+        "11"
+      ],
+      "min_score": null,
+      "min_rank": 191964
+    },
+    {
+      "name": "应用统计学",
+      "codes": [
+        "501"
+      ],
+      "min_score": 483,
+      "min_rank": 74506
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "102"
+      ],
+      "min_score": 479,
+      "min_rank": 22965
+    },
+    {
+      "name": "日语",
+      "codes": [
+        "02",
+        "14"
+      ],
+      "min_score": 527,
+      "min_rank": 204210
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "003"
+      ],
+      "min_score": 543,
+      "min_rank": 123803
+    },
+    {
+      "name": "汉语言文学(师范)",
+      "codes": [
+        "01"
+      ],
+      "min_score": 550,
+      "min_rank": null
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "001",
+        "106"
+      ],
+      "min_score": 575,
+      "min_rank": 83598
+    },
+    {
+      "name": "环境工程",
+      "codes": [
+        "536"
+      ],
+      "min_score": 493,
+      "min_rank": null
+    },
+    {
+      "name": "生物技术",
+      "codes": [
+        "002",
+        "502"
+      ],
+      "min_score": 530,
+      "min_rank": 89518
+    },
+    {
+      "name": "生物科学(师范类)",
+      "codes": [
+        "503"
+      ],
+      "min_score": 472,
+      "min_rank": 84451
+    },
+    {
+      "name": "电子信息科学与技术",
+      "codes": [
+        "04"
+      ],
+      "min_score": 540,
+      "min_rank": null
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "16"
+      ],
+      "min_score": null,
+      "min_rank": 191958
+    },
+    {
+      "name": "行政管理",
+      "codes": [
+        "03",
+        "08"
+      ],
+      "min_score": 539,
+      "min_rank": 182089
+    },
+    {
+      "name": "资源环境科学",
+      "codes": [
+        "05",
+        "504"
+      ],
+      "min_score": 511,
+      "min_rank": 89431
+    },
+    {
+      "name": "食品科学与工程",
+      "codes": [
+        "39",
+        "505"
+      ],
+      "min_score": 476,
+      "min_rank": 80553
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

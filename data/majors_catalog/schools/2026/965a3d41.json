@@ -1,0 +1,35 @@
+{
+  "name": "重庆医科大学(中外合作)",
+  "provinces": [
+    "重庆"
+  ],
+  "major_count": 3,
+  "majors": [
+    {
+      "name": "临床医学(中外合作办学)",
+      "codes": [
+        "50D"
+      ],
+      "min_score": 564,
+      "min_rank": null
+    },
+    {
+      "name": "康复治疗学(中外合作办学)",
+      "codes": [
+        "50F"
+      ],
+      "min_score": 522,
+      "min_rank": null
+    },
+    {
+      "name": "精神医学(中外合作办学)",
+      "codes": [
+        "50E"
+      ],
+      "min_score": 543,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

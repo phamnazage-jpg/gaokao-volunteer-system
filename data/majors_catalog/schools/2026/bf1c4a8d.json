@@ -1,0 +1,116 @@
+{
+  "name": "陕西服装工程学院",
+  "provinces": [
+    "山东",
+    "山西",
+    "河北",
+    "浙江",
+    "湖北",
+    "贵州",
+    "重庆"
+  ],
+  "major_count": 11,
+  "majors": [
+    {
+      "name": "会计学",
+      "codes": [
+        "005",
+        "01",
+        "101",
+        "102",
+        "15",
+        "17",
+        "501"
+      ],
+      "min_score": 532,
+      "min_rank": 35822
+    },
+    {
+      "name": "健康服务与管理",
+      "codes": [
+        "006",
+        "03"
+      ],
+      "min_score": 523,
+      "min_rank": 149199
+    },
+    {
+      "name": "学前教育",
+      "codes": [
+        "001"
+      ],
+      "min_score": 522,
+      "min_rank": 151221
+    },
+    {
+      "name": "智能科学与技术",
+      "codes": [
+        "510"
+      ],
+      "min_score": 410,
+      "min_rank": null
+    },
+    {
+      "name": "服装设计与工程",
+      "codes": [
+        "12"
+      ],
+      "min_score": null,
+      "min_rank": 283832
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "08"
+      ],
+      "min_score": 446,
+      "min_rank": null
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "007"
+      ],
+      "min_score": 524,
+      "min_rank": 149002
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "08",
+        "10"
+      ],
+      "min_score": 443,
+      "min_rank": 343582
+    },
+    {
+      "name": "生物制药",
+      "codes": [
+        "14"
+      ],
+      "min_score": 449,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "002",
+        "09"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "02",
+        "16",
+        "18"
+      ],
+      "min_score": 491,
+      "min_rank": 282331
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

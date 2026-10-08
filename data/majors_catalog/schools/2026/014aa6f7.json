@@ -1,0 +1,215 @@
+{
+  "name": "山东外国语职业技术大学",
+  "provinces": [
+    "安徽",
+    "山东",
+    "河北",
+    "福建"
+  ],
+  "major_count": 24,
+  "majors": [
+    {
+      "name": "企业数字化管理",
+      "codes": [
+        "H1"
+      ],
+      "min_score": null,
+      "min_rank": 307621
+    },
+    {
+      "name": "信息安全与管理",
+      "codes": [
+        "10",
+        "H7"
+      ],
+      "min_score": 471,
+      "min_rank": 339716
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "01",
+        "11",
+        "H3"
+      ],
+      "min_score": 503,
+      "min_rank": 293206
+    },
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "N2"
+      ],
+      "min_score": null,
+      "min_rank": 240359
+    },
+    {
+      "name": "大数据与会计(中外合作办学)",
+      "codes": [
+        "N3"
+      ],
+      "min_score": null,
+      "min_rank": 305388
+    },
+    {
+      "name": "大数据与审计",
+      "codes": [
+        "N6"
+      ],
+      "min_score": null,
+      "min_rank": 257807
+    },
+    {
+      "name": "大数据与财务管理",
+      "codes": [
+        "N4"
+      ],
+      "min_score": null,
+      "min_rank": 247904
+    },
+    {
+      "name": "大数据工程技术",
+      "codes": [
+        "09",
+        "H6"
+      ],
+      "min_score": 477,
+      "min_rank": 340919
+    },
+    {
+      "name": "婴幼儿发展与健康管理",
+      "codes": [
+        "F7"
+      ],
+      "min_score": null,
+      "min_rank": 316216
+    },
+    {
+      "name": "学前教育(师范类)",
+      "codes": [
+        "F6"
+      ],
+      "min_score": null,
+      "min_rank": 296376
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "F9"
+      ],
+      "min_score": null,
+      "min_rank": 299816
+    },
+    {
+      "name": "应用俄语",
+      "codes": [
+        "F4"
+      ],
+      "min_score": null,
+      "min_rank": 307808
+    },
+    {
+      "name": "应用日语",
+      "codes": [
+        "F2"
+      ],
+      "min_score": null,
+      "min_rank": 309942
+    },
+    {
+      "name": "应用英语",
+      "codes": [
+        "04",
+        "14",
+        "F1"
+      ],
+      "min_score": 503,
+      "min_rank": 290116
+    },
+    {
+      "name": "应用西班牙语",
+      "codes": [
+        "F5"
+      ],
+      "min_score": null,
+      "min_rank": 317092
+    },
+    {
+      "name": "应用韩语",
+      "codes": [
+        "F3"
+      ],
+      "min_score": null,
+      "min_rank": 313120
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "03",
+        "13"
+      ],
+      "min_score": 489,
+      "min_rank": null
+    },
+    {
+      "name": "无人机系统应用技术",
+      "codes": [
+        "08",
+        "N7"
+      ],
+      "min_score": 477,
+      "min_rank": 321782
+    },
+    {
+      "name": "物流工程技术",
+      "codes": [
+        "H5"
+      ],
+      "min_score": null,
+      "min_rank": 355283
+    },
+    {
+      "name": "现代物流管理",
+      "codes": [
+        "F8"
+      ],
+      "min_score": null,
+      "min_rank": 309040
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "02",
+        "12"
+      ],
+      "min_score": 497,
+      "min_rank": null
+    },
+    {
+      "name": "跨境电子商务",
+      "codes": [
+        "H2"
+      ],
+      "min_score": null,
+      "min_rank": 297369
+    },
+    {
+      "name": "软件工程技术",
+      "codes": [
+        "H9"
+      ],
+      "min_score": null,
+      "min_rank": 334348
+    },
+    {
+      "name": "金融管理",
+      "codes": [
+        "N1"
+      ],
+      "min_score": null,
+      "min_rank": 349765
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

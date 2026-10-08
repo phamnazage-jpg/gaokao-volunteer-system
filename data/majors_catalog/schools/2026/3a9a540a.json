@@ -1,0 +1,67 @@
+{
+  "name": "内蒙古艺术学院",
+  "provinces": [
+    "北京",
+    "山东",
+    "山西",
+    "河北",
+    "黑龙江"
+  ],
+  "major_count": 6,
+  "majors": [
+    {
+      "name": "广播电视编导",
+      "codes": [
+        "04",
+        "P2"
+      ],
+      "min_score": 519,
+      "min_rank": 204675
+    },
+    {
+      "name": "戏剧影视文学",
+      "codes": [
+        "03",
+        "P1"
+      ],
+      "min_score": 519,
+      "min_rank": 207090
+    },
+    {
+      "name": "文化产业管理",
+      "codes": [
+        "01",
+        "P4"
+      ],
+      "min_score": 521,
+      "min_rank": 203954
+    },
+    {
+      "name": "艺术史论",
+      "codes": [
+        "01",
+        "P3"
+      ],
+      "min_score": 519,
+      "min_rank": 206196
+    },
+    {
+      "name": "非物质文化遗产保护(非遗传承保护和开发利用)",
+      "codes": [
+        "02"
+      ],
+      "min_score": 519,
+      "min_rank": null
+    },
+    {
+      "name": "非物质文化遗产保护(非遗管理)",
+      "codes": [
+        "P6"
+      ],
+      "min_score": null,
+      "min_rank": 203651
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

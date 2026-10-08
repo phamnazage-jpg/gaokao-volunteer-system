@@ -1,0 +1,120 @@
+{
+  "name": "辽宁理工职业大学",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "福建",
+    "贵州",
+    "黑龙江"
+  ],
+  "major_count": 11,
+  "majors": [
+    {
+      "name": "人工智能工程技术",
+      "codes": [
+        "0A"
+      ],
+      "min_score": null,
+      "min_rank": 344991
+    },
+    {
+      "name": "信息安全与管理",
+      "codes": [
+        "10"
+      ],
+      "min_score": 448,
+      "min_rank": null
+    },
+    {
+      "name": "大数据工程技术",
+      "codes": [
+        "09",
+        "505"
+      ],
+      "min_score": 443,
+      "min_rank": 157691
+    },
+    {
+      "name": "建筑工程",
+      "codes": [
+        "504"
+      ],
+      "min_score": 395,
+      "min_rank": 156692
+    },
+    {
+      "name": "护理",
+      "codes": [
+        "003",
+        "0D",
+        "12"
+      ],
+      "min_score": 536,
+      "min_rank": 133350
+    },
+    {
+      "name": "新能源汽车工程技术",
+      "codes": [
+        "04",
+        "05",
+        "502"
+      ],
+      "min_score": 443,
+      "min_rank": 154463
+    },
+    {
+      "name": "机械设计制造及自动化",
+      "codes": [
+        "01",
+        "03"
+      ],
+      "min_score": 443,
+      "min_rank": 329699
+    },
+    {
+      "name": "物联网工程技术",
+      "codes": [
+        "07",
+        "0B"
+      ],
+      "min_score": 447,
+      "min_rank": 346892
+    },
+    {
+      "name": "现代物流管理",
+      "codes": [
+        "503"
+      ],
+      "min_score": 396,
+      "min_rank": 156344
+    },
+    {
+      "name": "自动化技术与应用",
+      "codes": [
+        "001",
+        "02",
+        "04",
+        "501"
+      ],
+      "min_score": 494,
+      "min_rank": 138824
+    },
+    {
+      "name": "软件工程技术",
+      "codes": [
+        "07",
+        "08"
+      ],
+      "min_score": 446,
+      "min_rank": 317428
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,272 @@
+{
+  "name": "河北科技学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "江苏",
+    "河北",
+    "浙江",
+    "湖北",
+    "湖南",
+    "贵州",
+    "黑龙江"
+  ],
+  "major_count": 28,
+  "majors": [
+    {
+      "name": "交通工程",
+      "codes": [
+        "0H",
+        "36"
+      ],
+      "min_score": 443,
+      "min_rank": 321160
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "30"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "001",
+        "04",
+        "06",
+        "41"
+      ],
+      "min_score": 531,
+      "min_rank": 139349
+    },
+    {
+      "name": "信用风险管理与法律防控",
+      "codes": [
+        "02",
+        "101",
+        "19",
+        "501"
+      ],
+      "min_score": 492,
+      "min_rank": 35222
+    },
+    {
+      "name": "审计学",
+      "codes": [
+        "02",
+        "08",
+        "43"
+      ],
+      "min_score": 489,
+      "min_rank": 231619
+    },
+    {
+      "name": "小学教育",
+      "codes": [
+        "03",
+        "20"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "09",
+        "40"
+      ],
+      "min_score": 444,
+      "min_rank": 328852
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "05",
+        "102",
+        "22",
+        "502"
+      ],
+      "min_score": 485,
+      "min_rank": 33318
+    },
+    {
+      "name": "康复治疗学",
+      "codes": [
+        "38"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "39"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "004",
+        "18",
+        "1B"
+      ],
+      "min_score": 494,
+      "min_rank": 329359
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "0B",
+        "34"
+      ],
+      "min_score": 444,
+      "min_rank": 316591
+    },
+    {
+      "name": "新能源汽车工程",
+      "codes": [
+        "28"
+      ],
+      "min_score": 445,
+      "min_rank": null
+    },
+    {
+      "name": "无人驾驶航空器系统工程",
+      "codes": [
+        "37"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "26"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "智能建造",
+      "codes": [
+        "35"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "智能车辆工程",
+      "codes": [
+        "27"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "24"
+      ],
+      "min_score": 445,
+      "min_rank": null
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "003",
+        "23"
+      ],
+      "min_score": 505,
+      "min_rank": 171334
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "002",
+        "0D",
+        "33"
+      ],
+      "min_score": 495,
+      "min_rank": 182702
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "09",
+        "44"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "29"
+      ],
+      "min_score": 463,
+      "min_rank": null
+    },
+    {
+      "name": "经济学",
+      "codes": [
+        "01",
+        "05",
+        "17"
+      ],
+      "min_score": 485,
+      "min_rank": 242097
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "005",
+        "04",
+        "21"
+      ],
+      "min_score": 524,
+      "min_rank": 148098
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "31"
+      ],
+      "min_score": 447,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "0E",
+        "32"
+      ],
+      "min_score": 447,
+      "min_rank": 299005
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "03",
+        "07",
+        "42"
+      ],
+      "min_score": 487,
+      "min_rank": 241248
+    },
+    {
+      "name": "车辆工程",
+      "codes": [
+        "25"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

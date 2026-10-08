@@ -1,0 +1,127 @@
+{
+  "name": "黑龙江工商学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "福建",
+    "贵州",
+    "黑龙江"
+  ],
+  "major_count": 12,
+  "majors": [
+    {
+      "name": "会计学",
+      "codes": [
+        "006",
+        "03",
+        "10"
+      ],
+      "min_score": 521,
+      "min_rank": 152621
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "004",
+        "02"
+      ],
+      "min_score": 515,
+      "min_rank": 159346
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "005"
+      ],
+      "min_score": 513,
+      "min_rank": 162073
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "06",
+        "504"
+      ],
+      "min_score": 449,
+      "min_rank": 157133
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "09",
+        "503"
+      ],
+      "min_score": 449,
+      "min_rank": 158522
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "08",
+        "502"
+      ],
+      "min_score": 449,
+      "min_rank": 149968
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "0J",
+        "101",
+        "501"
+      ],
+      "min_score": 439,
+      "min_rank": 37558
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "506"
+      ],
+      "min_score": 393,
+      "min_rank": 158845
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "04"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "车辆工程",
+      "codes": [
+        "0A"
+      ],
+      "min_score": null,
+      "min_rank": 341978
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "09",
+        "505"
+      ],
+      "min_score": 400,
+      "min_rank": 152724
+    },
+    {
+      "name": "金融学",
+      "codes": [
+        "01"
+      ],
+      "min_score": 486,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

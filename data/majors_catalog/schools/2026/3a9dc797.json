@@ -1,0 +1,75 @@
+{
+  "name": "南京交通职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 8,
+  "majors": [
+    {
+      "name": "人工智能数据工程技术",
+      "codes": [
+        "507"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "低空物流技术与运营",
+      "codes": [
+        "504"
+      ],
+      "min_score": 500,
+      "min_rank": 177448
+    },
+    {
+      "name": "城市轨道交通工程技术",
+      "codes": [
+        "503"
+      ],
+      "min_score": 514,
+      "min_rank": 160735
+    },
+    {
+      "name": "城市轨道交通机电技术",
+      "codes": [
+        "508"
+      ],
+      "min_score": 515,
+      "min_rank": 159175
+    },
+    {
+      "name": "城市轨道交通运营管理",
+      "codes": [
+        "505"
+      ],
+      "min_score": 523,
+      "min_rank": 150231
+    },
+    {
+      "name": "新能源汽车检测与维修技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "无人机应用技术",
+      "codes": [
+        "506"
+      ],
+      "min_score": 495,
+      "min_rank": 183292
+    },
+    {
+      "name": "道路与桥梁工程技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

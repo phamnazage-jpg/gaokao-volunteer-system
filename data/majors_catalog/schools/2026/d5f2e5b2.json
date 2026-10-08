@@ -1,0 +1,55 @@
+{
+  "name": "安阳学院",
+  "provinces": [
+    "河北",
+    "海南"
+  ],
+  "major_count": 5,
+  "majors": [
+    {
+      "name": "会计学",
+      "codes": [
+        "02",
+        "07"
+      ],
+      "min_score": 524,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育",
+      "codes": [
+        "01",
+        "04"
+      ],
+      "min_score": 514,
+      "min_rank": null
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "03",
+        "08"
+      ],
+      "min_score": 515,
+      "min_rank": null
+    },
+    {
+      "name": "网络工程",
+      "codes": [
+        "06"
+      ],
+      "min_score": 488,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "05"
+      ],
+      "min_score": 491,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

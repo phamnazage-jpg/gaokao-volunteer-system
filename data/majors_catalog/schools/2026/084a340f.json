@@ -1,0 +1,78 @@
+{
+  "name": "黄河水利职业技术大学",
+  "provinces": [
+    "北京",
+    "山东",
+    "山西",
+    "浙江"
+  ],
+  "major_count": 8,
+  "majors": [
+    {
+      "name": "农业水利工程",
+      "codes": [
+        "02"
+      ],
+      "min_score": null,
+      "min_rank": 219327
+    },
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "506"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "大数据与财务管理",
+      "codes": [
+        "505"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "机电一体化技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 495,
+      "min_rank": 182571
+    },
+    {
+      "name": "水利水电工程",
+      "codes": [
+        "01"
+      ],
+      "min_score": null,
+      "min_rank": 215164
+    },
+    {
+      "name": "水利水电工程技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 521,
+      "min_rank": 152823
+    },
+    {
+      "name": "测绘地理信息技术",
+      "codes": [
+        "503"
+      ],
+      "min_score": 495,
+      "min_rank": 183392
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "507"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

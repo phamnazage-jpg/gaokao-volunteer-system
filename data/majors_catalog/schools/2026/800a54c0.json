@@ -1,0 +1,51 @@
+{
+  "name": "重庆邮电大学(中外合作)",
+  "provinces": [
+    "重庆"
+  ],
+  "major_count": 5,
+  "majors": [
+    {
+      "name": "数字媒体技术(中外合作办学)",
+      "codes": [
+        "543"
+      ],
+      "min_score": 554,
+      "min_rank": null
+    },
+    {
+      "name": "物联网工程(中外合作办学)",
+      "codes": [
+        "542"
+      ],
+      "min_score": 561,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术(中外合作办学)",
+      "codes": [
+        "541"
+      ],
+      "min_score": 572,
+      "min_rank": null
+    },
+    {
+      "name": "软件工程(中外合作办学)",
+      "codes": [
+        "529"
+      ],
+      "min_score": 566,
+      "min_rank": null
+    },
+    {
+      "name": "通信工程(中外合作办学)",
+      "codes": [
+        "528"
+      ],
+      "min_score": 578,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

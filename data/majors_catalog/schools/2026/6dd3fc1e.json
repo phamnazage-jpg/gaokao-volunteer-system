@@ -1,0 +1,373 @@
+{
+  "name": "延安大学",
+  "provinces": [
+    "上海",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 40,
+  "majors": [
+    {
+      "name": "中国共产党历史",
+      "codes": [
+        "102"
+      ],
+      "min_score": 517,
+      "min_rank": 12075
+    },
+    {
+      "name": "临床医学",
+      "codes": [
+        "18",
+        "PA"
+      ],
+      "min_score": 567,
+      "min_rank": 105259
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "1DG",
+        "5DH"
+      ],
+      "min_score": 547,
+      "min_rank": null
+    },
+    {
+      "name": "化学(师范类)",
+      "codes": [
+        "5HA",
+        "HA"
+      ],
+      "min_score": 525,
+      "min_rank": 175144
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "006",
+        "13"
+      ],
+      "min_score": 549,
+      "min_rank": 135460
+    },
+    {
+      "name": "医学影像学",
+      "codes": [
+        "PC"
+      ],
+      "min_score": null,
+      "min_rank": 125319
+    },
+    {
+      "name": "医学检验技术",
+      "codes": [
+        "009",
+        "5PE",
+        "PE"
+      ],
+      "min_score": 526,
+      "min_rank": 155415
+    },
+    {
+      "name": "历史学",
+      "codes": [
+        "05"
+      ],
+      "min_score": 579,
+      "min_rank": null
+    },
+    {
+      "name": "历史学(师范类)",
+      "codes": [
+        "101",
+        "1CA"
+      ],
+      "min_score": 546,
+      "min_rank": 6945
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "008",
+        "11",
+        "505"
+      ],
+      "min_score": 532,
+      "min_rank": 92603
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "5DF"
+      ],
+      "min_score": 507,
+      "min_rank": null
+    },
+    {
+      "name": "思想政治教育",
+      "codes": [
+        "02"
+      ],
+      "min_score": 586,
+      "min_rank": null
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "07",
+        "5DJ"
+      ],
+      "min_score": 551,
+      "min_rank": null
+    },
+    {
+      "name": "文化产业管理",
+      "codes": [
+        "501"
+      ],
+      "min_score": 490,
+      "min_rank": 68487
+    },
+    {
+      "name": "新闻学",
+      "codes": [
+        "001",
+        "04",
+        "1AB"
+      ],
+      "min_score": 572,
+      "min_rank": 88182
+    },
+    {
+      "name": "日语",
+      "codes": [
+        "EC"
+      ],
+      "min_score": null,
+      "min_rank": 169790
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "004",
+        "09"
+      ],
+      "min_score": 572,
+      "min_rank": 111036
+    },
+    {
+      "name": "智能建造",
+      "codes": [
+        "12",
+        "507",
+        "5LA"
+      ],
+      "min_score": 538,
+      "min_rank": 67974
+    },
+    {
+      "name": "植物保护",
+      "codes": [
+        "007",
+        "17",
+        "508"
+      ],
+      "min_score": 531,
+      "min_rank": 73021
+    },
+    {
+      "name": "油气储运工程",
+      "codes": [
+        "15"
+      ],
+      "min_score": 556,
+      "min_rank": null
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "01"
+      ],
+      "min_score": 597,
+      "min_rank": null
+    },
+    {
+      "name": "物理学(师范类)",
+      "codes": [
+        "GA"
+      ],
+      "min_score": null,
+      "min_rank": 165739
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "10",
+        "503",
+        "FE"
+      ],
+      "min_score": 576,
+      "min_rank": 49082
+    },
+    {
+      "name": "环境工程",
+      "codes": [
+        "16",
+        "5KC"
+      ],
+      "min_score": 541,
+      "min_rank": null
+    },
+    {
+      "name": "生物科学",
+      "codes": [
+        "08"
+      ],
+      "min_score": 550,
+      "min_rank": null
+    },
+    {
+      "name": "生物科学(师范类)",
+      "codes": [
+        "504"
+      ],
+      "min_score": 519,
+      "min_rank": 48141
+    },
+    {
+      "name": "石油工程",
+      "codes": [
+        "14",
+        "5KA"
+      ],
+      "min_score": 556,
+      "min_rank": null
+    },
+    {
+      "name": "碳中和科学与工程",
+      "codes": [
+        "5KD",
+        "KD"
+      ],
+      "min_score": 534,
+      "min_rank": 118799
+    },
+    {
+      "name": "社会工作",
+      "codes": [
+        "BD"
+      ],
+      "min_score": null,
+      "min_rank": 136847
+    },
+    {
+      "name": "经济学",
+      "codes": [
+        "06"
+      ],
+      "min_score": 555,
+      "min_rank": null
+    },
+    {
+      "name": "给排水科学与工程",
+      "codes": [
+        "506",
+        "5LC"
+      ],
+      "min_score": 495,
+      "min_rank": 65028
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "5GD"
+      ],
+      "min_score": 562,
+      "min_rank": null
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "03"
+      ],
+      "min_score": 572,
+      "min_rank": null
+    },
+    {
+      "name": "英语(师范)",
+      "codes": [
+        "002"
+      ],
+      "min_score": 573,
+      "min_rank": 87035
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "EA"
+      ],
+      "min_score": null,
+      "min_rank": 124137
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "003",
+        "FD"
+      ],
+      "min_score": 559,
+      "min_rank": 97507
+    },
+    {
+      "name": "过程装备与控制工程",
+      "codes": [
+        "005",
+        "502"
+      ],
+      "min_score": 546,
+      "min_rank": 48736
+    },
+    {
+      "name": "运动康复",
+      "codes": [
+        "NB"
+      ],
+      "min_score": null,
+      "min_rank": 171604
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "5GC"
+      ],
+      "min_score": 557,
+      "min_rank": null
+    },
+    {
+      "name": "麻醉学",
+      "codes": [
+        "19",
+        "5PB",
+        "PB"
+      ],
+      "min_score": 566,
+      "min_rank": 102616
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

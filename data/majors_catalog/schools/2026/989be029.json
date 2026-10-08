@@ -1,0 +1,186 @@
+{
+  "name": "重庆工程学院",
+  "provinces": [
+    "安徽",
+    "广东",
+    "广西",
+    "海南",
+    "湖北",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 19,
+  "majors": [
+    {
+      "name": "供应链管理",
+      "codes": [
+        "113",
+        "510"
+      ],
+      "min_score": 446,
+      "min_rank": null
+    },
+    {
+      "name": "区块链工程",
+      "codes": [
+        "505"
+      ],
+      "min_score": 427,
+      "min_rank": null
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "525"
+      ],
+      "min_score": 412,
+      "min_rank": null
+    },
+    {
+      "name": "大数据管理与应用",
+      "codes": [
+        "501",
+        "532"
+      ],
+      "min_score": 487,
+      "min_rank": 71687
+    },
+    {
+      "name": "工商管理类",
+      "codes": [
+        "101",
+        "109",
+        "523"
+      ],
+      "min_score": 473,
+      "min_rank": 24708
+    },
+    {
+      "name": "工程造价",
+      "codes": [
+        "526"
+      ],
+      "min_score": 415,
+      "min_rank": null
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "514"
+      ],
+      "min_score": 415,
+      "min_rank": null
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "512"
+      ],
+      "min_score": 429,
+      "min_rank": null
+    },
+    {
+      "name": "智能建造",
+      "codes": [
+        "506"
+      ],
+      "min_score": 467,
+      "min_rank": 88522
+    },
+    {
+      "name": "智能电网信息工程",
+      "codes": [
+        "508",
+        "533"
+      ],
+      "min_score": 476,
+      "min_rank": 80842
+    },
+    {
+      "name": "电子信息类",
+      "codes": [
+        "502",
+        "504"
+      ],
+      "min_score": 497,
+      "min_rank": 63632
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "102",
+        "130",
+        "528"
+      ],
+      "min_score": 473,
+      "min_rank": 24820
+    },
+    {
+      "name": "电影制作",
+      "codes": [
+        "518"
+      ],
+      "min_score": 410,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "509",
+        "534"
+      ],
+      "min_score": 498,
+      "min_rank": 62399
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "103",
+        "127",
+        "508"
+      ],
+      "min_score": 471,
+      "min_rank": 25404
+    },
+    {
+      "name": "自动化类",
+      "codes": [
+        "505",
+        "511"
+      ],
+      "min_score": 514,
+      "min_rank": 51218
+    },
+    {
+      "name": "计算机类(大数据与智能科学)",
+      "codes": [
+        "502",
+        "503"
+      ],
+      "min_score": 501,
+      "min_rank": 60283
+    },
+    {
+      "name": "计算机类(计算机与物联网)",
+      "codes": [
+        "503",
+        "517"
+      ],
+      "min_score": 498,
+      "min_rank": 62990
+    },
+    {
+      "name": "计算机类(软件)",
+      "codes": [
+        "501",
+        "507"
+      ],
+      "min_score": 490,
+      "min_rank": 69180
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

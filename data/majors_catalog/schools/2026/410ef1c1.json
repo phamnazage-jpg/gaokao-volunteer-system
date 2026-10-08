@@ -1,0 +1,189 @@
+{
+  "name": "南京工业职业技术大学",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 19,
+  "majors": [
+    {
+      "name": "人工智能工程技术",
+      "codes": [
+        "528"
+      ],
+      "min_score": 541,
+      "min_rank": null
+    },
+    {
+      "name": "企业数字化管理",
+      "codes": [
+        "02",
+        "101",
+        "53"
+      ],
+      "min_score": 564,
+      "min_rank": 17585
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "103"
+      ],
+      "min_score": 490,
+      "min_rank": 19243
+    },
+    {
+      "name": "城市轨道交通设备与控制技术",
+      "codes": [
+        "23",
+        "523"
+      ],
+      "min_score": 531,
+      "min_rank": 121164
+    },
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "01",
+        "105",
+        "151",
+        "51"
+      ],
+      "min_score": 589,
+      "min_rank": 11364
+    },
+    {
+      "name": "工业互联网技术",
+      "codes": [
+        "29"
+      ],
+      "min_score": null,
+      "min_rank": 116440
+    },
+    {
+      "name": "建设工程管理",
+      "codes": [
+        "003"
+      ],
+      "min_score": 555,
+      "min_rank": 109365
+    },
+    {
+      "name": "新能源汽车工程技术",
+      "codes": [
+        "524"
+      ],
+      "min_score": 534,
+      "min_rank": null
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "102"
+      ],
+      "min_score": 488,
+      "min_rank": 19976
+    },
+    {
+      "name": "智能体工程技术",
+      "codes": [
+        "002"
+      ],
+      "min_score": 583,
+      "min_rank": 74162
+    },
+    {
+      "name": "机械设计制造及自动化",
+      "codes": [
+        "001",
+        "02",
+        "502"
+      ],
+      "min_score": 596,
+      "min_rank": 58513
+    },
+    {
+      "name": "物联网工程技术",
+      "codes": [
+        "13",
+        "513"
+      ],
+      "min_score": 532,
+      "min_rank": 97089
+    },
+    {
+      "name": "现代物流管理",
+      "codes": [
+        "106",
+        "155"
+      ],
+      "min_score": 517,
+      "min_rank": 17134
+    },
+    {
+      "name": "现代通信工程",
+      "codes": [
+        "12"
+      ],
+      "min_score": null,
+      "min_rank": 69535
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "104",
+        "156",
+        "56"
+      ],
+      "min_score": 515,
+      "min_rank": 19901
+    },
+    {
+      "name": "电气工程及自动化",
+      "codes": [
+        "03",
+        "09"
+      ],
+      "min_score": 569,
+      "min_rank": 50607
+    },
+    {
+      "name": "自动化技术与应用",
+      "codes": [
+        "04"
+      ],
+      "min_score": 569,
+      "min_rank": null
+    },
+    {
+      "name": "航空智能制造技术",
+      "codes": [
+        "05"
+      ],
+      "min_score": 564,
+      "min_rank": null
+    },
+    {
+      "name": "飞行器维修工程技术",
+      "codes": [
+        "517"
+      ],
+      "min_score": 530,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

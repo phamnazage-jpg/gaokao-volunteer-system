@@ -1,0 +1,27 @@
+{
+  "name": "广西财经学院(中外合作)",
+  "provinces": [
+    "重庆"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "数字媒体技术(中外合作办学)",
+      "codes": [
+        "5H4"
+      ],
+      "min_score": 437,
+      "min_rank": null
+    },
+    {
+      "name": "金融数学(中外合作办学)",
+      "codes": [
+        "5H3"
+      ],
+      "min_score": 434,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

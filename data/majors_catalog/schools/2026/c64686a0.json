@@ -1,0 +1,35 @@
+{
+  "name": "北京理工大学(中外合作)",
+  "provinces": [
+    "重庆"
+  ],
+  "major_count": 3,
+  "majors": [
+    {
+      "name": "会计学(中外合作办学)",
+      "codes": [
+        "5H1"
+      ],
+      "min_score": 623,
+      "min_rank": null
+    },
+    {
+      "name": "自动化(中外合作办学)",
+      "codes": [
+        "5H6"
+      ],
+      "min_score": 637,
+      "min_rank": null
+    },
+    {
+      "name": "车辆工程(中外合作办学)",
+      "codes": [
+        "5H3"
+      ],
+      "min_score": 636,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

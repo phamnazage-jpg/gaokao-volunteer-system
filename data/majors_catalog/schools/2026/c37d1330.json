@@ -1,0 +1,51 @@
+{
+  "name": "江苏旅游职业学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 5,
+  "majors": [
+    {
+      "name": "中西面点工艺",
+      "codes": [
+        "514"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "烹饪工艺与营养",
+      "codes": [
+        "513"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息工程技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "西式烹饪工艺",
+      "codes": [
+        "515"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "高速铁路客运服务",
+      "codes": [
+        "501"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

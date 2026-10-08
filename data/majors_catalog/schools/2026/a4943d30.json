@@ -1,0 +1,309 @@
+{
+  "name": "广东白云学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "贵州"
+  ],
+  "major_count": 34,
+  "majors": [
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "008",
+        "101"
+      ],
+      "min_score": 527,
+      "min_rank": 35366
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "005",
+        "510"
+      ],
+      "min_score": 504,
+      "min_rank": 139240
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "012",
+        "03",
+        "32"
+      ],
+      "min_score": 540,
+      "min_rank": 128168
+    },
+    {
+      "name": "商务英语",
+      "codes": [
+        "018"
+      ],
+      "min_score": 531,
+      "min_rank": 139625
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "014"
+      ],
+      "min_score": 530,
+      "min_rank": 140988
+    },
+    {
+      "name": "审计学",
+      "codes": [
+        "013",
+        "103"
+      ],
+      "min_score": 537,
+      "min_rank": 37145
+    },
+    {
+      "name": "小学教育",
+      "codes": [
+        "106"
+      ],
+      "min_score": 441,
+      "min_rank": 36910
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "006"
+      ],
+      "min_score": 533,
+      "min_rank": 137630
+    },
+    {
+      "name": "工程造价",
+      "codes": [
+        "502"
+      ],
+      "min_score": 409,
+      "min_rank": 144535
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "009"
+      ],
+      "min_score": 527,
+      "min_rank": 145200
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "107"
+      ],
+      "min_score": 450,
+      "min_rank": 33690
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "015",
+        "503"
+      ],
+      "min_score": 497,
+      "min_rank": 125546
+    },
+    {
+      "name": "日语",
+      "codes": [
+        "017"
+      ],
+      "min_score": 527,
+      "min_rank": 145312
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "512"
+      ],
+      "min_score": 412,
+      "min_rank": 141966
+    },
+    {
+      "name": "智能科学与技术",
+      "codes": [
+        "001"
+      ],
+      "min_score": 497,
+      "min_rank": 181053
+    },
+    {
+      "name": "智能车辆工程",
+      "codes": [
+        "06"
+      ],
+      "min_score": 464,
+      "min_rank": null
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "08"
+      ],
+      "min_score": 466,
+      "min_rank": null
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "05",
+        "511"
+      ],
+      "min_score": 466,
+      "min_rank": 129435
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "01",
+        "019",
+        "108"
+      ],
+      "min_score": 542,
+      "min_rank": 32393
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "010"
+      ],
+      "min_score": 530,
+      "min_rank": 141304
+    },
+    {
+      "name": "物联网工程(华为鸿蒙创新班)",
+      "codes": [
+        "004"
+      ],
+      "min_score": 503,
+      "min_rank": 173557
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "07",
+        "507"
+      ],
+      "min_score": 463,
+      "min_rank": 143090
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "509"
+      ],
+      "min_score": 435,
+      "min_rank": 120094
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "020",
+        "04",
+        "109",
+        "55"
+      ],
+      "min_score": 531,
+      "min_rank": 37863
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "508"
+      ],
+      "min_score": 431,
+      "min_rank": 123757
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "016",
+        "02"
+      ],
+      "min_score": 529,
+      "min_rank": 142742
+    },
+    {
+      "name": "虚拟现实技术",
+      "codes": [
+        "506"
+      ],
+      "min_score": 407,
+      "min_rank": 146454
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "09",
+        "504"
+      ],
+      "min_score": 472,
+      "min_rank": 118066
+    },
+    {
+      "name": "计算机科学与技术(华为鲲鹏云创新班)",
+      "codes": [
+        "002"
+      ],
+      "min_score": 506,
+      "min_rank": 170383
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "011",
+        "102"
+      ],
+      "min_score": 536,
+      "min_rank": 37483
+    },
+    {
+      "name": "跨境电子商务",
+      "codes": [
+        "007"
+      ],
+      "min_score": 538,
+      "min_rank": 130424
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "505"
+      ],
+      "min_score": 425,
+      "min_rank": 129021
+    },
+    {
+      "name": "通信工程(华为5G创新班)",
+      "codes": [
+        "003"
+      ],
+      "min_score": 509,
+      "min_rank": 166854
+    },
+    {
+      "name": "风景园林",
+      "codes": [
+        "501"
+      ],
+      "min_score": 409,
+      "min_rank": 144341
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

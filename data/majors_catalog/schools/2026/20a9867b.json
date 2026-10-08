@@ -1,0 +1,89 @@
+{
+  "name": "滇西科技师范学院",
+  "provinces": [
+    "山东",
+    "河北",
+    "湖南",
+    "贵州",
+    "重庆"
+  ],
+  "major_count": 9,
+  "majors": [
+    {
+      "name": "小学教育(师范类)",
+      "codes": [
+        "A1"
+      ],
+      "min_score": null,
+      "min_rank": 201093
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "L2"
+      ],
+      "min_score": null,
+      "min_rank": 173769
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "505"
+      ],
+      "min_score": 490,
+      "min_rank": 68693
+    },
+    {
+      "name": "无人驾驶航空器系统工程",
+      "codes": [
+        "503"
+      ],
+      "min_score": 504,
+      "min_rank": 58333
+    },
+    {
+      "name": "智能科学与技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 491,
+      "min_rank": 67935
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "504",
+        "5M2"
+      ],
+      "min_score": 504,
+      "min_rank": 60121
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "01"
+      ],
+      "min_score": 539,
+      "min_rank": null
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "1C2",
+        "C2"
+      ],
+      "min_score": 501,
+      "min_rank": 195886
+    },
+    {
+      "name": "能源与动力工程",
+      "codes": [
+        "501"
+      ],
+      "min_score": 514,
+      "min_rank": 51447
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

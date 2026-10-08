@@ -1,0 +1,27 @@
+{
+  "name": "南阳理工学院(中外合作)",
+  "provinces": [
+    "重庆"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "应用化学(中外合作办学)",
+      "codes": [
+        "565"
+      ],
+      "min_score": 472,
+      "min_rank": null
+    },
+    {
+      "name": "生物工程(中外合作办学)",
+      "codes": [
+        "566"
+      ],
+      "min_score": 463,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,116 @@
+{
+  "name": "日照职业技术大学",
+  "provinces": [
+    "山东",
+    "浙江"
+  ],
+  "major_count": 13,
+  "majors": [
+    {
+      "name": "云计算技术应用",
+      "codes": [
+        "502"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "工业机器人技术",
+      "codes": [
+        "507"
+      ],
+      "min_score": 495,
+      "min_rank": 183207
+    },
+    {
+      "name": "新能源汽车工程技术",
+      "codes": [
+        "05"
+      ],
+      "min_score": null,
+      "min_rank": 241333
+    },
+    {
+      "name": "新能源汽车技术",
+      "codes": [
+        "516"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "无人机应用技术",
+      "codes": [
+        "515"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "智能建造工程",
+      "codes": [
+        "03"
+      ],
+      "min_score": null,
+      "min_rank": 261244
+    },
+    {
+      "name": "智能控制技术",
+      "codes": [
+        "04"
+      ],
+      "min_score": null,
+      "min_rank": 241077
+    },
+    {
+      "name": "环境工程技术",
+      "codes": [
+        "503"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "现代水产养殖技术",
+      "codes": [
+        "01"
+      ],
+      "min_score": null,
+      "min_rank": 261814
+    },
+    {
+      "name": "生态环境工程技术",
+      "codes": [
+        "02"
+      ],
+      "min_score": null,
+      "min_rank": 261740
+    },
+    {
+      "name": "软件技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 496,
+      "min_rank": 181680
+    },
+    {
+      "name": "食品工程技术",
+      "codes": [
+        "06"
+      ],
+      "min_score": null,
+      "min_rank": 254735
+    },
+    {
+      "name": "食品检验检测技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

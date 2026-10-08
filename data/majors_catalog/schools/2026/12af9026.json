@@ -1,0 +1,43 @@
+{
+  "name": "苏州卫生职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 4,
+  "majors": [
+    {
+      "name": "医学检验技术",
+      "codes": [
+        "503"
+      ],
+      "min_score": 529,
+      "min_rank": 142679
+    },
+    {
+      "name": "口腔医学技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 530,
+      "min_rank": 140698
+    },
+    {
+      "name": "护理",
+      "codes": [
+        "501"
+      ],
+      "min_score": 530,
+      "min_rank": 140692
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "502"
+      ],
+      "min_score": 529,
+      "min_rank": 142439
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,826 @@
+{
+  "name": "山东建筑大学",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 90,
+  "majors": [
+    {
+      "name": "交通工程",
+      "codes": [
+        "67"
+      ],
+      "min_score": null,
+      "min_rank": 149545
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "53"
+      ],
+      "min_score": null,
+      "min_rank": 117468
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "104",
+        "44"
+      ],
+      "min_score": 540,
+      "min_rank": 7667
+    },
+    {
+      "name": "信息与计算科学",
+      "codes": [
+        "011",
+        "03",
+        "557",
+        "57"
+      ],
+      "min_score": 573,
+      "min_rank": 95047
+    },
+    {
+      "name": "信息管理与信息系统(智能系统方向)",
+      "codes": [
+        "12",
+        "501"
+      ],
+      "min_score": 505,
+      "min_rank": 57827
+    },
+    {
+      "name": "光电信息科学与工程",
+      "codes": [
+        "11",
+        "56"
+      ],
+      "min_score": 578,
+      "min_rank": 120968
+    },
+    {
+      "name": "土地资源管理",
+      "codes": [
+        "10",
+        "101"
+      ],
+      "min_score": 506,
+      "min_rank": 14641
+    },
+    {
+      "name": "土地资源管理(智慧国土创新班)",
+      "codes": [
+        "11"
+      ],
+      "min_score": null,
+      "min_rank": 137341
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "02",
+        "13",
+        "502"
+      ],
+      "min_score": 540,
+      "min_rank": 200267
+    },
+    {
+      "name": "土木工程(中外合作办学)",
+      "codes": [
+        "014",
+        "20",
+        "W1"
+      ],
+      "min_score": 509,
+      "min_rank": 166678
+    },
+    {
+      "name": "土木工程(地方专项计划)",
+      "codes": [
+        "D1"
+      ],
+      "min_score": null,
+      "min_rank": 220482
+    },
+    {
+      "name": "土木工程(济南走读)",
+      "codes": [
+        "J1"
+      ],
+      "min_score": null,
+      "min_rank": 220631
+    },
+    {
+      "name": "地理信息科学",
+      "codes": [
+        "106",
+        "70"
+      ],
+      "min_score": 510,
+      "min_rank": 13614
+    },
+    {
+      "name": "城乡规划",
+      "codes": [
+        "122",
+        "22"
+      ],
+      "min_score": 511,
+      "min_rank": 146201
+    },
+    {
+      "name": "城市地下空间工程",
+      "codes": [
+        "01",
+        "15"
+      ],
+      "min_score": 546,
+      "min_rank": 201077
+    },
+    {
+      "name": "城市地下空间工程(济南走读)",
+      "codes": [
+        "J2"
+      ],
+      "min_score": null,
+      "min_rank": 204282
+    },
+    {
+      "name": "增材制造工程",
+      "codes": [
+        "06",
+        "51"
+      ],
+      "min_score": 568,
+      "min_rank": 147990
+    },
+    {
+      "name": "增材制造工程(地方专项计划)",
+      "codes": [
+        "D7"
+      ],
+      "min_score": null,
+      "min_rank": 159655
+    },
+    {
+      "name": "工业工程",
+      "codes": [
+        "08",
+        "502"
+      ],
+      "min_score": 503,
+      "min_rank": 59340
+    },
+    {
+      "name": "工业工程(低空物流与智慧运营)",
+      "codes": [
+        "09"
+      ],
+      "min_score": null,
+      "min_rank": 152778
+    },
+    {
+      "name": "工业设计",
+      "codes": [
+        "26"
+      ],
+      "min_score": null,
+      "min_rank": 149614
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "103",
+        "43"
+      ],
+      "min_score": 505,
+      "min_rank": 14880
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "001",
+        "04",
+        "504"
+      ],
+      "min_score": 544,
+      "min_rank": 122766
+    },
+    {
+      "name": "工程管理(国际工程建设管理与运营创新班)",
+      "codes": [
+        "05"
+      ],
+      "min_score": null,
+      "min_rank": 209977
+    },
+    {
+      "name": "工程管理(旧城改造与更新创新班)",
+      "codes": [
+        "06"
+      ],
+      "min_score": null,
+      "min_rank": 211313
+    },
+    {
+      "name": "工程造价",
+      "codes": [
+        "07"
+      ],
+      "min_score": null,
+      "min_rank": 184747
+    },
+    {
+      "name": "工程造价(创新实验班)",
+      "codes": [
+        "72"
+      ],
+      "min_score": null,
+      "min_rank": 185224
+    },
+    {
+      "name": "应用统计学",
+      "codes": [
+        "518",
+        "558",
+        "58"
+      ],
+      "min_score": 520,
+      "min_rank": 49077
+    },
+    {
+      "name": "建筑学",
+      "codes": [
+        "24"
+      ],
+      "min_score": null,
+      "min_rank": 138716
+    },
+    {
+      "name": "建筑学(中外合作办学)",
+      "codes": [
+        "015",
+        "21",
+        "W2"
+      ],
+      "min_score": 555,
+      "min_rank": 108870
+    },
+    {
+      "name": "建筑环境与能源应用工程(地方专项计划)",
+      "codes": [
+        "D3"
+      ],
+      "min_score": null,
+      "min_rank": 198660
+    },
+    {
+      "name": "建筑环境与能源应用工程(智慧能源创新实验班)",
+      "codes": [
+        "003",
+        "16"
+      ],
+      "min_score": 546,
+      "min_rank": 120025
+    },
+    {
+      "name": "建筑电气与智能化",
+      "codes": [
+        "008",
+        "14",
+        "38",
+        "509"
+      ],
+      "min_score": 561,
+      "min_rank": 46072
+    },
+    {
+      "name": "德语",
+      "codes": [
+        "105",
+        "64"
+      ],
+      "min_score": 486,
+      "min_rank": 20720
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "45",
+        "503",
+        "545"
+      ],
+      "min_score": 503,
+      "min_rank": 59201
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "519",
+        "55"
+      ],
+      "min_score": 535,
+      "min_rank": 38934
+    },
+    {
+      "name": "新能源科学与工程",
+      "codes": [
+        "09",
+        "15"
+      ],
+      "min_score": 574,
+      "min_rank": 120412
+    },
+    {
+      "name": "无机非金属材料工程",
+      "codes": [
+        "514"
+      ],
+      "min_score": 498,
+      "min_rank": 62943
+    },
+    {
+      "name": "无机非金属材料工程(地方专项计划)",
+      "codes": [
+        "D9"
+      ],
+      "min_score": null,
+      "min_rank": 172771
+    },
+    {
+      "name": "无机非金属材料工程(新能源材料实验班)",
+      "codes": [
+        "50"
+      ],
+      "min_score": null,
+      "min_rank": 156119
+    },
+    {
+      "name": "无机非金属材料工程(济南走读)",
+      "codes": [
+        "4J"
+      ],
+      "min_score": null,
+      "min_rank": 188259
+    },
+    {
+      "name": "智慧交通",
+      "codes": [
+        "68"
+      ],
+      "min_score": null,
+      "min_rank": 155830
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "006",
+        "34"
+      ],
+      "min_score": 570,
+      "min_rank": 90122
+    },
+    {
+      "name": "智能建造",
+      "codes": [
+        "03",
+        "16",
+        "504"
+      ],
+      "min_score": 546,
+      "min_rank": 62817
+    },
+    {
+      "name": "智能建造(地方专项计划)",
+      "codes": [
+        "D2"
+      ],
+      "min_score": null,
+      "min_rank": 194683
+    },
+    {
+      "name": "智能科学与技术",
+      "codes": [
+        "40"
+      ],
+      "min_score": null,
+      "min_rank": 114746
+    },
+    {
+      "name": "智能车辆工程",
+      "codes": [
+        "35"
+      ],
+      "min_score": null,
+      "min_rank": 130985
+    },
+    {
+      "name": "机械工程",
+      "codes": [
+        "04",
+        "33",
+        "512",
+        "533"
+      ],
+      "min_score": 577,
+      "min_rank": 32849
+    },
+    {
+      "name": "机械工程(中外合作办学)",
+      "codes": [
+        "016",
+        "17",
+        "W4"
+      ],
+      "min_score": 544,
+      "min_rank": 122784
+    },
+    {
+      "name": "机械工程(地方专项计划)",
+      "codes": [
+        "D5"
+      ],
+      "min_score": null,
+      "min_rank": 124734
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "005",
+        "32",
+        "532"
+      ],
+      "min_score": 573,
+      "min_rank": 86256
+    },
+    {
+      "name": "材料成型及控制工程",
+      "codes": [
+        "05",
+        "46",
+        "511"
+      ],
+      "min_score": 567,
+      "min_rank": 57521
+    },
+    {
+      "name": "材料科学与工程",
+      "codes": [
+        "47",
+        "510"
+      ],
+      "min_score": 502,
+      "min_rank": 59960
+    },
+    {
+      "name": "材料科学与工程(地方专项计划)",
+      "codes": [
+        "D6"
+      ],
+      "min_score": null,
+      "min_rank": 164063
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "60"
+      ],
+      "min_score": null,
+      "min_rank": 82014
+    },
+    {
+      "name": "法学(一带一路涉外法律人才实验班)",
+      "codes": [
+        "61"
+      ],
+      "min_score": null,
+      "min_rank": 74453
+    },
+    {
+      "name": "测绘工程",
+      "codes": [
+        "520",
+        "69"
+      ],
+      "min_score": 498,
+      "min_rank": 62415
+    },
+    {
+      "name": "测绘工程(地方专项计划)",
+      "codes": [
+        "2D"
+      ],
+      "min_score": null,
+      "min_rank": 188109
+    },
+    {
+      "name": "测绘工程(济南走读)",
+      "codes": [
+        "J9"
+      ],
+      "min_score": null,
+      "min_rank": 201123
+    },
+    {
+      "name": "焊接技术与工程",
+      "codes": [
+        "07",
+        "508",
+        "548"
+      ],
+      "min_score": 561,
+      "min_rank": 60913
+    },
+    {
+      "name": "焊接技术与工程(地方专项计划)",
+      "codes": [
+        "D8"
+      ],
+      "min_score": null,
+      "min_rank": 178408
+    },
+    {
+      "name": "物理学",
+      "codes": [
+        "522",
+        "59"
+      ],
+      "min_score": 492,
+      "min_rank": 66978
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "39",
+        "515"
+      ],
+      "min_score": 522,
+      "min_rank": 46087
+    },
+    {
+      "name": "环境工程",
+      "codes": [
+        "18",
+        "518"
+      ],
+      "min_score": 503,
+      "min_rank": 207999
+    },
+    {
+      "name": "环境生态工程",
+      "codes": [
+        "21"
+      ],
+      "min_score": null,
+      "min_rank": 212600
+    },
+    {
+      "name": "环境科学",
+      "codes": [
+        "19",
+        "513"
+      ],
+      "min_score": 483,
+      "min_rank": 74861
+    },
+    {
+      "name": "生物工程",
+      "codes": [
+        "20",
+        "523"
+      ],
+      "min_score": 455,
+      "min_rank": 99878
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "10",
+        "37",
+        "507",
+        "537"
+      ],
+      "min_score": 584,
+      "min_rank": 33407
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "102",
+        "42"
+      ],
+      "min_score": 497,
+      "min_rank": 17387
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "007",
+        "36"
+      ],
+      "min_score": 582,
+      "min_rank": 74786
+    },
+    {
+      "name": "电气工程及其自动化(中外合作办学)",
+      "codes": [
+        "017",
+        "18",
+        "W5"
+      ],
+      "min_score": 551,
+      "min_rank": 114044
+    },
+    {
+      "name": "社会工作",
+      "codes": [
+        "62"
+      ],
+      "min_score": null,
+      "min_rank": 148740
+    },
+    {
+      "name": "社会工作(中外合作办学)",
+      "codes": [
+        "019",
+        "02",
+        "W7"
+      ],
+      "min_score": 556,
+      "min_rank": 108419
+    },
+    {
+      "name": "社会工作(创新人才实验班)",
+      "codes": [
+        "63"
+      ],
+      "min_score": null,
+      "min_rank": 139193
+    },
+    {
+      "name": "经济工程",
+      "codes": [
+        "13"
+      ],
+      "min_score": null,
+      "min_rank": 200778
+    },
+    {
+      "name": "给排水科学与工程",
+      "codes": [
+        "004",
+        "17",
+        "505",
+        "517"
+      ],
+      "min_score": 541,
+      "min_rank": 80564
+    },
+    {
+      "name": "给排水科学与工程(地方专项计划)",
+      "codes": [
+        "D4"
+      ],
+      "min_score": null,
+      "min_rank": 214161
+    },
+    {
+      "name": "给排水科学与工程(济南走读)",
+      "codes": [
+        "J4"
+      ],
+      "min_score": null,
+      "min_rank": 215434
+    },
+    {
+      "name": "能源与动力工程",
+      "codes": [
+        "002",
+        "08",
+        "14",
+        "506",
+        "514"
+      ],
+      "min_score": 576,
+      "min_rank": 35885
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "01",
+        "012",
+        "65"
+      ],
+      "min_score": 573,
+      "min_rank": 86950
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "009",
+        "12",
+        "516",
+        "52"
+      ],
+      "min_score": 587,
+      "min_rank": 32099
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "41"
+      ],
+      "min_score": null,
+      "min_rank": 92822
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "010",
+        "54"
+      ],
+      "min_score": 574,
+      "min_rank": 84813
+    },
+    {
+      "name": "软件工程(中外合作办学)",
+      "codes": [
+        "018",
+        "19",
+        "W6"
+      ],
+      "min_score": 531,
+      "min_rank": 139105
+    },
+    {
+      "name": "道路桥梁与渡河工程",
+      "codes": [
+        "013",
+        "517",
+        "66"
+      ],
+      "min_score": 536,
+      "min_rank": 64058
+    },
+    {
+      "name": "道路桥梁与渡河工程(地方专项计划)",
+      "codes": [
+        "1D"
+      ],
+      "min_score": null,
+      "min_rank": 219939
+    },
+    {
+      "name": "道路桥梁与渡河工程(济南走读)",
+      "codes": [
+        "J8"
+      ],
+      "min_score": null,
+      "min_rank": 217905
+    },
+    {
+      "name": "遥感科学与技术",
+      "codes": [
+        "521",
+        "71"
+      ],
+      "min_score": 521,
+      "min_rank": 47061
+    },
+    {
+      "name": "风景园林",
+      "codes": [
+        "23"
+      ],
+      "min_score": null,
+      "min_rank": 151923
+    },
+    {
+      "name": "风景园林(园林规划设计方向)",
+      "codes": [
+        "25"
+      ],
+      "min_score": null,
+      "min_rank": 161888
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

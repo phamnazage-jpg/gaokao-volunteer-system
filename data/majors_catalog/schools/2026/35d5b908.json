@@ -1,0 +1,29 @@
+{
+  "name": "云南财经大学(中外合作)",
+  "provinces": [
+    "重庆"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "会计学(中外合作办学)",
+      "codes": [
+        "100",
+        "502"
+      ],
+      "min_score": 521,
+      "min_rank": null
+    },
+    {
+      "name": "金融学(中外合作办学)",
+      "codes": [
+        "125",
+        "532"
+      ],
+      "min_score": 511,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

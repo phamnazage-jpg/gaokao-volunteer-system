@@ -1,0 +1,958 @@
+{
+  "name": "山东农业大学",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 101,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "28",
+        "570",
+        "70"
+      ],
+      "min_score": 576,
+      "min_rank": 100239
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "017",
+        "11",
+        "36"
+      ],
+      "min_score": 590,
+      "min_rank": 66255
+    },
+    {
+      "name": "会计学(中外合作办学)(与德国埃森经济管理应用技术大学合作)",
+      "codes": [
+        "H4"
+      ],
+      "min_score": null,
+      "min_rank": 144294
+    },
+    {
+      "name": "农业智能装备工程",
+      "codes": [
+        "016",
+        "34",
+        "41",
+        "534"
+      ],
+      "min_score": 564,
+      "min_rank": 97526
+    },
+    {
+      "name": "农业机械化及其自动化",
+      "codes": [
+        "35",
+        "40"
+      ],
+      "min_score": 569,
+      "min_rank": 96305
+    },
+    {
+      "name": "农业资源与环境",
+      "codes": [
+        "16",
+        "516",
+        "58"
+      ],
+      "min_score": 537,
+      "min_rank": 69869
+    },
+    {
+      "name": "农业资源与环境(地方专项计划)",
+      "codes": [
+        "D2"
+      ],
+      "min_score": null,
+      "min_rank": 158657
+    },
+    {
+      "name": "农学(拔尖基地班)",
+      "codes": [
+        "06"
+      ],
+      "min_score": null,
+      "min_rank": 61944
+    },
+    {
+      "name": "农学(新农科实验班)",
+      "codes": [
+        "001",
+        "04",
+        "50"
+      ],
+      "min_score": 566,
+      "min_rank": 95102
+    },
+    {
+      "name": "农林经济管理",
+      "codes": [
+        "022",
+        "14",
+        "42"
+      ],
+      "min_score": 582,
+      "min_rank": 75229
+    },
+    {
+      "name": "制药工程",
+      "codes": [
+        "10",
+        "38",
+        "502"
+      ],
+      "min_score": 556,
+      "min_rank": 64662
+    },
+    {
+      "name": "制药工程(医药方向)",
+      "codes": [
+        "39",
+        "515",
+        "73"
+      ],
+      "min_score": 554,
+      "min_rank": 68392
+    },
+    {
+      "name": "制药工程(地方专项计划)",
+      "codes": [
+        "D9"
+      ],
+      "min_score": null,
+      "min_rank": 132135
+    },
+    {
+      "name": "动物医学类",
+      "codes": [
+        "013",
+        "30",
+        "530",
+        "62"
+      ],
+      "min_score": 569,
+      "min_rank": 91057
+    },
+    {
+      "name": "动物科学",
+      "codes": [
+        "012",
+        "28",
+        "60"
+      ],
+      "min_score": 556,
+      "min_rank": 107302
+    },
+    {
+      "name": "动物科学(中外合作办学)(与英国皇家农业大学合作)",
+      "codes": [
+        "H2"
+      ],
+      "min_score": null,
+      "min_rank": 286576
+    },
+    {
+      "name": "动物科学(地方专项计划)",
+      "codes": [
+        "D8"
+      ],
+      "min_score": null,
+      "min_rank": 166029
+    },
+    {
+      "name": "动物科学(宠物方向)",
+      "codes": [
+        "29",
+        "61"
+      ],
+      "min_score": 548,
+      "min_rank": 127347
+    },
+    {
+      "name": "商务英语",
+      "codes": [
+        "025",
+        "07",
+        "53"
+      ],
+      "min_score": 576,
+      "min_rank": 82719
+    },
+    {
+      "name": "园林",
+      "codes": [
+        "007",
+        "20",
+        "520",
+        "522",
+        "64"
+      ],
+      "min_score": 569,
+      "min_rank": 87629
+    },
+    {
+      "name": "园艺",
+      "codes": [
+        "009",
+        "25",
+        "504",
+        "51"
+      ],
+      "min_score": 547,
+      "min_rank": 77808
+    },
+    {
+      "name": "园艺(地方专项计划)",
+      "codes": [
+        "DJ"
+      ],
+      "min_score": null,
+      "min_rank": 168548
+    },
+    {
+      "name": "园艺(拔尖基地班)",
+      "codes": [
+        "24"
+      ],
+      "min_score": null,
+      "min_rank": 83443
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "020",
+        "03",
+        "140",
+        "40"
+      ],
+      "min_score": 580,
+      "min_rank": 78270
+    },
+    {
+      "name": "国际经济与贸易(中外合作办学)(与德国埃森经济管理应用技术大学合作)",
+      "codes": [
+        "H6"
+      ],
+      "min_score": null,
+      "min_rank": 166749
+    },
+    {
+      "name": "土地资源管理",
+      "codes": [
+        "12"
+      ],
+      "min_score": null,
+      "min_rank": 105490
+    },
+    {
+      "name": "土地资源管理(中外合作办学)(与英国皇家农业大学合作)",
+      "codes": [
+        "H1"
+      ],
+      "min_score": null,
+      "min_rank": 195294
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "33"
+      ],
+      "min_score": 536,
+      "min_rank": null
+    },
+    {
+      "name": "土木工程(地方专项计划)",
+      "codes": [
+        "DF"
+      ],
+      "min_score": null,
+      "min_rank": 177488
+    },
+    {
+      "name": "地理信息科学",
+      "codes": [
+        "005",
+        "09",
+        "13"
+      ],
+      "min_score": 594,
+      "min_rank": 60640
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "10",
+        "38"
+      ],
+      "min_score": 578,
+      "min_rank": 98623
+    },
+    {
+      "name": "工商管理(中外合作办学)(与德国埃森经济管理应用技术大学合作)",
+      "codes": [
+        "H5"
+      ],
+      "min_score": null,
+      "min_rank": 164510
+    },
+    {
+      "name": "应用化学",
+      "codes": [
+        "19",
+        "514",
+        "74"
+      ],
+      "min_score": 550,
+      "min_rank": 61613
+    },
+    {
+      "name": "应用化学(地方专项计划)",
+      "codes": [
+        "DL"
+      ],
+      "min_score": null,
+      "min_rank": 137623
+    },
+    {
+      "name": "应用生物科学",
+      "codes": [
+        "09",
+        "509",
+        "57"
+      ],
+      "min_score": 544,
+      "min_rank": 120751
+    },
+    {
+      "name": "建筑学",
+      "codes": [
+        "48",
+        "62"
+      ],
+      "min_score": 530,
+      "min_rank": 131816
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "021",
+        "17",
+        "41"
+      ],
+      "min_score": 556,
+      "min_rank": 109999
+    },
+    {
+      "name": "数字经济(地方专项计划)",
+      "codes": [
+        "DK"
+      ],
+      "min_score": null,
+      "min_rank": 126282
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "18",
+        "513",
+        "63"
+      ],
+      "min_score": 561,
+      "min_rank": 51268
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "32",
+        "65"
+      ],
+      "min_score": 581,
+      "min_rank": 97110
+    },
+    {
+      "name": "文化产业管理",
+      "codes": [
+        "026",
+        "13",
+        "55"
+      ],
+      "min_score": 579,
+      "min_rank": 78655
+    },
+    {
+      "name": "新能源科学与工程",
+      "codes": [
+        "029",
+        "24",
+        "75"
+      ],
+      "min_score": 572,
+      "min_rank": 87998
+    },
+    {
+      "name": "智慧农业(拔尖创新班)",
+      "codes": [
+        "01"
+      ],
+      "min_score": null,
+      "min_rank": 76719
+    },
+    {
+      "name": "智慧林业",
+      "codes": [
+        "006",
+        "19",
+        "517",
+        "519",
+        "65"
+      ],
+      "min_score": 539,
+      "min_rank": 63335
+    },
+    {
+      "name": "智慧牧业科学与工程(拔尖创新班)",
+      "codes": [
+        "03"
+      ],
+      "min_score": null,
+      "min_rank": 87195
+    },
+    {
+      "name": "木材科学与工程",
+      "codes": [
+        "518"
+      ],
+      "min_score": 473,
+      "min_rank": 83619
+    },
+    {
+      "name": "木材科学与工程(地方专项计划)",
+      "codes": [
+        "D6"
+      ],
+      "min_score": null,
+      "min_rank": 171702
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "015",
+        "22",
+        "33",
+        "508",
+        "533"
+      ],
+      "min_score": 577,
+      "min_rank": 38094
+    },
+    {
+      "name": "机械电子工程(中外合作办学)(与德国埃森经济管理应用技术大学合作)",
+      "codes": [
+        "031",
+        "H7"
+      ],
+      "min_score": 546,
+      "min_rank": 120412
+    },
+    {
+      "name": "材料化学",
+      "codes": [
+        "23",
+        "72"
+      ],
+      "min_score": 565,
+      "min_rank": 103544
+    },
+    {
+      "name": "林学(地方专项计划，新农科实验班)",
+      "codes": [
+        "D1"
+      ],
+      "min_score": null,
+      "min_rank": 160935
+    },
+    {
+      "name": "林学(新农科实验班)",
+      "codes": [
+        "18",
+        "506",
+        "518",
+        "63"
+      ],
+      "min_score": 541,
+      "min_rank": 54999
+    },
+    {
+      "name": "植物保护",
+      "codes": [
+        "003",
+        "08",
+        "503",
+        "508",
+        "52"
+      ],
+      "min_score": 545,
+      "min_rank": 48158
+    },
+    {
+      "name": "植物保护(地方专项计划)",
+      "codes": [
+        "D5"
+      ],
+      "min_score": null,
+      "min_rank": 146877
+    },
+    {
+      "name": "植物科学与技术",
+      "codes": [
+        "002",
+        "07",
+        "53"
+      ],
+      "min_score": 545,
+      "min_rank": 117735
+    },
+    {
+      "name": "水利水电工程",
+      "codes": [
+        "35",
+        "58"
+      ],
+      "min_score": 558,
+      "min_rank": 119078
+    },
+    {
+      "name": "水利水电工程(地方专项计划)",
+      "codes": [
+        "DE"
+      ],
+      "min_score": null,
+      "min_rank": 133294
+    },
+    {
+      "name": "水土保持与荒漠化防治",
+      "codes": [
+        "521",
+        "59"
+      ],
+      "min_score": 531,
+      "min_rank": null
+    },
+    {
+      "name": "水文与水资源工程",
+      "codes": [
+        "028",
+        "36",
+        "59"
+      ],
+      "min_score": 555,
+      "min_rank": 125347
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "04",
+        "56"
+      ],
+      "min_score": 592,
+      "min_rank": 62146
+    },
+    {
+      "name": "测绘工程",
+      "codes": [
+        "521",
+        "67"
+      ],
+      "min_score": 494,
+      "min_rank": 65718
+    },
+    {
+      "name": "测绘工程(地方专项计划)",
+      "codes": [
+        "DH"
+      ],
+      "min_score": null,
+      "min_rank": 147068
+    },
+    {
+      "name": "烟草",
+      "codes": [
+        "004",
+        "11",
+        "56"
+      ],
+      "min_score": 564,
+      "min_rank": 102531
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "31",
+        "66"
+      ],
+      "min_score": 576,
+      "min_rank": 99592
+    },
+    {
+      "name": "环境工程",
+      "codes": [
+        "42"
+      ],
+      "min_score": 539,
+      "min_rank": null
+    },
+    {
+      "name": "环境工程(地方专项计划)",
+      "codes": [
+        "D4"
+      ],
+      "min_score": null,
+      "min_rank": 172134
+    },
+    {
+      "name": "环境科学",
+      "codes": [
+        "43"
+      ],
+      "min_score": 539,
+      "min_rank": null
+    },
+    {
+      "name": "环境科学(地方专项计划)",
+      "codes": [
+        "D3"
+      ],
+      "min_score": null,
+      "min_rank": 171162
+    },
+    {
+      "name": "生物工程",
+      "codes": [
+        "49",
+        "50",
+        "511",
+        "550"
+      ],
+      "min_score": 547,
+      "min_rank": 66927
+    },
+    {
+      "name": "生物工程(地方专项计划)",
+      "codes": [
+        "DD"
+      ],
+      "min_score": null,
+      "min_rank": 136076
+    },
+    {
+      "name": "生物技术",
+      "codes": [
+        "21",
+        "48",
+        "510",
+        "548"
+      ],
+      "min_score": 550,
+      "min_rank": 63273
+    },
+    {
+      "name": "生物技术(地方专项计划)",
+      "codes": [
+        "DC"
+      ],
+      "min_score": null,
+      "min_rank": 158372
+    },
+    {
+      "name": "生物科学",
+      "codes": [
+        "20",
+        "47",
+        "509",
+        "547"
+      ],
+      "min_score": 549,
+      "min_rank": 68641
+    },
+    {
+      "name": "生物科学(拔尖基地班)",
+      "codes": [
+        "49"
+      ],
+      "min_score": null,
+      "min_rank": 62081
+    },
+    {
+      "name": "生物育种科学(拔尖创新班)",
+      "codes": [
+        "02"
+      ],
+      "min_score": null,
+      "min_rank": 74609
+    },
+    {
+      "name": "电子信息科学与技术",
+      "codes": [
+        "27",
+        "69"
+      ],
+      "min_score": 578,
+      "min_rank": 93548
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "25",
+        "31"
+      ],
+      "min_score": 584,
+      "min_rank": 83615
+    },
+    {
+      "name": "盐碱地科学与工程(拔尖创新班)",
+      "codes": [
+        "17"
+      ],
+      "min_score": null,
+      "min_rank": 90309
+    },
+    {
+      "name": "给排水科学与工程",
+      "codes": [
+        "34"
+      ],
+      "min_score": 546,
+      "min_rank": null
+    },
+    {
+      "name": "给排水科学与工程(地方专项计划)",
+      "codes": [
+        "DG"
+      ],
+      "min_score": null,
+      "min_rank": 163383
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "027",
+        "08",
+        "57"
+      ],
+      "min_score": 583,
+      "min_rank": 74248
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "014",
+        "29",
+        "32",
+        "520"
+      ],
+      "min_score": 580,
+      "min_rank": 39194
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "024",
+        "06",
+        "51"
+      ],
+      "min_score": 577,
+      "min_rank": 81972
+    },
+    {
+      "name": "茶学",
+      "codes": [
+        "011",
+        "519",
+        "55"
+      ],
+      "min_score": 540,
+      "min_rank": 88767
+    },
+    {
+      "name": "葡萄与葡萄酒工程",
+      "codes": [
+        "46"
+      ],
+      "min_score": 531,
+      "min_rank": null
+    },
+    {
+      "name": "行政管理",
+      "codes": [
+        "15",
+        "154",
+        "54"
+      ],
+      "min_score": 572,
+      "min_rank": 107825
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "30",
+        "64"
+      ],
+      "min_score": 582,
+      "min_rank": 88706
+    },
+    {
+      "name": "设施农业科学与工程",
+      "codes": [
+        "010",
+        "26",
+        "505",
+        "54"
+      ],
+      "min_score": 551,
+      "min_rank": 59754
+    },
+    {
+      "name": "设施农业科学与工程(地方专项计划)",
+      "codes": [
+        "D7"
+      ],
+      "min_score": null,
+      "min_rank": 156793
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "018",
+        "12",
+        "37"
+      ],
+      "min_score": 590,
+      "min_rank": 66080
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "26",
+        "71"
+      ],
+      "min_score": 579,
+      "min_rank": 97832
+    },
+    {
+      "name": "遥感科学与技术",
+      "codes": [
+        "37",
+        "68"
+      ],
+      "min_score": 562,
+      "min_rank": 101336
+    },
+    {
+      "name": "金融学",
+      "codes": [
+        "019",
+        "02",
+        "39"
+      ],
+      "min_score": 585,
+      "min_rank": 72288
+    },
+    {
+      "name": "风景园林",
+      "codes": [
+        "008",
+        "23"
+      ],
+      "min_score": 577,
+      "min_rank": 81388
+    },
+    {
+      "name": "食品科学与工程",
+      "codes": [
+        "43",
+        "44",
+        "507",
+        "543"
+      ],
+      "min_score": 559,
+      "min_rank": 55832
+    },
+    {
+      "name": "食品营养与健康",
+      "codes": [
+        "023",
+        "46",
+        "47",
+        "512"
+      ],
+      "min_score": 557,
+      "min_rank": 67012
+    },
+    {
+      "name": "食品营养与健康(地方专项计划)",
+      "codes": [
+        "DB"
+      ],
+      "min_score": null,
+      "min_rank": 149408
+    },
+    {
+      "name": "食品质量与安全",
+      "codes": [
+        "44",
+        "45",
+        "544"
+      ],
+      "min_score": 554,
+      "min_rank": 108442
+    },
+    {
+      "name": "食品质量与安全(中外合作办学)(与英国皇家农业大学合作)",
+      "codes": [
+        "H3"
+      ],
+      "min_score": null,
+      "min_rank": 238482
+    },
+    {
+      "name": "食品质量与安全(地方专项计划)",
+      "codes": [
+        "DA"
+      ],
+      "min_score": null,
+      "min_rank": 132197
+    },
+    {
+      "name": "马克思主义理论",
+      "codes": [
+        "030",
+        "05",
+        "78"
+      ],
+      "min_score": 587,
+      "min_rank": 69518
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,54 @@
+{
+  "name": "长沙师范学院",
+  "provinces": [
+    "北京",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "海南",
+    "湖北",
+    "湖南",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 4,
+  "majors": [
+    {
+      "name": "学前教育(师范类)",
+      "codes": [
+        "101",
+        "141"
+      ],
+      "min_score": 519,
+      "min_rank": 13120
+    },
+    {
+      "name": "物理学(师范类)",
+      "codes": [
+        "501"
+      ],
+      "min_score": 515,
+      "min_rank": 50863
+    },
+    {
+      "name": "科学教育(师范类)",
+      "codes": [
+        "543"
+      ],
+      "min_score": 515,
+      "min_rank": null
+    },
+    {
+      "name": "酒店管理",
+      "codes": [
+        "557"
+      ],
+      "min_score": 488,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

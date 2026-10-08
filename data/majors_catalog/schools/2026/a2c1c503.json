@@ -1,0 +1,46 @@
+{
+  "name": "中原科技学院",
+  "provinces": [
+    "安徽",
+    "河北",
+    "海南",
+    "湖南"
+  ],
+  "major_count": 4,
+  "majors": [
+    {
+      "name": "学前教育",
+      "codes": [
+        "01"
+      ],
+      "min_score": 515,
+      "min_rank": null
+    },
+    {
+      "name": "小学教育",
+      "codes": [
+        "02"
+      ],
+      "min_score": 524,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "03"
+      ],
+      "min_score": 532,
+      "min_rank": null
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "04"
+      ],
+      "min_score": 529,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,729 @@
+{
+  "name": "齐鲁工业大学",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 81,
+  "majors": [
+    {
+      "name": "人力资源管理(菏泽校区)",
+      "codes": [
+        "34"
+      ],
+      "min_score": null,
+      "min_rank": 153015
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "1W"
+      ],
+      "min_score": null,
+      "min_rank": 76956
+    },
+    {
+      "name": "人工智能(地方专项计划)",
+      "codes": [
+        "2X"
+      ],
+      "min_score": null,
+      "min_rank": 73068
+    },
+    {
+      "name": "人工智能(拔尖创新班)",
+      "codes": [
+        "1X"
+      ],
+      "min_score": null,
+      "min_rank": 54173
+    },
+    {
+      "name": "保密技术",
+      "codes": [
+        "15"
+      ],
+      "min_score": null,
+      "min_rank": 67027
+    },
+    {
+      "name": "信息与计算科学",
+      "codes": [
+        "1U"
+      ],
+      "min_score": null,
+      "min_rank": 101134
+    },
+    {
+      "name": "信息管理与信息系统(菏泽校区)",
+      "codes": [
+        "36"
+      ],
+      "min_score": null,
+      "min_rank": 174933
+    },
+    {
+      "name": "储能科学与工程",
+      "codes": [
+        "013",
+        "12",
+        "25"
+      ],
+      "min_score": 579,
+      "min_rank": 90360
+    },
+    {
+      "name": "光电信息科学与工程",
+      "codes": [
+        "13",
+        "21"
+      ],
+      "min_score": 587,
+      "min_rank": 81721
+    },
+    {
+      "name": "制药工程(菏泽校区)",
+      "codes": [
+        "37"
+      ],
+      "min_score": null,
+      "min_rank": 192744
+    },
+    {
+      "name": "功能材料(菏泽校区)",
+      "codes": [
+        "3C"
+      ],
+      "min_score": null,
+      "min_rank": 185936
+    },
+    {
+      "name": "化学(菏泽校区)",
+      "codes": [
+        "39"
+      ],
+      "min_score": null,
+      "min_rank": 193792
+    },
+    {
+      "name": "化学工程与工艺(菏泽校区)",
+      "codes": [
+        "38"
+      ],
+      "min_score": null,
+      "min_rank": 183029
+    },
+    {
+      "name": "化学类",
+      "codes": [
+        "05",
+        "1Q"
+      ],
+      "min_score": 554,
+      "min_rank": 103060
+    },
+    {
+      "name": "化学类(地方专项计划)",
+      "codes": [
+        "2T"
+      ],
+      "min_score": null,
+      "min_rank": 125132
+    },
+    {
+      "name": "化工与制药类",
+      "codes": [
+        "17",
+        "1R"
+      ],
+      "min_score": 565,
+      "min_rank": 100164
+    },
+    {
+      "name": "化工与制药类(地方专项计划)",
+      "codes": [
+        "2U"
+      ],
+      "min_score": null,
+      "min_rank": 128337
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "018",
+        "103",
+        "2B"
+      ],
+      "min_score": 573,
+      "min_rank": 14216
+    },
+    {
+      "name": "工商管理类",
+      "codes": [
+        "016",
+        "03",
+        "102",
+        "129",
+        "29"
+      ],
+      "min_score": 577,
+      "min_rank": 14583
+    },
+    {
+      "name": "市场营销(菏泽校区)",
+      "codes": [
+        "35"
+      ],
+      "min_score": null,
+      "min_rank": 160866
+    },
+    {
+      "name": "应用统计学",
+      "codes": [
+        "009",
+        "07",
+        "1V"
+      ],
+      "min_score": 571,
+      "min_rank": 101115
+    },
+    {
+      "name": "微电子科学与工程",
+      "codes": [
+        "22"
+      ],
+      "min_score": null,
+      "min_rank": 79305
+    },
+    {
+      "name": "数据计算及应用",
+      "codes": [
+        "010",
+        "1Y"
+      ],
+      "min_score": 563,
+      "min_rank": 99180
+    },
+    {
+      "name": "新媒体技术",
+      "codes": [
+        "002",
+        "18"
+      ],
+      "min_score": 556,
+      "min_rank": 99350
+    },
+    {
+      "name": "日语",
+      "codes": [
+        "02",
+        "022"
+      ],
+      "min_score": 565,
+      "min_rank": 96842
+    },
+    {
+      "name": "日语(地方专项计划)",
+      "codes": [
+        "32"
+      ],
+      "min_score": null,
+      "min_rank": 141982
+    },
+    {
+      "name": "智能交互设计",
+      "codes": [
+        "004",
+        "09",
+        "1B"
+      ],
+      "min_score": 575,
+      "min_rank": 83063
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "005",
+        "1E"
+      ],
+      "min_score": 575,
+      "min_rank": 79000
+    },
+    {
+      "name": "智能科学与技术",
+      "codes": [
+        "011",
+        "1Z"
+      ],
+      "min_score": 576,
+      "min_rank": 75690
+    },
+    {
+      "name": "智能科学与技术(拔尖创新班)",
+      "codes": [
+        "20"
+      ],
+      "min_score": null,
+      "min_rank": 56826
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "1D"
+      ],
+      "min_score": null,
+      "min_rank": 76978
+    },
+    {
+      "name": "机器人工程(地方专项计划)",
+      "codes": [
+        "2L"
+      ],
+      "min_score": null,
+      "min_rank": 76966
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "003",
+        "1A"
+      ],
+      "min_score": 583,
+      "min_rank": 74040
+    },
+    {
+      "name": "机械设计制造及其自动化(中外合作办学)",
+      "codes": [
+        "3D"
+      ],
+      "min_score": null,
+      "min_rank": 213307
+    },
+    {
+      "name": "材料成型及控制工程",
+      "codes": [
+        "08",
+        "1C"
+      ],
+      "min_score": 572,
+      "min_rank": 97830
+    },
+    {
+      "name": "材料类",
+      "codes": [
+        "008",
+        "11",
+        "1T"
+      ],
+      "min_score": 562,
+      "min_rank": 90906
+    },
+    {
+      "name": "材料类(地方专项计划)",
+      "codes": [
+        "2W"
+      ],
+      "min_score": null,
+      "min_rank": 113278
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "2E"
+      ],
+      "min_score": null,
+      "min_rank": 71789
+    },
+    {
+      "name": "法学(地方专项计划)",
+      "codes": [
+        "31"
+      ],
+      "min_score": null,
+      "min_rank": 62716
+    },
+    {
+      "name": "测控技术与仪器(海洋测控方向)",
+      "codes": [
+        "015",
+        "10",
+        "28"
+      ],
+      "min_score": 579,
+      "min_rank": 82901
+    },
+    {
+      "name": "海洋信息工程",
+      "codes": [
+        "014",
+        "15",
+        "26"
+      ],
+      "min_score": 569,
+      "min_rank": 89708
+    },
+    {
+      "name": "海洋信息工程(地方专项计划)",
+      "codes": [
+        "2Z"
+      ],
+      "min_score": null,
+      "min_rank": 96019
+    },
+    {
+      "name": "海洋技术",
+      "codes": [
+        "06",
+        "27"
+      ],
+      "min_score": 549,
+      "min_rank": 101629
+    },
+    {
+      "name": "海洋技术(地方专项计划)",
+      "codes": [
+        "2Y"
+      ],
+      "min_score": null,
+      "min_rank": 129520
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "16"
+      ],
+      "min_score": null,
+      "min_rank": 72248
+    },
+    {
+      "name": "环境科学与工程类",
+      "codes": [
+        "20"
+      ],
+      "min_score": 544,
+      "min_rank": null
+    },
+    {
+      "name": "环境科学与工程类(地方专项计划)",
+      "codes": [
+        "2S"
+      ],
+      "min_score": null,
+      "min_rank": 161738
+    },
+    {
+      "name": "生物工程",
+      "codes": [
+        "23",
+        "507"
+      ],
+      "min_score": 558,
+      "min_rank": 63180
+    },
+    {
+      "name": "生物工程(地方专项计划)",
+      "codes": [
+        "2N"
+      ],
+      "min_score": null,
+      "min_rank": 120007
+    },
+    {
+      "name": "生物技术(地方专项计划)",
+      "codes": [
+        "2P"
+      ],
+      "min_score": null,
+      "min_rank": 144844
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "006",
+        "1F"
+      ],
+      "min_score": 591,
+      "min_rank": 64841
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "1G"
+      ],
+      "min_score": null,
+      "min_rank": 61561
+    },
+    {
+      "name": "电气工程及其自动化(地方专项计划)",
+      "codes": [
+        "2M"
+      ],
+      "min_score": null,
+      "min_rank": 58611
+    },
+    {
+      "name": "网络空间安全",
+      "codes": [
+        "13",
+        "16"
+      ],
+      "min_score": 590,
+      "min_rank": 64643
+    },
+    {
+      "name": "能源与动力工程",
+      "codes": [
+        "012",
+        "24",
+        "503"
+      ],
+      "min_score": 574,
+      "min_rank": 34938
+    },
+    {
+      "name": "能源与动力工程(中外合作办学)",
+      "codes": [
+        "3H"
+      ],
+      "min_score": null,
+      "min_rank": 223458
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "1J"
+      ],
+      "min_score": null,
+      "min_rank": 71952
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "01",
+        "021",
+        "104",
+        "2F"
+      ],
+      "min_score": 568,
+      "min_rank": 15324
+    },
+    {
+      "name": "药学类",
+      "codes": [
+        "24",
+        "506"
+      ],
+      "min_score": 554,
+      "min_rank": 66261
+    },
+    {
+      "name": "药学类(地方专项计划)",
+      "codes": [
+        "2V"
+      ],
+      "min_score": null,
+      "min_rank": 140146
+    },
+    {
+      "name": "行政管理",
+      "codes": [
+        "020",
+        "12D",
+        "2D"
+      ],
+      "min_score": 571,
+      "min_rank": 89603
+    },
+    {
+      "name": "行政管理(菏泽校区)",
+      "codes": [
+        "33"
+      ],
+      "min_score": null,
+      "min_rank": 148133
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "11"
+      ],
+      "min_score": null,
+      "min_rank": 54080
+    },
+    {
+      "name": "计算机科学与技术(拔尖人才班)",
+      "codes": [
+        "12"
+      ],
+      "min_score": null,
+      "min_rank": 39844
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "14",
+        "502"
+      ],
+      "min_score": 550,
+      "min_rank": 30877
+    },
+    {
+      "name": "轻化工程",
+      "codes": [
+        "19",
+        "505",
+        "519"
+      ],
+      "min_score": 563,
+      "min_rank": 49590
+    },
+    {
+      "name": "轻化工程(地方专项计划)",
+      "codes": [
+        "2K"
+      ],
+      "min_score": null,
+      "min_rank": 120778
+    },
+    {
+      "name": "轻工类",
+      "codes": [
+        "17",
+        "18"
+      ],
+      "min_score": 558,
+      "min_rank": 98919
+    },
+    {
+      "name": "轻工类(地方专项计划)",
+      "codes": [
+        "2J"
+      ],
+      "min_score": null,
+      "min_rank": 134606
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "007",
+        "1H"
+      ],
+      "min_score": 580,
+      "min_rank": 77082
+    },
+    {
+      "name": "酿酒工程",
+      "codes": [
+        "1M",
+        "22",
+        "504"
+      ],
+      "min_score": 545,
+      "min_rank": 52620
+    },
+    {
+      "name": "酿酒工程(中外合作办学)",
+      "codes": [
+        "3E"
+      ],
+      "min_score": null,
+      "min_rank": 284101
+    },
+    {
+      "name": "酿酒工程(地方专项计划)",
+      "codes": [
+        "2Q"
+      ],
+      "min_score": null,
+      "min_rank": 122426
+    },
+    {
+      "name": "金融学",
+      "codes": [
+        "017",
+        "101",
+        "2A"
+      ],
+      "min_score": 573,
+      "min_rank": 13721
+    },
+    {
+      "name": "金融科技",
+      "codes": [
+        "019",
+        "04",
+        "501"
+      ],
+      "min_score": 559,
+      "min_rank": 73033
+    },
+    {
+      "name": "金融科技(地方专项计划)",
+      "codes": [
+        "30"
+      ],
+      "min_score": null,
+      "min_rank": 138286
+    },
+    {
+      "name": "集成电路设计与集成系统",
+      "codes": [
+        "14",
+        "23"
+      ],
+      "min_score": 585,
+      "min_rank": 77272
+    },
+    {
+      "name": "食品科学与工程(菏泽校区)",
+      "codes": [
+        "3A"
+      ],
+      "min_score": null,
+      "min_rank": 191593
+    },
+    {
+      "name": "食品科学与工程类",
+      "codes": [
+        "1N",
+        "21",
+        "508",
+        "51N"
+      ],
+      "min_score": 553,
+      "min_rank": 64487
+    },
+    {
+      "name": "食品科学与工程类(地方专项计划)",
+      "codes": [
+        "2R"
+      ],
+      "min_score": null,
+      "min_rank": 134043
+    },
+    {
+      "name": "高分子材料与工程(菏泽校区)",
+      "codes": [
+        "3B"
+      ],
+      "min_score": null,
+      "min_rank": 170902
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

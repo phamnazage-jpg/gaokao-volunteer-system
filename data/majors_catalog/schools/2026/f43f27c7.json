@@ -1,0 +1,95 @@
+{
+  "name": "甘肃医学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "江苏",
+    "河北",
+    "湖北",
+    "湖南",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 8,
+  "majors": [
+    {
+      "name": "中药学",
+      "codes": [
+        "15"
+      ],
+      "min_score": null,
+      "min_rank": 230678
+    },
+    {
+      "name": "临床医学",
+      "codes": [
+        "01",
+        "10",
+        "501",
+        "510"
+      ],
+      "min_score": 544,
+      "min_rank": 45341
+    },
+    {
+      "name": "儿科学",
+      "codes": [
+        "02",
+        "11",
+        "502",
+        "511"
+      ],
+      "min_score": 540,
+      "min_rank": 57735
+    },
+    {
+      "name": "医学检验技术",
+      "codes": [
+        "04",
+        "16",
+        "504"
+      ],
+      "min_score": 546,
+      "min_rank": 40875
+    },
+    {
+      "name": "康复治疗学",
+      "codes": [
+        "17"
+      ],
+      "min_score": null,
+      "min_rank": 214116
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "14"
+      ],
+      "min_score": null,
+      "min_rank": 214213
+    },
+    {
+      "name": "针灸推拿学",
+      "codes": [
+        "513"
+      ],
+      "min_score": 530,
+      "min_rank": null
+    },
+    {
+      "name": "预防医学",
+      "codes": [
+        "03",
+        "12",
+        "503",
+        "512"
+      ],
+      "min_score": 519,
+      "min_rank": 82259
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

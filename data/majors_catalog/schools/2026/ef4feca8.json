@@ -1,0 +1,179 @@
+{
+  "name": "北京工业大学耿丹学院",
+  "provinces": [
+    "北京",
+    "山东",
+    "山西",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖南",
+    "黑龙江"
+  ],
+  "major_count": 18,
+  "majors": [
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "001",
+        "01",
+        "08"
+      ],
+      "min_score": 529,
+      "min_rank": 142016
+    },
+    {
+      "name": "城乡规划",
+      "codes": [
+        "006"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "工业设计(智能装备与交互)",
+      "codes": [
+        "13"
+      ],
+      "min_score": 444,
+      "min_rank": null
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "22"
+      ],
+      "min_score": 446,
+      "min_rank": null
+    },
+    {
+      "name": "市场营销(品牌管理与策划)",
+      "codes": [
+        "003",
+        "05",
+        "23"
+      ],
+      "min_score": 529,
+      "min_rank": 142180
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "04"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "18"
+      ],
+      "min_score": 456,
+      "min_rank": null
+    },
+    {
+      "name": "机械设计制造及其自动化(机器人方向)",
+      "codes": [
+        "005",
+        "12"
+      ],
+      "min_score": 507,
+      "min_rank": 169142
+    },
+    {
+      "name": "气象技术与工程",
+      "codes": [
+        "011",
+        "11"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "汉语国际教育",
+      "codes": [
+        "008",
+        "03",
+        "10"
+      ],
+      "min_score": 526,
+      "min_rank": 145597
+    },
+    {
+      "name": "测控技术与仪器",
+      "codes": [
+        "012",
+        "14"
+      ],
+      "min_score": 501,
+      "min_rank": 176398
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "15"
+      ],
+      "min_score": 457,
+      "min_rank": null
+    },
+    {
+      "name": "社会工作",
+      "codes": [
+        "02"
+      ],
+      "min_score": 487,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "007",
+        "12",
+        "17"
+      ],
+      "min_score": 501,
+      "min_rank": 176320
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "002",
+        "06",
+        "24"
+      ],
+      "min_score": 527,
+      "min_rank": 144101
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "16"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "遥感科学与技术",
+      "codes": [
+        "19"
+      ],
+      "min_score": 445,
+      "min_rank": null
+    },
+    {
+      "name": "金融工程",
+      "codes": [
+        "004",
+        "04",
+        "07"
+      ],
+      "min_score": 494,
+      "min_rank": 272533
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

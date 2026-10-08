@@ -1,0 +1,84 @@
+{
+  "name": "衡阳师范学院南岳学院",
+  "provinces": [
+    "安徽",
+    "山西",
+    "广东",
+    "广西",
+    "海南",
+    "湖北",
+    "湖南",
+    "贵州",
+    "重庆"
+  ],
+  "major_count": 8,
+  "majors": [
+    {
+      "name": "商务英语",
+      "codes": [
+        "106"
+      ],
+      "min_score": 497,
+      "min_rank": null
+    },
+    {
+      "name": "地理科学(师范类)",
+      "codes": [
+        "104"
+      ],
+      "min_score": 479,
+      "min_rank": 22772
+    },
+    {
+      "name": "应用化学",
+      "codes": [
+        "50A"
+      ],
+      "min_score": 478,
+      "min_rank": null
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "103"
+      ],
+      "min_score": 459,
+      "min_rank": 30096
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "102",
+        "105"
+      ],
+      "min_score": 500,
+      "min_rank": 18986
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "50D"
+      ],
+      "min_score": 471,
+      "min_rank": null
+    },
+    {
+      "name": "经济学",
+      "codes": [
+        "101"
+      ],
+      "min_score": 470,
+      "min_rank": 25956
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "103"
+      ],
+      "min_score": 491,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

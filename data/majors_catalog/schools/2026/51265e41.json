@@ -1,0 +1,254 @@
+{
+  "name": "吉林师范大学博达学院",
+  "provinces": [
+    "安徽",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 26,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "22"
+      ],
+      "min_score": 461,
+      "min_rank": null
+    },
+    {
+      "name": "俄语",
+      "codes": [
+        "06"
+      ],
+      "min_score": 491,
+      "min_rank": null
+    },
+    {
+      "name": "信息工程",
+      "codes": [
+        "001",
+        "21"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "商务英语",
+      "codes": [
+        "010",
+        "09"
+      ],
+      "min_score": 520,
+      "min_rank": 153164
+    },
+    {
+      "name": "地理科学",
+      "codes": [
+        "10",
+        "19"
+      ],
+      "min_score": 501,
+      "min_rank": null
+    },
+    {
+      "name": "地理科学(师范类)",
+      "codes": [
+        "108",
+        "146"
+      ],
+      "min_score": 448,
+      "min_rank": 34312
+    },
+    {
+      "name": "学前教育",
+      "codes": [
+        "02",
+        "14"
+      ],
+      "min_score": 486,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育(师范类)",
+      "codes": [
+        "102",
+        "137"
+      ],
+      "min_score": 439,
+      "min_rank": 37848
+    },
+    {
+      "name": "小学教育",
+      "codes": [
+        "03",
+        "15"
+      ],
+      "min_score": 499,
+      "min_rank": null
+    },
+    {
+      "name": "小学教育(师范类)",
+      "codes": [
+        "101",
+        "136",
+        "506"
+      ],
+      "min_score": 467,
+      "min_rank": 35941
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "013",
+        "106"
+      ],
+      "min_score": 514,
+      "min_rank": 28994
+    },
+    {
+      "name": "广播电视编导",
+      "codes": [
+        "009"
+      ],
+      "min_score": 514,
+      "min_rank": 160689
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "18"
+      ],
+      "min_score": 448,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学(师范类)",
+      "codes": [
+        "523"
+      ],
+      "min_score": 410,
+      "min_rank": null
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "23"
+      ],
+      "min_score": 472,
+      "min_rank": null
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "13",
+        "147"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "日语",
+      "codes": [
+        "012",
+        "08"
+      ],
+      "min_score": 513,
+      "min_rank": 162373
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "04",
+        "16"
+      ],
+      "min_score": 509,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "103",
+        "138",
+        "508"
+      ],
+      "min_score": 457,
+      "min_rank": 36597
+    },
+    {
+      "name": "法语",
+      "codes": [
+        "011"
+      ],
+      "min_score": 517,
+      "min_rank": 157497
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "20"
+      ],
+      "min_score": 463,
+      "min_rank": null
+    },
+    {
+      "name": "社会工作",
+      "codes": [
+        "01",
+        "015"
+      ],
+      "min_score": 517,
+      "min_rank": 157224
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "05",
+        "17"
+      ],
+      "min_score": 503,
+      "min_rank": null
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "104",
+        "139",
+        "509"
+      ],
+      "min_score": 456,
+      "min_rank": 31287
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "014",
+        "107",
+        "12",
+        "149",
+        "25"
+      ],
+      "min_score": 515,
+      "min_rank": 32533
+    },
+    {
+      "name": "食品科学与工程",
+      "codes": [
+        "24"
+      ],
+      "min_score": 449,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

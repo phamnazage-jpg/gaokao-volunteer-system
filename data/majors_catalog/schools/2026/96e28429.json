@@ -1,0 +1,93 @@
+{
+  "name": "昆明传媒学院",
+  "provinces": [
+    "山西",
+    "广西",
+    "江苏",
+    "河北",
+    "海南",
+    "湖南",
+    "贵州"
+  ],
+  "major_count": 9,
+  "majors": [
+    {
+      "name": "广播电视学",
+      "codes": [
+        "03"
+      ],
+      "min_score": 492,
+      "min_rank": null
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 411,
+      "min_rank": 142377
+    },
+    {
+      "name": "文化产业管理",
+      "codes": [
+        "05",
+        "17"
+      ],
+      "min_score": 499,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "02"
+      ],
+      "min_score": 501,
+      "min_rank": null
+    },
+    {
+      "name": "电影制作",
+      "codes": [
+        "16"
+      ],
+      "min_score": 470,
+      "min_rank": null
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "04",
+        "14"
+      ],
+      "min_score": 500,
+      "min_rank": null
+    },
+    {
+      "name": "网络工程",
+      "codes": [
+        "15"
+      ],
+      "min_score": 468,
+      "min_rank": null
+    },
+    {
+      "name": "艺术教育",
+      "codes": [
+        "01",
+        "13"
+      ],
+      "min_score": 488,
+      "min_rank": null
+    },
+    {
+      "name": "虚拟现实技术",
+      "codes": [
+        "18",
+        "501"
+      ],
+      "min_score": 458,
+      "min_rank": 142581
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

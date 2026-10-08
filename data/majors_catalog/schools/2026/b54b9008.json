@@ -1,0 +1,196 @@
+{
+  "name": "重庆电子科技职业大学",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山西",
+    "广东",
+    "广西",
+    "河北",
+    "浙江",
+    "湖北",
+    "湖南",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 20,
+  "majors": [
+    {
+      "name": "人工智能工程技术",
+      "codes": [
+        "51G"
+      ],
+      "min_score": 495,
+      "min_rank": null
+    },
+    {
+      "name": "信息安全与管理",
+      "codes": [
+        "51F"
+      ],
+      "min_score": 499,
+      "min_rank": null
+    },
+    {
+      "name": "光电信息工程技术",
+      "codes": [
+        "06",
+        "51D"
+      ],
+      "min_score": 532,
+      "min_rank": null
+    },
+    {
+      "name": "卫星通信工程",
+      "codes": [
+        "08",
+        "51P"
+      ],
+      "min_score": 527,
+      "min_rank": null
+    },
+    {
+      "name": "大数据工程技术",
+      "codes": [
+        "51E"
+      ],
+      "min_score": 495,
+      "min_rank": null
+    },
+    {
+      "name": "工业互联网技术",
+      "codes": [
+        "51R"
+      ],
+      "min_score": 489,
+      "min_rank": null
+    },
+    {
+      "name": "智能网联汽车工程技术",
+      "codes": [
+        "51J"
+      ],
+      "min_score": 500,
+      "min_rank": null
+    },
+    {
+      "name": "机器人技术",
+      "codes": [
+        "001",
+        "03",
+        "51K"
+      ],
+      "min_score": 536,
+      "min_rank": 141218
+    },
+    {
+      "name": "物流工程技术",
+      "codes": [
+        "002",
+        "11N",
+        "52C"
+      ],
+      "min_score": 559,
+      "min_rank": 104003
+    },
+    {
+      "name": "物联网工程技术",
+      "codes": [
+        "05",
+        "51A"
+      ],
+      "min_score": 534,
+      "min_rank": null
+    },
+    {
+      "name": "现代通信工程",
+      "codes": [
+        "51H"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息工程技术",
+      "codes": [
+        "04",
+        "51C"
+      ],
+      "min_score": 542,
+      "min_rank": null
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "02",
+        "102",
+        "52B"
+      ],
+      "min_score": 533,
+      "min_rank": 22665
+    },
+    {
+      "name": "自动化技术与应用",
+      "codes": [
+        "51L"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "航空智能制造技术",
+      "codes": [
+        "51W"
+      ],
+      "min_score": 492,
+      "min_rank": null
+    },
+    {
+      "name": "虚拟现实技术",
+      "codes": [
+        "07",
+        "51M"
+      ],
+      "min_score": 529,
+      "min_rank": null
+    },
+    {
+      "name": "通信软件工程",
+      "codes": [
+        "51V"
+      ],
+      "min_score": 492,
+      "min_rank": null
+    },
+    {
+      "name": "金融科技应用",
+      "codes": [
+        "01",
+        "101",
+        "52A"
+      ],
+      "min_score": 531,
+      "min_rank": 23137
+    },
+    {
+      "name": "集成电路工程技术",
+      "codes": [
+        "09",
+        "51B"
+      ],
+      "min_score": 537,
+      "min_rank": null
+    },
+    {
+      "name": "飞行器维修工程技术",
+      "codes": [
+        "51T"
+      ],
+      "min_score": 490,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

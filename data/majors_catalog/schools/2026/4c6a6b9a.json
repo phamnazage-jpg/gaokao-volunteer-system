@@ -1,0 +1,37 @@
+{
+  "name": "天津警察学院",
+  "provinces": [
+    "浙江",
+    "湖南",
+    "贵州"
+  ],
+  "major_count": 3,
+  "majors": [
+    {
+      "name": "信息安全技术应用",
+      "codes": [
+        "501"
+      ],
+      "min_score": 519,
+      "min_rank": 154657
+    },
+    {
+      "name": "社会工作",
+      "codes": [
+        "101"
+      ],
+      "min_score": 487,
+      "min_rank": 20236
+    },
+    {
+      "name": "社区管理与服务",
+      "codes": [
+        "502"
+      ],
+      "min_score": 514,
+      "min_rank": 161144
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

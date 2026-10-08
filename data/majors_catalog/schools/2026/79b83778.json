@@ -1,0 +1,22 @@
+{
+  "name": "香港城市大学(东莞)",
+  "provinces": [
+    "北京",
+    "江苏",
+    "浙江",
+    "湖北"
+  ],
+  "major_count": 1,
+  "majors": [
+    {
+      "name": "计算机科学与技术(中外合作办学)",
+      "codes": [
+        "001"
+      ],
+      "min_score": 649,
+      "min_rank": 13139
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

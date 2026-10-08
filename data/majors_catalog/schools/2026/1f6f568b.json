@@ -1,0 +1,320 @@
+{
+  "name": "长春建筑学院",
+  "provinces": [
+    "北京",
+    "山东",
+    "山西",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 33,
+  "majors": [
+    {
+      "name": "交通工程",
+      "codes": [
+        "20",
+        "25"
+      ],
+      "min_score": 457,
+      "min_rank": 347337
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "08",
+        "10",
+        "504"
+      ],
+      "min_score": 443,
+      "min_rank": 148917
+    },
+    {
+      "name": "信息安全",
+      "codes": [
+        "06",
+        "14",
+        "503"
+      ],
+      "min_score": 444,
+      "min_rank": 147358
+    },
+    {
+      "name": "健康服务与管理",
+      "codes": [
+        "006"
+      ],
+      "min_score": 514,
+      "min_rank": 160673
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "12"
+      ],
+      "min_score": null,
+      "min_rank": 352058
+    },
+    {
+      "name": "城乡规划",
+      "codes": [
+        "008",
+        "30"
+      ],
+      "min_score": 512,
+      "min_rank": 162811
+    },
+    {
+      "name": "安全工程",
+      "codes": [
+        "30"
+      ],
+      "min_score": 451,
+      "min_rank": null
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "011",
+        "02"
+      ],
+      "min_score": 514,
+      "min_rank": 161373
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "26",
+        "33"
+      ],
+      "min_score": 449,
+      "min_rank": 351251
+    },
+    {
+      "name": "工程造价",
+      "codes": [
+        "27",
+        "34"
+      ],
+      "min_score": 444,
+      "min_rank": 353330
+    },
+    {
+      "name": "广告学",
+      "codes": [
+        "01",
+        "010",
+        "32"
+      ],
+      "min_score": 512,
+      "min_rank": 163326
+    },
+    {
+      "name": "康复治疗学",
+      "codes": [
+        "31"
+      ],
+      "min_score": 444,
+      "min_rank": null
+    },
+    {
+      "name": "建筑学",
+      "codes": [
+        "007",
+        "29"
+      ],
+      "min_score": 512,
+      "min_rank": 163731
+    },
+    {
+      "name": "建筑环境与能源应用工程",
+      "codes": [
+        "14"
+      ],
+      "min_score": null,
+      "min_rank": 353193
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "005",
+        "32"
+      ],
+      "min_score": 498,
+      "min_rank": 179969
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "16",
+        "22"
+      ],
+      "min_score": 452,
+      "min_rank": 339087
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "11",
+        "18",
+        "505"
+      ],
+      "min_score": 445,
+      "min_rank": 147497
+    },
+    {
+      "name": "文化产业管理",
+      "codes": [
+        "013",
+        "04",
+        "35"
+      ],
+      "min_score": 514,
+      "min_rank": 161054
+    },
+    {
+      "name": "智慧交通",
+      "codes": [
+        "21",
+        "26"
+      ],
+      "min_score": 450,
+      "min_rank": 350720
+    },
+    {
+      "name": "智能科学与技术",
+      "codes": [
+        "10"
+      ],
+      "min_score": null,
+      "min_rank": 353301
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "09",
+        "12"
+      ],
+      "min_score": 446,
+      "min_rank": 344371
+    },
+    {
+      "name": "测绘工程",
+      "codes": [
+        "19",
+        "24"
+      ],
+      "min_score": 449,
+      "min_rank": 354247
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "07"
+      ],
+      "min_score": null,
+      "min_rank": 352364
+    },
+    {
+      "name": "生物技术",
+      "codes": [
+        "06",
+        "24"
+      ],
+      "min_score": 451,
+      "min_rank": 353847
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "02",
+        "08"
+      ],
+      "min_score": 443,
+      "min_rank": 329332
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "014",
+        "05",
+        "36"
+      ],
+      "min_score": 513,
+      "min_rank": 162549
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "01",
+        "07",
+        "501"
+      ],
+      "min_score": 481,
+      "min_rank": 142917
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "04",
+        "11"
+      ],
+      "min_score": 454,
+      "min_rank": 331984
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "05",
+        "13",
+        "502"
+      ],
+      "min_score": 456,
+      "min_rank": 145260
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "012",
+        "03",
+        "34"
+      ],
+      "min_score": 517,
+      "min_rank": 156708
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "03",
+        "09"
+      ],
+      "min_score": 443,
+      "min_rank": 340882
+    },
+    {
+      "name": "道路桥梁与渡河工程",
+      "codes": [
+        "18"
+      ],
+      "min_score": null,
+      "min_rank": 351881
+    },
+    {
+      "name": "风景园林",
+      "codes": [
+        "009",
+        "31"
+      ],
+      "min_score": 512,
+      "min_rank": 162891
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

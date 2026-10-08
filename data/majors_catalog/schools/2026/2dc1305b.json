@@ -1,0 +1,43 @@
+{
+  "name": "天津机电职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 4,
+  "majors": [
+    {
+      "name": "智能焊接技术",
+      "codes": [
+        "508"
+      ],
+      "min_score": 535,
+      "min_rank": 134868
+    },
+    {
+      "name": "机电一体化技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 496,
+      "min_rank": 182075
+    },
+    {
+      "name": "电力系统自动化技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 506,
+      "min_rank": 169980
+    },
+    {
+      "name": "电气自动化技术",
+      "codes": [
+        "503"
+      ],
+      "min_score": 496,
+      "min_rank": 181576
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

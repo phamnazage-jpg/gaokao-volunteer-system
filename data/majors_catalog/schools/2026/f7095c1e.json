@@ -1,0 +1,27 @@
+{
+  "name": "北京理工大学(珠海校区)",
+  "provinces": [
+    "重庆"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "工科试验班(卓越班)",
+      "codes": [
+        "501"
+      ],
+      "min_score": 672,
+      "min_rank": null
+    },
+    {
+      "name": "工科试验班(未来精工技术)",
+      "codes": [
+        "502"
+      ],
+      "min_score": 671,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

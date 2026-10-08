@@ -1,0 +1,202 @@
+{
+  "name": "湖北工业大学工程技术学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "黑龙江"
+  ],
+  "major_count": 21,
+  "majors": [
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "013"
+      ],
+      "min_score": 544,
+      "min_rank": 123408
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "15"
+      ],
+      "min_score": null,
+      "min_rank": 301270
+    },
+    {
+      "name": "大数据管理与应用",
+      "codes": [
+        "010"
+      ],
+      "min_score": 507,
+      "min_rank": 168686
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "008"
+      ],
+      "min_score": 502,
+      "min_rank": 174861
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "011",
+        "04",
+        "19"
+      ],
+      "min_score": 502,
+      "min_rank": 175025
+    },
+    {
+      "name": "新能源汽车工程(吉利新能源班)",
+      "codes": [
+        "002",
+        "06"
+      ],
+      "min_score": 516,
+      "min_rank": 158290
+    },
+    {
+      "name": "新能源汽车工程(智能网联汽车班)",
+      "codes": [
+        "05"
+      ],
+      "min_score": null,
+      "min_rank": 275202
+    },
+    {
+      "name": "智能建造",
+      "codes": [
+        "009"
+      ],
+      "min_score": 506,
+      "min_rank": 169933
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "001",
+        "05"
+      ],
+      "min_score": 523,
+      "min_rank": 149898
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "01"
+      ],
+      "min_score": null,
+      "min_rank": 269624
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "015"
+      ],
+      "min_score": 551,
+      "min_rank": 114047
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "004"
+      ],
+      "min_score": 510,
+      "min_rank": 165744
+    },
+    {
+      "name": "生物工程",
+      "codes": [
+        "007"
+      ],
+      "min_score": 509,
+      "min_rank": 167090
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "08"
+      ],
+      "min_score": 501,
+      "min_rank": null
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "016",
+        "03"
+      ],
+      "min_score": 543,
+      "min_rank": 124725
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "003",
+        "07"
+      ],
+      "min_score": 526,
+      "min_rank": 145366
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "01",
+        "017",
+        "25"
+      ],
+      "min_score": 546,
+      "min_rank": 121129
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "005"
+      ],
+      "min_score": 513,
+      "min_rank": 162010
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "014",
+        "02",
+        "22"
+      ],
+      "min_score": 545,
+      "min_rank": 122146
+    },
+    {
+      "name": "金融学",
+      "codes": [
+        "20"
+      ],
+      "min_score": null,
+      "min_rank": 223328
+    },
+    {
+      "name": "高分子材料与工程",
+      "codes": [
+        "006",
+        "07"
+      ],
+      "min_score": 511,
+      "min_rank": 164136
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

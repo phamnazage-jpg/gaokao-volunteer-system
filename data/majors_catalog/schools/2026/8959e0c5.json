@@ -1,0 +1,59 @@
+{
+  "name": "上海工艺美术职业学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 6,
+  "majors": [
+    {
+      "name": "传播与策划",
+      "codes": [
+        "513"
+      ],
+      "min_score": 528,
+      "min_rank": 143610
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "514"
+      ],
+      "min_score": 543,
+      "min_rank": 124208
+    },
+    {
+      "name": "文物修复与保护(建筑遗产保护修缮)",
+      "codes": [
+        "518"
+      ],
+      "min_score": 539,
+      "min_rank": 129808
+    },
+    {
+      "name": "空间数字建模与应用技术",
+      "codes": [
+        "517"
+      ],
+      "min_score": 520,
+      "min_rank": 153505
+    },
+    {
+      "name": "虚拟现实技术应用",
+      "codes": [
+        "515"
+      ],
+      "min_score": 527,
+      "min_rank": 144590
+    },
+    {
+      "name": "风景园林设计",
+      "codes": [
+        "516"
+      ],
+      "min_score": 515,
+      "min_rank": 159880
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

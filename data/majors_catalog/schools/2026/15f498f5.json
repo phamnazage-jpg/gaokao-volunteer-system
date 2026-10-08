@@ -1,0 +1,433 @@
+{
+  "name": "汕头大学",
+  "provinces": [
+    "上海",
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 46,
+  "majors": [
+    {
+      "name": "临床医学",
+      "codes": [
+        "026",
+        "66"
+      ],
+      "min_score": 621,
+      "min_rank": 27317
+    },
+    {
+      "name": "临床医学(全英预备班，5+3一体化)",
+      "codes": [
+        "63"
+      ],
+      "min_score": null,
+      "min_rank": 26504
+    },
+    {
+      "name": "临床医学(卓越医师班，5+3一体化)",
+      "codes": [
+        "025",
+        "64"
+      ],
+      "min_score": 638,
+      "min_rank": 14677
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "21"
+      ],
+      "min_score": 598,
+      "min_rank": null
+    },
+    {
+      "name": "会计学(智能会计)",
+      "codes": [
+        "015",
+        "506"
+      ],
+      "min_score": 632,
+      "min_rank": 23907
+    },
+    {
+      "name": "会计学(智能审计)",
+      "codes": [
+        "10",
+        "29"
+      ],
+      "min_score": 604,
+      "min_rank": null
+    },
+    {
+      "name": "光电信息科学与工程(光电子技术与通信、显示与光电子)",
+      "codes": [
+        "006",
+        "15",
+        "20"
+      ],
+      "min_score": 616,
+      "min_rank": 37557
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "24",
+        "25"
+      ],
+      "min_score": 580,
+      "min_rank": 62534
+    },
+    {
+      "name": "历史学(区域国别史)",
+      "codes": [
+        "06"
+      ],
+      "min_score": null,
+      "min_rank": 56251
+    },
+    {
+      "name": "国际经济与贸易(数字经贸精英班)",
+      "codes": [
+        "01"
+      ],
+      "min_score": 598,
+      "min_rank": null
+    },
+    {
+      "name": "国际经济与贸易(跨国经贸合作精英班)",
+      "codes": [
+        "012",
+        "02"
+      ],
+      "min_score": 612,
+      "min_rank": 41107
+    },
+    {
+      "name": "土木工程(智慧基建)",
+      "codes": [
+        "22",
+        "33"
+      ],
+      "min_score": 570,
+      "min_rank": 87031
+    },
+    {
+      "name": "土木工程(海洋工程)",
+      "codes": [
+        "23"
+      ],
+      "min_score": 566,
+      "min_rank": null
+    },
+    {
+      "name": "工商管理(数智创新管理)",
+      "codes": [
+        "014",
+        "08",
+        "28",
+        "46"
+      ],
+      "min_score": 614,
+      "min_rank": 39344
+    },
+    {
+      "name": "工商管理(数智营销与品牌战略)",
+      "codes": [
+        "09"
+      ],
+      "min_score": 590,
+      "min_rank": null
+    },
+    {
+      "name": "应用化学",
+      "codes": [
+        "007",
+        "15",
+        "22"
+      ],
+      "min_score": 596,
+      "min_rank": 58523
+    },
+    {
+      "name": "建筑学(智慧空间与未来人居)",
+      "codes": [
+        "009",
+        "26",
+        "36",
+        "536"
+      ],
+      "min_score": 581,
+      "min_rank": 76897
+    },
+    {
+      "name": "微电子科学与工程",
+      "codes": [
+        "19"
+      ],
+      "min_score": 603,
+      "min_rank": null
+    },
+    {
+      "name": "数字经济(智能经济)",
+      "codes": [
+        "013"
+      ],
+      "min_score": 607,
+      "min_rank": 46141
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "004",
+        "13",
+        "507"
+      ],
+      "min_score": 613,
+      "min_rank": 40004
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "13"
+      ],
+      "min_score": null,
+      "min_rank": 41117
+    },
+    {
+      "name": "新闻学(国际新闻传播)",
+      "codes": [
+        "017"
+      ],
+      "min_score": 616,
+      "min_rank": 37732
+    },
+    {
+      "name": "新闻学(融合新闻)",
+      "codes": [
+        "016"
+      ],
+      "min_score": 618,
+      "min_rank": 35838
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "28"
+      ],
+      "min_score": null,
+      "min_rank": 41497
+    },
+    {
+      "name": "智能建造(数智建造与运维)",
+      "codes": [
+        "35",
+        "535"
+      ],
+      "min_score": 562,
+      "min_rank": 88375
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "26"
+      ],
+      "min_score": null,
+      "min_rank": 35582
+    },
+    {
+      "name": "材料科学与工程",
+      "codes": [
+        "17"
+      ],
+      "min_score": 585,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "001",
+        "01",
+        "04",
+        "101"
+      ],
+      "min_score": 628,
+      "min_rank": 27174
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "010",
+        "03",
+        "12",
+        "38"
+      ],
+      "min_score": 629,
+      "min_rank": 26221
+    },
+    {
+      "name": "法学(涉外法务英语特色班)",
+      "codes": [
+        "011",
+        "39"
+      ],
+      "min_score": 634,
+      "min_rank": 22604
+    },
+    {
+      "name": "泰语(国别与区域研究)",
+      "codes": [
+        "07"
+      ],
+      "min_score": 579,
+      "min_rank": null
+    },
+    {
+      "name": "物理学(创新班)",
+      "codes": [
+        "14"
+      ],
+      "min_score": 584,
+      "min_rank": null
+    },
+    {
+      "name": "环境工程",
+      "codes": [
+        "25"
+      ],
+      "min_score": 573,
+      "min_rank": null
+    },
+    {
+      "name": "生物医学工程",
+      "codes": [
+        "37"
+      ],
+      "min_score": null,
+      "min_rank": 50155
+    },
+    {
+      "name": "生物技术",
+      "codes": [
+        "16",
+        "18",
+        "518"
+      ],
+      "min_score": 585,
+      "min_rank": 60198
+    },
+    {
+      "name": "生物科学(创新班)",
+      "codes": [
+        "17"
+      ],
+      "min_score": null,
+      "min_rank": 62105
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "008",
+        "18",
+        "29"
+      ],
+      "min_score": 620,
+      "min_rank": 33679
+    },
+    {
+      "name": "统计学(智能科学)",
+      "codes": [
+        "09"
+      ],
+      "min_score": null,
+      "min_rank": 50510
+    },
+    {
+      "name": "网络与新媒体(品牌传播)",
+      "codes": [
+        "018"
+      ],
+      "min_score": 625,
+      "min_rank": 29535
+    },
+    {
+      "name": "网络与新媒体(视听传播)",
+      "codes": [
+        "53"
+      ],
+      "min_score": null,
+      "min_rank": 47674
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "002",
+        "03",
+        "05"
+      ],
+      "min_score": 612,
+      "min_rank": 41508
+    },
+    {
+      "name": "行政管理",
+      "codes": [
+        "101",
+        "11",
+        "40",
+        "500"
+      ],
+      "min_score": 585,
+      "min_rank": 3087
+    },
+    {
+      "name": "行政管理(数字人力特色班)",
+      "codes": [
+        "141"
+      ],
+      "min_score": 563,
+      "min_rank": null
+    },
+    {
+      "name": "西班牙语(国别与区域研究)",
+      "codes": [
+        "003",
+        "04",
+        "06"
+      ],
+      "min_score": 607,
+      "min_rank": 46368
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "005"
+      ],
+      "min_score": 620,
+      "min_rank": 33238
+    },
+    {
+      "name": "预防医学",
+      "codes": [
+        "27"
+      ],
+      "min_score": 562,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

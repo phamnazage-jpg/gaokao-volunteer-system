@@ -1,0 +1,193 @@
+{
+  "name": "南昌大学科学技术学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 19,
+  "majors": [
+    {
+      "name": "会计学",
+      "codes": [
+        "005"
+      ],
+      "min_score": 564,
+      "min_rank": 97791
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "004",
+        "01",
+        "04",
+        "11"
+      ],
+      "min_score": 553,
+      "min_rank": 112299
+    },
+    {
+      "name": "建筑学",
+      "codes": [
+        "009"
+      ],
+      "min_score": 545,
+      "min_rank": 122181
+    },
+    {
+      "name": "德语",
+      "codes": [
+        "002"
+      ],
+      "min_score": 545,
+      "min_rank": 121602
+    },
+    {
+      "name": "新闻学",
+      "codes": [
+        "09",
+        "104"
+      ],
+      "min_score": 470,
+      "min_rank": 25787
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "006",
+        "03",
+        "103",
+        "13",
+        "14"
+      ],
+      "min_score": 553,
+      "min_rank": 27152
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "06"
+      ],
+      "min_score": 504,
+      "min_rank": null
+    },
+    {
+      "name": "材料成型及控制工程",
+      "codes": [
+        "07"
+      ],
+      "min_score": 490,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "003",
+        "07",
+        "102"
+      ],
+      "min_score": 561,
+      "min_rank": 21479
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "02",
+        "05",
+        "101"
+      ],
+      "min_score": 546,
+      "min_rank": 17343
+    },
+    {
+      "name": "生物工程",
+      "codes": [
+        "12"
+      ],
+      "min_score": 489,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "011",
+        "09"
+      ],
+      "min_score": 522,
+      "min_rank": 150391
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "010",
+        "08"
+      ],
+      "min_score": 525,
+      "min_rank": 146725
+    },
+    {
+      "name": "给排水科学与工程",
+      "codes": [
+        "11",
+        "22"
+      ],
+      "min_score": 486,
+      "min_rank": 278703
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "10"
+      ],
+      "min_score": 505,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "012",
+        "31"
+      ],
+      "min_score": 519,
+      "min_rank": 155092
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "007"
+      ],
+      "min_score": 560,
+      "min_rank": 102825
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "532"
+      ],
+      "min_score": 470,
+      "min_rank": null
+    },
+    {
+      "name": "金融学",
+      "codes": [
+        "008"
+      ],
+      "min_score": 556,
+      "min_rank": 108423
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

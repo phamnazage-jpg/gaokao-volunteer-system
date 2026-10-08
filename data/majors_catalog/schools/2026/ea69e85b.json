@@ -1,0 +1,195 @@
+{
+  "name": "南京理工大学泰州科技学院",
+  "provinces": [
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "黑龙江"
+  ],
+  "major_count": 21,
+  "majors": [
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "019"
+      ],
+      "min_score": 551,
+      "min_rank": 114395
+    },
+    {
+      "name": "信息管理与信息系统",
+      "codes": [
+        "008"
+      ],
+      "min_score": 514,
+      "min_rank": 160445
+    },
+    {
+      "name": "制药工程",
+      "codes": [
+        "014",
+        "15"
+      ],
+      "min_score": 511,
+      "min_rank": 164528
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "013",
+        "14"
+      ],
+      "min_score": 516,
+      "min_rank": 158248
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "017"
+      ],
+      "min_score": 549,
+      "min_rank": 116909
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "011"
+      ],
+      "min_score": 503,
+      "min_rank": 173630
+    },
+    {
+      "name": "审计学",
+      "codes": [
+        "020"
+      ],
+      "min_score": 560,
+      "min_rank": 102772
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "012"
+      ],
+      "min_score": 509,
+      "min_rank": 166549
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "007"
+      ],
+      "min_score": 515,
+      "min_rank": 159614
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "004",
+        "04"
+      ],
+      "min_score": 515,
+      "min_rank": 159127
+    },
+    {
+      "name": "机械工程",
+      "codes": [
+        "001"
+      ],
+      "min_score": 518,
+      "min_rank": 155899
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "002"
+      ],
+      "min_score": 518,
+      "min_rank": 155794
+    },
+    {
+      "name": "环境工程",
+      "codes": [
+        "01",
+        "015"
+      ],
+      "min_score": 509,
+      "min_rank": 166679
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "010",
+        "11"
+      ],
+      "min_score": 517,
+      "min_rank": 157562
+    },
+    {
+      "name": "电气工程与智能控制",
+      "codes": [
+        "009"
+      ],
+      "min_score": 519,
+      "min_rank": 154954
+    },
+    {
+      "name": "经济与金融",
+      "codes": [
+        "016"
+      ],
+      "min_score": 548,
+      "min_rank": 118437
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "003"
+      ],
+      "min_score": 519,
+      "min_rank": 154415
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "021"
+      ],
+      "min_score": 548,
+      "min_rank": 118105
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "005"
+      ],
+      "min_score": 516,
+      "min_rank": 157960
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "018"
+      ],
+      "min_score": 559,
+      "min_rank": 104179
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "006"
+      ],
+      "min_score": 512,
+      "min_rank": 162715
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

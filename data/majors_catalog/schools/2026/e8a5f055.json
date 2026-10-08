@@ -1,0 +1,43 @@
+{
+  "name": "柳州铁道职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 4,
+  "majors": [
+    {
+      "name": "动车组检修技术",
+      "codes": [
+        "505"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "铁道交通运营管理",
+      "codes": [
+        "502"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "铁道机车运用与维护",
+      "codes": [
+        "504"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "铁道通信与信息化技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

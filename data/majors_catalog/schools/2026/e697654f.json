@@ -1,0 +1,944 @@
+{
+  "name": "青岛科技大学",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "新疆",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 106,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "003",
+        "0R"
+      ],
+      "min_score": 594,
+      "min_rank": 59135
+    },
+    {
+      "name": "低空技术与工程",
+      "codes": [
+        "0Q"
+      ],
+      "min_score": null,
+      "min_rank": 61347
+    },
+    {
+      "name": "俄语(上合实验班)",
+      "codes": [
+        "104",
+        "23"
+      ],
+      "min_score": 494,
+      "min_rank": 17976
+    },
+    {
+      "name": "信息工程",
+      "codes": [
+        "0J",
+        "515"
+      ],
+      "min_score": 557,
+      "min_rank": 27301
+    },
+    {
+      "name": "信息工程(中外合作办学)(中哈合作办学)",
+      "codes": [
+        "HJ"
+      ],
+      "min_score": null,
+      "min_rank": 205142
+    },
+    {
+      "name": "储能科学与工程(碳中和方向)",
+      "codes": [
+        "09"
+      ],
+      "min_score": null,
+      "min_rank": 65504
+    },
+    {
+      "name": "制药工程",
+      "codes": [
+        "005",
+        "1A",
+        "29",
+        "507"
+      ],
+      "min_score": 582,
+      "min_rank": 44713
+    },
+    {
+      "name": "功能材料",
+      "codes": [
+        "15"
+      ],
+      "min_score": null,
+      "min_rank": 81520
+    },
+    {
+      "name": "功能材料(地方专项计划)",
+      "codes": [
+        "DA"
+      ],
+      "min_score": null,
+      "min_rank": 95596
+    },
+    {
+      "name": "化学",
+      "codes": [
+        "09",
+        "0S",
+        "504"
+      ],
+      "min_score": 567,
+      "min_rank": 49770
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "19",
+        "28",
+        "514",
+        "519"
+      ],
+      "min_score": 585,
+      "min_rank": 41460
+    },
+    {
+      "name": "化学工程与工艺(中外合作办学)(中德合作办学)",
+      "codes": [
+        "H8"
+      ],
+      "min_score": null,
+      "min_rank": 264234
+    },
+    {
+      "name": "化学工程与工艺(中外合作办学)(中德合作办学，低碳技术方向)",
+      "codes": [
+        "H9"
+      ],
+      "min_score": null,
+      "min_rank": 277222
+    },
+    {
+      "name": "化学工程与工艺(地方专项计划)",
+      "codes": [
+        "DC"
+      ],
+      "min_score": null,
+      "min_rank": 99653
+    },
+    {
+      "name": "化学工程与工艺(高密校区)",
+      "codes": [
+        "30"
+      ],
+      "min_score": null,
+      "min_rank": 145862
+    },
+    {
+      "name": "合成生物学",
+      "codes": [
+        "007",
+        "1E",
+        "31"
+      ],
+      "min_score": 561,
+      "min_rank": 94496
+    },
+    {
+      "name": "合成生物学(地方专项计划)",
+      "codes": [
+        "DE"
+      ],
+      "min_score": null,
+      "min_rank": 129600
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "28"
+      ],
+      "min_score": null,
+      "min_rank": 89631
+    },
+    {
+      "name": "国际经济与贸易(地方专项计划)",
+      "codes": [
+        "D3"
+      ],
+      "min_score": null,
+      "min_rank": 92996
+    },
+    {
+      "name": "国际经济与贸易(高密校区)",
+      "codes": [
+        "31"
+      ],
+      "min_score": null,
+      "min_rank": 140754
+    },
+    {
+      "name": "复合材料与工程",
+      "codes": [
+        "14",
+        "21"
+      ],
+      "min_score": 579,
+      "min_rank": 74567
+    },
+    {
+      "name": "复合材料与工程(中外合作办学)(中德合作)",
+      "codes": [
+        "009"
+      ],
+      "min_score": 538,
+      "min_rank": 130750
+    },
+    {
+      "name": "复合材料与工程(中外合作办学)(中德合作办学)",
+      "codes": [
+        "HA"
+      ],
+      "min_score": null,
+      "min_rank": 270287
+    },
+    {
+      "name": "安全工程(安全技术及智能化应用方向)",
+      "codes": [
+        "18",
+        "30",
+        "516"
+      ],
+      "min_score": 574,
+      "min_rank": 43995
+    },
+    {
+      "name": "工业设计",
+      "codes": [
+        "06",
+        "502"
+      ],
+      "min_score": 541,
+      "min_rank": 35529
+    },
+    {
+      "name": "工商管理(数智企业管理方向)",
+      "codes": [
+        "04",
+        "29"
+      ],
+      "min_score": 579,
+      "min_rank": 90891
+    },
+    {
+      "name": "市场营销(大数据营销方向)",
+      "codes": [
+        "102",
+        "2A"
+      ],
+      "min_score": 521,
+      "min_rank": 11155
+    },
+    {
+      "name": "广告学(智能影像创意方向)",
+      "codes": [
+        "106",
+        "26"
+      ],
+      "min_score": 513,
+      "min_rank": 12919
+    },
+    {
+      "name": "应急技术与管理",
+      "codes": [
+        "17"
+      ],
+      "min_score": null,
+      "min_rank": 107380
+    },
+    {
+      "name": "应用化学",
+      "codes": [
+        "0T",
+        "10",
+        "509"
+      ],
+      "min_score": 575,
+      "min_rank": 42597
+    },
+    {
+      "name": "应用化学(中外合作办学)(中德合作办学)",
+      "codes": [
+        "32",
+        "H5"
+      ],
+      "min_score": 495,
+      "min_rank": 213440
+    },
+    {
+      "name": "应用化学(中外合作办学)(中美合作办学)",
+      "codes": [
+        "H6"
+      ],
+      "min_score": null,
+      "min_rank": 239373
+    },
+    {
+      "name": "应用物理学",
+      "codes": [
+        "01",
+        "08"
+      ],
+      "min_score": 576,
+      "min_rank": 80288
+    },
+    {
+      "name": "应用统计学",
+      "codes": [
+        "02"
+      ],
+      "min_score": null,
+      "min_rank": 80882
+    },
+    {
+      "name": "应用统计学(地方专项计划)",
+      "codes": [
+        "D4"
+      ],
+      "min_score": null,
+      "min_rank": 84385
+    },
+    {
+      "name": "微电子科学与工程",
+      "codes": [
+        "0N"
+      ],
+      "min_score": null,
+      "min_rank": 55724
+    },
+    {
+      "name": "微电子科学与工程(地方专项计划)",
+      "codes": [
+        "D7"
+      ],
+      "min_score": null,
+      "min_rank": 57976
+    },
+    {
+      "name": "德语(跨文化经贸合作方向)",
+      "codes": [
+        "03",
+        "24"
+      ],
+      "min_score": 562,
+      "min_rank": 109973
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "00",
+        "07"
+      ],
+      "min_score": 586,
+      "min_rank": 75029
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "0P"
+      ],
+      "min_score": null,
+      "min_rank": 58397
+    },
+    {
+      "name": "新能源材料与器件",
+      "codes": [
+        "0Z"
+      ],
+      "min_score": null,
+      "min_rank": 58047
+    },
+    {
+      "name": "新能源材料与器件(国科大青能所菁英班)",
+      "codes": [
+        "10"
+      ],
+      "min_score": null,
+      "min_rank": 49018
+    },
+    {
+      "name": "新能源材料与器件(高密校区)",
+      "codes": [
+        "37"
+      ],
+      "min_score": null,
+      "min_rank": 104704
+    },
+    {
+      "name": "新能源科学与工程",
+      "codes": [
+        "08",
+        "23"
+      ],
+      "min_score": 595,
+      "min_rank": 59283
+    },
+    {
+      "name": "无机非金属材料工程",
+      "codes": [
+        "0Y",
+        "50Y"
+      ],
+      "min_score": 548,
+      "min_rank": 84982
+    },
+    {
+      "name": "无机非金属材料工程(地方专项计划)",
+      "codes": [
+        "D9"
+      ],
+      "min_score": null,
+      "min_rank": 109091
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "05",
+        "15"
+      ],
+      "min_score": 596,
+      "min_rank": 62025
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "0F"
+      ],
+      "min_score": null,
+      "min_rank": 55439
+    },
+    {
+      "name": "机械工程",
+      "codes": [
+        "001",
+        "04",
+        "12",
+        "504"
+      ],
+      "min_score": 600,
+      "min_rank": 56648
+    },
+    {
+      "name": "机械工程(中外合作办学)(中德合作办学)",
+      "codes": [
+        "33",
+        "H2"
+      ],
+      "min_score": 539,
+      "min_rank": 210376
+    },
+    {
+      "name": "机械工程(中外合作办学)(中韩合作办学)",
+      "codes": [
+        "H1"
+      ],
+      "min_score": null,
+      "min_rank": 230265
+    },
+    {
+      "name": "机械工程(高密校区)",
+      "codes": [
+        "35"
+      ],
+      "min_score": null,
+      "min_rank": 112735
+    },
+    {
+      "name": "材料化学",
+      "codes": [
+        "0W",
+        "508",
+        "50W"
+      ],
+      "min_score": 540,
+      "min_rank": 40257
+    },
+    {
+      "name": "材料成型及控制工程",
+      "codes": [
+        "13"
+      ],
+      "min_score": 584,
+      "min_rank": null
+    },
+    {
+      "name": "材料成型及控制工程(中外合作办学)(中韩合作办学)",
+      "codes": [
+        "H0"
+      ],
+      "min_score": null,
+      "min_rank": 254084
+    },
+    {
+      "name": "材料成型及控制工程(地方专项计划)",
+      "codes": [
+        "D5"
+      ],
+      "min_score": null,
+      "min_rank": 95759
+    },
+    {
+      "name": "材料成型及控制工程(高密校区)",
+      "codes": [
+        "3C"
+      ],
+      "min_score": null,
+      "min_rank": 108665
+    },
+    {
+      "name": "材料物理",
+      "codes": [
+        "0V",
+        "17",
+        "505"
+      ],
+      "min_score": 574,
+      "min_rank": 46575
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "20"
+      ],
+      "min_score": null,
+      "min_rank": 51408
+    },
+    {
+      "name": "法学(高密校区)",
+      "codes": [
+        "3A"
+      ],
+      "min_score": null,
+      "min_rank": 78061
+    },
+    {
+      "name": "测控技术与仪器",
+      "codes": [
+        "002",
+        "0D",
+        "16",
+        "517"
+      ],
+      "min_score": 593,
+      "min_rank": 27933
+    },
+    {
+      "name": "测控技术与仪器(地方专项计划)",
+      "codes": [
+        "D6"
+      ],
+      "min_score": null,
+      "min_rank": 62465
+    },
+    {
+      "name": "海洋科学",
+      "codes": [
+        "006",
+        "11",
+        "1C"
+      ],
+      "min_score": 567,
+      "min_rank": 101604
+    },
+    {
+      "name": "物流管理(供应链方向)",
+      "codes": [
+        "008",
+        "107",
+        "12C",
+        "2C"
+      ],
+      "min_score": 584,
+      "min_rank": 13643
+    },
+    {
+      "name": "环境工程(地方专项计划)",
+      "codes": [
+        "DB"
+      ],
+      "min_score": null,
+      "min_rank": 146219
+    },
+    {
+      "name": "环境工程(智慧环境与低碳技术方向)",
+      "codes": [
+        "16",
+        "506"
+      ],
+      "min_score": 502,
+      "min_rank": 60161
+    },
+    {
+      "name": "生物工程",
+      "codes": [
+        "1D",
+        "513",
+        "51D"
+      ],
+      "min_score": 544,
+      "min_rank": 50917
+    },
+    {
+      "name": "电子信息科学与技术",
+      "codes": [
+        "0E"
+      ],
+      "min_score": null,
+      "min_rank": 50141
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "0B",
+        "24"
+      ],
+      "min_score": 603,
+      "min_rank": 48035
+    },
+    {
+      "name": "电气工程及其自动化(高密校区)",
+      "codes": [
+        "36"
+      ],
+      "min_score": null,
+      "min_rank": 77495
+    },
+    {
+      "name": "社会工作",
+      "codes": [
+        "21"
+      ],
+      "min_score": null,
+      "min_rank": 103893
+    },
+    {
+      "name": "社会工作(地方专项计划)",
+      "codes": [
+        "D0"
+      ],
+      "min_score": null,
+      "min_rank": 110320
+    },
+    {
+      "name": "社会工作(高密校区)",
+      "codes": [
+        "3B"
+      ],
+      "min_score": null,
+      "min_rank": 146501
+    },
+    {
+      "name": "编辑出版学(地方专项计划)",
+      "codes": [
+        "D2"
+      ],
+      "min_score": null,
+      "min_rank": 112047
+    },
+    {
+      "name": "编辑出版学(智能传播方向)",
+      "codes": [
+        "103",
+        "25"
+      ],
+      "min_score": 520,
+      "min_rank": 11306
+    },
+    {
+      "name": "网络空间安全",
+      "codes": [
+        "0L",
+        "27"
+      ],
+      "min_score": 599,
+      "min_rank": 57509
+    },
+    {
+      "name": "能源与动力工程",
+      "codes": [
+        "07",
+        "22"
+      ],
+      "min_score": 594,
+      "min_rank": 59438
+    },
+    {
+      "name": "能源化学",
+      "codes": [
+        "0U"
+      ],
+      "min_score": null,
+      "min_rank": 98925
+    },
+    {
+      "name": "能源化学(地方专项计划)",
+      "codes": [
+        "D8"
+      ],
+      "min_score": null,
+      "min_rank": 103489
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "0C",
+        "25",
+        "50C"
+      ],
+      "min_score": 603,
+      "min_rank": 52112
+    },
+    {
+      "name": "自动化(中外合作办学)(中德合作办学)",
+      "codes": [
+        "34",
+        "H3"
+      ],
+      "min_score": 546,
+      "min_rank": 178603
+    },
+    {
+      "name": "自动化(中外合作办学)(中德合作办学，智能工程方向)",
+      "codes": [
+        "H4"
+      ],
+      "min_score": null,
+      "min_rank": 190408
+    },
+    {
+      "name": "自动化(中外合作办学)(中法合作办学)",
+      "codes": [
+        "HM"
+      ],
+      "min_score": null,
+      "min_rank": 199049
+    },
+    {
+      "name": "自动化(高密校区)",
+      "codes": [
+        "39"
+      ],
+      "min_score": null,
+      "min_rank": 90628
+    },
+    {
+      "name": "英语(国际传播方向)",
+      "codes": [
+        "02",
+        "105",
+        "22"
+      ],
+      "min_score": 576,
+      "min_rank": 10392
+    },
+    {
+      "name": "英语(地方专项计划)",
+      "codes": [
+        "D1"
+      ],
+      "min_score": null,
+      "min_rank": 100567
+    },
+    {
+      "name": "英语(高密校区)",
+      "codes": [
+        "33"
+      ],
+      "min_score": null,
+      "min_rank": 144443
+    },
+    {
+      "name": "药物制剂",
+      "codes": [
+        "1B",
+        "503"
+      ],
+      "min_score": 522,
+      "min_rank": 46604
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "0H",
+        "26"
+      ],
+      "min_score": 604,
+      "min_rank": 43589
+    },
+    {
+      "name": "计算机科学与技术(中外合作办学)(中哈合作办学)",
+      "codes": [
+        "HB"
+      ],
+      "min_score": null,
+      "min_rank": 158758
+    },
+    {
+      "name": "计算机科学与技术(高密校区)",
+      "codes": [
+        "32"
+      ],
+      "min_score": null,
+      "min_rank": 88393
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "2B"
+      ],
+      "min_score": null,
+      "min_rank": 56324
+    },
+    {
+      "name": "财务管理(高密校区)",
+      "codes": [
+        "38"
+      ],
+      "min_score": null,
+      "min_rank": 100321
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "0K"
+      ],
+      "min_score": null,
+      "min_rank": 55317
+    },
+    {
+      "name": "过程装备与控制工程",
+      "codes": [
+        "0A",
+        "14",
+        "510"
+      ],
+      "min_score": 589,
+      "min_rank": 36269
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "0G"
+      ],
+      "min_score": null,
+      "min_rank": 53257
+    },
+    {
+      "name": "通信工程(中外合作办学)(中哈合作办学)",
+      "codes": [
+        "HE"
+      ],
+      "min_score": null,
+      "min_rank": 200188
+    },
+    {
+      "name": "金属材料工程",
+      "codes": [
+        "0X",
+        "18"
+      ],
+      "min_score": 577,
+      "min_rank": 83253
+    },
+    {
+      "name": "金融科技",
+      "codes": [
+        "06",
+        "27"
+      ],
+      "min_score": 571,
+      "min_rank": 117308
+    },
+    {
+      "name": "集成电路设计与集成系统",
+      "codes": [
+        "0M",
+        "511"
+      ],
+      "min_score": 560,
+      "min_rank": 26033
+    },
+    {
+      "name": "高分子材料与工程(中外合作办学)(中韩合作办学)",
+      "codes": [
+        "H7"
+      ],
+      "min_score": null,
+      "min_rank": 220983
+    },
+    {
+      "name": "高分子材料与工程(地方专项计划，塑料工程方向)",
+      "codes": [
+        "DF"
+      ],
+      "min_score": null,
+      "min_rank": 83380
+    },
+    {
+      "name": "高分子材料与工程(塑料工程方向)",
+      "codes": [
+        "12",
+        "20"
+      ],
+      "min_score": 587,
+      "min_rank": 65418
+    },
+    {
+      "name": "高分子材料与工程(橡胶工程方向)",
+      "codes": [
+        "004",
+        "11",
+        "19",
+        "511",
+        "512"
+      ],
+      "min_score": 592,
+      "min_rank": 32412
+    },
+    {
+      "name": "高分子材料与工程(高分子合成方向)",
+      "codes": [
+        "13"
+      ],
+      "min_score": null,
+      "min_rank": 63888
+    },
+    {
+      "name": "高分子材料与工程(高密校区)",
+      "codes": [
+        "34"
+      ],
+      "min_score": null,
+      "min_rank": 134976
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,35 @@
+{
+  "name": "北京航空航天大学(杭州国际校园)",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 3,
+  "majors": [
+    {
+      "name": "工科试验班类(中外合作办学，中法未来科技试验班)",
+      "codes": [
+        "002"
+      ],
+      "min_score": 658,
+      "min_rank": 8498
+    },
+    {
+      "name": "工科试验班类(中外合作办学，中法航空试验班)",
+      "codes": [
+        "001"
+      ],
+      "min_score": 656,
+      "min_rank": 9436
+    },
+    {
+      "name": "工科试验班类(中外合作办学，中西智能试验班)",
+      "codes": [
+        "003"
+      ],
+      "min_score": 658,
+      "min_rank": 8447
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

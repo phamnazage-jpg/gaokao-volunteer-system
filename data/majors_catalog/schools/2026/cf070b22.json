@@ -1,0 +1,155 @@
+{
+  "name": "宁波卫生职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 18,
+  "majors": [
+    {
+      "name": "中医学",
+      "codes": [
+        "507"
+      ],
+      "min_score": 516,
+      "min_rank": 158634
+    },
+    {
+      "name": "中药学",
+      "codes": [
+        "508"
+      ],
+      "min_score": 511,
+      "min_rank": 164721
+    },
+    {
+      "name": "健康管理",
+      "codes": [
+        "515"
+      ],
+      "min_score": 497,
+      "min_rank": 181064
+    },
+    {
+      "name": "助产",
+      "codes": [
+        "502"
+      ],
+      "min_score": 497,
+      "min_rank": 180851
+    },
+    {
+      "name": "化妆品技术",
+      "codes": [
+        "518"
+      ],
+      "min_score": 507,
+      "min_rank": 169669
+    },
+    {
+      "name": "医养照护服务",
+      "codes": [
+        "503"
+      ],
+      "min_score": 499,
+      "min_rank": 179195
+    },
+    {
+      "name": "医学检验技术",
+      "codes": [
+        "509"
+      ],
+      "min_score": 513,
+      "min_rank": 162101
+    },
+    {
+      "name": "医学美容技术",
+      "codes": [
+        "511"
+      ],
+      "min_score": 511,
+      "min_rank": 164832
+    },
+    {
+      "name": "医学营养",
+      "codes": [
+        "514"
+      ],
+      "min_score": 501,
+      "min_rank": 176471
+    },
+    {
+      "name": "卫生检验与检疫技术",
+      "codes": [
+        "510"
+      ],
+      "min_score": 500,
+      "min_rank": 177914
+    },
+    {
+      "name": "口腔医学",
+      "codes": [
+        "504"
+      ],
+      "min_score": 534,
+      "min_rank": 136184
+    },
+    {
+      "name": "口腔医学技术",
+      "codes": [
+        "505"
+      ],
+      "min_score": 521,
+      "min_rank": 152613
+    },
+    {
+      "name": "口腔卫生保健",
+      "codes": [
+        "506"
+      ],
+      "min_score": 515,
+      "min_rank": 160027
+    },
+    {
+      "name": "婴幼儿托育服务与管理",
+      "codes": [
+        "517"
+      ],
+      "min_score": 499,
+      "min_rank": 179005
+    },
+    {
+      "name": "康复治疗技术",
+      "codes": [
+        "512"
+      ],
+      "min_score": 509,
+      "min_rank": 167249
+    },
+    {
+      "name": "护理",
+      "codes": [
+        "501"
+      ],
+      "min_score": 503,
+      "min_rank": 174335
+    },
+    {
+      "name": "老年保健与管理",
+      "codes": [
+        "516"
+      ],
+      "min_score": 501,
+      "min_rank": 176941
+    },
+    {
+      "name": "言语听觉康复技术",
+      "codes": [
+        "513"
+      ],
+      "min_score": 496,
+      "min_rank": 181856
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

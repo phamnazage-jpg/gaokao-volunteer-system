@@ -1,0 +1,47 @@
+{
+  "name": "贵州工商职业大学",
+  "provinces": [
+    "湖南",
+    "贵州"
+  ],
+  "major_count": 4,
+  "majors": [
+    {
+      "name": "企业数字化管理",
+      "codes": [
+        "101",
+        "501"
+      ],
+      "min_score": 455,
+      "min_rank": 31578
+    },
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "102",
+        "502"
+      ],
+      "min_score": 459,
+      "min_rank": 30147
+    },
+    {
+      "name": "大数据工程技术",
+      "codes": [
+        "503"
+      ],
+      "min_score": 428,
+      "min_rank": 126436
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "103",
+        "504"
+      ],
+      "min_score": 454,
+      "min_rank": 32056
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

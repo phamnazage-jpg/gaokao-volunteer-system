@@ -1,0 +1,199 @@
+{
+  "name": "平顶山学院",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 20,
+  "majors": [
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "40"
+      ],
+      "min_score": null,
+      "min_rank": 191368
+    },
+    {
+      "name": "地理科学(师范类)",
+      "codes": [
+        "48"
+      ],
+      "min_score": null,
+      "min_rank": 189021
+    },
+    {
+      "name": "小学教育(师范类)",
+      "codes": [
+        "67"
+      ],
+      "min_score": null,
+      "min_rank": 194042
+    },
+    {
+      "name": "广播电视编导",
+      "codes": [
+        "001"
+      ],
+      "min_score": 558,
+      "min_rank": 105040
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "57"
+      ],
+      "min_score": null,
+      "min_rank": 174317
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "04",
+        "09",
+        "50"
+      ],
+      "min_score": 527,
+      "min_rank": 199456
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "19"
+      ],
+      "min_score": null,
+      "min_rank": 217634
+    },
+    {
+      "name": "材料科学与工程",
+      "codes": [
+        "25"
+      ],
+      "min_score": null,
+      "min_rank": 244700
+    },
+    {
+      "name": "汉语国际教育",
+      "codes": [
+        "02",
+        "06"
+      ],
+      "min_score": 538,
+      "min_rank": null
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "01",
+        "05",
+        "53"
+      ],
+      "min_score": 558,
+      "min_rank": 128378
+    },
+    {
+      "name": "测控技术与仪器",
+      "codes": [
+        "08",
+        "17"
+      ],
+      "min_score": 526,
+      "min_rank": 235630
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "003"
+      ],
+      "min_score": 529,
+      "min_rank": 142057
+    },
+    {
+      "name": "环境生态工程",
+      "codes": [
+        "24"
+      ],
+      "min_score": null,
+      "min_rank": 259569
+    },
+    {
+      "name": "电子信息工程(中外合作办学)",
+      "codes": [
+        "A8"
+      ],
+      "min_score": null,
+      "min_rank": 280407
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "18",
+        "502"
+      ],
+      "min_score": 512,
+      "min_rank": 52624
+    },
+    {
+      "name": "电气工程及其自动化(中外合作办学)",
+      "codes": [
+        "A4"
+      ],
+      "min_score": null,
+      "min_rank": 262222
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "09",
+        "100",
+        "101",
+        "501"
+      ],
+      "min_score": 500,
+      "min_rank": 20711
+    },
+    {
+      "name": "西班牙语",
+      "codes": [
+        "03",
+        "07",
+        "102",
+        "503",
+        "8V"
+      ],
+      "min_score": 531,
+      "min_rank": 194453
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "527"
+      ],
+      "min_score": 500,
+      "min_rank": null
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "8X"
+      ],
+      "min_score": null,
+      "min_rank": 221013
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

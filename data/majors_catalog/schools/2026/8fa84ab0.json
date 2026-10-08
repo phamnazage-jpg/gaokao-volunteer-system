@@ -1,0 +1,91 @@
+{
+  "name": "仰恩大学",
+  "provinces": [
+    "山东",
+    "山西",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 8,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "62"
+      ],
+      "min_score": null,
+      "min_rank": 342101
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "101",
+        "501"
+      ],
+      "min_score": 459,
+      "min_rank": 30121
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "01",
+        "02",
+        "508"
+      ],
+      "min_score": 507,
+      "min_rank": null
+    },
+    {
+      "name": "新闻学",
+      "codes": [
+        "22"
+      ],
+      "min_score": null,
+      "min_rank": 250243
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "532"
+      ],
+      "min_score": 451,
+      "min_rank": null
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "001"
+      ],
+      "min_score": 543,
+      "min_rank": 124140
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "101",
+        "500"
+      ],
+      "min_score": 457,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "509"
+      ],
+      "min_score": 455,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

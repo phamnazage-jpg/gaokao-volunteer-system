@@ -1,0 +1,111 @@
+{
+  "name": "长春职业技术大学",
+  "provinces": [
+    "山东",
+    "广东",
+    "广西",
+    "河北",
+    "湖南",
+    "贵州",
+    "黑龙江"
+  ],
+  "major_count": 11,
+  "majors": [
+    {
+      "name": "人工智能工程技术",
+      "codes": [
+        "07",
+        "11"
+      ],
+      "min_score": 506,
+      "min_rank": 254761
+    },
+    {
+      "name": "大数据与财务管理",
+      "codes": [
+        "12"
+      ],
+      "min_score": 506,
+      "min_rank": null
+    },
+    {
+      "name": "新能源汽车工程技术(中外合作办学)",
+      "codes": [
+        "15",
+        "61"
+      ],
+      "min_score": 473,
+      "min_rank": 296229
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "101",
+        "13"
+      ],
+      "min_score": 489,
+      "min_rank": 25020
+    },
+    {
+      "name": "智能制造工程技术",
+      "codes": [
+        "06"
+      ],
+      "min_score": 506,
+      "min_rank": null
+    },
+    {
+      "name": "智能制造工程技术(中外合作办学)",
+      "codes": [
+        "14",
+        "60"
+      ],
+      "min_score": 468,
+      "min_rank": 294999
+    },
+    {
+      "name": "现代畜牧",
+      "codes": [
+        "05",
+        "10"
+      ],
+      "min_score": 488,
+      "min_rank": 274017
+    },
+    {
+      "name": "生物制药技术",
+      "codes": [
+        "09"
+      ],
+      "min_score": 498,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程及自动化",
+      "codes": [
+        "07"
+      ],
+      "min_score": 518,
+      "min_rank": null
+    },
+    {
+      "name": "计算机应用工程",
+      "codes": [
+        "06",
+        "10"
+      ],
+      "min_score": 507,
+      "min_rank": 252107
+    },
+    {
+      "name": "食品工程技术",
+      "codes": [
+        "08"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

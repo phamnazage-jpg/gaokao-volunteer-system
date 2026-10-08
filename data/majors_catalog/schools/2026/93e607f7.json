@@ -1,0 +1,59 @@
+{
+  "name": "浙江农业商贸职业学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 6,
+  "majors": [
+    {
+      "name": "中西面点工艺",
+      "codes": [
+        "523"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "园艺技术",
+      "codes": [
+        "519"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "501"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "绿色食品生产技术",
+      "codes": [
+        "516"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "茶叶生产与加工技术",
+      "codes": [
+        "517"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "西式烹饪工艺",
+      "codes": [
+        "524"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,67 @@
+{
+  "name": "江苏经贸职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 7,
+  "majors": [
+    {
+      "name": "人工智能技术应用",
+      "codes": [
+        "501"
+      ],
+      "min_score": 495,
+      "min_rank": 183215
+    },
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "503"
+      ],
+      "min_score": 522,
+      "min_rank": 151364
+    },
+    {
+      "name": "工商企业管理",
+      "codes": [
+        "504"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "法律事务",
+      "codes": [
+        "507"
+      ],
+      "min_score": 517,
+      "min_rank": 156870
+    },
+    {
+      "name": "现代物流管理",
+      "codes": [
+        "506"
+      ],
+      "min_score": 499,
+      "min_rank": 178677
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "505"
+      ],
+      "min_score": 504,
+      "min_rank": 173499
+    },
+    {
+      "name": "金融科技应用",
+      "codes": [
+        "502"
+      ],
+      "min_score": 505,
+      "min_rank": 171832
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

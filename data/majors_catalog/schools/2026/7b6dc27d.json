@@ -1,0 +1,422 @@
+{
+  "name": "陕西师范大学",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "新疆",
+    "江苏",
+    "河北",
+    "浙江",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 44,
+  "majors": [
+    {
+      "name": "中国语言文学类",
+      "codes": [
+        "004",
+        "08",
+        "0E",
+        "10E"
+      ],
+      "min_score": 649,
+      "min_rank": 13071
+    },
+    {
+      "name": "公共管理类",
+      "codes": [
+        "13",
+        "16"
+      ],
+      "min_score": 617,
+      "min_rank": 26785
+    },
+    {
+      "name": "化学类",
+      "codes": [
+        "014",
+        "0S"
+      ],
+      "min_score": 636,
+      "min_rank": 20728
+    },
+    {
+      "name": "化学类(民族班)",
+      "codes": [
+        "524",
+        "534"
+      ],
+      "min_score": 610,
+      "min_rank": 8634
+    },
+    {
+      "name": "历史学类",
+      "codes": [
+        "008",
+        "12",
+        "4P"
+      ],
+      "min_score": 648,
+      "min_rank": 13637
+    },
+    {
+      "name": "历史学类(民族班)",
+      "codes": [
+        "10L",
+        "114"
+      ],
+      "min_score": 593,
+      "min_rank": 2078
+    },
+    {
+      "name": "历史学类(高校专项计划)",
+      "codes": [
+        "4Q"
+      ],
+      "min_score": null,
+      "min_rank": 30079
+    },
+    {
+      "name": "哲学类",
+      "codes": [
+        "01",
+        "03"
+      ],
+      "min_score": 610,
+      "min_rank": 30139
+    },
+    {
+      "name": "哲学类(民族班)",
+      "codes": [
+        "115"
+      ],
+      "min_score": 582,
+      "min_rank": 2769
+    },
+    {
+      "name": "地理科学类",
+      "codes": [
+        "016",
+        "0U",
+        "19"
+      ],
+      "min_score": 646,
+      "min_rank": 14722
+    },
+    {
+      "name": "地理科学类(民族班)",
+      "codes": [
+        "50U",
+        "529"
+      ],
+      "min_score": 599,
+      "min_rank": 15098
+    },
+    {
+      "name": "外国语言文学类(英语)",
+      "codes": [
+        "09",
+        "0G"
+      ],
+      "min_score": 622,
+      "min_rank": 26880
+    },
+    {
+      "name": "外国语言文学类(英语)(民族班)",
+      "codes": [
+        "103",
+        "116"
+      ],
+      "min_score": 594,
+      "min_rank": 1923
+    },
+    {
+      "name": "外国语言文学类(非英语)",
+      "codes": [
+        "0H",
+        "10"
+      ],
+      "min_score": 608,
+      "min_rank": 39089
+    },
+    {
+      "name": "工商管理类",
+      "codes": [
+        "15"
+      ],
+      "min_score": null,
+      "min_rank": 28112
+    },
+    {
+      "name": "广播电视编导",
+      "codes": [
+        "100",
+        "18",
+        "501"
+      ],
+      "min_score": 569,
+      "min_rank": 46729
+    },
+    {
+      "name": "心理学类",
+      "codes": [
+        "019",
+        "0Y",
+        "20"
+      ],
+      "min_score": 628,
+      "min_rank": 26877
+    },
+    {
+      "name": "心理学类(民族班)",
+      "codes": [
+        "528"
+      ],
+      "min_score": 591,
+      "min_rank": 14061
+    },
+    {
+      "name": "思想政治教育(国家公费师范生，高校专项计划)",
+      "codes": [
+        "4L"
+      ],
+      "min_score": null,
+      "min_rank": 13490
+    },
+    {
+      "name": "政治学与行政学",
+      "codes": [
+        "001",
+        "03",
+        "04"
+      ],
+      "min_score": 638,
+      "min_rank": 19744
+    },
+    {
+      "name": "教育学类",
+      "codes": [
+        "07"
+      ],
+      "min_score": 613,
+      "min_rank": 31752
+    },
+    {
+      "name": "教育学类(民族班)",
+      "codes": [
+        "107"
+      ],
+      "min_score": 587,
+      "min_rank": null
+    },
+    {
+      "name": "数学类",
+      "codes": [
+        "010",
+        "17",
+        "4R",
+        "509"
+      ],
+      "min_score": 641,
+      "min_rank": 17338
+    },
+    {
+      "name": "数学类(民族班)",
+      "codes": [
+        "514"
+      ],
+      "min_score": 592,
+      "min_rank": null
+    },
+    {
+      "name": "数学类(高校专项计划)",
+      "codes": [
+        "4S"
+      ],
+      "min_score": null,
+      "min_rank": 29532
+    },
+    {
+      "name": "新闻传播学类",
+      "codes": [
+        "007",
+        "106",
+        "11"
+      ],
+      "min_score": 637,
+      "min_rank": 20392
+    },
+    {
+      "name": "材料类",
+      "codes": [
+        "10",
+        "21"
+      ],
+      "min_score": 613,
+      "min_rank": 29789
+    },
+    {
+      "name": "材料类(民族班)",
+      "codes": [
+        "510",
+        "527"
+      ],
+      "min_score": 603,
+      "min_rank": 10489
+    },
+    {
+      "name": "汉语言文学(国家公费师范生，高校专项计划)",
+      "codes": [
+        "4N"
+      ],
+      "min_score": null,
+      "min_rank": 12403
+    },
+    {
+      "name": "物理学(中外合作办学)",
+      "codes": [
+        "024",
+        "24",
+        "4J"
+      ],
+      "min_score": 598,
+      "min_rank": 56281
+    },
+    {
+      "name": "物理学类",
+      "codes": [
+        "012",
+        "18",
+        "4T"
+      ],
+      "min_score": 642,
+      "min_rank": 16606
+    },
+    {
+      "name": "物理学类(民族班)",
+      "codes": [
+        "523",
+        "532"
+      ],
+      "min_score": 612,
+      "min_rank": 8041
+    },
+    {
+      "name": "物理学类(高校专项计划)",
+      "codes": [
+        "4U"
+      ],
+      "min_score": null,
+      "min_rank": 24010
+    },
+    {
+      "name": "生物科学(国家公费师范生，高校专项计划)",
+      "codes": [
+        "4Y"
+      ],
+      "min_score": null,
+      "min_rank": 21848
+    },
+    {
+      "name": "生物科学类",
+      "codes": [
+        "018",
+        "4V"
+      ],
+      "min_score": 625,
+      "min_rank": 29732
+    },
+    {
+      "name": "生物科学类(民族班)",
+      "codes": [
+        "50W",
+        "525"
+      ],
+      "min_score": 606,
+      "min_rank": 9512
+    },
+    {
+      "name": "生物科学类(高校专项计划)",
+      "codes": [
+        "4W"
+      ],
+      "min_score": null,
+      "min_rank": 33903
+    },
+    {
+      "name": "电子信息科学与技术(中外合作办学)",
+      "codes": [
+        "021",
+        "19",
+        "25"
+      ],
+      "min_score": 606,
+      "min_rank": 47779
+    },
+    {
+      "name": "社会学",
+      "codes": [
+        "04",
+        "05"
+      ],
+      "min_score": 612,
+      "min_rank": 30386
+    },
+    {
+      "name": "经济学类",
+      "codes": [
+        "02",
+        "16"
+      ],
+      "min_score": 609,
+      "min_rank": 27588
+    },
+    {
+      "name": "计算机类",
+      "codes": [
+        "020",
+        "11",
+        "22",
+        "505"
+      ],
+      "min_score": 638,
+      "min_rank": 19389
+    },
+    {
+      "name": "计算机类(民族班)",
+      "codes": [
+        "526"
+      ],
+      "min_score": 611,
+      "min_rank": 8260
+    },
+    {
+      "name": "食品科学与工程类",
+      "codes": [
+        "13",
+        "23"
+      ],
+      "min_score": 602,
+      "min_rank": 36109
+    },
+    {
+      "name": "马克思主义理论",
+      "codes": [
+        "06"
+      ],
+      "min_score": 618,
+      "min_rank": 22506
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,229 @@
+{
+  "name": "乐山师范学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 25,
+  "majors": [
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "3E"
+      ],
+      "min_score": null,
+      "min_rank": 180910
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "9T"
+      ],
+      "min_score": null,
+      "min_rank": 234497
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "53B"
+      ],
+      "min_score": 505,
+      "min_rank": null
+    },
+    {
+      "name": "化学(师范类)",
+      "codes": [
+        "503"
+      ],
+      "min_score": 488,
+      "min_rank": 70587
+    },
+    {
+      "name": "地理科学(师范类)",
+      "codes": [
+        "102",
+        "506"
+      ],
+      "min_score": 514,
+      "min_rank": 14192
+    },
+    {
+      "name": "小学教育(师范类)",
+      "codes": [
+        "101"
+      ],
+      "min_score": 512,
+      "min_rank": 13312
+    },
+    {
+      "name": "工程造价",
+      "codes": [
+        "003"
+      ],
+      "min_score": 521,
+      "min_rank": 151983
+    },
+    {
+      "name": "心理学",
+      "codes": [
+        "002",
+        "501"
+      ],
+      "min_score": 560,
+      "min_rank": 77488
+    },
+    {
+      "name": "思想政治教育(师范)",
+      "codes": [
+        "004"
+      ],
+      "min_score": 563,
+      "min_rank": 99365
+    },
+    {
+      "name": "教育康复学(师范)",
+      "codes": [
+        "006"
+      ],
+      "min_score": 564,
+      "min_rank": 97649
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "001"
+      ],
+      "min_score": 545,
+      "min_rank": 121406
+    },
+    {
+      "name": "数学与应用数学(师范类)",
+      "codes": [
+        "504"
+      ],
+      "min_score": 493,
+      "min_rank": 66421
+    },
+    {
+      "name": "新闻学",
+      "codes": [
+        "19L"
+      ],
+      "min_score": 505,
+      "min_rank": null
+    },
+    {
+      "name": "材料科学与工程",
+      "codes": [
+        "57D"
+      ],
+      "min_score": 495,
+      "min_rank": null
+    },
+    {
+      "name": "汉语国际教育",
+      "codes": [
+        "9M"
+      ],
+      "min_score": null,
+      "min_rank": 191451
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "11C"
+      ],
+      "min_score": 533,
+      "min_rank": null
+    },
+    {
+      "name": "物理学(师范类)",
+      "codes": [
+        "502"
+      ],
+      "min_score": 513,
+      "min_rank": 52338
+    },
+    {
+      "name": "特殊教育(师范)",
+      "codes": [
+        "005"
+      ],
+      "min_score": 565,
+      "min_rank": 97086
+    },
+    {
+      "name": "生物科学(师范类)",
+      "codes": [
+        "505"
+      ],
+      "min_score": 522,
+      "min_rank": 46224
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "008"
+      ],
+      "min_score": 535,
+      "min_rank": 134070
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "007"
+      ],
+      "min_score": 568,
+      "min_rank": 93240
+    },
+    {
+      "name": "翻译",
+      "codes": [
+        "19H"
+      ],
+      "min_score": 503,
+      "min_rank": null
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "02"
+      ],
+      "min_score": 512,
+      "min_rank": null
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "101",
+        "500"
+      ],
+      "min_score": 508,
+      "min_rank": null
+    },
+    {
+      "name": "行政管理",
+      "codes": [
+        "01",
+        "1A"
+      ],
+      "min_score": 533,
+      "min_rank": 183688
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

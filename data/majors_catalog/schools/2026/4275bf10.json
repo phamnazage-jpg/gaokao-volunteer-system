@@ -1,0 +1,157 @@
+{
+  "name": "吉林铁道职业技术大学",
+  "provinces": [
+    "安徽",
+    "山东",
+    "广东",
+    "广西",
+    "河北",
+    "浙江",
+    "湖南",
+    "黑龙江"
+  ],
+  "major_count": 16,
+  "majors": [
+    {
+      "name": "人工智能工程技术",
+      "codes": [
+        "11",
+        "12"
+      ],
+      "min_score": 518,
+      "min_rank": 242681
+    },
+    {
+      "name": "动车组检修技术",
+      "codes": [
+        "510"
+      ],
+      "min_score": 500,
+      "min_rank": 177035
+    },
+    {
+      "name": "城市轨道交通设备与控制技术",
+      "codes": [
+        "10",
+        "11"
+      ],
+      "min_score": 530,
+      "min_rank": 208512
+    },
+    {
+      "name": "智能制造工程技术",
+      "codes": [
+        "01"
+      ],
+      "min_score": 530,
+      "min_rank": 227159
+    },
+    {
+      "name": "物流工程技术",
+      "codes": [
+        "12",
+        "13"
+      ],
+      "min_score": 514,
+      "min_rank": 256337
+    },
+    {
+      "name": "电气工程及自动化",
+      "codes": [
+        "02"
+      ],
+      "min_score": 551,
+      "min_rank": 173727
+    },
+    {
+      "name": "轨道交通车辆工程技术",
+      "codes": [
+        "03"
+      ],
+      "min_score": 540,
+      "min_rank": 197184
+    },
+    {
+      "name": "轨道交通通信信号设备制造与维护",
+      "codes": [
+        "502"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "铁道交通运营管理",
+      "codes": [
+        "512"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "铁道机车智能运用技术",
+      "codes": [
+        "001",
+        "06",
+        "07"
+      ],
+      "min_score": 539,
+      "min_rank": 129273
+    },
+    {
+      "name": "高速铁路信号控制技术",
+      "codes": [
+        "05",
+        "06"
+      ],
+      "min_score": 538,
+      "min_rank": 158882
+    },
+    {
+      "name": "高速铁路动车组技术",
+      "codes": [
+        "04",
+        "05"
+      ],
+      "min_score": 535,
+      "min_rank": 205251
+    },
+    {
+      "name": "高速铁路工程(中外合作办学)",
+      "codes": [
+        "13",
+        "61"
+      ],
+      "min_score": 459,
+      "min_rank": 272182
+    },
+    {
+      "name": "高速铁路智能供电技术",
+      "codes": [
+        "09",
+        "10"
+      ],
+      "min_score": 533,
+      "min_rank": 200383
+    },
+    {
+      "name": "高速铁路运营管理",
+      "codes": [
+        "07",
+        "08"
+      ],
+      "min_score": 535,
+      "min_rank": 199755
+    },
+    {
+      "name": "高速铁路通信技术",
+      "codes": [
+        "08",
+        "09"
+      ],
+      "min_score": 532,
+      "min_rank": 192117
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,358 @@
+{
+  "name": "保定理工学院",
+  "provinces": [
+    "山东",
+    "山西",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "福建",
+    "黑龙江"
+  ],
+  "major_count": 38,
+  "majors": [
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "12",
+        "65"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "36",
+        "50"
+      ],
+      "min_score": 443,
+      "min_rank": 308216
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "002",
+        "10",
+        "20",
+        "63"
+      ],
+      "min_score": 536,
+      "min_rank": 133507
+    },
+    {
+      "name": "供应链管理",
+      "codes": [
+        "16",
+        "69"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "信息管理与信息系统",
+      "codes": [
+        "58"
+      ],
+      "min_score": 444,
+      "min_rank": null
+    },
+    {
+      "name": "健康服务与管理",
+      "codes": [
+        "15",
+        "68"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "助产学",
+      "codes": [
+        "57"
+      ],
+      "min_score": 444,
+      "min_rank": null
+    },
+    {
+      "name": "商务英语",
+      "codes": [
+        "06",
+        "41"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "02",
+        "37"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "土地资源管理",
+      "codes": [
+        "14",
+        "67"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "55"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "土木工程(中外合作办学)",
+      "codes": [
+        "07"
+      ],
+      "min_score": null,
+      "min_rank": 353321
+    },
+    {
+      "name": "地质学",
+      "codes": [
+        "42"
+      ],
+      "min_score": 445,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育",
+      "codes": [
+        "03",
+        "28",
+        "38"
+      ],
+      "min_score": 485,
+      "min_rank": 258842
+    },
+    {
+      "name": "宝石及材料工艺学",
+      "codes": [
+        "47"
+      ],
+      "min_score": 444,
+      "min_rank": null
+    },
+    {
+      "name": "审计学",
+      "codes": [
+        "004",
+        "13",
+        "25",
+        "66"
+      ],
+      "min_score": 536,
+      "min_rank": 133634
+    },
+    {
+      "name": "小学教育",
+      "codes": [
+        "005",
+        "04",
+        "29",
+        "39"
+      ],
+      "min_score": 532,
+      "min_rank": 138877
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "001",
+        "08",
+        "16",
+        "61"
+      ],
+      "min_score": 529,
+      "min_rank": 141901
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "59"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "工程造价",
+      "codes": [
+        "60"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "09",
+        "62"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "广播电视编导",
+      "codes": [
+        "71"
+      ],
+      "min_score": 446,
+      "min_rank": null
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "07",
+        "43"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "康复治疗学",
+      "codes": [
+        "56"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "54"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "新能源汽车工程",
+      "codes": [
+        "46"
+      ],
+      "min_score": 445,
+      "min_rank": null
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "34",
+        "45"
+      ],
+      "min_score": 445,
+      "min_rank": 313369
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "02",
+        "44"
+      ],
+      "min_score": 451,
+      "min_rank": 281321
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "53"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "49"
+      ],
+      "min_score": 446,
+      "min_rank": null
+    },
+    {
+      "name": "电子商务及法律",
+      "codes": [
+        "17",
+        "70"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "04",
+        "48"
+      ],
+      "min_score": 460,
+      "min_rank": 277261
+    },
+    {
+      "name": "经济学",
+      "codes": [
+        "01",
+        "21",
+        "35"
+      ],
+      "min_score": 485,
+      "min_rank": 245370
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "05",
+        "40"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "09",
+        "51"
+      ],
+      "min_score": 444,
+      "min_rank": 303803
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "003",
+        "11",
+        "24",
+        "64"
+      ],
+      "min_score": 532,
+      "min_rank": 138826
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "52"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "金融工程",
+      "codes": [
+        "36"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

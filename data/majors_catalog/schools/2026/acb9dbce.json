@@ -1,0 +1,139 @@
+{
+  "name": "安徽中医药高等专科学校",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 16,
+  "majors": [
+    {
+      "name": "中医学",
+      "codes": [
+        "501"
+      ],
+      "min_score": 545,
+      "min_rank": 122249
+    },
+    {
+      "name": "中医康复技术",
+      "codes": [
+        "513"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "中医骨伤",
+      "codes": [
+        "502"
+      ],
+      "min_score": 503,
+      "min_rank": 174333
+    },
+    {
+      "name": "中药学",
+      "codes": [
+        "505"
+      ],
+      "min_score": 495,
+      "min_rank": 183423
+    },
+    {
+      "name": "临床医学",
+      "codes": [
+        "518"
+      ],
+      "min_score": 523,
+      "min_rank": 149779
+    },
+    {
+      "name": "健康管理(中医健康管理方向)",
+      "codes": [
+        "503"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "医学影像技术",
+      "codes": [
+        "521"
+      ],
+      "min_score": 504,
+      "min_rank": 173283
+    },
+    {
+      "name": "医学检验技术",
+      "codes": [
+        "520"
+      ],
+      "min_score": 497,
+      "min_rank": 181174
+    },
+    {
+      "name": "医学美容技术(中医美容方向)",
+      "codes": [
+        "511"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "口腔医学",
+      "codes": [
+        "516"
+      ],
+      "min_score": 548,
+      "min_rank": 118452
+    },
+    {
+      "name": "口腔医学技术",
+      "codes": [
+        "517"
+      ],
+      "min_score": 499,
+      "min_rank": 179206
+    },
+    {
+      "name": "康复治疗技术",
+      "codes": [
+        "510"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "护理",
+      "codes": [
+        "514"
+      ],
+      "min_score": 501,
+      "min_rank": 176597
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "504"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "针灸推拿",
+      "codes": [
+        "509"
+      ],
+      "min_score": 519,
+      "min_rank": 155033
+    },
+    {
+      "name": "预防医学",
+      "codes": [
+        "519"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,51 @@
+{
+  "name": "武威职业技术大学",
+  "provinces": [
+    "河北"
+  ],
+  "major_count": 5,
+  "majors": [
+    {
+      "name": "人工智能工程技术",
+      "codes": [
+        "04"
+      ],
+      "min_score": 520,
+      "min_rank": null
+    },
+    {
+      "name": "放射治疗技术",
+      "codes": [
+        "05"
+      ],
+      "min_score": 515,
+      "min_rank": null
+    },
+    {
+      "name": "新能源发电工程技术",
+      "codes": [
+        "01"
+      ],
+      "min_score": 516,
+      "min_rank": null
+    },
+    {
+      "name": "机械设计制造及自动化",
+      "codes": [
+        "02"
+      ],
+      "min_score": 514,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程及自动化",
+      "codes": [
+        "03"
+      ],
+      "min_score": 518,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,248 @@
+{
+  "name": "安康学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广西",
+    "河北",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 27,
+  "majors": [
+    {
+      "name": "会计学",
+      "codes": [
+        "07",
+        "33"
+      ],
+      "min_score": 556,
+      "min_rank": 162166
+    },
+    {
+      "name": "农学",
+      "codes": [
+        "16",
+        "26",
+        "526"
+      ],
+      "min_score": 508,
+      "min_rank": 250239
+    },
+    {
+      "name": "制药工程",
+      "codes": [
+        "14"
+      ],
+      "min_score": 516,
+      "min_rank": null
+    },
+    {
+      "name": "化妆品技术与工程",
+      "codes": [
+        "15"
+      ],
+      "min_score": 520,
+      "min_rank": null
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "13"
+      ],
+      "min_score": 511,
+      "min_rank": null
+    },
+    {
+      "name": "商务英语",
+      "codes": [
+        "05"
+      ],
+      "min_score": 531,
+      "min_rank": null
+    },
+    {
+      "name": "园林",
+      "codes": [
+        "17"
+      ],
+      "min_score": 499,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育",
+      "codes": [
+        "02"
+      ],
+      "min_score": 528,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育(师范类)",
+      "codes": [
+        "02"
+      ],
+      "min_score": null,
+      "min_rank": 198813
+    },
+    {
+      "name": "小学教育",
+      "codes": [
+        "03"
+      ],
+      "min_score": 533,
+      "min_rank": null
+    },
+    {
+      "name": "小学教育(师范类)",
+      "codes": [
+        "03",
+        "501"
+      ],
+      "min_score": 472,
+      "min_rank": 84557
+    },
+    {
+      "name": "应用化学",
+      "codes": [
+        "15"
+      ],
+      "min_score": null,
+      "min_rank": 256713
+    },
+    {
+      "name": "康复治疗学",
+      "codes": [
+        "18"
+      ],
+      "min_score": 521,
+      "min_rank": null
+    },
+    {
+      "name": "思想政治教育",
+      "codes": [
+        "01"
+      ],
+      "min_score": 547,
+      "min_rank": null
+    },
+    {
+      "name": "思想政治教育(师范类)",
+      "codes": [
+        "01"
+      ],
+      "min_score": null,
+      "min_rank": 177793
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "530"
+      ],
+      "min_score": 507,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "09"
+      ],
+      "min_score": 510,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "04",
+        "104"
+      ],
+      "min_score": 510,
+      "min_rank": 167202
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "12"
+      ],
+      "min_score": 533,
+      "min_rank": null
+    },
+    {
+      "name": "环境生态工程",
+      "codes": [
+        "24"
+      ],
+      "min_score": null,
+      "min_rank": 259968
+    },
+    {
+      "name": "生物技术",
+      "codes": [
+        "10",
+        "16"
+      ],
+      "min_score": 507,
+      "min_rank": 253292
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "11"
+      ],
+      "min_score": 536,
+      "min_rank": null
+    },
+    {
+      "name": "秘书学",
+      "codes": [
+        "04",
+        "05"
+      ],
+      "min_score": 540,
+      "min_rank": 191522
+    },
+    {
+      "name": "统计学",
+      "codes": [
+        "17"
+      ],
+      "min_score": null,
+      "min_rank": 249081
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "06",
+        "08"
+      ],
+      "min_score": 543,
+      "min_rank": 188596
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "101"
+      ],
+      "min_score": 492,
+      "min_rank": 18703
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "08",
+        "110",
+        "19",
+        "34"
+      ],
+      "min_score": 552,
+      "min_rank": 164261
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

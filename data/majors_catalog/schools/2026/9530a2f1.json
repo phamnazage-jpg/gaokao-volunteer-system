@@ -1,0 +1,43 @@
+{
+  "name": "广州铁路职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 4,
+  "majors": [
+    {
+      "name": "城市轨道交通运营管理",
+      "codes": [
+        "502"
+      ],
+      "min_score": 519,
+      "min_rank": 155233
+    },
+    {
+      "name": "无人机应用技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "现代物流管理",
+      "codes": [
+        "505"
+      ],
+      "min_score": 507,
+      "min_rank": 169197
+    },
+    {
+      "name": "高速铁路综合维修技术",
+      "codes": [
+        "506"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

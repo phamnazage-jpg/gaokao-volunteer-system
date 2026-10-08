@@ -1,0 +1,123 @@
+{
+  "name": "武汉铁路职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 14,
+  "majors": [
+    {
+      "name": "动车组检修技术",
+      "codes": [
+        "505"
+      ],
+      "min_score": 540,
+      "min_rank": 128220
+    },
+    {
+      "name": "城市轨道交通运营管理",
+      "codes": [
+        "502"
+      ],
+      "min_score": 544,
+      "min_rank": 123627
+    },
+    {
+      "name": "城市轨道交通通信信号技术",
+      "codes": [
+        "510"
+      ],
+      "min_score": 527,
+      "min_rank": 144843
+    },
+    {
+      "name": "城市轨道车辆应用技术",
+      "codes": [
+        "507"
+      ],
+      "min_score": 521,
+      "min_rank": 152449
+    },
+    {
+      "name": "测绘工程技术",
+      "codes": [
+        "512"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息工程技术",
+      "codes": [
+        "513"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "软件技术",
+      "codes": [
+        "514"
+      ],
+      "min_score": 506,
+      "min_rank": 170417
+    },
+    {
+      "name": "铁路物流管理",
+      "codes": [
+        "503"
+      ],
+      "min_score": 538,
+      "min_rank": 131060
+    },
+    {
+      "name": "铁道交通运营管理",
+      "codes": [
+        "501"
+      ],
+      "min_score": 541,
+      "min_rank": 126741
+    },
+    {
+      "name": "铁道信号自动控制",
+      "codes": [
+        "508"
+      ],
+      "min_score": 529,
+      "min_rank": 142536
+    },
+    {
+      "name": "铁道机车运用与维护",
+      "codes": [
+        "504"
+      ],
+      "min_score": 541,
+      "min_rank": 126906
+    },
+    {
+      "name": "铁道车辆技术",
+      "codes": [
+        "506"
+      ],
+      "min_score": 526,
+      "min_rank": 145867
+    },
+    {
+      "name": "铁道通信与信息化技术",
+      "codes": [
+        "509"
+      ],
+      "min_score": 540,
+      "min_rank": 127736
+    },
+    {
+      "name": "高速铁路施工与维护",
+      "codes": [
+        "511"
+      ],
+      "min_score": 518,
+      "min_rank": 156469
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

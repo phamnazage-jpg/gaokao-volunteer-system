@@ -1,0 +1,22 @@
+{
+  "name": "西安音乐学院",
+  "provinces": [
+    "山西",
+    "江苏",
+    "浙江",
+    "福建"
+  ],
+  "major_count": 1,
+  "majors": [
+    {
+      "name": "艺术史论",
+      "codes": [
+        "055"
+      ],
+      "min_score": 543,
+      "min_rank": 124442
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

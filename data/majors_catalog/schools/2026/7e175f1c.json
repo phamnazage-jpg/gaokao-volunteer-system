@@ -1,0 +1,531 @@
+{
+  "name": "重庆科技大学",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 55,
+  "majors": [
+    {
+      "name": "会计学",
+      "codes": [
+        "013",
+        "02",
+        "163",
+        "527"
+      ],
+      "min_score": 586,
+      "min_rank": 70598
+    },
+    {
+      "name": "储能科学与工程",
+      "codes": [
+        "26",
+        "502",
+        "526"
+      ],
+      "min_score": 563,
+      "min_rank": 24881
+    },
+    {
+      "name": "冶金工程",
+      "codes": [
+        "05",
+        "18",
+        "505",
+        "554"
+      ],
+      "min_score": 556,
+      "min_rank": 37625
+    },
+    {
+      "name": "制药工程",
+      "codes": [
+        "10",
+        "508"
+      ],
+      "min_score": 554,
+      "min_rank": 36614
+    },
+    {
+      "name": "功能材料",
+      "codes": [
+        "523"
+      ],
+      "min_score": 522,
+      "min_rank": null
+    },
+    {
+      "name": "劳动与社会保障",
+      "codes": [
+        "166",
+        "548"
+      ],
+      "min_score": 521,
+      "min_rank": null
+    },
+    {
+      "name": "勘查技术与工程",
+      "codes": [
+        "512",
+        "542"
+      ],
+      "min_score": 523,
+      "min_rank": 45586
+    },
+    {
+      "name": "化学",
+      "codes": [
+        "03",
+        "507"
+      ],
+      "min_score": 550,
+      "min_rank": null
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "39"
+      ],
+      "min_score": null,
+      "min_rank": 144068
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "001",
+        "134",
+        "500"
+      ],
+      "min_score": 576,
+      "min_rank": 82696
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "09",
+        "513",
+        "535"
+      ],
+      "min_score": 537,
+      "min_rank": 52384
+    },
+    {
+      "name": "地质学",
+      "codes": [
+        "504",
+        "509"
+      ],
+      "min_score": 530,
+      "min_rank": 41713
+    },
+    {
+      "name": "复合材料与工程",
+      "codes": [
+        "006",
+        "521"
+      ],
+      "min_score": 551,
+      "min_rank": 114049
+    },
+    {
+      "name": "大数据管理与应用",
+      "codes": [
+        "15",
+        "552"
+      ],
+      "min_score": 568,
+      "min_rank": null
+    },
+    {
+      "name": "安全工程",
+      "codes": [
+        "509",
+        "553"
+      ],
+      "min_score": 534,
+      "min_rank": 39421
+    },
+    {
+      "name": "应急技术与管理",
+      "codes": [
+        "549"
+      ],
+      "min_score": 520,
+      "min_rank": null
+    },
+    {
+      "name": "应用化学",
+      "codes": [
+        "08",
+        "504"
+      ],
+      "min_score": 519,
+      "min_rank": 146088
+    },
+    {
+      "name": "应用统计学",
+      "codes": [
+        "510",
+        "514"
+      ],
+      "min_score": 536,
+      "min_rank": 38230
+    },
+    {
+      "name": "建筑学",
+      "codes": [
+        "172",
+        "514"
+      ],
+      "min_score": 515,
+      "min_rank": null
+    },
+    {
+      "name": "建筑环境与能源应用工程",
+      "codes": [
+        "536"
+      ],
+      "min_score": 515,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "003",
+        "506"
+      ],
+      "min_score": 558,
+      "min_rank": 104877
+    },
+    {
+      "name": "新能源材料与器件",
+      "codes": [
+        "524"
+      ],
+      "min_score": 541,
+      "min_rank": null
+    },
+    {
+      "name": "无机非金属材料工程",
+      "codes": [
+        "520"
+      ],
+      "min_score": 522,
+      "min_rank": null
+    },
+    {
+      "name": "智慧水利",
+      "codes": [
+        "38",
+        "511"
+      ],
+      "min_score": 526,
+      "min_rank": 43816
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "515"
+      ],
+      "min_score": 545,
+      "min_rank": null
+    },
+    {
+      "name": "智能电网信息工程",
+      "codes": [
+        "528"
+      ],
+      "min_score": 547,
+      "min_rank": null
+    },
+    {
+      "name": "智能科学与技术",
+      "codes": [
+        "010",
+        "533"
+      ],
+      "min_score": 566,
+      "min_rank": 94753
+    },
+    {
+      "name": "智能车辆工程",
+      "codes": [
+        "516"
+      ],
+      "min_score": 544,
+      "min_rank": null
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "005",
+        "506",
+        "557"
+      ],
+      "min_score": 575,
+      "min_rank": 19755
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "512"
+      ],
+      "min_score": 547,
+      "min_rank": null
+    },
+    {
+      "name": "材料成型及控制工程",
+      "codes": [
+        "004",
+        "04",
+        "13",
+        "513"
+      ],
+      "min_score": 565,
+      "min_rank": 103983
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "03",
+        "169",
+        "544"
+      ],
+      "min_score": 538,
+      "min_rank": 86458
+    },
+    {
+      "name": "油气储运工程",
+      "codes": [
+        "13",
+        "510",
+        "545"
+      ],
+      "min_score": 561,
+      "min_rank": 30677
+    },
+    {
+      "name": "测控技术与仪器",
+      "codes": [
+        "517"
+      ],
+      "min_score": 540,
+      "min_rank": null
+    },
+    {
+      "name": "海洋油气工程",
+      "codes": [
+        "011",
+        "14",
+        "46",
+        "546"
+      ],
+      "min_score": 561,
+      "min_rank": 108686
+    },
+    {
+      "name": "消防工程",
+      "codes": [
+        "50",
+        "550"
+      ],
+      "min_score": 518,
+      "min_rank": 158742
+    },
+    {
+      "name": "焊接技术与工程",
+      "codes": [
+        "06",
+        "22",
+        "503",
+        "522"
+      ],
+      "min_score": 560,
+      "min_rank": 41856
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "014",
+        "555"
+      ],
+      "min_score": 545,
+      "min_rank": 121393
+    },
+    {
+      "name": "物流管理(中外合作办学)",
+      "codes": [
+        "16",
+        "56"
+      ],
+      "min_score": 502,
+      "min_rank": 254402
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "32",
+        "532"
+      ],
+      "min_score": 543,
+      "min_rank": 94225
+    },
+    {
+      "name": "理论与应用力学",
+      "codes": [
+        "511"
+      ],
+      "min_score": 517,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "008",
+        "07",
+        "505"
+      ],
+      "min_score": 591,
+      "min_rank": 78672
+    },
+    {
+      "name": "石油工程",
+      "codes": [
+        "12",
+        "44",
+        "518"
+      ],
+      "min_score": 572,
+      "min_rank": 90924
+    },
+    {
+      "name": "管理科学与工程类",
+      "codes": [
+        "012",
+        "501",
+        "51",
+        "551"
+      ],
+      "min_score": 551,
+      "min_rank": 37673
+    },
+    {
+      "name": "给排水科学与工程",
+      "codes": [
+        "537"
+      ],
+      "min_score": 516,
+      "min_rank": null
+    },
+    {
+      "name": "能源与动力工程",
+      "codes": [
+        "007",
+        "525"
+      ],
+      "min_score": 566,
+      "min_rank": 95037
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "009",
+        "29",
+        "507",
+        "529"
+      ],
+      "min_score": 579,
+      "min_rank": 18327
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "002",
+        "04",
+        "159",
+        "502"
+      ],
+      "min_score": 574,
+      "min_rank": 85155
+    },
+    {
+      "name": "西班牙语",
+      "codes": [
+        "01",
+        "161",
+        "508"
+      ],
+      "min_score": 570,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "08",
+        "530"
+      ],
+      "min_score": 590,
+      "min_rank": null
+    },
+    {
+      "name": "资源勘查工程",
+      "codes": [
+        "11",
+        "543"
+      ],
+      "min_score": 551,
+      "min_rank": null
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "531"
+      ],
+      "min_score": 548,
+      "min_rank": null
+    },
+    {
+      "name": "酒店管理",
+      "codes": [
+        "101",
+        "170",
+        "503"
+      ],
+      "min_score": 514,
+      "min_rank": 12769
+    },
+    {
+      "name": "金属材料工程",
+      "codes": [
+        "519"
+      ],
+      "min_score": 522,
+      "min_rank": null
+    },
+    {
+      "name": "金融科技",
+      "codes": [
+        "501"
+      ],
+      "min_score": 514,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

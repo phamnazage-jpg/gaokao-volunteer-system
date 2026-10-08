@@ -1,0 +1,397 @@
+{
+  "name": "烟台南山学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "福建",
+    "贵州",
+    "黑龙江"
+  ],
+  "major_count": 42,
+  "majors": [
+    {
+      "name": "交通运输",
+      "codes": [
+        "94"
+      ],
+      "min_score": null,
+      "min_rank": 277811
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "81"
+      ],
+      "min_score": null,
+      "min_rank": 268612
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "011",
+        "A7"
+      ],
+      "min_score": 541,
+      "min_rank": 127276
+    },
+    {
+      "name": "供应链管理",
+      "codes": [
+        "013",
+        "05",
+        "B2"
+      ],
+      "min_score": 536,
+      "min_rank": 133295
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "96"
+      ],
+      "min_score": null,
+      "min_rank": 282880
+    },
+    {
+      "name": "复合材料与工程",
+      "codes": [
+        "002",
+        "22",
+        "75"
+      ],
+      "min_score": 501,
+      "min_rank": 176061
+    },
+    {
+      "name": "大数据管理与应用",
+      "codes": [
+        "B5"
+      ],
+      "min_score": null,
+      "min_rank": 285226
+    },
+    {
+      "name": "工业设计",
+      "codes": [
+        "85"
+      ],
+      "min_score": null,
+      "min_rank": 282487
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "012",
+        "04",
+        "A9"
+      ],
+      "min_score": 534,
+      "min_rank": 136306
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "B4"
+      ],
+      "min_score": null,
+      "min_rank": 305738
+    },
+    {
+      "name": "康复治疗学",
+      "codes": [
+        "99"
+      ],
+      "min_score": null,
+      "min_rank": 275379
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "98"
+      ],
+      "min_score": null,
+      "min_rank": 294306
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "B1"
+      ],
+      "min_score": null,
+      "min_rank": 293160
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "89"
+      ],
+      "min_score": null,
+      "min_rank": 280487
+    },
+    {
+      "name": "数据计算及应用",
+      "codes": [
+        "91"
+      ],
+      "min_score": null,
+      "min_rank": 286245
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "014",
+        "B3"
+      ],
+      "min_score": 531,
+      "min_rank": 140072
+    },
+    {
+      "name": "日语",
+      "codes": [
+        "009",
+        "02",
+        "A5"
+      ],
+      "min_score": 533,
+      "min_rank": 137483
+    },
+    {
+      "name": "智能工程与创意设计",
+      "codes": [
+        "25",
+        "83"
+      ],
+      "min_score": 488,
+      "min_rank": 280593
+    },
+    {
+      "name": "服装设计与工程",
+      "codes": [
+        "03",
+        "78"
+      ],
+      "min_score": 511,
+      "min_rank": 229292
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "86"
+      ],
+      "min_score": null,
+      "min_rank": 261982
+    },
+    {
+      "name": "材料成型及控制工程",
+      "codes": [
+        "001",
+        "19",
+        "74"
+      ],
+      "min_score": 506,
+      "min_rank": 170703
+    },
+    {
+      "name": "汉语国际教育",
+      "codes": [
+        "008",
+        "01",
+        "101",
+        "A4"
+      ],
+      "min_score": 537,
+      "min_rank": 32609
+    },
+    {
+      "name": "测控技术与仪器",
+      "codes": [
+        "006",
+        "92"
+      ],
+      "min_score": 501,
+      "min_rank": 176348
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "27",
+        "502",
+        "90"
+      ],
+      "min_score": 489,
+      "min_rank": 115476
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "005",
+        "80"
+      ],
+      "min_score": 509,
+      "min_rank": 166723
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "004",
+        "23",
+        "79"
+      ],
+      "min_score": 513,
+      "min_rank": 161627
+    },
+    {
+      "name": "精细化工",
+      "codes": [
+        "007",
+        "28",
+        "97"
+      ],
+      "min_score": 499,
+      "min_rank": 179035
+    },
+    {
+      "name": "纺织工程",
+      "codes": [
+        "003",
+        "29",
+        "77"
+      ],
+      "min_score": 494,
+      "min_rank": 184069
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "24",
+        "82"
+      ],
+      "min_score": 497,
+      "min_rank": 267799
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "010",
+        "A6"
+      ],
+      "min_score": 530,
+      "min_rank": 140967
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "501",
+        "87"
+      ],
+      "min_score": 441,
+      "min_rank": 113636
+    },
+    {
+      "name": "计算金融",
+      "codes": [
+        "015",
+        "30",
+        "B6"
+      ],
+      "min_score": 496,
+      "min_rank": 181483
+    },
+    {
+      "name": "跨境电子商务",
+      "codes": [
+        "016",
+        "06",
+        "B7"
+      ],
+      "min_score": 533,
+      "min_rank": 136891
+    },
+    {
+      "name": "车辆工程",
+      "codes": [
+        "84"
+      ],
+      "min_score": null,
+      "min_rank": 274821
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "26",
+        "88"
+      ],
+      "min_score": 491,
+      "min_rank": 277359
+    },
+    {
+      "name": "金属材料工程",
+      "codes": [
+        "20",
+        "76"
+      ],
+      "min_score": 486,
+      "min_rank": 291464
+    },
+    {
+      "name": "金融工程",
+      "codes": [
+        "18",
+        "A8"
+      ],
+      "min_score": 482,
+      "min_rank": 307022
+    },
+    {
+      "name": "飞行器动力工程",
+      "codes": [
+        "93"
+      ],
+      "min_score": null,
+      "min_rank": 272587
+    },
+    {
+      "name": "食品科学与工程",
+      "codes": [
+        "A1"
+      ],
+      "min_score": null,
+      "min_rank": 275300
+    },
+    {
+      "name": "食品营养与健康",
+      "codes": [
+        "A2"
+      ],
+      "min_score": null,
+      "min_rank": 282435
+    },
+    {
+      "name": "食品质量与安全",
+      "codes": [
+        "A3"
+      ],
+      "min_score": null,
+      "min_rank": 283489
+    },
+    {
+      "name": "高分子材料与工程",
+      "codes": [
+        "21",
+        "95"
+      ],
+      "min_score": 487,
+      "min_rank": 285220
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

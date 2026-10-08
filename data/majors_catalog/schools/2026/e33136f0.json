@@ -1,0 +1,75 @@
+{
+  "name": "重庆科技大学(地方专项)",
+  "provinces": [
+    "重庆"
+  ],
+  "major_count": 8,
+  "majors": [
+    {
+      "name": "会计学(地方专项)",
+      "codes": [
+        "164"
+      ],
+      "min_score": 541,
+      "min_rank": null
+    },
+    {
+      "name": "冶金工程(地方专项)",
+      "codes": [
+        "567"
+      ],
+      "min_score": 538,
+      "min_rank": null
+    },
+    {
+      "name": "国际经济与贸易(地方专项)",
+      "codes": [
+        "158"
+      ],
+      "min_score": 517,
+      "min_rank": null
+    },
+    {
+      "name": "安全工程(地方专项)",
+      "codes": [
+        "565"
+      ],
+      "min_score": 528,
+      "min_rank": null
+    },
+    {
+      "name": "应用化学(地方专项)",
+      "codes": [
+        "560"
+      ],
+      "min_score": 529,
+      "min_rank": null
+    },
+    {
+      "name": "机械电子工程(地方专项)",
+      "codes": [
+        "571"
+      ],
+      "min_score": 545,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程及其自动化(地方专项)",
+      "codes": [
+        "562"
+      ],
+      "min_score": 558,
+      "min_rank": null
+    },
+    {
+      "name": "石油工程(地方专项)",
+      "codes": [
+        "568"
+      ],
+      "min_score": 547,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,35 @@
+{
+  "name": "浙江舟山群岛新区旅游与健康职业学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 3,
+  "majors": [
+    {
+      "name": "护理",
+      "codes": [
+        "504"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "智慧健康养老服务与管理",
+      "codes": [
+        "506"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "酒店管理与数字化运营",
+      "codes": [
+        "502"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,55 @@
+{
+  "name": "宁夏工商职业技术大学",
+  "provinces": [
+    "河北",
+    "重庆"
+  ],
+  "major_count": 5,
+  "majors": [
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "01"
+      ],
+      "min_score": 539,
+      "min_rank": null
+    },
+    {
+      "name": "应用化工技术",
+      "codes": [
+        "11",
+        "5B2"
+      ],
+      "min_score": 495,
+      "min_rank": null
+    },
+    {
+      "name": "机械设计制造及自动化",
+      "codes": [
+        "09",
+        "5B3"
+      ],
+      "min_score": 506,
+      "min_rank": null
+    },
+    {
+      "name": "现代物流管理",
+      "codes": [
+        "02"
+      ],
+      "min_score": 520,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程及自动化",
+      "codes": [
+        "10",
+        "5B1"
+      ],
+      "min_score": 508,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

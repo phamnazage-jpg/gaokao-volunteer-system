@@ -1,0 +1,155 @@
+{
+  "name": "重庆邮电大学(地方专项)",
+  "provinces": [
+    "重庆"
+  ],
+  "major_count": 18,
+  "majors": [
+    {
+      "name": "医学信息工程(地方专项)",
+      "codes": [
+        "550"
+      ],
+      "min_score": 575,
+      "min_rank": null
+    },
+    {
+      "name": "工商管理类(地方专项)",
+      "codes": [
+        "576"
+      ],
+      "min_score": 550,
+      "min_rank": null
+    },
+    {
+      "name": "应用物理学(地方专项)",
+      "codes": [
+        "558"
+      ],
+      "min_score": 576,
+      "min_rank": null
+    },
+    {
+      "name": "数学类(数学与信息科学类)(地方专项)",
+      "codes": [
+        "566"
+      ],
+      "min_score": 574,
+      "min_rank": null
+    },
+    {
+      "name": "智能车辆工程(地方专项)",
+      "codes": [
+        "554"
+      ],
+      "min_score": 585,
+      "min_rank": null
+    },
+    {
+      "name": "机器人工程(地方专项)",
+      "codes": [
+        "564"
+      ],
+      "min_score": 587,
+      "min_rank": null
+    },
+    {
+      "name": "机械类(电子信息制造类)(地方专项)",
+      "codes": [
+        "588"
+      ],
+      "min_score": 585,
+      "min_rank": null
+    },
+    {
+      "name": "法学(地方专项)",
+      "codes": [
+        "114"
+      ],
+      "min_score": 572,
+      "min_rank": null
+    },
+    {
+      "name": "测控技术与仪器(地方专项)",
+      "codes": [
+        "546"
+      ],
+      "min_score": 586,
+      "min_rank": null
+    },
+    {
+      "name": "生物医学工程(地方专项)",
+      "codes": [
+        "560"
+      ],
+      "min_score": 572,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息类(电子工程类)(地方专项)",
+      "codes": [
+        "569"
+      ],
+      "min_score": 594,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息类(通信与信息类)(地方专项)",
+      "codes": [
+        "552"
+      ],
+      "min_score": 600,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息类(集成电路类)(地方专项)",
+      "codes": [
+        "544"
+      ],
+      "min_score": 595,
+      "min_rank": null
+    },
+    {
+      "name": "电子商务(地方专项)",
+      "codes": [
+        "572"
+      ],
+      "min_score": 547,
+      "min_rank": null
+    },
+    {
+      "name": "自动化类(智能自动化)(地方专项)",
+      "codes": [
+        "562"
+      ],
+      "min_score": 594,
+      "min_rank": null
+    },
+    {
+      "name": "英语(地方专项)",
+      "codes": [
+        "134"
+      ],
+      "min_score": 549,
+      "min_rank": null
+    },
+    {
+      "name": "计算机类(智能技术类)(地方专项)",
+      "codes": [
+        "578"
+      ],
+      "min_score": 598,
+      "min_rank": null
+    },
+    {
+      "name": "计算机类(网络安全类)(地方专项)",
+      "codes": [
+        "548"
+      ],
+      "min_score": 595,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

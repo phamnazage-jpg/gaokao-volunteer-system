@@ -1,0 +1,151 @@
+{
+  "name": "邢台医学院",
+  "provinces": [
+    "广东",
+    "广西",
+    "河北",
+    "浙江",
+    "海南",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 16,
+  "majors": [
+    {
+      "name": "中医养生保健",
+      "codes": [
+        "504"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "中药学",
+      "codes": [
+        "17"
+      ],
+      "min_score": 499,
+      "min_rank": null
+    },
+    {
+      "name": "临床医学",
+      "codes": [
+        "501"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "健康服务与管理",
+      "codes": [
+        "02",
+        "25"
+      ],
+      "min_score": 526,
+      "min_rank": null
+    },
+    {
+      "name": "养老服务管理",
+      "codes": [
+        "03",
+        "26"
+      ],
+      "min_score": 523,
+      "min_rank": null
+    },
+    {
+      "name": "医学实验技术",
+      "codes": [
+        "19"
+      ],
+      "min_score": 499,
+      "min_rank": null
+    },
+    {
+      "name": "医学影像技术",
+      "codes": [
+        "20"
+      ],
+      "min_score": 502,
+      "min_rank": null
+    },
+    {
+      "name": "医学检验技术",
+      "codes": [
+        "18",
+        "505"
+      ],
+      "min_score": 506,
+      "min_rank": null
+    },
+    {
+      "name": "口腔医学",
+      "codes": [
+        "502"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "口腔医学技术",
+      "codes": [
+        "23",
+        "5C8"
+      ],
+      "min_score": 513,
+      "min_rank": null
+    },
+    {
+      "name": "婴幼儿发展与健康管理",
+      "codes": [
+        "01",
+        "15"
+      ],
+      "min_score": 522,
+      "min_rank": null
+    },
+    {
+      "name": "康复治疗学",
+      "codes": [
+        "22"
+      ],
+      "min_score": 496,
+      "min_rank": null
+    },
+    {
+      "name": "护理",
+      "codes": [
+        "503"
+      ],
+      "min_score": 503,
+      "min_rank": 174487
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "24",
+        "5C9"
+      ],
+      "min_score": 499,
+      "min_rank": null
+    },
+    {
+      "name": "眼视光学",
+      "codes": [
+        "21"
+      ],
+      "min_score": 506,
+      "min_rank": null
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "16"
+      ],
+      "min_score": 502,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

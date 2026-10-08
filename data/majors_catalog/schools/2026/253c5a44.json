@@ -1,0 +1,67 @@
+{
+  "name": "南京城市职业学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 7,
+  "majors": [
+    {
+      "name": "传播与策划",
+      "codes": [
+        "503"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "健康管理",
+      "codes": [
+        "510"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "504"
+      ],
+      "min_score": 498,
+      "min_rank": 180109
+    },
+    {
+      "name": "康复治疗技术",
+      "codes": [
+        "511"
+      ],
+      "min_score": 500,
+      "min_rank": 177779
+    },
+    {
+      "name": "智慧健康养老服务与管理",
+      "codes": [
+        "509"
+      ],
+      "min_score": 499,
+      "min_rank": 178234
+    },
+    {
+      "name": "计算机应用技术",
+      "codes": [
+        "513"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "跨境电子商务",
+      "codes": [
+        "505"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

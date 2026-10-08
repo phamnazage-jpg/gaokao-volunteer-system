@@ -1,0 +1,51 @@
+{
+  "name": "江西电力职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 5,
+  "majors": [
+    {
+      "name": "发电厂及电力系统",
+      "codes": [
+        "504"
+      ],
+      "min_score": 512,
+      "min_rank": 163631
+    },
+    {
+      "name": "热能动力工程技术",
+      "codes": [
+        "503"
+      ],
+      "min_score": 502,
+      "min_rank": 174914
+    },
+    {
+      "name": "电力储能应用技术",
+      "codes": [
+        "505"
+      ],
+      "min_score": 500,
+      "min_rank": 177534
+    },
+    {
+      "name": "电力系统自动化技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 502,
+      "min_rank": 175409
+    },
+    {
+      "name": "电气自动化技术(中外合作办学)",
+      "codes": [
+        "502"
+      ],
+      "min_score": 495,
+      "min_rank": 183445
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,111 @@
+{
+  "name": "重庆城市管理职业大学",
+  "provinces": [
+    "浙江",
+    "重庆"
+  ],
+  "major_count": 12,
+  "majors": [
+    {
+      "name": "党务工作",
+      "codes": [
+        "501"
+      ],
+      "min_score": 503,
+      "min_rank": 174019
+    },
+    {
+      "name": "医学美容技术",
+      "codes": [
+        "506"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "大数据与财务管理",
+      "codes": [
+        "505"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "康复工程技术",
+      "codes": [
+        "5AD"
+      ],
+      "min_score": 476,
+      "min_rank": null
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "503"
+      ],
+      "min_score": 494,
+      "min_rank": 184639
+    },
+    {
+      "name": "智慧健康养老管理",
+      "codes": [
+        "102"
+      ],
+      "min_score": 497,
+      "min_rank": null
+    },
+    {
+      "name": "智慧健康养老管理(公费培养生)",
+      "codes": [
+        "108",
+        "589"
+      ],
+      "min_score": 535,
+      "min_rank": null
+    },
+    {
+      "name": "智慧社区管理",
+      "codes": [
+        "129",
+        "578"
+      ],
+      "min_score": 489,
+      "min_rank": null
+    },
+    {
+      "name": "机器人技术",
+      "codes": [
+        "5AC"
+      ],
+      "min_score": 479,
+      "min_rank": null
+    },
+    {
+      "name": "民政管理",
+      "codes": [
+        "167",
+        "568"
+      ],
+      "min_score": 490,
+      "min_rank": null
+    },
+    {
+      "name": "物联网应用技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "跨境电子商务",
+      "codes": [
+        "502"
+      ],
+      "min_score": 498,
+      "min_rank": 179903
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

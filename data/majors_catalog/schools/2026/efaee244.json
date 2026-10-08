@@ -1,0 +1,35 @@
+{
+  "name": "海南外国语职业学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 3,
+  "majors": [
+    {
+      "name": "应用日语",
+      "codes": [
+        "503"
+      ],
+      "min_score": 510,
+      "min_rank": 166188
+    },
+    {
+      "name": "应用西班牙语",
+      "codes": [
+        "506"
+      ],
+      "min_score": 505,
+      "min_rank": 172095
+    },
+    {
+      "name": "机电一体化技术",
+      "codes": [
+        "507"
+      ],
+      "min_score": 585,
+      "min_rank": 71864
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

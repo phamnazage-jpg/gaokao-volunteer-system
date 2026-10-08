@@ -1,0 +1,23 @@
+{
+  "name": "福建福耀科技大学",
+  "provinces": [
+    "山西",
+    "广西",
+    "湖南",
+    "福建",
+    "贵州"
+  ],
+  "major_count": 1,
+  "majors": [
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "501"
+      ],
+      "min_score": 643,
+      "min_rank": 2369
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,134 @@
+{
+  "name": "北京科技职业大学",
+  "provinces": [
+    "北京",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "河北",
+    "浙江",
+    "湖北",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 14,
+  "majors": [
+    {
+      "name": "人工智能工程技术",
+      "codes": [
+        "20"
+      ],
+      "min_score": 563,
+      "min_rank": null
+    },
+    {
+      "name": "合成生物技术",
+      "codes": [
+        "11"
+      ],
+      "min_score": null,
+      "min_rank": 168865
+    },
+    {
+      "name": "大数据工程技术",
+      "codes": [
+        "19"
+      ],
+      "min_score": 560,
+      "min_rank": null
+    },
+    {
+      "name": "新能源汽车工程技术",
+      "codes": [
+        "15"
+      ],
+      "min_score": 561,
+      "min_rank": null
+    },
+    {
+      "name": "无人机应用技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "智慧综合能源工程",
+      "codes": [
+        "10"
+      ],
+      "min_score": 551,
+      "min_rank": null
+    },
+    {
+      "name": "智能网联汽车技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 502,
+      "min_rank": 174936
+    },
+    {
+      "name": "机械电子工程技术",
+      "codes": [
+        "01",
+        "11",
+        "501"
+      ],
+      "min_score": 566,
+      "min_rank": 129020
+    },
+    {
+      "name": "汽车工程技术",
+      "codes": [
+        "14"
+      ],
+      "min_score": 563,
+      "min_rank": null
+    },
+    {
+      "name": "生物制药技术",
+      "codes": [
+        "17"
+      ],
+      "min_score": 545,
+      "min_rank": null
+    },
+    {
+      "name": "生物检验检测技术",
+      "codes": [
+        "16"
+      ],
+      "min_score": 543,
+      "min_rank": null
+    },
+    {
+      "name": "自动化技术与应用",
+      "codes": [
+        "12"
+      ],
+      "min_score": 566,
+      "min_rank": null
+    },
+    {
+      "name": "航空动力装置维修技术",
+      "codes": [
+        "13"
+      ],
+      "min_score": 560,
+      "min_rank": null
+    },
+    {
+      "name": "航空机电设备维修技术",
+      "codes": [
+        "18"
+      ],
+      "min_score": 559,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

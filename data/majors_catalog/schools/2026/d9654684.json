@@ -1,0 +1,249 @@
+{
+  "name": "河北经贸大学经济管理学院",
+  "provinces": [
+    "山东",
+    "江苏",
+    "河北",
+    "浙江"
+  ],
+  "major_count": 27,
+  "majors": [
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "16",
+        "41"
+      ],
+      "min_score": 519,
+      "min_rank": null
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "14",
+        "39"
+      ],
+      "min_score": 536,
+      "min_rank": null
+    },
+    {
+      "name": "保险学",
+      "codes": [
+        "04",
+        "25"
+      ],
+      "min_score": 519,
+      "min_rank": null
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "001",
+        "06",
+        "28"
+      ],
+      "min_score": 543,
+      "min_rank": 123939
+    },
+    {
+      "name": "大数据管理与应用",
+      "codes": [
+        "36"
+      ],
+      "min_score": 496,
+      "min_rank": null
+    },
+    {
+      "name": "审计学",
+      "codes": [
+        "17",
+        "42"
+      ],
+      "min_score": 532,
+      "min_rank": null
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "12",
+        "37"
+      ],
+      "min_score": 521,
+      "min_rank": null
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "35"
+      ],
+      "min_score": 489,
+      "min_rank": null
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "13",
+        "38"
+      ],
+      "min_score": 516,
+      "min_rank": null
+    },
+    {
+      "name": "广播电视编导",
+      "codes": [
+        "20"
+      ],
+      "min_score": 516,
+      "min_rank": null
+    },
+    {
+      "name": "投资学",
+      "codes": [
+        "05",
+        "26"
+      ],
+      "min_score": 519,
+      "min_rank": null
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "21"
+      ],
+      "min_score": 491,
+      "min_rank": null
+    },
+    {
+      "name": "新闻学",
+      "codes": [
+        "10"
+      ],
+      "min_score": 519,
+      "min_rank": null
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "08",
+        "30"
+      ],
+      "min_score": 541,
+      "min_rank": null
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "18",
+        "43"
+      ],
+      "min_score": 517,
+      "min_rank": null
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "19",
+        "44"
+      ],
+      "min_score": 517,
+      "min_rank": null
+    },
+    {
+      "name": "税收学",
+      "codes": [
+        "02",
+        "23"
+      ],
+      "min_score": 529,
+      "min_rank": null
+    },
+    {
+      "name": "统计学",
+      "codes": [
+        "32"
+      ],
+      "min_score": 495,
+      "min_rank": null
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "11",
+        "31"
+      ],
+      "min_score": 525,
+      "min_rank": null
+    },
+    {
+      "name": "网络工程",
+      "codes": [
+        "34"
+      ],
+      "min_score": 498,
+      "min_rank": null
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "09"
+      ],
+      "min_score": 521,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "33"
+      ],
+      "min_score": 502,
+      "min_rank": null
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "15",
+        "40"
+      ],
+      "min_score": 531,
+      "min_rank": null
+    },
+    {
+      "name": "财政学",
+      "codes": [
+        "01",
+        "22"
+      ],
+      "min_score": 530,
+      "min_rank": null
+    },
+    {
+      "name": "贸易经济",
+      "codes": [
+        "07",
+        "29"
+      ],
+      "min_score": 517,
+      "min_rank": null
+    },
+    {
+      "name": "金融学",
+      "codes": [
+        "03",
+        "04",
+        "24"
+      ],
+      "min_score": 524,
+      "min_rank": 211686
+    },
+    {
+      "name": "金融科技",
+      "codes": [
+        "27"
+      ],
+      "min_score": 490,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

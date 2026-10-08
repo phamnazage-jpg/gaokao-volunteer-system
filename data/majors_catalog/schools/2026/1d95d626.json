@@ -1,0 +1,59 @@
+{
+  "name": "石家庄邮电职业技术学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 6,
+  "majors": [
+    {
+      "name": "数智营销",
+      "codes": [
+        "502"
+      ],
+      "min_score": 514,
+      "min_rank": 160247
+    },
+    {
+      "name": "现代物流管理",
+      "codes": [
+        "505"
+      ],
+      "min_score": 516,
+      "min_rank": 158844
+    },
+    {
+      "name": "电子商务类",
+      "codes": [
+        "503"
+      ],
+      "min_score": 514,
+      "min_rank": 161289
+    },
+    {
+      "name": "财富管理",
+      "codes": [
+        "504"
+      ],
+      "min_score": 508,
+      "min_rank": 168020
+    },
+    {
+      "name": "邮政快递运营管理",
+      "codes": [
+        "506"
+      ],
+      "min_score": 519,
+      "min_rank": 154224
+    },
+    {
+      "name": "邮政通信管理(智慧邮政方向)",
+      "codes": [
+        "501"
+      ],
+      "min_score": 541,
+      "min_rank": 127086
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

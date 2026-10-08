@@ -1,0 +1,27 @@
+{
+  "name": "武汉商学院(中外合作)",
+  "provinces": [
+    "重庆"
+  ],
+  "major_count": 2,
+  "majors": [
+    {
+      "name": "物流管理(中外合作办学)",
+      "codes": [
+        "160"
+      ],
+      "min_score": 488,
+      "min_rank": null
+    },
+    {
+      "name": "经济与金融(中外合作办学)",
+      "codes": [
+        "159"
+      ],
+      "min_score": 499,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

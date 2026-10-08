@@ -1,0 +1,222 @@
+{
+  "name": "塔里木理工学院",
+  "provinces": [
+    "山东",
+    "河北",
+    "湖南"
+  ],
+  "major_count": 23,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "10",
+        "A2"
+      ],
+      "min_score": 474,
+      "min_rank": 292141
+    },
+    {
+      "name": "医学信息工程",
+      "codes": [
+        "09",
+        "B5"
+      ],
+      "min_score": 460,
+      "min_rank": 334358
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "17",
+        "D2"
+      ],
+      "min_score": 466,
+      "min_rank": 327268
+    },
+    {
+      "name": "地理空间信息工程",
+      "codes": [
+        "18",
+        "D3"
+      ],
+      "min_score": 462,
+      "min_rank": 321673
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "20",
+        "D1"
+      ],
+      "min_score": 459,
+      "min_rank": 323470
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "06",
+        "C3"
+      ],
+      "min_score": 462,
+      "min_rank": 329641
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "16",
+        "B3"
+      ],
+      "min_score": 470,
+      "min_rank": 320140
+    },
+    {
+      "name": "数据计算及应用",
+      "codes": [
+        "07",
+        "B6"
+      ],
+      "min_score": 467,
+      "min_rank": 330812
+    },
+    {
+      "name": "无人机系统应用技术",
+      "codes": [
+        "26",
+        "A6"
+      ],
+      "min_score": 486,
+      "min_rank": 305875
+    },
+    {
+      "name": "时尚传播",
+      "codes": [
+        "02",
+        "E2"
+      ],
+      "min_score": 502,
+      "min_rank": 244506
+    },
+    {
+      "name": "智慧交通",
+      "codes": [
+        "19",
+        "D5"
+      ],
+      "min_score": 466,
+      "min_rank": 332057
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "11",
+        "A3"
+      ],
+      "min_score": 475,
+      "min_rank": 300518
+    },
+    {
+      "name": "物流工程",
+      "codes": [
+        "23"
+      ],
+      "min_score": 464,
+      "min_rank": null
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "04",
+        "22",
+        "C4"
+      ],
+      "min_score": 506,
+      "min_rank": 234527
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "15",
+        "A4"
+      ],
+      "min_score": 470,
+      "min_rank": 303734
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "05",
+        "24",
+        "C2"
+      ],
+      "min_score": 503,
+      "min_rank": 237425
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "08",
+        "A1"
+      ],
+      "min_score": 484,
+      "min_rank": 282552
+    },
+    {
+      "name": "电气工程及自动化",
+      "codes": [
+        "25",
+        "A5"
+      ],
+      "min_score": 487,
+      "min_rank": 298330
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "01",
+        "E4"
+      ],
+      "min_score": 511,
+      "min_rank": 227501
+    },
+    {
+      "name": "网络工程",
+      "codes": [
+        "14",
+        "B2"
+      ],
+      "min_score": 465,
+      "min_rank": 316444
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "12",
+        "B1"
+      ],
+      "min_score": 473,
+      "min_rank": 316081
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "03",
+        "21",
+        "C1"
+      ],
+      "min_score": 508,
+      "min_rank": 229333
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "13",
+        "B4"
+      ],
+      "min_score": 471,
+      "min_rank": 311105
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

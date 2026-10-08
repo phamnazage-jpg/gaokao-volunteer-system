@@ -1,0 +1,53 @@
+{
+  "name": "兴安职业技术大学",
+  "provinces": [
+    "河北"
+  ],
+  "major_count": 5,
+  "majors": [
+    {
+      "name": "人工智能工程技术",
+      "codes": [
+        "17"
+      ],
+      "min_score": 513,
+      "min_rank": null
+    },
+    {
+      "name": "动物医学",
+      "codes": [
+        "15"
+      ],
+      "min_score": 503,
+      "min_rank": null
+    },
+    {
+      "name": "应急管理",
+      "codes": [
+        "16"
+      ],
+      "min_score": 497,
+      "min_rank": null
+    },
+    {
+      "name": "护理",
+      "codes": [
+        "01",
+        "18"
+      ],
+      "min_score": 536,
+      "min_rank": null
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "02",
+        "19"
+      ],
+      "min_score": 521,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

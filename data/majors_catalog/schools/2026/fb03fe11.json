@@ -1,0 +1,46 @@
+{
+  "name": "广西职业师范学院",
+  "provinces": [
+    "广西",
+    "湖北",
+    "湖南",
+    "贵州"
+  ],
+  "major_count": 4,
+  "majors": [
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "101"
+      ],
+      "min_score": 482,
+      "min_rank": 21785
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "502"
+      ],
+      "min_score": 459,
+      "min_rank": 96031
+    },
+    {
+      "name": "社会工作",
+      "codes": [
+        "102"
+      ],
+      "min_score": 484,
+      "min_rank": 21364
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "501"
+      ],
+      "min_score": 471,
+      "min_rank": 84870
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

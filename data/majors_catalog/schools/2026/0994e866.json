@@ -1,0 +1,24 @@
+{
+  "name": "福州工商学院",
+  "provinces": [
+    "安徽",
+    "山西",
+    "广西",
+    "福建",
+    "贵州"
+  ],
+  "major_count": 1,
+  "majors": [
+    {
+      "name": "财务管理",
+      "codes": [
+        "101",
+        "501"
+      ],
+      "min_score": 443,
+      "min_rank": 36073
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

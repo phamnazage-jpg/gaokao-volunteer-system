@@ -1,0 +1,514 @@
+{
+  "name": "山东中医药大学",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 56,
+  "majors": [
+    {
+      "name": "中医养生学",
+      "codes": [
+        "08",
+        "29",
+        "501"
+      ],
+      "min_score": 578,
+      "min_rank": 39863
+    },
+    {
+      "name": "中医养生学(地方专项计划)",
+      "codes": [
+        "NG"
+      ],
+      "min_score": null,
+      "min_rank": 158524
+    },
+    {
+      "name": "中医学",
+      "codes": [
+        "001",
+        "03",
+        "05",
+        "502"
+      ],
+      "min_score": 595,
+      "min_rank": 26481
+    },
+    {
+      "name": "中医学(5+3一体化)",
+      "codes": [
+        "01"
+      ],
+      "min_score": null,
+      "min_rank": 41637
+    },
+    {
+      "name": "中医学(5+3一体化，儿科方向)",
+      "codes": [
+        "02"
+      ],
+      "min_score": null,
+      "min_rank": 46108
+    },
+    {
+      "name": "中医学(5+3一体化，针推方向)",
+      "codes": [
+        "12"
+      ],
+      "min_score": null,
+      "min_rank": 42775
+    },
+    {
+      "name": "中医学(地方专项计划)",
+      "codes": [
+        "N1"
+      ],
+      "min_score": null,
+      "min_rank": 92573
+    },
+    {
+      "name": "中医康复学",
+      "codes": [
+        "07",
+        "24"
+      ],
+      "min_score": 587,
+      "min_rank": 128385
+    },
+    {
+      "name": "中医康复学(地方专项计划)",
+      "codes": [
+        "ND"
+      ],
+      "min_score": null,
+      "min_rank": 133555
+    },
+    {
+      "name": "中医骨伤科学",
+      "codes": [
+        "34"
+      ],
+      "min_score": null,
+      "min_rank": 99828
+    },
+    {
+      "name": "中草药栽培与鉴定",
+      "codes": [
+        "08"
+      ],
+      "min_score": null,
+      "min_rank": 181142
+    },
+    {
+      "name": "中草药栽培与鉴定(地方专项计划)",
+      "codes": [
+        "N5"
+      ],
+      "min_score": null,
+      "min_rank": 199710
+    },
+    {
+      "name": "中药学",
+      "codes": [
+        "003",
+        "06",
+        "10",
+        "504"
+      ],
+      "min_score": 574,
+      "min_rank": 53184
+    },
+    {
+      "name": "中药学(地方专项计划)",
+      "codes": [
+        "N3"
+      ],
+      "min_score": null,
+      "min_rank": 170765
+    },
+    {
+      "name": "中药学(拔尖学生基地班)",
+      "codes": [
+        "05"
+      ],
+      "min_score": null,
+      "min_rank": 107592
+    },
+    {
+      "name": "中药资源与开发",
+      "codes": [
+        "07",
+        "507"
+      ],
+      "min_score": 515,
+      "min_rank": 178386
+    },
+    {
+      "name": "中药资源与开发(地方专项计划)",
+      "codes": [
+        "N4"
+      ],
+      "min_score": null,
+      "min_rank": 192667
+    },
+    {
+      "name": "中西医临床医学",
+      "codes": [
+        "002",
+        "04",
+        "09",
+        "503",
+        "504"
+      ],
+      "min_score": 589,
+      "min_rank": 37954
+    },
+    {
+      "name": "中西医临床医学(地方专项计划)",
+      "codes": [
+        "N2"
+      ],
+      "min_score": null,
+      "min_rank": 138821
+    },
+    {
+      "name": "临床医学",
+      "codes": [
+        "33"
+      ],
+      "min_score": null,
+      "min_rank": 90066
+    },
+    {
+      "name": "临床医学(地方专项计划)",
+      "codes": [
+        "NJ"
+      ],
+      "min_score": null,
+      "min_rank": 86646
+    },
+    {
+      "name": "信息管理与信息系统",
+      "codes": [
+        "16"
+      ],
+      "min_score": null,
+      "min_rank": 154568
+    },
+    {
+      "name": "信息管理与信息系统(地方专项计划)",
+      "codes": [
+        "NB"
+      ],
+      "min_score": null,
+      "min_rank": 151323
+    },
+    {
+      "name": "公共事业管理",
+      "codes": [
+        "18"
+      ],
+      "min_score": null,
+      "min_rank": 135928
+    },
+    {
+      "name": "制药工程",
+      "codes": [
+        "005",
+        "03",
+        "11",
+        "506"
+      ],
+      "min_score": 584,
+      "min_rank": 53134
+    },
+    {
+      "name": "制药工程(地方专项计划)",
+      "codes": [
+        "N7"
+      ],
+      "min_score": null,
+      "min_rank": 156696
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "31"
+      ],
+      "min_score": null,
+      "min_rank": 130308
+    },
+    {
+      "name": "康复作业治疗",
+      "codes": [
+        "27"
+      ],
+      "min_score": null,
+      "min_rank": 178001
+    },
+    {
+      "name": "康复治疗学",
+      "codes": [
+        "008",
+        "12",
+        "25",
+        "510"
+      ],
+      "min_score": 567,
+      "min_rank": 47954
+    },
+    {
+      "name": "康复治疗学(中外合作办学)",
+      "codes": [
+        "14",
+        "H1"
+      ],
+      "min_score": 550,
+      "min_rank": 290896
+    },
+    {
+      "name": "康复治疗学(地方专项计划)",
+      "codes": [
+        "NE"
+      ],
+      "min_score": null,
+      "min_rank": 165954
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "007",
+        "13",
+        "14",
+        "508",
+        "514"
+      ],
+      "min_score": 571,
+      "min_rank": 69094
+    },
+    {
+      "name": "护理学(地方专项计划)",
+      "codes": [
+        "N9"
+      ],
+      "min_score": null,
+      "min_rank": 161974
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "22"
+      ],
+      "min_score": null,
+      "min_rank": 141852
+    },
+    {
+      "name": "智能医学工程",
+      "codes": [
+        "23"
+      ],
+      "min_score": null,
+      "min_rank": 163064
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "17"
+      ],
+      "min_score": null,
+      "min_rank": 90739
+    },
+    {
+      "name": "生物医学工程",
+      "codes": [
+        "04",
+        "20",
+        "509"
+      ],
+      "min_score": 581,
+      "min_rank": 54660
+    },
+    {
+      "name": "生物医学工程(地方专项计划)",
+      "codes": [
+        "NC"
+      ],
+      "min_score": null,
+      "min_rank": 151565
+    },
+    {
+      "name": "眼视光医学",
+      "codes": [
+        "010",
+        "36",
+        "512",
+        "536"
+      ],
+      "min_score": 597,
+      "min_rank": 24963
+    },
+    {
+      "name": "眼视光医学(地方专项计划)",
+      "codes": [
+        "NK"
+      ],
+      "min_score": null,
+      "min_rank": 97668
+    },
+    {
+      "name": "眼视光学",
+      "codes": [
+        "009",
+        "11",
+        "35",
+        "513"
+      ],
+      "min_score": 581,
+      "min_rank": 30283
+    },
+    {
+      "name": "老年医学与健康",
+      "codes": [
+        "39"
+      ],
+      "min_score": null,
+      "min_rank": 185613
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "19"
+      ],
+      "min_score": null,
+      "min_rank": 148764
+    },
+    {
+      "name": "英语(中外高水平大学学生交流计划)",
+      "codes": [
+        "P1"
+      ],
+      "min_score": null,
+      "min_rank": 265117
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "004",
+        "09",
+        "505"
+      ],
+      "min_score": 580,
+      "min_rank": 51973
+    },
+    {
+      "name": "药学(地方专项计划)",
+      "codes": [
+        "N6"
+      ],
+      "min_score": null,
+      "min_rank": 136194
+    },
+    {
+      "name": "药物制剂",
+      "codes": [
+        "10"
+      ],
+      "min_score": null,
+      "min_rank": 169241
+    },
+    {
+      "name": "药物经济与管理",
+      "codes": [
+        "38"
+      ],
+      "min_score": null,
+      "min_rank": 188268
+    },
+    {
+      "name": "药物经济与管理(地方专项计划)",
+      "codes": [
+        "NM"
+      ],
+      "min_score": null,
+      "min_rank": 203789
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "21"
+      ],
+      "min_score": null,
+      "min_rank": 129127
+    },
+    {
+      "name": "运动康复",
+      "codes": [
+        "28"
+      ],
+      "min_score": null,
+      "min_rank": 122193
+    },
+    {
+      "name": "针灸推拿学",
+      "codes": [
+        "006",
+        "06",
+        "13",
+        "507",
+        "513"
+      ],
+      "min_score": 588,
+      "min_rank": 33355
+    },
+    {
+      "name": "针灸推拿学(地方专项计划)",
+      "codes": [
+        "N8"
+      ],
+      "min_score": null,
+      "min_rank": 118410
+    },
+    {
+      "name": "预防医学",
+      "codes": [
+        "40"
+      ],
+      "min_score": null,
+      "min_rank": 162893
+    },
+    {
+      "name": "食品卫生与营养学",
+      "codes": [
+        "30",
+        "511"
+      ],
+      "min_score": 485,
+      "min_rank": 72700
+    },
+    {
+      "name": "食品卫生与营养学(地方专项计划)",
+      "codes": [
+        "NL"
+      ],
+      "min_score": null,
+      "min_rank": 187244
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

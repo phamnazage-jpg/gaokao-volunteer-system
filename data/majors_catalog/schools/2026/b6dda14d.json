@@ -1,0 +1,53 @@
+{
+  "name": "南方科技大学",
+  "provinces": [
+    "山东",
+    "广东",
+    "河北",
+    "浙江",
+    "贵州",
+    "重庆"
+  ],
+  "major_count": 4,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "001",
+        "02"
+      ],
+      "min_score": 667,
+      "min_rank": 4059
+    },
+    {
+      "name": "生物医学工程(中外合作办学)",
+      "codes": [
+        "002",
+        "05"
+      ],
+      "min_score": 645,
+      "min_rank": 14850
+    },
+    {
+      "name": "生物医学科学(中外合作办学)",
+      "codes": [
+        "003",
+        "07"
+      ],
+      "min_score": 643,
+      "min_rank": 16474
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "02",
+        "502",
+        "505"
+      ],
+      "min_score": 658,
+      "min_rank": 1616
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

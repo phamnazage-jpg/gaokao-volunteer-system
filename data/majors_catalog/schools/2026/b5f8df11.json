@@ -1,0 +1,149 @@
+{
+  "name": "深圳职业技术大学",
+  "provinces": [
+    "山东",
+    "广东",
+    "广西",
+    "河北",
+    "湖北",
+    "湖南",
+    "贵州",
+    "重庆"
+  ],
+  "major_count": 15,
+  "majors": [
+    {
+      "name": "人工智能工程技术",
+      "codes": [
+        "06"
+      ],
+      "min_score": 573,
+      "min_rank": null
+    },
+    {
+      "name": "供应链管理",
+      "codes": [
+        "510"
+      ],
+      "min_score": 532,
+      "min_rank": 40220
+    },
+    {
+      "name": "信息安全与管理",
+      "codes": [
+        "05"
+      ],
+      "min_score": 563,
+      "min_rank": null
+    },
+    {
+      "name": "制药工程技术",
+      "codes": [
+        "04",
+        "509",
+        "5BP",
+        "BP"
+      ],
+      "min_score": 554,
+      "min_rank": 35324
+    },
+    {
+      "name": "数字印刷工程",
+      "codes": [
+        "507",
+        "BR"
+      ],
+      "min_score": 538,
+      "min_rank": 37110
+    },
+    {
+      "name": "新材料与应用技术",
+      "codes": [
+        "506",
+        "BM"
+      ],
+      "min_score": 547,
+      "min_rank": 32377
+    },
+    {
+      "name": "智能制造工程技术",
+      "codes": [
+        "02",
+        "BC"
+      ],
+      "min_score": 574,
+      "min_rank": 79932
+    },
+    {
+      "name": "智能网联汽车工程技术",
+      "codes": [
+        "03",
+        "505",
+        "BJ"
+      ],
+      "min_score": 567,
+      "min_rank": 28949
+    },
+    {
+      "name": "机器人技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 557,
+      "min_rank": 27430
+    },
+    {
+      "name": "现代通信工程",
+      "codes": [
+        "07",
+        "502"
+      ],
+      "min_score": 570,
+      "min_rank": 25254
+    },
+    {
+      "name": "生态环境工程技术",
+      "codes": [
+        "01",
+        "508"
+      ],
+      "min_score": 554,
+      "min_rank": 40046
+    },
+    {
+      "name": "电子信息工程技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 565,
+      "min_rank": 23818
+    },
+    {
+      "name": "自动化技术与应用",
+      "codes": [
+        "BE"
+      ],
+      "min_score": null,
+      "min_rank": 78660
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "08"
+      ],
+      "min_score": 551,
+      "min_rank": null
+    },
+    {
+      "name": "软件工程技术",
+      "codes": [
+        "503",
+        "B7"
+      ],
+      "min_score": 563,
+      "min_rank": 24662
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

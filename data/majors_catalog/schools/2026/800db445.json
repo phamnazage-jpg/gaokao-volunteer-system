@@ -1,0 +1,24 @@
+{
+  "name": "哈尔滨音乐学院",
+  "provinces": [
+    "山东",
+    "山西",
+    "河北",
+    "福建",
+    "黑龙江"
+  ],
+  "major_count": 1,
+  "majors": [
+    {
+      "name": "艺术管理",
+      "codes": [
+        "01",
+        "39"
+      ],
+      "min_score": 514,
+      "min_rank": 211905
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

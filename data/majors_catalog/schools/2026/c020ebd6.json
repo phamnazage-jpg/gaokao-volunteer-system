@@ -1,0 +1,46 @@
+{
+  "name": "上海视觉艺术学院",
+  "provinces": [
+    "山东",
+    "广东",
+    "江苏",
+    "浙江",
+    "湖南",
+    "贵州",
+    "黑龙江"
+  ],
+  "major_count": 3,
+  "majors": [
+    {
+      "name": "广播电视编导",
+      "codes": [
+        "012",
+        "14"
+      ],
+      "min_score": 544,
+      "min_rank": 122697
+    },
+    {
+      "name": "戏剧影视文学",
+      "codes": [
+        "021",
+        "29",
+        "502"
+      ],
+      "min_score": 537,
+      "min_rank": 132344
+    },
+    {
+      "name": "文化产业管理",
+      "codes": [
+        "019",
+        "101",
+        "22"
+      ],
+      "min_score": 561,
+      "min_rank": 34403
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

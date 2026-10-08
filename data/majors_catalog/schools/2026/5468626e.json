@@ -1,0 +1,61 @@
+{
+  "name": "西安理工大学高科学院",
+  "provinces": [
+    "山西",
+    "浙江",
+    "湖北"
+  ],
+  "major_count": 6,
+  "majors": [
+    {
+      "name": "大数据管理与应用",
+      "codes": [
+        "002"
+      ],
+      "min_score": 496,
+      "min_rank": 181979
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "001"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "智能电网信息工程",
+      "codes": [
+        "006"
+      ],
+      "min_score": 502,
+      "min_rank": 174727
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "004"
+      ],
+      "min_score": 507,
+      "min_rank": 168703
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "005"
+      ],
+      "min_score": 510,
+      "min_rank": 165676
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "003"
+      ],
+      "min_score": 533,
+      "min_rank": 137445
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

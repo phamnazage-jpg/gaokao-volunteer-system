@@ -1,0 +1,144 @@
+{
+  "name": "武汉职业技术大学",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "浙江",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 15,
+  "majors": [
+    {
+      "name": "人工智能工程技术",
+      "codes": [
+        "503",
+        "508"
+      ],
+      "min_score": 506,
+      "min_rank": 66874
+    },
+    {
+      "name": "光电信息工程技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 507,
+      "min_rank": 56527
+    },
+    {
+      "name": "全媒体广告策划与营销",
+      "codes": [
+        "513"
+      ],
+      "min_score": 497,
+      "min_rank": 180606
+    },
+    {
+      "name": "医学生物技术",
+      "codes": [
+        "514"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "508"
+      ],
+      "min_score": 507,
+      "min_rank": 169671
+    },
+    {
+      "name": "工业软件开发技术",
+      "codes": [
+        "506"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "无人机应用技术",
+      "codes": [
+        "505"
+      ],
+      "min_score": 496,
+      "min_rank": 182242
+    },
+    {
+      "name": "智能产品开发与应用",
+      "codes": [
+        "502"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "智能光电制造技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 497,
+      "min_rank": 181373
+    },
+    {
+      "name": "智能网联汽车技术",
+      "codes": [
+        "507"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "机械制造及自动化",
+      "codes": [
+        "503"
+      ],
+      "min_score": 500,
+      "min_rank": 177619
+    },
+    {
+      "name": "电子信息工程技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 498,
+      "min_rank": 179325
+    },
+    {
+      "name": "药品经营与管理",
+      "codes": [
+        "515"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "金融服务与管理",
+      "codes": [
+        "509"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "集成电路工程技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 507,
+      "min_rank": 59353
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

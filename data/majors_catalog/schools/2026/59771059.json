@@ -1,0 +1,107 @@
+{
+  "name": "湖北中医药高等专科学校",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 12,
+  "majors": [
+    {
+      "name": "中医养生保健",
+      "codes": [
+        "513"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "中医学",
+      "codes": [
+        "509"
+      ],
+      "min_score": 512,
+      "min_rank": 163619
+    },
+    {
+      "name": "中医骨伤",
+      "codes": [
+        "510"
+      ],
+      "min_score": 505,
+      "min_rank": 171299
+    },
+    {
+      "name": "中药学",
+      "codes": [
+        "512"
+      ],
+      "min_score": 495,
+      "min_rank": 182754
+    },
+    {
+      "name": "临床医学",
+      "codes": [
+        "505"
+      ],
+      "min_score": 500,
+      "min_rank": 177197
+    },
+    {
+      "name": "制药设备应用技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 505,
+      "min_rank": 171989
+    },
+    {
+      "name": "医学美容技术",
+      "codes": [
+        "515"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "口腔医学",
+      "codes": [
+        "506"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "护理",
+      "codes": [
+        "507"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "药品质量与安全",
+      "codes": [
+        "501"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "508"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "针灸推拿",
+      "codes": [
+        "511"
+      ],
+      "min_score": 502,
+      "min_rank": 175385
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

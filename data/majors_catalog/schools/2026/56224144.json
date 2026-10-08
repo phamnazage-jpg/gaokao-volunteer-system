@@ -1,0 +1,85 @@
+{
+  "name": "闽南理工学院",
+  "provinces": [
+    "安徽",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "浙江",
+    "海南",
+    "福建",
+    "贵州"
+  ],
+  "major_count": 8,
+  "majors": [
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "001"
+      ],
+      "min_score": 565,
+      "min_rank": 96896
+    },
+    {
+      "name": "审计学",
+      "codes": [
+        "003",
+        "102"
+      ],
+      "min_score": 545,
+      "min_rank": 25500
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 427,
+      "min_rank": 127863
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "501"
+      ],
+      "min_score": 474,
+      "min_rank": 82496
+    },
+    {
+      "name": "电子与计算机工程",
+      "codes": [
+        "505"
+      ],
+      "min_score": 424,
+      "min_rank": 130648
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "503"
+      ],
+      "min_score": 453,
+      "min_rank": 101352
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "502"
+      ],
+      "min_score": 506,
+      "min_rank": 56741
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "002",
+        "101"
+      ],
+      "min_score": 553,
+      "min_rank": 34994
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

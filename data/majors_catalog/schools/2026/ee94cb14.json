@@ -1,0 +1,244 @@
+{
+  "name": "昆明理工大学津桥学院",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 24,
+  "majors": [
+    {
+      "name": "会计学",
+      "codes": [
+        "014",
+        "50Q"
+      ],
+      "min_score": 550,
+      "min_rank": 115702
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "013"
+      ],
+      "min_score": 526,
+      "min_rank": 146463
+    },
+    {
+      "name": "学前教育",
+      "codes": [
+        "110",
+        "511"
+      ],
+      "min_score": 431,
+      "min_rank": null
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "012",
+        "108",
+        "504"
+      ],
+      "min_score": 540,
+      "min_rank": 128276
+    },
+    {
+      "name": "工程软件",
+      "codes": [
+        "13"
+      ],
+      "min_score": 469,
+      "min_rank": 341390
+    },
+    {
+      "name": "建筑学",
+      "codes": [
+        "005"
+      ],
+      "min_score": 514,
+      "min_rank": 161137
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "11"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "文化产业管理",
+      "codes": [
+        "015",
+        "100"
+      ],
+      "min_score": 525,
+      "min_rank": 147548
+    },
+    {
+      "name": "智能建造",
+      "codes": [
+        "12",
+        "512"
+      ],
+      "min_score": 468,
+      "min_rank": 331782
+    },
+    {
+      "name": "水利水电工程",
+      "codes": [
+        "007",
+        "14",
+        "50D"
+      ],
+      "min_score": 501,
+      "min_rank": 175880
+    },
+    {
+      "name": "汉语国际教育",
+      "codes": [
+        "02",
+        "101"
+      ],
+      "min_score": 511,
+      "min_rank": 33671
+    },
+    {
+      "name": "汽车服务工程",
+      "codes": [
+        "009"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "01",
+        "017",
+        "05",
+        "0Z"
+      ],
+      "min_score": 550,
+      "min_rank": 115497
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "507"
+      ],
+      "min_score": 441,
+      "min_rank": null
+    },
+    {
+      "name": "电子信息科学与技术",
+      "codes": [
+        "002",
+        "09"
+      ],
+      "min_score": 501,
+      "min_rank": 175841
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "003",
+        "03",
+        "07",
+        "503"
+      ],
+      "min_score": 514,
+      "min_rank": 160674
+    },
+    {
+      "name": "知识产权",
+      "codes": [
+        "018"
+      ],
+      "min_score": 543,
+      "min_rank": 124324
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "021",
+        "04",
+        "06",
+        "114",
+        "14"
+      ],
+      "min_score": 540,
+      "min_rank": 127685
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "004",
+        "505"
+      ],
+      "min_score": 507,
+      "min_rank": 168620
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "016",
+        "03",
+        "0V"
+      ],
+      "min_score": 540,
+      "min_rank": 128538
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "001",
+        "01",
+        "10",
+        "501"
+      ],
+      "min_score": 501,
+      "min_rank": 176591
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "506"
+      ],
+      "min_score": 433,
+      "min_rank": null
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "08"
+      ],
+      "min_score": 483,
+      "min_rank": null
+    },
+    {
+      "name": "食品质量与安全",
+      "codes": [
+        "011"
+      ],
+      "min_score": 495,
+      "min_rank": 183336
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

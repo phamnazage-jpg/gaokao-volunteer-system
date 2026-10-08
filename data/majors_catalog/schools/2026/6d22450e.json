@@ -1,0 +1,74 @@
+{
+  "name": "北京师范大学(珠海校区)",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "新疆",
+    "海南",
+    "湖北",
+    "黑龙江"
+  ],
+  "major_count": 7,
+  "majors": [
+    {
+      "name": "人文科学试验班",
+      "codes": [
+        "01"
+      ],
+      "min_score": null,
+      "min_rank": 11619
+    },
+    {
+      "name": "教育学(北师大教育学、北理AI联合学位培养项目)",
+      "codes": [
+        "05"
+      ],
+      "min_score": null,
+      "min_rank": 12981
+    },
+    {
+      "name": "数学类",
+      "codes": [
+        "03"
+      ],
+      "min_score": null,
+      "min_rank": 12168
+    },
+    {
+      "name": "汉语言文学(国家公费师范生，高校专项计划)",
+      "codes": [
+        "09"
+      ],
+      "min_score": null,
+      "min_rank": 14324
+    },
+    {
+      "name": "理科试验班",
+      "codes": [
+        "04"
+      ],
+      "min_score": null,
+      "min_rank": 15321
+    },
+    {
+      "name": "社会科学试验班",
+      "codes": [
+        "0K"
+      ],
+      "min_score": null,
+      "min_rank": 11739
+    },
+    {
+      "name": "管理科学(钱学森智能管理卓越人才实验班)",
+      "codes": [
+        "06"
+      ],
+      "min_score": null,
+      "min_rank": 16904
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

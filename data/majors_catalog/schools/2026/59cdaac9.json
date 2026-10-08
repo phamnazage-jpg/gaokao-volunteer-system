@@ -1,0 +1,133 @@
+{
+  "name": "天津外国语大学滨海外事学院",
+  "provinces": [
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "福建",
+    "黑龙江"
+  ],
+  "major_count": 13,
+  "majors": [
+    {
+      "name": "俄语",
+      "codes": [
+        "03"
+      ],
+      "min_score": 515,
+      "min_rank": null
+    },
+    {
+      "name": "商务英语",
+      "codes": [
+        "08"
+      ],
+      "min_score": 524,
+      "min_rank": null
+    },
+    {
+      "name": "国际事务与国际关系",
+      "codes": [
+        "01"
+      ],
+      "min_score": 525,
+      "min_rank": null
+    },
+    {
+      "name": "德语",
+      "codes": [
+        "001",
+        "04",
+        "09"
+      ],
+      "min_score": 540,
+      "min_rank": 128414
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "14"
+      ],
+      "min_score": 496,
+      "min_rank": null
+    },
+    {
+      "name": "日语",
+      "codes": [
+        "003",
+        "07",
+        "12"
+      ],
+      "min_score": 533,
+      "min_rank": 137580
+    },
+    {
+      "name": "朝鲜语",
+      "codes": [
+        "004",
+        "13"
+      ],
+      "min_score": 542,
+      "min_rank": 126154
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "03"
+      ],
+      "min_score": null,
+      "min_rank": 163924
+    },
+    {
+      "name": "法语",
+      "codes": [
+        "002",
+        "05",
+        "10"
+      ],
+      "min_score": 539,
+      "min_rank": 129987
+    },
+    {
+      "name": "翻译",
+      "codes": [
+        "005"
+      ],
+      "min_score": 514,
+      "min_rank": 161294
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "02"
+      ],
+      "min_score": 536,
+      "min_rank": null
+    },
+    {
+      "name": "行政管理",
+      "codes": [
+        "09"
+      ],
+      "min_score": 522,
+      "min_rank": null
+    },
+    {
+      "name": "西班牙语",
+      "codes": [
+        "06",
+        "11"
+      ],
+      "min_score": 516,
+      "min_rank": 214137
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

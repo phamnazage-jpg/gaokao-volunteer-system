@@ -1,0 +1,137 @@
+{
+  "name": "黑龙江工程学院昆仑旅游学院",
+  "provinces": [
+    "山东",
+    "山西",
+    "广东",
+    "江苏",
+    "河北",
+    "湖北",
+    "福建",
+    "黑龙江"
+  ],
+  "major_count": 14,
+  "majors": [
+    {
+      "name": "会展经济与管理",
+      "codes": [
+        "0D"
+      ],
+      "min_score": null,
+      "min_rank": 289972
+    },
+    {
+      "name": "健康服务与管理",
+      "codes": [
+        "0A"
+      ],
+      "min_score": null,
+      "min_rank": 290966
+    },
+    {
+      "name": "养老服务管理",
+      "codes": [
+        "0J"
+      ],
+      "min_score": null,
+      "min_rank": 263726
+    },
+    {
+      "name": "商务英语",
+      "codes": [
+        "02"
+      ],
+      "min_score": null,
+      "min_rank": 294968
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "06"
+      ],
+      "min_score": null,
+      "min_rank": 297788
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "05",
+        "07"
+      ],
+      "min_score": 445,
+      "min_rank": 343674
+    },
+    {
+      "name": "文化产业管理",
+      "codes": [
+        "08"
+      ],
+      "min_score": null,
+      "min_rank": 276245
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "0B"
+      ],
+      "min_score": null,
+      "min_rank": 297641
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "02",
+        "03",
+        "05"
+      ],
+      "min_score": 498,
+      "min_rank": 266593
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "01",
+        "04"
+      ],
+      "min_score": 486,
+      "min_rank": 302792
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "04",
+        "06"
+      ],
+      "min_score": 443,
+      "min_rank": 338730
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "03",
+        "07",
+        "08"
+      ],
+      "min_score": 492,
+      "min_rank": 259709
+    },
+    {
+      "name": "跨境电子商务",
+      "codes": [
+        "09"
+      ],
+      "min_score": null,
+      "min_rank": 289414
+    },
+    {
+      "name": "酒店管理",
+      "codes": [
+        "0C"
+      ],
+      "min_score": null,
+      "min_rank": 293945
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

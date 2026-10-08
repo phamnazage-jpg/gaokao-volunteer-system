@@ -1,0 +1,664 @@
+{
+  "name": "山东财经大学",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 65,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "021",
+        "14",
+        "31",
+        "514",
+        "520"
+      ],
+      "min_score": 590,
+      "min_rank": 33586
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "012",
+        "0L",
+        "10L",
+        "11",
+        "110",
+        "38",
+        "516"
+      ],
+      "min_score": 627,
+      "min_rank": 3477
+    },
+    {
+      "name": "体育经济与管理",
+      "codes": [
+        "109",
+        "10S",
+        "14"
+      ],
+      "min_score": 583,
+      "min_rank": 20547
+    },
+    {
+      "name": "保险学",
+      "codes": [
+        "006",
+        "05",
+        "09",
+        "101",
+        "108",
+        "23",
+        "501",
+        "507"
+      ],
+      "min_score": 592,
+      "min_rank": 9738
+    },
+    {
+      "name": "信息管理与信息系统",
+      "codes": [
+        "50E",
+        "511"
+      ],
+      "min_score": 538,
+      "min_rank": 45218
+    },
+    {
+      "name": "信息管理与信息系统(中外合作办学)",
+      "codes": [
+        "W3"
+      ],
+      "min_score": null,
+      "min_rank": 231963
+    },
+    {
+      "name": "信息管理与信息系统(地方专项计划)",
+      "codes": [
+        "N4"
+      ],
+      "min_score": null,
+      "min_rank": 108656
+    },
+    {
+      "name": "信息管理与信息系统(济南走读)",
+      "codes": [
+        "2B"
+      ],
+      "min_score": null,
+      "min_rank": 103134
+    },
+    {
+      "name": "公共管理类",
+      "codes": [
+        "015",
+        "0Q",
+        "105",
+        "112",
+        "15",
+        "42",
+        "511",
+        "513"
+      ],
+      "min_score": 588,
+      "min_rank": 12076
+    },
+    {
+      "name": "公共管理类(地方专项计划)",
+      "codes": [
+        "N9"
+      ],
+      "min_score": null,
+      "min_rank": 93159
+    },
+    {
+      "name": "公共管理类(济南走读)",
+      "codes": [
+        "2H"
+      ],
+      "min_score": null,
+      "min_rank": 92953
+    },
+    {
+      "name": "国际经济发展合作",
+      "codes": [
+        "08",
+        "0C"
+      ],
+      "min_score": 593,
+      "min_rank": 68508
+    },
+    {
+      "name": "外国语言文学类",
+      "codes": [
+        "016",
+        "09",
+        "0W",
+        "108",
+        "110",
+        "28",
+        "509",
+        "517"
+      ],
+      "min_score": 586,
+      "min_rank": 12435
+    },
+    {
+      "name": "外国语言文学类(地方专项计划)",
+      "codes": [
+        "NC"
+      ],
+      "min_score": null,
+      "min_rank": 98760
+    },
+    {
+      "name": "外国语言文学类(济南走读)",
+      "codes": [
+        "2P"
+      ],
+      "min_score": null,
+      "min_rank": 104417
+    },
+    {
+      "name": "大数据管理与应用",
+      "codes": [
+        "009",
+        "0G",
+        "36",
+        "50G",
+        "510"
+      ],
+      "min_score": 585,
+      "min_rank": 34043
+    },
+    {
+      "name": "大数据管理与应用(地方专项计划)",
+      "codes": [
+        "N6"
+      ],
+      "min_score": null,
+      "min_rank": 95756
+    },
+    {
+      "name": "大数据管理与应用(济南走读)",
+      "codes": [
+        "2D"
+      ],
+      "min_score": null,
+      "min_rank": 100948
+    },
+    {
+      "name": "审计学",
+      "codes": [
+        "013",
+        "0N",
+        "10N",
+        "112",
+        "13",
+        "40"
+      ],
+      "min_score": 622,
+      "min_rank": 3612
+    },
+    {
+      "name": "工商管理类",
+      "codes": [
+        "011",
+        "0K",
+        "10",
+        "102",
+        "111",
+        "37",
+        "500",
+        "508"
+      ],
+      "min_score": 601,
+      "min_rank": 8238
+    },
+    {
+      "name": "工商管理类(地方专项计划)",
+      "codes": [
+        "N8"
+      ],
+      "min_score": null,
+      "min_rank": 82822
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "504"
+      ],
+      "min_score": 503,
+      "min_rank": 58898
+    },
+    {
+      "name": "工程管理(地方专项计划)",
+      "codes": [
+        "N5"
+      ],
+      "min_score": null,
+      "min_rank": 136838
+    },
+    {
+      "name": "工程管理(济南走读)",
+      "codes": [
+        "2C"
+      ],
+      "min_score": null,
+      "min_rank": 113453
+    },
+    {
+      "name": "投资学",
+      "codes": [
+        "06",
+        "07",
+        "107"
+      ],
+      "min_score": 593,
+      "min_rank": 8660
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "023",
+        "16",
+        "33",
+        "516",
+        "518"
+      ],
+      "min_score": 590,
+      "min_rank": 31508
+    },
+    {
+      "name": "数字媒体技术(济南走读)",
+      "codes": [
+        "2X"
+      ],
+      "min_score": null,
+      "min_rank": 91886
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "002",
+        "02",
+        "19"
+      ],
+      "min_score": 587,
+      "min_rank": 73589
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "019",
+        "0Z",
+        "29",
+        "50Z",
+        "521"
+      ],
+      "min_score": 579,
+      "min_rank": 44207
+    },
+    {
+      "name": "数学与应用数学(地方专项计划)",
+      "codes": [
+        "NE"
+      ],
+      "min_score": null,
+      "min_rank": 106945
+    },
+    {
+      "name": "数据科学",
+      "codes": [
+        "020",
+        "12",
+        "522"
+      ],
+      "min_score": 577,
+      "min_rank": 32508
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "13",
+        "35"
+      ],
+      "min_score": 595,
+      "min_rank": 74999
+    },
+    {
+      "name": "文化产业管理",
+      "codes": [
+        "106"
+      ],
+      "min_score": 514,
+      "min_rank": 12701
+    },
+    {
+      "name": "文化产业管理(地方专项计划)",
+      "codes": [
+        "NB"
+      ],
+      "min_score": null,
+      "min_rank": 98236
+    },
+    {
+      "name": "文化产业管理(济南走读)",
+      "codes": [
+        "2N"
+      ],
+      "min_score": null,
+      "min_rank": 94375
+    },
+    {
+      "name": "新闻学",
+      "codes": [
+        "113"
+      ],
+      "min_score": 529,
+      "min_rank": 9455
+    },
+    {
+      "name": "新闻学(地方专项计划)",
+      "codes": [
+        "NA"
+      ],
+      "min_score": null,
+      "min_rank": 78077
+    },
+    {
+      "name": "智能科学与技术",
+      "codes": [
+        "010",
+        "0J",
+        "34"
+      ],
+      "min_score": 592,
+      "min_rank": 73758
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "0T"
+      ],
+      "min_score": null,
+      "min_rank": 56495
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "0R"
+      ],
+      "min_score": null,
+      "min_rank": 50087
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "43"
+      ],
+      "min_score": 573,
+      "min_rank": null
+    },
+    {
+      "name": "物流管理(地方专项计划)",
+      "codes": [
+        "N7"
+      ],
+      "min_score": null,
+      "min_rank": 93494
+    },
+    {
+      "name": "物流管理(济南走读)",
+      "codes": [
+        "2E"
+      ],
+      "min_score": null,
+      "min_rank": 101718
+    },
+    {
+      "name": "税收学",
+      "codes": [
+        "003",
+        "03",
+        "04",
+        "21",
+        "504",
+        "509"
+      ],
+      "min_score": 612,
+      "min_rank": 17038
+    },
+    {
+      "name": "精算学",
+      "codes": [
+        "007",
+        "25",
+        "505",
+        "50A"
+      ],
+      "min_score": 582,
+      "min_rank": 40979
+    },
+    {
+      "name": "精算学(地方专项计划)",
+      "codes": [
+        "N3"
+      ],
+      "min_score": null,
+      "min_rank": 119054
+    },
+    {
+      "name": "精算学(济南走读)",
+      "codes": [
+        "27"
+      ],
+      "min_score": null,
+      "min_rank": 95970
+    },
+    {
+      "name": "经济与贸易类",
+      "codes": [
+        "008",
+        "07",
+        "0B",
+        "10B",
+        "114",
+        "27",
+        "506"
+      ],
+      "min_score": 603,
+      "min_rank": 6656
+    },
+    {
+      "name": "经济学(中外合作办学)",
+      "codes": [
+        "W1"
+      ],
+      "min_score": null,
+      "min_rank": 115758
+    },
+    {
+      "name": "经济学类",
+      "codes": [
+        "001",
+        "01",
+        "101",
+        "104",
+        "17"
+      ],
+      "min_score": 606,
+      "min_rank": 4619
+    },
+    {
+      "name": "经济统计学",
+      "codes": [
+        "017",
+        "0X",
+        "18",
+        "50X",
+        "515"
+      ],
+      "min_score": 587,
+      "min_rank": 35897
+    },
+    {
+      "name": "统计学",
+      "codes": [
+        "11",
+        "30"
+      ],
+      "min_score": 596,
+      "min_rank": 79253
+    },
+    {
+      "name": "统计学(中外合作办学)",
+      "codes": [
+        "W2"
+      ],
+      "min_score": null,
+      "min_rank": 154486
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "022",
+        "15",
+        "32",
+        "519"
+      ],
+      "min_score": 598,
+      "min_rank": 26742
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "0M",
+        "12",
+        "39",
+        "503",
+        "50M"
+      ],
+      "min_score": 611,
+      "min_rank": 19008
+    },
+    {
+      "name": "财政学",
+      "codes": [
+        "02",
+        "03",
+        "102",
+        "103",
+        "20",
+        "512"
+      ],
+      "min_score": 610,
+      "min_rank": 3950
+    },
+    {
+      "name": "资产评估",
+      "codes": [
+        "014",
+        "0P",
+        "41",
+        "507"
+      ],
+      "min_score": 607,
+      "min_rank": 46556
+    },
+    {
+      "name": "跨境电子商务",
+      "codes": [
+        "16",
+        "44"
+      ],
+      "min_score": 592,
+      "min_rank": null
+    },
+    {
+      "name": "金融学",
+      "codes": [
+        "004",
+        "04",
+        "05",
+        "103",
+        "105"
+      ],
+      "min_score": 611,
+      "min_rank": 4594
+    },
+    {
+      "name": "金融工程",
+      "codes": [
+        "06",
+        "22",
+        "502",
+        "506"
+      ],
+      "min_score": 584,
+      "min_rank": 36958
+    },
+    {
+      "name": "金融工程(地方专项计划)",
+      "codes": [
+        "N1"
+      ],
+      "min_score": null,
+      "min_rank": 122737
+    },
+    {
+      "name": "金融数学",
+      "codes": [
+        "018",
+        "24",
+        "50Y",
+        "514"
+      ],
+      "min_score": 588,
+      "min_rank": 42783
+    },
+    {
+      "name": "金融数学(地方专项计划)",
+      "codes": [
+        "ND"
+      ],
+      "min_score": null,
+      "min_rank": 127000
+    },
+    {
+      "name": "金融科技",
+      "codes": [
+        "005",
+        "26"
+      ],
+      "min_score": 584,
+      "min_rank": 72631
+    },
+    {
+      "name": "金融科技(地方专项计划)",
+      "codes": [
+        "N2"
+      ],
+      "min_score": null,
+      "min_rank": 127399
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,208 @@
+{
+  "name": "商洛学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 22,
+  "majors": [
+    {
+      "name": "化学(师范类)",
+      "codes": [
+        "15"
+      ],
+      "min_score": null,
+      "min_rank": 258767
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "27"
+      ],
+      "min_score": null,
+      "min_rank": 262972
+    },
+    {
+      "name": "城乡规划",
+      "codes": [
+        "25"
+      ],
+      "min_score": null,
+      "min_rank": 194122
+    },
+    {
+      "name": "大数据管理与应用",
+      "codes": [
+        "005"
+      ],
+      "min_score": 530,
+      "min_rank": 140374
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "11"
+      ],
+      "min_score": 507,
+      "min_rank": null
+    },
+    {
+      "name": "应用化学",
+      "codes": [
+        "04",
+        "16"
+      ],
+      "min_score": 517,
+      "min_rank": 249131
+    },
+    {
+      "name": "康复治疗学",
+      "codes": [
+        "538"
+      ],
+      "min_score": 503,
+      "min_rank": null
+    },
+    {
+      "name": "思想政治教育(师范类)",
+      "codes": [
+        "01"
+      ],
+      "min_score": null,
+      "min_rank": 169034
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "536"
+      ],
+      "min_score": 504,
+      "min_rank": null
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "09"
+      ],
+      "min_score": 533,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "01"
+      ],
+      "min_score": 556,
+      "min_rank": null
+    },
+    {
+      "name": "生物技术",
+      "codes": [
+        "G5"
+      ],
+      "min_score": null,
+      "min_rank": 269891
+    },
+    {
+      "name": "电子信息科学与技术",
+      "codes": [
+        "06"
+      ],
+      "min_score": 530,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "003",
+        "05",
+        "13"
+      ],
+      "min_score": 545,
+      "min_rank": 135834
+    },
+    {
+      "name": "网络工程",
+      "codes": [
+        "002",
+        "08"
+      ],
+      "min_score": 532,
+      "min_rank": 145192
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "02"
+      ],
+      "min_score": 542,
+      "min_rank": null
+    },
+    {
+      "name": "英语(师范)",
+      "codes": [
+        "001"
+      ],
+      "min_score": 559,
+      "min_rank": 104119
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "101",
+        "501"
+      ],
+      "min_score": 506,
+      "min_rank": 14794
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "07",
+        "503"
+      ],
+      "min_score": 541,
+      "min_rank": 56802
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "03"
+      ],
+      "min_score": 552,
+      "min_rank": null
+    },
+    {
+      "name": "资源循环科学与工程",
+      "codes": [
+        "10"
+      ],
+      "min_score": 508,
+      "min_rank": null
+    },
+    {
+      "name": "金属材料工程",
+      "codes": [
+        "004",
+        "502"
+      ],
+      "min_score": 524,
+      "min_rank": 75617
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

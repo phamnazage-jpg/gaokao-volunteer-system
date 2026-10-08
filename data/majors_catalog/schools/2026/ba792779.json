@@ -1,0 +1,24 @@
+{
+  "name": "深圳理工大学",
+  "provinces": [
+    "山东",
+    "广东",
+    "浙江",
+    "湖北",
+    "湖南"
+  ],
+  "major_count": 1,
+  "majors": [
+    {
+      "name": "计算机科学与技术(特色班)",
+      "codes": [
+        "001",
+        "01"
+      ],
+      "min_score": 658,
+      "min_rank": 7767
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

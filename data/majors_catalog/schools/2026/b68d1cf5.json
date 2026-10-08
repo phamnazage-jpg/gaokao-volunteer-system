@@ -1,0 +1,268 @@
+{
+  "name": "天水师范大学",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 29,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "007"
+      ],
+      "min_score": 526,
+      "min_rank": 145795
+    },
+    {
+      "name": "化学",
+      "codes": [
+        "06"
+      ],
+      "min_score": 518,
+      "min_rank": null
+    },
+    {
+      "name": "化学(师范)",
+      "codes": [
+        "003"
+      ],
+      "min_score": 519,
+      "min_rank": 154103
+    },
+    {
+      "name": "化学(师范类)",
+      "codes": [
+        "2T",
+        "501",
+        "52T"
+      ],
+      "min_score": 498,
+      "min_rank": 75017
+    },
+    {
+      "name": "历史学(师范类)",
+      "codes": [
+        "102"
+      ],
+      "min_score": 508,
+      "min_rank": 14116
+    },
+    {
+      "name": "商务英语",
+      "codes": [
+        "1Q"
+      ],
+      "min_score": null,
+      "min_rank": 183253
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "09"
+      ],
+      "min_score": 508,
+      "min_rank": null
+    },
+    {
+      "name": "地理科学",
+      "codes": [
+        "04"
+      ],
+      "min_score": 552,
+      "min_rank": null
+    },
+    {
+      "name": "地理科学(师范类)",
+      "codes": [
+        "506"
+      ],
+      "min_score": 499,
+      "min_rank": 61657
+    },
+    {
+      "name": "应用化学",
+      "codes": [
+        "004",
+        "07",
+        "35"
+      ],
+      "min_score": 515,
+      "min_rank": 159025
+    },
+    {
+      "name": "思想政治教育",
+      "codes": [
+        "02"
+      ],
+      "min_score": 559,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "05"
+      ],
+      "min_score": 517,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学(师范)",
+      "codes": [
+        "008"
+      ],
+      "min_score": 521,
+      "min_rank": 151727
+    },
+    {
+      "name": "数学与应用数学(师范类)",
+      "codes": [
+        "47",
+        "547"
+      ],
+      "min_score": 502,
+      "min_rank": 239106
+    },
+    {
+      "name": "文物与博物馆学",
+      "codes": [
+        "122",
+        "22"
+      ],
+      "min_score": 506,
+      "min_rank": 174767
+    },
+    {
+      "name": "文物保护技术",
+      "codes": [
+        "539"
+      ],
+      "min_score": 495,
+      "min_rank": null
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "009",
+        "502",
+        "5J"
+      ],
+      "min_score": 528,
+      "min_rank": 71526
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "504"
+      ],
+      "min_score": 486,
+      "min_rank": 71807
+    },
+    {
+      "name": "材料成型及控制工程",
+      "codes": [
+        "08"
+      ],
+      "min_score": 520,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "03"
+      ],
+      "min_score": 560,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "01",
+        "101"
+      ],
+      "min_score": 520,
+      "min_rank": 11393
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "001",
+        "01",
+        "12G",
+        "2J"
+      ],
+      "min_score": 569,
+      "min_rank": 99438
+    },
+    {
+      "name": "测绘工程",
+      "codes": [
+        "6C"
+      ],
+      "min_score": null,
+      "min_rank": 250359
+    },
+    {
+      "name": "生物制药",
+      "codes": [
+        "503"
+      ],
+      "min_score": 467,
+      "min_rank": 88296
+    },
+    {
+      "name": "生物科学(师范类)",
+      "codes": [
+        "505"
+      ],
+      "min_score": 474,
+      "min_rank": 82012
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "005"
+      ],
+      "min_score": 527,
+      "min_rank": 144153
+    },
+    {
+      "name": "网络工程",
+      "codes": [
+        "006"
+      ],
+      "min_score": 521,
+      "min_rank": 152178
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "1F"
+      ],
+      "min_score": null,
+      "min_rank": 171746
+    },
+    {
+      "name": "跨境电子商务",
+      "codes": [
+        "002"
+      ],
+      "min_score": 558,
+      "min_rank": 105853
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

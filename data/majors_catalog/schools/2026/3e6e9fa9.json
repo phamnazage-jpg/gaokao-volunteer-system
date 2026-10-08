@@ -1,0 +1,35 @@
+{
+  "name": "南通师范高等专科学校",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 3,
+  "majors": [
+    {
+      "name": "小学数学教育(师范)",
+      "codes": [
+        "503"
+      ],
+      "min_score": 509,
+      "min_rank": 166861
+    },
+    {
+      "name": "小学英语教育(师范)",
+      "codes": [
+        "504"
+      ],
+      "min_score": 499,
+      "min_rank": 179142
+    },
+    {
+      "name": "小学语文教育(师范)",
+      "codes": [
+        "502"
+      ],
+      "min_score": 503,
+      "min_rank": 174442
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

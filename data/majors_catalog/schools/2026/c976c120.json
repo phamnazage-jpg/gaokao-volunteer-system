@@ -1,0 +1,35 @@
+{
+  "name": "郑州铁路职业技术大学",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 3,
+  "majors": [
+    {
+      "name": "铁道交通运营管理",
+      "codes": [
+        "503"
+      ],
+      "min_score": 525,
+      "min_rank": 147570
+    },
+    {
+      "name": "铁道通信与信息化技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 525,
+      "min_rank": 147180
+    },
+    {
+      "name": "高速铁路综合维修技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 515,
+      "min_rank": 159075
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

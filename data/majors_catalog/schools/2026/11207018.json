@@ -1,0 +1,146 @@
+{
+  "name": "苏州城市学院",
+  "provinces": [
+    "安徽",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "浙江",
+    "福建",
+    "贵州"
+  ],
+  "major_count": 16,
+  "majors": [
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "103"
+      ],
+      "min_score": 507,
+      "min_rank": 14391
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "502"
+      ],
+      "min_score": 524,
+      "min_rank": 44856
+    },
+    {
+      "name": "健康服务与管理",
+      "codes": [
+        "104"
+      ],
+      "min_score": 502,
+      "min_rank": 15672
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "002"
+      ],
+      "min_score": 576,
+      "min_rank": 82456
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "106"
+      ],
+      "min_score": 507,
+      "min_rank": 14340
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "001"
+      ],
+      "min_score": 579,
+      "min_rank": 79387
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "003"
+      ],
+      "min_score": 552,
+      "min_rank": 112937
+    },
+    {
+      "name": "新能源材料与器件",
+      "codes": [
+        "503"
+      ],
+      "min_score": 520,
+      "min_rank": 47707
+    },
+    {
+      "name": "智能测控工程",
+      "codes": [
+        "504"
+      ],
+      "min_score": 510,
+      "min_rank": 54264
+    },
+    {
+      "name": "机械工程",
+      "codes": [
+        "505"
+      ],
+      "min_score": 520,
+      "min_rank": 47620
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "506"
+      ],
+      "min_score": 531,
+      "min_rank": 41064
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "102"
+      ],
+      "min_score": 533,
+      "min_rank": 8825
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "501"
+      ],
+      "min_score": 520,
+      "min_rank": 47416
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "004"
+      ],
+      "min_score": 573,
+      "min_rank": 86762
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "101"
+      ],
+      "min_score": 515,
+      "min_rank": 12527
+    },
+    {
+      "name": "金融学",
+      "codes": [
+        "105"
+      ],
+      "min_score": 514,
+      "min_rank": 12830
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

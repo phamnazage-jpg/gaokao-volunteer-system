@@ -1,0 +1,111 @@
+{
+  "name": "文山学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆"
+  ],
+  "major_count": 11,
+  "majors": [
+    {
+      "name": "冶金工程",
+      "codes": [
+        "E1"
+      ],
+      "min_score": null,
+      "min_rank": 262868
+    },
+    {
+      "name": "制药工程",
+      "codes": [
+        "502"
+      ],
+      "min_score": 464,
+      "min_rank": 91351
+    },
+    {
+      "name": "地理信息科学",
+      "codes": [
+        "503"
+      ],
+      "min_score": 476,
+      "min_rank": 80352
+    },
+    {
+      "name": "学前教育(师范)",
+      "codes": [
+        "001"
+      ],
+      "min_score": 553,
+      "min_rank": 111368
+    },
+    {
+      "name": "安全工程",
+      "codes": [
+        "E3"
+      ],
+      "min_score": null,
+      "min_rank": 262308
+    },
+    {
+      "name": "小学教育(师范类)",
+      "codes": [
+        "101"
+      ],
+      "min_score": 496,
+      "min_rank": 17527
+    },
+    {
+      "name": "思想政治教育",
+      "codes": [
+        "01"
+      ],
+      "min_score": 536,
+      "min_rank": null
+    },
+    {
+      "name": "植物科学与技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 455,
+      "min_rank": 99750
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "002"
+      ],
+      "min_score": 555,
+      "min_rank": 109633
+    },
+    {
+      "name": "生物科学(师范类)",
+      "codes": [
+        "5B5"
+      ],
+      "min_score": 488,
+      "min_rank": null
+    },
+    {
+      "name": "酒店管理",
+      "codes": [
+        "003"
+      ],
+      "min_score": 555,
+      "min_rank": 108953
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

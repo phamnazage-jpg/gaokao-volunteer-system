@@ -1,0 +1,102 @@
+{
+  "name": "河北农业大学现代科技学院",
+  "provinces": [
+    "河北"
+  ],
+  "major_count": 11,
+  "majors": [
+    {
+      "name": "制药工程",
+      "codes": [
+        "07"
+      ],
+      "min_score": 490,
+      "min_rank": null
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "06"
+      ],
+      "min_score": 489,
+      "min_rank": null
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "01",
+        "12"
+      ],
+      "min_score": 519,
+      "min_rank": null
+    },
+    {
+      "name": "工程管理",
+      "codes": [
+        "11"
+      ],
+      "min_score": 486,
+      "min_rank": null
+    },
+    {
+      "name": "水利水电工程",
+      "codes": [
+        "05"
+      ],
+      "min_score": 491,
+      "min_rank": null
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "03",
+        "14"
+      ],
+      "min_score": 517,
+      "min_rank": null
+    },
+    {
+      "name": "环境科学",
+      "codes": [
+        "08"
+      ],
+      "min_score": 487,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "04"
+      ],
+      "min_score": 500,
+      "min_rank": null
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "02",
+        "13"
+      ],
+      "min_score": 526,
+      "min_rank": null
+    },
+    {
+      "name": "食品科学与工程",
+      "codes": [
+        "09"
+      ],
+      "min_score": 490,
+      "min_rank": null
+    },
+    {
+      "name": "食品质量与安全",
+      "codes": [
+        "10"
+      ],
+      "min_score": 489,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

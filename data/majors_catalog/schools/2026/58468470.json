@@ -1,0 +1,82 @@
+{
+  "name": "内蒙古建筑职业技术大学",
+  "provinces": [
+    "河北",
+    "湖南",
+    "重庆"
+  ],
+  "major_count": 7,
+  "majors": [
+    {
+      "name": "建筑工程",
+      "codes": [
+        "06",
+        "5V5"
+      ],
+      "min_score": 493,
+      "min_rank": null
+    },
+    {
+      "name": "建筑环境与能源工程",
+      "codes": [
+        "03",
+        "07",
+        "1V7",
+        "5V8"
+      ],
+      "min_score": 524,
+      "min_rank": null
+    },
+    {
+      "name": "建筑装饰工程",
+      "codes": [
+        "02",
+        "05",
+        "1VJ",
+        "5VK"
+      ],
+      "min_score": 522,
+      "min_rank": null
+    },
+    {
+      "name": "建筑设计",
+      "codes": [
+        "01",
+        "04",
+        "1V1",
+        "5V2"
+      ],
+      "min_score": 523,
+      "min_rank": null
+    },
+    {
+      "name": "建设工程管理",
+      "codes": [
+        "08",
+        "5VB"
+      ],
+      "min_score": 490,
+      "min_rank": null
+    },
+    {
+      "name": "电气工程及自动化",
+      "codes": [
+        "09",
+        "5VF"
+      ],
+      "min_score": 524,
+      "min_rank": null
+    },
+    {
+      "name": "道路与桥梁工程",
+      "codes": [
+        "10",
+        "5VE"
+      ],
+      "min_score": 496,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

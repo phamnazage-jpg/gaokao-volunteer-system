@@ -1,0 +1,68 @@
+{
+  "name": "柳州职业技术大学",
+  "provinces": [
+    "安徽",
+    "广东",
+    "广西",
+    "海南",
+    "湖北",
+    "湖南",
+    "贵州",
+    "重庆"
+  ],
+  "major_count": 6,
+  "majors": [
+    {
+      "name": "工业互联网技术",
+      "codes": [
+        "503",
+        "508"
+      ],
+      "min_score": 487,
+      "min_rank": 97763
+    },
+    {
+      "name": "机器人技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 464,
+      "min_rank": 91775
+    },
+    {
+      "name": "机械电子工程技术",
+      "codes": [
+        "501"
+      ],
+      "min_score": 487,
+      "min_rank": null
+    },
+    {
+      "name": "汽车工程技术",
+      "codes": [
+        "502"
+      ],
+      "min_score": 462,
+      "min_rank": 93377
+    },
+    {
+      "name": "自动化技术与应用",
+      "codes": [
+        "503"
+      ],
+      "min_score": 490,
+      "min_rank": null
+    },
+    {
+      "name": "跨境电子商务",
+      "codes": [
+        "101",
+        "504"
+      ],
+      "min_score": 475,
+      "min_rank": 24053
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

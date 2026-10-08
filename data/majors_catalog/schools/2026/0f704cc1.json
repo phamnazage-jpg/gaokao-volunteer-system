@@ -1,0 +1,37 @@
+{
+  "name": "长沙科技学院",
+  "provinces": [
+    "浙江",
+    "湖南",
+    "黑龙江"
+  ],
+  "major_count": 3,
+  "majors": [
+    {
+      "name": "储能科学与工程",
+      "codes": [
+        "001"
+      ],
+      "min_score": 502,
+      "min_rank": 174842
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "002"
+      ],
+      "min_score": 506,
+      "min_rank": 170031
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "003"
+      ],
+      "min_score": 504,
+      "min_rank": 172746
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

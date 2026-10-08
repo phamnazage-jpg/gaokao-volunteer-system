@@ -1,0 +1,75 @@
+{
+  "name": "浙江特殊教育职业学院",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 8,
+  "majors": [
+    {
+      "name": "婴幼儿托育服务与管理",
+      "codes": [
+        "507"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育(师范)",
+      "codes": [
+        "502"
+      ],
+      "min_score": 496,
+      "min_rank": 181557
+    },
+    {
+      "name": "康复治疗技术",
+      "codes": [
+        "504"
+      ],
+      "min_score": 494,
+      "min_rank": 183701
+    },
+    {
+      "name": "康复辅助器具技术",
+      "codes": [
+        "508"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "智慧健康养老服务与管理",
+      "codes": [
+        "505"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "特殊教育(师范)",
+      "codes": [
+        "501"
+      ],
+      "min_score": 504,
+      "min_rank": 173259
+    },
+    {
+      "name": "特殊教育(手语翻译)",
+      "codes": [
+        "503"
+      ],
+      "min_score": 522,
+      "min_rank": 151404
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "506"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,103 @@
+{
+  "name": "辽宁中医药大学杏林学院",
+  "provinces": [
+    "安徽",
+    "山西",
+    "广东",
+    "广西",
+    "河北",
+    "浙江",
+    "海南",
+    "湖南",
+    "福建",
+    "黑龙江"
+  ],
+  "major_count": 10,
+  "majors": [
+    {
+      "name": "中医学",
+      "codes": [
+        "001",
+        "02"
+      ],
+      "min_score": 511,
+      "min_rank": 164364
+    },
+    {
+      "name": "中药学",
+      "codes": [
+        "05"
+      ],
+      "min_score": 463,
+      "min_rank": null
+    },
+    {
+      "name": "中西医临床医学",
+      "codes": [
+        "002",
+        "04"
+      ],
+      "min_score": 504,
+      "min_rank": 173172
+    },
+    {
+      "name": "制药工程",
+      "codes": [
+        "01"
+      ],
+      "min_score": 469,
+      "min_rank": null
+    },
+    {
+      "name": "医学影像技术",
+      "codes": [
+        "07"
+      ],
+      "min_score": 468,
+      "min_rank": null
+    },
+    {
+      "name": "医学检验技术",
+      "codes": [
+        "06"
+      ],
+      "min_score": 470,
+      "min_rank": null
+    },
+    {
+      "name": "口腔医学技术",
+      "codes": [
+        "09"
+      ],
+      "min_score": 472,
+      "min_rank": null
+    },
+    {
+      "name": "康复治疗学",
+      "codes": [
+        "08"
+      ],
+      "min_score": 466,
+      "min_rank": null
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "10"
+      ],
+      "min_score": 480,
+      "min_rank": null
+    },
+    {
+      "name": "针灸推拿学",
+      "codes": [
+        "003",
+        "03"
+      ],
+      "min_score": 518,
+      "min_rank": 155489
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

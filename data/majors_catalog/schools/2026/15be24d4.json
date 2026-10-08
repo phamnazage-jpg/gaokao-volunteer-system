@@ -1,0 +1,168 @@
+{
+  "name": "锦州医科大学医疗学院",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山西",
+    "广东",
+    "广西",
+    "河北",
+    "湖北",
+    "湖南",
+    "福建",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 18,
+  "majors": [
+    {
+      "name": "临床医学",
+      "codes": [
+        "04",
+        "501"
+      ],
+      "min_score": 522,
+      "min_rank": null
+    },
+    {
+      "name": "健康服务与管理",
+      "codes": [
+        "16"
+      ],
+      "min_score": 452,
+      "min_rank": null
+    },
+    {
+      "name": "助产学",
+      "codes": [
+        "15"
+      ],
+      "min_score": 448,
+      "min_rank": null
+    },
+    {
+      "name": "医学影像技术",
+      "codes": [
+        "10"
+      ],
+      "min_score": 485,
+      "min_rank": null
+    },
+    {
+      "name": "医学检验技术",
+      "codes": [
+        "09"
+      ],
+      "min_score": 487,
+      "min_rank": null
+    },
+    {
+      "name": "医疗保险",
+      "codes": [
+        "17"
+      ],
+      "min_score": 467,
+      "min_rank": null
+    },
+    {
+      "name": "卫生检验与检疫",
+      "codes": [
+        "13"
+      ],
+      "min_score": 457,
+      "min_rank": null
+    },
+    {
+      "name": "口腔医学",
+      "codes": [
+        "06",
+        "502"
+      ],
+      "min_score": 535,
+      "min_rank": null
+    },
+    {
+      "name": "康复治疗学",
+      "codes": [
+        "12"
+      ],
+      "min_score": 458,
+      "min_rank": null
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "14"
+      ],
+      "min_score": 477,
+      "min_rank": null
+    },
+    {
+      "name": "生物医药数据科学",
+      "codes": [
+        "19"
+      ],
+      "min_score": 443,
+      "min_rank": null
+    },
+    {
+      "name": "眼视光学",
+      "codes": [
+        "11"
+      ],
+      "min_score": 476,
+      "min_rank": null
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "07"
+      ],
+      "min_score": 457,
+      "min_rank": null
+    },
+    {
+      "name": "药物分析",
+      "codes": [
+        "08"
+      ],
+      "min_score": 456,
+      "min_rank": null
+    },
+    {
+      "name": "食品科学与工程",
+      "codes": [
+        "01"
+      ],
+      "min_score": 472,
+      "min_rank": null
+    },
+    {
+      "name": "食品营养与健康",
+      "codes": [
+        "03"
+      ],
+      "min_score": 463,
+      "min_rank": null
+    },
+    {
+      "name": "食品质量与安全",
+      "codes": [
+        "02"
+      ],
+      "min_score": 450,
+      "min_rank": null
+    },
+    {
+      "name": "麻醉学",
+      "codes": [
+        "05",
+        "503"
+      ],
+      "min_score": 519,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

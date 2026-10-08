@@ -1,0 +1,864 @@
+{
+  "name": "聊城大学",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 100,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "24"
+      ],
+      "min_score": null,
+      "min_rank": 142725
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "2T",
+        "502"
+      ],
+      "min_score": 522,
+      "min_rank": 46379
+    },
+    {
+      "name": "光电信息科学与工程",
+      "codes": [
+        "22"
+      ],
+      "min_score": null,
+      "min_rank": 144704
+    },
+    {
+      "name": "动物医学",
+      "codes": [
+        "2M"
+      ],
+      "min_score": null,
+      "min_rank": 177908
+    },
+    {
+      "name": "动物医学(地方专项计划)",
+      "codes": [
+        "3T"
+      ],
+      "min_score": null,
+      "min_rank": 176552
+    },
+    {
+      "name": "化学",
+      "codes": [
+        "08"
+      ],
+      "min_score": 550,
+      "min_rank": null
+    },
+    {
+      "name": "化学(师范类)",
+      "codes": [
+        "1K",
+        "504",
+        "51K"
+      ],
+      "min_score": 503,
+      "min_rank": 65151
+    },
+    {
+      "name": "化学(师范类，地方专项计划)",
+      "codes": [
+        "3D"
+      ],
+      "min_score": null,
+      "min_rank": 195716
+    },
+    {
+      "name": "化学工程与工艺",
+      "codes": [
+        "15",
+        "2E",
+        "507"
+      ],
+      "min_score": 548,
+      "min_rank": 71642
+    },
+    {
+      "name": "化学工程与工艺(地方专项计划)",
+      "codes": [
+        "3M"
+      ],
+      "min_score": null,
+      "min_rank": 166828
+    },
+    {
+      "name": "历史学(师范类)",
+      "codes": [
+        "1G"
+      ],
+      "min_score": null,
+      "min_rank": 122125
+    },
+    {
+      "name": "口腔医学技术",
+      "codes": [
+        "21",
+        "2Q"
+      ],
+      "min_score": 552,
+      "min_rank": 186659
+    },
+    {
+      "name": "口腔医学技术(地方专项计划)",
+      "codes": [
+        "3V"
+      ],
+      "min_score": null,
+      "min_rank": 181247
+    },
+    {
+      "name": "合成生物学",
+      "codes": [
+        "007",
+        "18",
+        "2J"
+      ],
+      "min_score": 545,
+      "min_rank": 136799
+    },
+    {
+      "name": "哲学",
+      "codes": [
+        "10"
+      ],
+      "min_score": null,
+      "min_rank": 148641
+    },
+    {
+      "name": "园林",
+      "codes": [
+        "2N"
+      ],
+      "min_score": null,
+      "min_rank": 177609
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "511"
+      ],
+      "min_score": 458,
+      "min_rank": 97038
+    },
+    {
+      "name": "土木工程(卓越班)",
+      "codes": [
+        "13"
+      ],
+      "min_score": 517,
+      "min_rank": null
+    },
+    {
+      "name": "土木工程(地方专项计划)",
+      "codes": [
+        "3K"
+      ],
+      "min_score": null,
+      "min_rank": 222724
+    },
+    {
+      "name": "地理信息科学",
+      "codes": [
+        "1P"
+      ],
+      "min_score": null,
+      "min_rank": 139967
+    },
+    {
+      "name": "地理科学(师范类)",
+      "codes": [
+        "1N"
+      ],
+      "min_score": null,
+      "min_rank": 143472
+    },
+    {
+      "name": "小学教育",
+      "codes": [
+        "02"
+      ],
+      "min_score": 569,
+      "min_rank": null
+    },
+    {
+      "name": "小学教育(师范类)",
+      "codes": [
+        "18"
+      ],
+      "min_score": null,
+      "min_rank": 132692
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "2S"
+      ],
+      "min_score": null,
+      "min_rank": 136990
+    },
+    {
+      "name": "广播电视编导",
+      "codes": [
+        "05",
+        "2X"
+      ],
+      "min_score": 548,
+      "min_rank": 179422
+    },
+    {
+      "name": "广播电视编导(地方专项计划)",
+      "codes": [
+        "3Y"
+      ],
+      "min_score": null,
+      "min_rank": 164305
+    },
+    {
+      "name": "应用化学",
+      "codes": [
+        "1L"
+      ],
+      "min_score": null,
+      "min_rank": 182541
+    },
+    {
+      "name": "应用化学(中外合作办学)(与古巴哈瓦那大学合作)",
+      "codes": [
+        "008",
+        "22",
+        "30"
+      ],
+      "min_score": 503,
+      "min_rank": 173748
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "1S"
+      ],
+      "min_score": null,
+      "min_rank": 146458
+    },
+    {
+      "name": "思想政治教育(师范)",
+      "codes": [
+        "003"
+      ],
+      "min_score": 587,
+      "min_rank": 69161
+    },
+    {
+      "name": "思想政治教育(师范类)",
+      "codes": [
+        "14"
+      ],
+      "min_score": null,
+      "min_rank": 112795
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "2R"
+      ],
+      "min_score": null,
+      "min_rank": 200954
+    },
+    {
+      "name": "教育学(师范类)",
+      "codes": [
+        "15"
+      ],
+      "min_score": null,
+      "min_rank": 131924
+    },
+    {
+      "name": "教育技术学",
+      "codes": [
+        "07"
+      ],
+      "min_score": 536,
+      "min_rank": null
+    },
+    {
+      "name": "教育技术学(师范类)",
+      "codes": [
+        "16"
+      ],
+      "min_score": null,
+      "min_rank": 207893
+    },
+    {
+      "name": "教育技术学(师范类，地方专项计划)",
+      "codes": [
+        "39"
+      ],
+      "min_score": null,
+      "min_rank": 219465
+    },
+    {
+      "name": "数字媒体技术",
+      "codes": [
+        "28"
+      ],
+      "min_score": null,
+      "min_rank": 140825
+    },
+    {
+      "name": "数学与应用数学(师范)",
+      "codes": [
+        "005"
+      ],
+      "min_score": 548,
+      "min_rank": 117395
+    },
+    {
+      "name": "数学与应用数学(师范类)",
+      "codes": [
+        "1H"
+      ],
+      "min_score": null,
+      "min_rank": 180947
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "29"
+      ],
+      "min_score": null,
+      "min_rank": 135344
+    },
+    {
+      "name": "新能源材料与器件",
+      "codes": [
+        "1Z"
+      ],
+      "min_score": null,
+      "min_rank": 151655
+    },
+    {
+      "name": "新能源材料与器件(地方专项计划)",
+      "codes": [
+        "3J"
+      ],
+      "min_score": null,
+      "min_rank": 151378
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "12W",
+        "2W"
+      ],
+      "min_score": 499,
+      "min_rank": 164237
+    },
+    {
+      "name": "旅游管理(地方专项计划)",
+      "codes": [
+        "3X"
+      ],
+      "min_score": null,
+      "min_rank": 150000
+    },
+    {
+      "name": "日语",
+      "codes": [
+        "1F"
+      ],
+      "min_score": null,
+      "min_rank": 169566
+    },
+    {
+      "name": "日语(地方专项计划)",
+      "codes": [
+        "3B"
+      ],
+      "min_score": null,
+      "min_rank": 157737
+    },
+    {
+      "name": "智慧农业",
+      "codes": [
+        "2K",
+        "509"
+      ],
+      "min_score": 486,
+      "min_rank": 71821
+    },
+    {
+      "name": "智慧农业(地方专项计划)",
+      "codes": [
+        "3R"
+      ],
+      "min_score": null,
+      "min_rank": 202234
+    },
+    {
+      "name": "智慧牧业科学与工程",
+      "codes": [
+        "19"
+      ],
+      "min_score": 518,
+      "min_rank": null
+    },
+    {
+      "name": "智慧牧业科学与工程(地方专项计划)",
+      "codes": [
+        "3S"
+      ],
+      "min_score": null,
+      "min_rank": 211289
+    },
+    {
+      "name": "智能建造",
+      "codes": [
+        "14",
+        "512"
+      ],
+      "min_score": 519,
+      "min_rank": 79374
+    },
+    {
+      "name": "智能建造(创新班)",
+      "codes": [
+        "52C"
+      ],
+      "min_score": 462,
+      "min_rank": null
+    },
+    {
+      "name": "智能建造(地方专项计划)",
+      "codes": [
+        "3L"
+      ],
+      "min_score": null,
+      "min_rank": 211083
+    },
+    {
+      "name": "智能影像工程",
+      "codes": [
+        "2Z"
+      ],
+      "min_score": null,
+      "min_rank": 194767
+    },
+    {
+      "name": "智能影像工程(地方专项计划)",
+      "codes": [
+        "3Z"
+      ],
+      "min_score": null,
+      "min_rank": 195786
+    },
+    {
+      "name": "未来机器人",
+      "codes": [
+        "2Y"
+      ],
+      "min_score": null,
+      "min_rank": 149117
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "1U"
+      ],
+      "min_score": null,
+      "min_rank": 125371
+    },
+    {
+      "name": "机械设计制造及其自动化",
+      "codes": [
+        "1T"
+      ],
+      "min_score": null,
+      "min_rank": 129435
+    },
+    {
+      "name": "材料科学与工程",
+      "codes": [
+        "10",
+        "1W"
+      ],
+      "min_score": 549,
+      "min_rank": 170413
+    },
+    {
+      "name": "材料科学与工程(地方专项计划)",
+      "codes": [
+        "3F"
+      ],
+      "min_score": null,
+      "min_rank": 160527
+    },
+    {
+      "name": "汉语国际教育",
+      "codes": [
+        "1C"
+      ],
+      "min_score": null,
+      "min_rank": 144435
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "03"
+      ],
+      "min_score": 584,
+      "min_rank": null
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "102",
+        "1B"
+      ],
+      "min_score": 540,
+      "min_rank": 7593
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "002",
+        "01",
+        "101",
+        "13",
+        "513"
+      ],
+      "min_score": 589,
+      "min_rank": 6987
+    },
+    {
+      "name": "物理学(师范类)",
+      "codes": [
+        "1J"
+      ],
+      "min_score": null,
+      "min_rank": 192932
+    },
+    {
+      "name": "物理学(师范类，地方专项计划)",
+      "codes": [
+        "3C"
+      ],
+      "min_score": null,
+      "min_rank": 178457
+    },
+    {
+      "name": "生物制药",
+      "codes": [
+        "2H"
+      ],
+      "min_score": null,
+      "min_rank": 197621
+    },
+    {
+      "name": "生物制药(中外合作办学)(与古巴哈瓦那大学合作)",
+      "codes": [
+        "009",
+        "24",
+        "32"
+      ],
+      "min_score": 506,
+      "min_rank": 171060
+    },
+    {
+      "name": "生物制药(地方专项计划)",
+      "codes": [
+        "3Q"
+      ],
+      "min_score": null,
+      "min_rank": 185562
+    },
+    {
+      "name": "生物工程",
+      "codes": [
+        "17",
+        "2G"
+      ],
+      "min_score": 539,
+      "min_rank": 193669
+    },
+    {
+      "name": "生物工程(中外合作办学)(与古巴哈瓦那大学合作)",
+      "codes": [
+        "23",
+        "31"
+      ],
+      "min_score": 482,
+      "min_rank": 306743
+    },
+    {
+      "name": "生物工程(地方专项计划)",
+      "codes": [
+        "3P"
+      ],
+      "min_score": null,
+      "min_rank": 198639
+    },
+    {
+      "name": "生物科学",
+      "codes": [
+        "09"
+      ],
+      "min_score": 545,
+      "min_rank": null
+    },
+    {
+      "name": "生物科学(师范类)",
+      "codes": [
+        "1Q",
+        "503"
+      ],
+      "min_score": 484,
+      "min_rank": 73947
+    },
+    {
+      "name": "生物科学(师范类，地方专项计划)",
+      "codes": [
+        "3E"
+      ],
+      "min_score": null,
+      "min_rank": 206696
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "12",
+        "20"
+      ],
+      "min_score": 574,
+      "min_rank": 129196
+    },
+    {
+      "name": "经济学",
+      "codes": [
+        "001",
+        "06",
+        "11"
+      ],
+      "min_score": 548,
+      "min_rank": 125406
+    },
+    {
+      "name": "网络工程",
+      "codes": [
+        "27"
+      ],
+      "min_score": null,
+      "min_rank": 139155
+    },
+    {
+      "name": "能源化学",
+      "codes": [
+        "1M",
+        "506"
+      ],
+      "min_score": 485,
+      "min_rank": 73264
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "04"
+      ],
+      "min_score": 571,
+      "min_rank": null
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "1D"
+      ],
+      "min_score": null,
+      "min_rank": 134934
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "20",
+        "2P",
+        "513"
+      ],
+      "min_score": 545,
+      "min_rank": 80505
+    },
+    {
+      "name": "药学(地方专项计划)",
+      "codes": [
+        "3U"
+      ],
+      "min_score": null,
+      "min_rank": 198286
+    },
+    {
+      "name": "行政管理",
+      "codes": [
+        "2U"
+      ],
+      "min_score": null,
+      "min_rank": 146648
+    },
+    {
+      "name": "西班牙语",
+      "codes": [
+        "1E"
+      ],
+      "min_score": null,
+      "min_rank": 146483
+    },
+    {
+      "name": "西班牙语(地方专项计划)",
+      "codes": [
+        "3A"
+      ],
+      "min_score": null,
+      "min_rank": 155163
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "25"
+      ],
+      "min_score": null,
+      "min_rank": 118615
+    },
+    {
+      "name": "质量管理工程",
+      "codes": [
+        "2V",
+        "501",
+        "52V"
+      ],
+      "min_score": 505,
+      "min_rank": 84982
+    },
+    {
+      "name": "质量管理工程(地方专项计划)",
+      "codes": [
+        "3W"
+      ],
+      "min_score": null,
+      "min_rank": 177816
+    },
+    {
+      "name": "车辆工程",
+      "codes": [
+        "1V"
+      ],
+      "min_score": null,
+      "min_rank": 143907
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "26"
+      ],
+      "min_score": null,
+      "min_rank": 127631
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "21"
+      ],
+      "min_score": null,
+      "min_rank": 138345
+    },
+    {
+      "name": "金属材料工程",
+      "codes": [
+        "11",
+        "1X",
+        "510"
+      ],
+      "min_score": 543,
+      "min_rank": 72435
+    },
+    {
+      "name": "金属材料工程(地方专项计划)",
+      "codes": [
+        "3G"
+      ],
+      "min_score": null,
+      "min_rank": 187110
+    },
+    {
+      "name": "金融工程",
+      "codes": [
+        "12"
+      ],
+      "min_score": null,
+      "min_rank": 187920
+    },
+    {
+      "name": "集成电路设计与集成系统",
+      "codes": [
+        "23"
+      ],
+      "min_score": null,
+      "min_rank": 141324
+    },
+    {
+      "name": "食品科学与工程",
+      "codes": [
+        "16",
+        "2F",
+        "508"
+      ],
+      "min_score": 545,
+      "min_rank": 72107
+    },
+    {
+      "name": "食品科学与工程(地方专项计划)",
+      "codes": [
+        "3N"
+      ],
+      "min_score": null,
+      "min_rank": 188020
+    },
+    {
+      "name": "高分子材料与工程",
+      "codes": [
+        "006",
+        "1Y",
+        "505"
+      ],
+      "min_score": 544,
+      "min_rank": 53199
+    },
+    {
+      "name": "高分子材料与工程(地方专项计划)",
+      "codes": [
+        "3H"
+      ],
+      "min_score": null,
+      "min_rank": 162337
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

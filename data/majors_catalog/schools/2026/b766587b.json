@@ -1,0 +1,43 @@
+{
+  "name": "长安大学(中外合作)",
+  "provinces": [
+    "重庆"
+  ],
+  "major_count": 4,
+  "majors": [
+    {
+      "name": "交通运输(中外合作办学)",
+      "codes": [
+        "545"
+      ],
+      "min_score": 574,
+      "min_rank": null
+    },
+    {
+      "name": "人工智能(中外合作办学)",
+      "codes": [
+        "513"
+      ],
+      "min_score": 576,
+      "min_rank": null
+    },
+    {
+      "name": "车辆工程(中外合作办学)",
+      "codes": [
+        "544"
+      ],
+      "min_score": 591,
+      "min_rank": null
+    },
+    {
+      "name": "道路桥梁与渡河工程(中外合作办学)",
+      "codes": [
+        "543"
+      ],
+      "min_score": 543,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

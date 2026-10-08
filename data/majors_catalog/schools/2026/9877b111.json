@@ -1,0 +1,73 @@
+{
+  "name": "西安体育学院",
+  "provinces": [
+    "北京",
+    "山东",
+    "山西",
+    "河北",
+    "湖南"
+  ],
+  "major_count": 7,
+  "majors": [
+    {
+      "name": "体育经济与管理",
+      "codes": [
+        "35"
+      ],
+      "min_score": null,
+      "min_rank": 191454
+    },
+    {
+      "name": "公共事业管理",
+      "codes": [
+        "36"
+      ],
+      "min_score": null,
+      "min_rank": 184097
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "02",
+        "33"
+      ],
+      "min_score": 514,
+      "min_rank": 172142
+    },
+    {
+      "name": "康复治疗学",
+      "codes": [
+        "34"
+      ],
+      "min_score": null,
+      "min_rank": 209038
+    },
+    {
+      "name": "新闻学",
+      "codes": [
+        "32"
+      ],
+      "min_score": null,
+      "min_rank": 160151
+    },
+    {
+      "name": "智能体育工程",
+      "codes": [
+        "01",
+        "38"
+      ],
+      "min_score": 519,
+      "min_rank": 183705
+    },
+    {
+      "name": "特殊教育",
+      "codes": [
+        "31"
+      ],
+      "min_score": null,
+      "min_rank": 185531
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

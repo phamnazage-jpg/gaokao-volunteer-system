@@ -1,0 +1,298 @@
+{
+  "name": "安徽中医药大学",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 30,
+  "majors": [
+    {
+      "name": "中医学",
+      "codes": [
+        "001",
+        "06",
+        "506"
+      ],
+      "min_score": 626,
+      "min_rank": 28744
+    },
+    {
+      "name": "中医康复学",
+      "codes": [
+        "08",
+        "09"
+      ],
+      "min_score": 553,
+      "min_rank": 59021
+    },
+    {
+      "name": "中医骨伤科学",
+      "codes": [
+        "002",
+        "08",
+        "09",
+        "501"
+      ],
+      "min_score": 615,
+      "min_rank": 38759
+    },
+    {
+      "name": "中药制药",
+      "codes": [
+        "20"
+      ],
+      "min_score": null,
+      "min_rank": 135392
+    },
+    {
+      "name": "中药学",
+      "codes": [
+        "004",
+        "16"
+      ],
+      "min_score": 561,
+      "min_rank": 101305
+    },
+    {
+      "name": "中西医临床医学",
+      "codes": [
+        "10",
+        "11",
+        "504",
+        "511"
+      ],
+      "min_score": 558,
+      "min_rank": 33921
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "04",
+        "27",
+        "527"
+      ],
+      "min_score": 568,
+      "min_rank": 124822
+    },
+    {
+      "name": "健康与医疗保障",
+      "codes": [
+        "35"
+      ],
+      "min_score": null,
+      "min_rank": 218336
+    },
+    {
+      "name": "公共事业管理",
+      "codes": [
+        "101",
+        "31"
+      ],
+      "min_score": 526,
+      "min_rank": 10227
+    },
+    {
+      "name": "养老服务管理",
+      "codes": [
+        "33"
+      ],
+      "min_score": null,
+      "min_rank": 73344
+    },
+    {
+      "name": "制药工程",
+      "codes": [
+        "17"
+      ],
+      "min_score": null,
+      "min_rank": 116563
+    },
+    {
+      "name": "医学信息工程",
+      "codes": [
+        "22"
+      ],
+      "min_score": null,
+      "min_rank": 131851
+    },
+    {
+      "name": "医学影像技术",
+      "codes": [
+        "503"
+      ],
+      "min_score": 525,
+      "min_rank": 44468
+    },
+    {
+      "name": "医学检验技术",
+      "codes": [
+        "12"
+      ],
+      "min_score": null,
+      "min_rank": 135527
+    },
+    {
+      "name": "医疗保险",
+      "codes": [
+        "32"
+      ],
+      "min_score": null,
+      "min_rank": 109990
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "006",
+        "01",
+        "03",
+        "30"
+      ],
+      "min_score": 583,
+      "min_rank": 73706
+    },
+    {
+      "name": "康复治疗学",
+      "codes": [
+        "10",
+        "13"
+      ],
+      "min_score": 547,
+      "min_rank": 140165
+    },
+    {
+      "name": "护理学",
+      "codes": [
+        "008",
+        "14",
+        "38",
+        "507",
+        "538"
+      ],
+      "min_score": 547,
+      "min_rank": 71013
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "005",
+        "25"
+      ],
+      "min_score": 569,
+      "min_rank": 91210
+    },
+    {
+      "name": "智能医学工程",
+      "codes": [
+        "15",
+        "29",
+        "505"
+      ],
+      "min_score": 559,
+      "min_rank": 48128
+    },
+    {
+      "name": "汉语国际教育",
+      "codes": [
+        "39"
+      ],
+      "min_score": null,
+      "min_rank": 116055
+    },
+    {
+      "name": "生物制药",
+      "codes": [
+        "19"
+      ],
+      "min_score": null,
+      "min_rank": 131564
+    },
+    {
+      "name": "生物医学工程",
+      "codes": [
+        "05",
+        "24",
+        "506"
+      ],
+      "min_score": 559,
+      "min_rank": 47769
+    },
+    {
+      "name": "药学",
+      "codes": [
+        "003",
+        "11",
+        "13",
+        "513"
+      ],
+      "min_score": 577,
+      "min_rank": 80967
+    },
+    {
+      "name": "药物制剂",
+      "codes": [
+        "12",
+        "18"
+      ],
+      "min_score": 555,
+      "min_rank": 136789
+    },
+    {
+      "name": "药物经济与管理",
+      "codes": [
+        "007",
+        "34"
+      ],
+      "min_score": 561,
+      "min_rank": 101048
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "26",
+        "508"
+      ],
+      "min_score": 531,
+      "min_rank": 40791
+    },
+    {
+      "name": "运动康复",
+      "codes": [
+        "41"
+      ],
+      "min_score": null,
+      "min_rank": 85734
+    },
+    {
+      "name": "针灸推拿学",
+      "codes": [
+        "02",
+        "07",
+        "502"
+      ],
+      "min_score": 596,
+      "min_rank": 33935
+    },
+    {
+      "name": "食品质量与安全",
+      "codes": [
+        "21"
+      ],
+      "min_score": null,
+      "min_rank": 122768
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

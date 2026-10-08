@@ -1,0 +1,377 @@
+{
+  "name": "南宁师范大学",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 41,
+  "majors": [
+    {
+      "name": "人力资源管理",
+      "codes": [
+        "9Q"
+      ],
+      "min_score": null,
+      "min_rank": 159986
+    },
+    {
+      "name": "人工智能",
+      "codes": [
+        "010"
+      ],
+      "min_score": 532,
+      "min_rank": 137927
+    },
+    {
+      "name": "供应链管理",
+      "codes": [
+        "AL"
+      ],
+      "min_score": null,
+      "min_rank": 169563
+    },
+    {
+      "name": "公共事业管理",
+      "codes": [
+        "004"
+      ],
+      "min_score": 567,
+      "min_rank": 94604
+    },
+    {
+      "name": "化学(中外合作办学)",
+      "codes": [
+        "011",
+        "AM"
+      ],
+      "min_score": 494,
+      "min_rank": 329444
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "106",
+        "46"
+      ],
+      "min_score": 505,
+      "min_rank": 14901
+    },
+    {
+      "name": "地理科学",
+      "codes": [
+        "04"
+      ],
+      "min_score": 525,
+      "min_rank": null
+    },
+    {
+      "name": "地理科学(师范)",
+      "codes": [
+        "002"
+      ],
+      "min_score": 507,
+      "min_rank": 169265
+    },
+    {
+      "name": "地理科学(师范类)",
+      "codes": [
+        "1N",
+        "51N"
+      ],
+      "min_score": 523,
+      "min_rank": 190538
+    },
+    {
+      "name": "地理科学类",
+      "codes": [
+        "05",
+        "507"
+      ],
+      "min_score": 517,
+      "min_rank": 49816
+    },
+    {
+      "name": "大气科学",
+      "codes": [
+        "51P"
+      ],
+      "min_score": 521,
+      "min_rank": null
+    },
+    {
+      "name": "学前教育(师范类)",
+      "codes": [
+        "101"
+      ],
+      "min_score": 505,
+      "min_rank": 14862
+    },
+    {
+      "name": "小学教育(师范类)",
+      "codes": [
+        "02",
+        "102"
+      ],
+      "min_score": 537,
+      "min_rank": 158071
+    },
+    {
+      "name": "广告学",
+      "codes": [
+        "19V"
+      ],
+      "min_score": 519,
+      "min_rank": null
+    },
+    {
+      "name": "应用化学(中外合作办学)",
+      "codes": [
+        "012",
+        "07",
+        "AN"
+      ],
+      "min_score": 494,
+      "min_rank": 351551
+    },
+    {
+      "name": "应用心理学",
+      "codes": [
+        "003",
+        "501"
+      ],
+      "min_score": 571,
+      "min_rank": 61620
+    },
+    {
+      "name": "应用统计学",
+      "codes": [
+        "63"
+      ],
+      "min_score": null,
+      "min_rank": 193975
+    },
+    {
+      "name": "思想政治教育",
+      "codes": [
+        "02"
+      ],
+      "min_score": 575,
+      "min_rank": null
+    },
+    {
+      "name": "思想政治教育(师范类)",
+      "codes": [
+        "109",
+        "51"
+      ],
+      "min_score": 544,
+      "min_rank": 7057
+    },
+    {
+      "name": "数学与应用数学",
+      "codes": [
+        "03"
+      ],
+      "min_score": 544,
+      "min_rank": null
+    },
+    {
+      "name": "数学与应用数学(师范类)",
+      "codes": [
+        "562",
+        "62"
+      ],
+      "min_score": 529,
+      "min_rank": 198925
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "31",
+        "505"
+      ],
+      "min_score": 523,
+      "min_rank": 45733
+    },
+    {
+      "name": "文化产业管理",
+      "codes": [
+        "9R"
+      ],
+      "min_score": null,
+      "min_rank": 178982
+    },
+    {
+      "name": "旅游管理",
+      "codes": [
+        "105",
+        "50"
+      ],
+      "min_score": 496,
+      "min_rank": 17473
+    },
+    {
+      "name": "汉语国际教育",
+      "codes": [
+        "102"
+      ],
+      "min_score": 525,
+      "min_rank": 10296
+    },
+    {
+      "name": "汉语言文学(师范类)",
+      "codes": [
+        "108",
+        "74"
+      ],
+      "min_score": 556,
+      "min_rank": 5341
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "001",
+        "01",
+        "106"
+      ],
+      "min_score": 586,
+      "min_rank": 70571
+    },
+    {
+      "name": "泰语",
+      "codes": [
+        "107"
+      ],
+      "min_score": 488,
+      "min_rank": 20065
+    },
+    {
+      "name": "测绘工程",
+      "codes": [
+        "59C"
+      ],
+      "min_score": 501,
+      "min_rank": null
+    },
+    {
+      "name": "物流工程",
+      "codes": [
+        "503",
+        "87"
+      ],
+      "min_score": 505,
+      "min_rank": 57897
+    },
+    {
+      "name": "物流管理",
+      "codes": [
+        "009",
+        "502"
+      ],
+      "min_score": 564,
+      "min_rank": 59406
+    },
+    {
+      "name": "物理学(师范类)",
+      "codes": [
+        "506",
+        "583"
+      ],
+      "min_score": 535,
+      "min_rank": 38703
+    },
+    {
+      "name": "环境工程",
+      "codes": [
+        "59W"
+      ],
+      "min_score": 500,
+      "min_rank": null
+    },
+    {
+      "name": "生物科学(中外合作办学)",
+      "codes": [
+        "08",
+        "AP"
+      ],
+      "min_score": 488,
+      "min_rank": 341481
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "008"
+      ],
+      "min_score": 551,
+      "min_rank": 113884
+    },
+    {
+      "name": "英语(师范)",
+      "codes": [
+        "007"
+      ],
+      "min_score": 574,
+      "min_rank": 85742
+    },
+    {
+      "name": "英语(师范类)",
+      "codes": [
+        "103",
+        "172",
+        "72"
+      ],
+      "min_score": 537,
+      "min_rank": 8139
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "33",
+        "533"
+      ],
+      "min_score": 542,
+      "min_rank": 156443
+    },
+    {
+      "name": "越南语",
+      "codes": [
+        "104"
+      ],
+      "min_score": 485,
+      "min_rank": 20867
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "29",
+        "504"
+      ],
+      "min_score": 535,
+      "min_rank": 38756
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "05"
+      ],
+      "min_score": 563,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,274 @@
+{
+  "name": "赣南科技学院",
+  "provinces": [
+    "北京",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 27,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "012"
+      ],
+      "min_score": 543,
+      "min_rank": 124186
+    },
+    {
+      "name": "会计学",
+      "codes": [
+        "015",
+        "04",
+        "44"
+      ],
+      "min_score": 576,
+      "min_rank": 82165
+    },
+    {
+      "name": "冶金工程",
+      "codes": [
+        "005",
+        "06",
+        "505"
+      ],
+      "min_score": 531,
+      "min_rank": 81256
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "01",
+        "016",
+        "102",
+        "145"
+      ],
+      "min_score": 568,
+      "min_rank": 19391
+    },
+    {
+      "name": "土木工程",
+      "codes": [
+        "008",
+        "23"
+      ],
+      "min_score": 530,
+      "min_rank": 141062
+    },
+    {
+      "name": "工商管理",
+      "codes": [
+        "014",
+        "101",
+        "43"
+      ],
+      "min_score": 565,
+      "min_rank": 18455
+    },
+    {
+      "name": "工程造价",
+      "codes": [
+        "007",
+        "501",
+        "522"
+      ],
+      "min_score": 533,
+      "min_rank": 72432
+    },
+    {
+      "name": "数字经济",
+      "codes": [
+        "017"
+      ],
+      "min_score": 536,
+      "min_rank": 132709
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "011"
+      ],
+      "min_score": 541,
+      "min_rank": 126646
+    },
+    {
+      "name": "新能源材料与器件",
+      "codes": [
+        "07",
+        "514"
+      ],
+      "min_score": 532,
+      "min_rank": null
+    },
+    {
+      "name": "机器人工程",
+      "codes": [
+        "03",
+        "10"
+      ],
+      "min_score": 538,
+      "min_rank": 201091
+    },
+    {
+      "name": "机械电子工程",
+      "codes": [
+        "002",
+        "04",
+        "05",
+        "504",
+        "506"
+      ],
+      "min_score": 543,
+      "min_rank": 47096
+    },
+    {
+      "name": "材料成型及控制工程",
+      "codes": [
+        "502"
+      ],
+      "min_score": 494,
+      "min_rank": 65512
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "02",
+        "A6"
+      ],
+      "min_score": 553,
+      "min_rank": 116076
+    },
+    {
+      "name": "测绘工程",
+      "codes": [
+        "006",
+        "13",
+        "507"
+      ],
+      "min_score": 534,
+      "min_rank": 85053
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "34"
+      ],
+      "min_score": null,
+      "min_rank": 229434
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "009",
+        "31"
+      ],
+      "min_score": 545,
+      "min_rank": 121920
+    },
+    {
+      "name": "电子商务",
+      "codes": [
+        "013",
+        "103",
+        "142"
+      ],
+      "min_score": 565,
+      "min_rank": 19696
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "001",
+        "08"
+      ],
+      "min_score": 556,
+      "min_rank": 110489
+    },
+    {
+      "name": "矿物加工工程",
+      "codes": [
+        "14"
+      ],
+      "min_score": 509,
+      "min_rank": null
+    },
+    {
+      "name": "网络空间安全",
+      "codes": [
+        "12"
+      ],
+      "min_score": 540,
+      "min_rank": null
+    },
+    {
+      "name": "自动化",
+      "codes": [
+        "003",
+        "05",
+        "505"
+      ],
+      "min_score": 551,
+      "min_rank": 113704
+    },
+    {
+      "name": "英语",
+      "codes": [
+        "021",
+        "1A7"
+      ],
+      "min_score": 567,
+      "min_rank": 94592
+    },
+    {
+      "name": "葡萄牙语",
+      "codes": [
+        "03"
+      ],
+      "min_score": 532,
+      "min_rank": null
+    },
+    {
+      "name": "计算机科学与技术",
+      "codes": [
+        "010",
+        "11",
+        "503",
+        "532"
+      ],
+      "min_score": 548,
+      "min_rank": 41898
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "09"
+      ],
+      "min_score": 537,
+      "min_rank": null
+    },
+    {
+      "name": "采矿工程",
+      "codes": [
+        "004",
+        "504"
+      ],
+      "min_score": 524,
+      "min_rank": 83488
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "海南警察学院",
+  "provinces": [
+    "广东",
+    "浙江",
+    "海南",
+    "湖南",
+    "福建"
+  ],
+  "major_count": 3,
+  "majors": [
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "002"
+      ],
+      "min_score": 535,
+      "min_rank": 134153
+    },
+    {
+      "name": "无人驾驶航空器系统工程",
+      "codes": [
+        "003"
+      ],
+      "min_score": 553,
+      "min_rank": 111187
+    },
+    {
+      "name": "法学",
+      "codes": [
+        "001"
+      ],
+      "min_score": 591,
+      "min_rank": 64773
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

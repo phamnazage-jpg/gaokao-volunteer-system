@@ -1,0 +1,225 @@
+{
+  "name": "厦门工学院",
+  "provinces": [
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "江苏",
+    "河北",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "福建",
+    "贵州",
+    "重庆",
+    "黑龙江"
+  ],
+  "major_count": 22,
+  "majors": [
+    {
+      "name": "人工智能",
+      "codes": [
+        "001"
+      ],
+      "min_score": 508,
+      "min_rank": 167987
+    },
+    {
+      "name": "信息管理与信息系统",
+      "codes": [
+        "20",
+        "504"
+      ],
+      "min_score": 461,
+      "min_rank": 124108
+    },
+    {
+      "name": "商务英语",
+      "codes": [
+        "03",
+        "09"
+      ],
+      "min_score": 493,
+      "min_rank": null
+    },
+    {
+      "name": "国际经济与贸易",
+      "codes": [
+        "01",
+        "07",
+        "113"
+      ],
+      "min_score": 492,
+      "min_rank": null
+    },
+    {
+      "name": "工程造价",
+      "codes": [
+        "502"
+      ],
+      "min_score": 412,
+      "min_rank": 141418
+    },
+    {
+      "name": "市场营销",
+      "codes": [
+        "05",
+        "101",
+        "21"
+      ],
+      "min_score": 489,
+      "min_rank": 34431
+    },
+    {
+      "name": "建筑学",
+      "codes": [
+        "503"
+      ],
+      "min_score": 426,
+      "min_rank": 128466
+    },
+    {
+      "name": "数据科学与大数据技术",
+      "codes": [
+        "17",
+        "508",
+        "529"
+      ],
+      "min_score": 470,
+      "min_rank": 128630
+    },
+    {
+      "name": "数据科学与大数据技术(中外合作办学)",
+      "codes": [
+        "003",
+        "23",
+        "33",
+        "511"
+      ],
+      "min_score": 494,
+      "min_rank": 156423
+    },
+    {
+      "name": "新能源材料与器件",
+      "codes": [
+        "12"
+      ],
+      "min_score": 481,
+      "min_rank": null
+    },
+    {
+      "name": "智能制造工程",
+      "codes": [
+        "11",
+        "502"
+      ],
+      "min_score": 472,
+      "min_rank": null
+    },
+    {
+      "name": "机械工程",
+      "codes": [
+        "10",
+        "506"
+      ],
+      "min_score": 472,
+      "min_rank": 126098
+    },
+    {
+      "name": "汉语言文学",
+      "codes": [
+        "02",
+        "08",
+        "102",
+        "119",
+        "505"
+      ],
+      "min_score": 507,
+      "min_rank": 33021
+    },
+    {
+      "name": "物联网工程",
+      "codes": [
+        "509"
+      ],
+      "min_score": 418,
+      "min_rank": 135743
+    },
+    {
+      "name": "电子信息工程",
+      "codes": [
+        "14",
+        "507"
+      ],
+      "min_score": 521,
+      "min_rank": 46806
+    },
+    {
+      "name": "电气工程及其自动化",
+      "codes": [
+        "13",
+        "505"
+      ],
+      "min_score": 478,
+      "min_rank": null
+    },
+    {
+      "name": "网络与新媒体",
+      "codes": [
+        "04"
+      ],
+      "min_score": 491,
+      "min_rank": null
+    },
+    {
+      "name": "财务管理",
+      "codes": [
+        "06",
+        "501"
+      ],
+      "min_score": 498,
+      "min_rank": 125792
+    },
+    {
+      "name": "软件工程",
+      "codes": [
+        "16",
+        "510"
+      ],
+      "min_score": 473,
+      "min_rank": 122489
+    },
+    {
+      "name": "软件工程(中外合作办学)",
+      "codes": [
+        "22",
+        "32",
+        "512"
+      ],
+      "min_score": 452,
+      "min_rank": 145940
+    },
+    {
+      "name": "通信工程",
+      "codes": [
+        "15",
+        "507"
+      ],
+      "min_score": 467,
+      "min_rank": null
+    },
+    {
+      "name": "风景园林",
+      "codes": [
+        "19"
+      ],
+      "min_score": 444,
+      "min_rank": null
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

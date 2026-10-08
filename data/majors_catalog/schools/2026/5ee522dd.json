@@ -1,0 +1,22 @@
+{
+  "name": "星海音乐学院",
+  "provinces": [
+    "山东",
+    "广东",
+    "浙江"
+  ],
+  "major_count": 1,
+  "majors": [
+    {
+      "name": "艺术管理",
+      "codes": [
+        "057",
+        "M5"
+      ],
+      "min_score": 573,
+      "min_rank": 87030
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}

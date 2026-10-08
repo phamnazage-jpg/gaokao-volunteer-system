@@ -1,0 +1,91 @@
+{
+  "name": "上海旅游高等专科学校",
+  "provinces": [
+    "浙江"
+  ],
+  "major_count": 10,
+  "majors": [
+    {
+      "name": "中西面点工艺",
+      "codes": [
+        "509"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "会展策划与管理",
+      "codes": [
+        "506"
+      ],
+      "min_score": 494,
+      "min_rank": 184774
+    },
+    {
+      "name": "全媒体广告策划与营销",
+      "codes": [
+        "512"
+      ],
+      "min_score": 498,
+      "min_rank": 180266
+    },
+    {
+      "name": "大数据与会计",
+      "codes": [
+        "502"
+      ],
+      "min_score": 509,
+      "min_rank": 166715
+    },
+    {
+      "name": "大数据与财务管理",
+      "codes": [
+        "501"
+      ],
+      "min_score": 514,
+      "min_rank": 160892
+    },
+    {
+      "name": "应用西班牙语",
+      "codes": [
+        "515"
+      ],
+      "min_score": 518,
+      "min_rank": 155998
+    },
+    {
+      "name": "文化创意与策划",
+      "codes": [
+        "511"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "旅游英语",
+      "codes": [
+        "513"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "烹饪工艺与营养",
+      "codes": [
+        "508"
+      ],
+      "min_score": 494,
+      "min_rank": null
+    },
+    {
+      "name": "西式烹饪工艺",
+      "codes": [
+        "510"
+      ],
+      "min_score": 500,
+      "min_rank": 177695
+    }
+  ],
+  "source": "data/enrollment/ (official投档数据反推)",
+  "last_verified_at": "2026-09-29"
+}
