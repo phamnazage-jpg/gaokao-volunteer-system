@@ -1,6 +1,6 @@
 {
   "year": 2024,
-  "version": "2024.4",
+  "version": "2024.5",
   "coverage_mode": "official_full",
   "source": "教育部普通高等学校本科专业目录（2023年整理，2024版）",
   "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
@@ -3570,7 +3570,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养机械设计制造与自动化领域的工程技术人才",
+      "core_courses": [
+        "机械设计",
+        "机械制造",
+        "控制工程",
+        "机电一体化",
+        "CAD/CAM"
+      ],
+      "employment": [
+        "机械工程师",
+        "产品设计",
+        "制造工艺",
+        "自动化集成"
+      ]
     },
     {
       "code": "080203",
@@ -3583,7 +3597,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养材料成型与模具设计的技术人才",
+      "core_courses": [
+        "材料成型原理",
+        "模具设计",
+        "铸造工艺",
+        "焊接技术",
+        "3D打印"
+      ],
+      "employment": [
+        "模具工程师",
+        "铸造工艺",
+        "焊接工程师",
+        "3D打印研发"
+      ]
     },
     {
       "code": "080204",
@@ -3596,7 +3624,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养机械电子工程与智能制造的技术人才",
+      "core_courses": [
+        "机械设计",
+        "电子技术",
+        "控制工程",
+        "机器人",
+        "智能制造"
+      ],
+      "employment": [
+        "机电工程师",
+        "智能制造",
+        "机器人集成",
+        "自动化产线"
+      ]
     },
     {
       "code": "080205",
@@ -3609,7 +3651,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养工业设计与产品创新的设计人才",
+      "core_courses": [
+        "设计素描",
+        "产品设计",
+        "人机工程",
+        "设计心理学",
+        "3D建模"
+      ],
+      "employment": [
+        "工业设计师",
+        "产品经理",
+        "用户体验",
+        "品牌设计"
+      ]
     },
     {
       "code": "080206",
@@ -3622,7 +3678,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养过程装备与控制的技术人才",
+      "core_courses": [
+        "化工机械",
+        "过程控制",
+        "压力容器",
+        "流体机械",
+        "安全工程"
+      ],
+      "employment": [
+        "过程装备工程师",
+        "压力容器设计",
+        "化工设备",
+        "安全工程"
+      ]
     },
     {
       "code": "080207",
@@ -3635,7 +3705,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养车辆工程与智能汽车技术的人才",
+      "core_courses": [
+        "汽车构造",
+        "汽车理论",
+        "车身设计",
+        "新能源汽车",
+        "自动驾驶"
+      ],
+      "employment": [
+        "汽车工程师",
+        "新能源研发",
+        "自动驾驶",
+        "车辆测试"
+      ]
     },
     {
       "code": "080208",
@@ -3648,7 +3732,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养汽车服务工程与后市场管理的人才",
+      "core_courses": [
+        "汽车检测",
+        "汽车营销",
+        "汽车保险",
+        "汽车电子",
+        "服务管理"
+      ],
+      "employment": [
+        "汽车服务",
+        "4S店管理",
+        "汽车保险",
+        "汽车电商"
+      ]
     },
     {
       "code": "080209T",
@@ -3884,7 +3982,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养材料物理与化学研究能力的人才",
+      "core_courses": [
+        "材料物理",
+        "材料化学",
+        "固体物理",
+        "材料分析",
+        "纳米材料"
+      ],
+      "employment": [
+        "材料研发",
+        "半导体材料",
+        "新能源材料",
+        "质量检测"
+      ]
     },
     {
       "code": "080403",
@@ -3897,7 +4009,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养材料化学与功能材料研发的人才",
+      "core_courses": [
+        "材料化学",
+        "高分子化学",
+        "无机材料",
+        "复合材料",
+        "材料表征"
+      ],
+      "employment": [
+        "化学材料研发",
+        "高分子材料",
+        "涂料研发",
+        "电池材料"
+      ]
     },
     {
       "code": "080404",
@@ -3910,7 +4036,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养冶金工程与金属材料的技术人才",
+      "core_courses": [
+        "冶金原理",
+        "金属学",
+        "炼钢",
+        "炼铁",
+        "金属材料"
+      ],
+      "employment": [
+        "冶金工程师",
+        "金属材料研发",
+        "钢铁企业",
+        "质量检测"
+      ]
     },
     {
       "code": "080405",
@@ -3923,7 +4063,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养金属材料工程与热处理的技术人才",
+      "core_courses": [
+        "金属材料",
+        "热处理",
+        "材料力学",
+        "腐蚀防护",
+        "表面工程"
+      ],
+      "employment": [
+        "金属材料工程师",
+        "热处理",
+        "表面处理",
+        "质量检测"
+      ]
     },
     {
       "code": "080406",
@@ -3936,7 +4090,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养无机非金属材料的技术人才",
+      "core_courses": [
+        "无机材料",
+        "陶瓷材料",
+        "玻璃材料",
+        "水泥工艺",
+        "材料分析"
+      ],
+      "employment": [
+        "陶瓷工程师",
+        "玻璃研发",
+        "建材企业",
+        "新能源材料"
+      ]
     },
     {
       "code": "080407",
@@ -3949,7 +4117,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养高分子材料与工程的技术人才",
+      "core_courses": [
+        "高分子化学",
+        "高分子物理",
+        "塑料加工",
+        "橡胶工艺",
+        "复合材料"
+      ],
+      "employment": [
+        "高分子研发",
+        "塑料工程师",
+        "橡胶工艺",
+        "新材料"
+      ]
     },
     {
       "code": "080408",
@@ -3962,7 +4144,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养复合材料与工程的技术人才",
+      "core_courses": [
+        "复合材料",
+        "材料力学",
+        "树脂基复合材料",
+        "金属基复合材料",
+        "制备工艺"
+      ],
+      "employment": [
+        "复合材料研发",
+        "航空航天材料",
+        "汽车轻量化",
+        "风电叶片"
+      ]
     },
     {
       "code": "080409T",
