@@ -1,6 +1,6 @@
 {
   "year": 2024,
-  "version": "2024.9",
+  "version": "2024.10",
   "coverage_mode": "official_full",
   "source": "教育部普通高等学校本科专业目录（2023年整理，2024版）",
   "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
@@ -17,7 +17,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养哲学理论思维与批判性思维能力的人才",
+      "core_courses": [
+        "中国哲学",
+        "西方哲学",
+        "马克思主义哲学",
+        "逻辑学",
+        "伦理学"
+      ],
+      "employment": [
+        "教育科研",
+        "公务员",
+        "文化传媒",
+        "企业管理"
+      ]
     },
     {
       "code": "010102",
@@ -30,7 +44,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养逻辑学与分析哲学能力的专业人才",
+      "core_courses": [
+        "数理逻辑",
+        "哲学逻辑",
+        "语言哲学",
+        "认知科学",
+        "人工智能逻辑"
+      ],
+      "employment": [
+        "教育科研",
+        "AI逻辑",
+        "法律逻辑",
+        "公务员"
+      ]
     },
     {
       "code": "010103K",
@@ -123,7 +151,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养国民经济管理与政策分析能力的人才",
+      "core_courses": [
+        "国民经济管理",
+        "宏观经济",
+        "区域经济",
+        "产业经济",
+        "经济政策"
+      ],
+      "employment": [
+        "经济管理",
+        "政策研究",
+        "发改委",
+        "咨询公司"
+      ]
     },
     {
       "code": "020104T",
@@ -136,7 +178,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养资源与环境经济分析能力的人才",
+      "core_courses": [
+        "资源经济学",
+        "环境经济学",
+        "生态经济",
+        "能源经济",
+        "可持续发展"
+      ],
+      "employment": [
+        "环保经济",
+        "能源经济",
+        "政策研究",
+        "咨询"
+      ]
     },
     {
       "code": "020105T",
@@ -149,7 +205,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养商务经济分析与管理能力的人才",
+      "core_courses": [
+        "商务经济学",
+        "商业分析",
+        "电子商务",
+        "国际贸易",
+        "商业策划"
+      ],
+      "employment": [
+        "商务分析",
+        "企业管理",
+        "咨询",
+        "电商"
+      ]
     },
     {
       "code": "020106T",
@@ -162,7 +232,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养能源经济与管理能力的人才",
+      "core_courses": [
+        "能源经济学",
+        "能源政策",
+        "电力经济",
+        "碳交易",
+        "可再生能源"
+      ],
+      "employment": [
+        "能源企业",
+        "电力经济",
+        "碳交易",
+        "政策研究"
+      ]
     },
     {
       "code": "020107T",
@@ -492,7 +576,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养知识产权保护与管理能力的人才",
+      "core_courses": [
+        "知识产权法",
+        "专利法",
+        "商标法",
+        "著作权法",
+        "知识产权管理"
+      ],
+      "employment": [
+        "知识产权律师",
+        "专利代理",
+        "企业IP",
+        "法院"
+      ]
     },
     {
       "code": "030103T",
@@ -505,7 +603,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养监狱学与矫正管理能力的人才",
+      "core_courses": [
+        "监狱学",
+        "犯罪学",
+        "矫正教育",
+        "刑法",
+        "刑事执行"
+      ],
+      "employment": [
+        "监狱管理",
+        "司法矫正",
+        "公安",
+        "公务员"
+      ]
     },
     {
       "code": "030104T",
@@ -572,7 +684,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养外交学与国际事务能力的专业人才",
+      "core_courses": [
+        "外交学",
+        "国际关系",
+        "外交实务",
+        "国际法",
+        "外交礼仪"
+      ],
+      "employment": [
+        "外交官",
+        "国际组织",
+        "公务员",
+        "智库研究"
+      ]
     },
     {
       "code": "030203",
@@ -652,7 +778,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养社会工作与社会服务能力的人才",
+      "core_courses": [
+        "社会工作",
+        "个案工作",
+        "小组工作",
+        "社区工作",
+        "社会福利"
+      ],
+      "employment": [
+        "社工机构",
+        "民政部门",
+        "NGO",
+        "社区服务"
+      ]
     },
     {
       "code": "030303T",
@@ -757,7 +897,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养公安学与侦查学的专业人才",
+      "core_courses": [
+        "侦查学",
+        "犯罪学",
+        "公安学",
+        "刑事技术",
+        "治安管理"
+      ],
+      "employment": [
+        "公安民警",
+        "侦查员",
+        "治安管理",
+        "安全保卫"
+      ]
     },
     {
       "code": "030502",
@@ -770,7 +924,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养边防管理与边境安全能力的人才",
+      "core_courses": [
+        "边防管理",
+        "边境安全",
+        "移民管理",
+        "国际法",
+        "边境地理"
+      ],
+      "employment": [
+        "边防武警",
+        "移民管理",
+        "海关",
+        "公安"
+      ]
     },
     {
       "code": "030503",
@@ -809,7 +977,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "国家控制布点",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养公安情报学与情报分析能力的人才",
+      "core_courses": [
+        "情报学",
+        "公安情报",
+        "情报分析",
+        "网络安全",
+        "数据挖掘"
+      ],
+      "employment": [
+        "公安情报",
+        "网络安全",
+        "情报分析",
+        "安全咨询"
+      ]
     },
     {
       "code": "030602K",
@@ -822,7 +1004,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "国家控制布点",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养治安学与社会治安管理能力的人才",
+      "core_courses": [
+        "治安学",
+        "治安管理",
+        "社区警务",
+        "应急管理",
+        "安全防范"
+      ],
+      "employment": [
+        "治安民警",
+        "社区警务",
+        "安保管理",
+        "应急管理"
+      ]
     },
     {
       "code": "030603K",
@@ -835,7 +1031,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "国家控制布点",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养边防管理与出入境管理能力的人才",
+      "core_courses": [
+        "边防管理",
+        "出入境管理",
+        "国际法",
+        "边境安全",
+        "外语"
+      ],
+      "employment": [
+        "边防检查",
+        "出入境管理",
+        "海关",
+        "移民局"
+      ]
     },
     {
       "code": "040101",
@@ -956,7 +1166,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养艺术教育与美育能力的专业人才",
+      "core_courses": [
+        "艺术教育",
+        "美术教育",
+        "音乐教育",
+        "美学",
+        "教育心理学"
+      ],
+      "employment": [
+        "艺术教师",
+        "美育教育",
+        "培训",
+        "文化机构"
+      ]
     },
     {
       "code": "040106",
@@ -969,7 +1193,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养教育康复与特殊教育能力的人才",
+      "core_courses": [
+        "教育康复",
+        "言语治疗",
+        "感统训练",
+        "特殊教育",
+        "康复医学"
+      ],
+      "employment": [
+        "康复训练",
+        "特教机构",
+        "医院康复",
+        "教育管理"
+      ]
     },
     {
       "code": "040107",
@@ -1140,7 +1378,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "国家控制布点",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养武术与民族传统体育能力的人才",
+      "core_courses": [
+        "武术理论",
+        "传统体育",
+        "运动训练",
+        "体育养生",
+        "武术文化"
+      ],
+      "employment": [
+        "武术教练",
+        "体育教师",
+        "武术表演",
+        "健身指导"
+      ]
     },
     {
       "code": "040205",
@@ -1514,7 +1766,22 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养阿拉伯语语言与跨文化交际能力的人才",
+      "core_courses": [
+        "阿语精读",
+        "阿语写作",
+        "阿拉伯文学",
+        "翻译",
+        "阿语口语"
+      ],
+      "employment": [
+        "翻译",
+        "外贸",
+        "外交",
+        "能源企业",
+        "阿语教师"
+      ]
     },
     {
       "code": "050207",
@@ -1555,7 +1822,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养波斯语语言与跨文化交际能力的人才",
+      "core_courses": [
+        "波斯语精读",
+        "波斯语写作",
+        "伊朗文学",
+        "翻译",
+        "波斯语口语"
+      ],
+      "employment": [
+        "翻译",
+        "外贸",
+        "外交",
+        "文化交流"
+      ]
     },
     {
       "code": "050209",
@@ -1596,7 +1877,22 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养葡萄牙语语言与跨文化交际能力的人才",
+      "core_courses": [
+        "葡语精读",
+        "葡语写作",
+        "巴西文学",
+        "翻译",
+        "葡语口语"
+      ],
+      "employment": [
+        "翻译",
+        "外贸",
+        "葡企",
+        "外交",
+        "葡语教师"
+      ]
     },
     {
       "code": "050211",
@@ -1609,7 +1905,22 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养意大利语语言与跨文化交际能力的人才",
+      "core_courses": [
+        "意语精读",
+        "意语写作",
+        "意大利文学",
+        "翻译",
+        "意语口语"
+      ],
+      "employment": [
+        "翻译",
+        "外贸",
+        "意企",
+        "外交",
+        "意语教师"
+      ]
     },
     {
       "code": "050212",

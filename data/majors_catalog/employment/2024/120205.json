@@ -1,0 +1,68 @@
+{
+  "major_name": "国际商务",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.89,
+    "avg_salary": 9500,
+    "salary_p25": 6200,
+    "salary_p50": 8500,
+    "salary_p75": 12500,
+    "salary_p90": 18000,
+    "job_match_rate": 0.7,
+    "satisfaction": 3.6,
+    "unemployment_rate": 0.045,
+    "further_study_rate": 0.15
+  },
+  "top_industries": [
+    {
+      "industry": "外贸",
+      "ratio": 0.32
+    },
+    {
+      "industry": "跨国企业",
+      "ratio": 0.22
+    },
+    {
+      "industry": "金融",
+      "ratio": 0.12
+    }
+  ],
+  "top_employers": [
+    "华为",
+    "宝洁",
+    "联合利华",
+    "阿里国际",
+    "四大会计"
+  ],
+  "top_cities": [
+    {
+      "city": "上海",
+      "ratio": 0.22
+    },
+    {
+      "city": "北京",
+      "ratio": 0.18
+    },
+    {
+      "city": "深圳",
+      "ratio": 0.12
+    },
+    {
+      "city": "广州",
+      "ratio": 0.1
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "国际商务经理",
+      "avg_salary": 12000,
+      "growth": "专员→经理→总监"
+    },
+    {
+      "title": "海外市场",
+      "avg_salary": 11000,
+      "growth": "市场→经理→区域总监"
+    }
+  ]
+}

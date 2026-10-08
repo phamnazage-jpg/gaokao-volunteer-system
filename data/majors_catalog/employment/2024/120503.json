@@ -1,0 +1,64 @@
+{
+  "major_name": "信息资源管理",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.88,
+    "avg_salary": 8500,
+    "salary_p25": 5800,
+    "salary_p50": 7500,
+    "salary_p75": 11500,
+    "salary_p90": 16500,
+    "job_match_rate": 0.68,
+    "satisfaction": 3.6,
+    "unemployment_rate": 0.045,
+    "further_study_rate": 0.22
+  },
+  "top_industries": [
+    {
+      "industry": "信息管理",
+      "ratio": 0.32
+    },
+    {
+      "industry": "图书馆",
+      "ratio": 0.18
+    },
+    {
+      "industry": "互联网",
+      "ratio": 0.15
+    }
+  ],
+  "top_employers": [
+    "国家图书馆",
+    "华为",
+    "腾讯",
+    "各地图书馆",
+    "档案馆"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.2
+    },
+    {
+      "city": "上海",
+      "ratio": 0.14
+    },
+    {
+      "city": "深圳",
+      "ratio": 0.1
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "信息管理师",
+      "avg_salary": 9500,
+      "growth": "信息员→经理→总监"
+    },
+    {
+      "title": "数据治理",
+      "avg_salary": 11000,
+      "growth": "治理员→专家→架构师"
+    }
+  ]
+}

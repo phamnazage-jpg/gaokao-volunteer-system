@@ -1,0 +1,64 @@
+{
+  "major_name": "图书馆学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.86,
+    "avg_salary": 7500,
+    "salary_p25": 5000,
+    "salary_p50": 6500,
+    "salary_p75": 10000,
+    "salary_p90": 14500,
+    "job_match_rate": 0.72,
+    "satisfaction": 3.5,
+    "unemployment_rate": 0.055,
+    "further_study_rate": 0.22
+  },
+  "top_industries": [
+    {
+      "industry": "图书馆/档案",
+      "ratio": 0.45
+    },
+    {
+      "industry": "教育",
+      "ratio": 0.18
+    },
+    {
+      "industry": "信息管理",
+      "ratio": 0.12
+    }
+  ],
+  "top_employers": [
+    "国家图书馆",
+    "各地图书馆",
+    "高校图书馆",
+    "档案馆",
+    "数据库公司"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.2
+    },
+    {
+      "city": "上海",
+      "ratio": 0.12
+    },
+    {
+      "city": "南京",
+      "ratio": 0.08
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "图书馆员",
+      "avg_salary": 7500,
+      "growth": "助理→馆员→副研究馆员"
+    },
+    {
+      "title": "信息管理",
+      "avg_salary": 9000,
+      "growth": "信息员→主管→经理"
+    }
+  ]
+}
