@@ -1,0 +1,101 @@
+{
+  "major_name": "数控技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 11,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "四川工程职业技术大学",
+          "min_score": 519,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙江机电职业技术大学",
+          "min_score": 543,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江机电职业技术大学",
+          "min_score": 548,
+          "min_rank": 118266,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "浙江工业职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "503",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "台州职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "502",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "浙江同济科技职业学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "519",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "苏州工业职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "501",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "长沙航空职业技术学院",
+          "min_score": 496,
+          "min_rank": 181479,
+          "major_code": "513",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "桂林理工大学",
+          "min_score": 495,
+          "min_rank": 182913,
+          "major_code": "508",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "四川航天职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "501",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "四川工程职业技术大学",
+          "min_score": 500,
+          "min_rank": null,
+          "major_code": "5A1",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

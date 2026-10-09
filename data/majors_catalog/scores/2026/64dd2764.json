@@ -1,0 +1,127 @@
+{
+  "major_name": "眼视光技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 14,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "天津职业大学",
+          "min_score": 534,
+          "min_rank": null,
+          "major_code": "45",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "天津职业大学",
+          "min_score": 551,
+          "min_rank": null,
+          "major_code": "01",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江工贸职业技术学院",
+          "min_score": 508,
+          "min_rank": 168539,
+          "major_code": "516",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "天津职业大学",
+          "min_score": 540,
+          "min_rank": 128075,
+          "major_code": "520",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "镇江市高等专科学校",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "506",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江苏护理职业学院",
+          "min_score": 496,
+          "min_rank": 182501,
+          "major_code": "513",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "安徽第二医学院",
+          "min_score": 507,
+          "min_rank": 168599,
+          "major_code": "501",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "抚州医药学院",
+          "min_score": 497,
+          "min_rank": 181430,
+          "major_code": "510",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "海南卫生健康职业学院",
+          "min_score": 494,
+          "min_rank": 183744,
+          "major_code": "512",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵阳康养职业大学",
+          "min_score": 465,
+          "min_rank": 90749,
+          "major_code": "504",
+          "batch": "本科批"
+        },
+        {
+          "school": "天津职业大学",
+          "min_score": 475,
+          "min_rank": 81761,
+          "major_code": "503",
+          "batch": "本科批"
+        },
+        {
+          "school": "天津职业大学",
+          "min_score": 486,
+          "min_rank": 20726,
+          "major_code": "101",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "天津职业大学",
+          "min_score": 487,
+          "min_rank": null,
+          "major_code": "501",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "天津职业大学",
+          "min_score": 499,
+          "min_rank": null,
+          "major_code": "100",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

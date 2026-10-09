@@ -1,0 +1,118 @@
+{
+  "major_name": "制药工程技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 12,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "深圳职业技术大学",
+          "min_score": null,
+          "min_rank": 96476,
+          "major_code": "BP",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "淄博职业技术大学",
+          "min_score": null,
+          "min_rank": 242527,
+          "major_code": "A5",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "金华职业技术大学",
+          "min_score": 518,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "深圳职业技术大学",
+          "min_score": 554,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙江药科职业大学",
+          "min_score": 522,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "金华职业技术大学",
+          "min_score": 538,
+          "min_rank": 131161,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "浙江药科职业大学",
+          "min_score": 531,
+          "min_rank": 139551,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "金华职业技术大学",
+          "min_score": 467,
+          "min_rank": 88601,
+          "major_code": "508",
+          "batch": "本科批"
+        },
+        {
+          "school": "深圳职业技术大学",
+          "min_score": 541,
+          "min_rank": 35324,
+          "major_code": "509",
+          "batch": "本科批"
+        },
+        {
+          "school": "铜仁职业技术大学",
+          "min_score": 448,
+          "min_rank": 106755,
+          "major_code": "504",
+          "batch": "本科批"
+        },
+        {
+          "school": "浙江药科职业大学",
+          "min_score": 482,
+          "min_rank": 75619,
+          "major_code": "502",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "深圳职业技术大学",
+          "min_score": 548,
+          "min_rank": null,
+          "major_code": "5BP",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

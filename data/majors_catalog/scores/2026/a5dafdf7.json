@@ -1,0 +1,127 @@
+{
+  "major_name": "影视技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 14,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "海口经济学院",
+          "min_score": null,
+          "min_rank": 315494,
+          "major_code": "BK",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青岛电影学院",
+          "min_score": null,
+          "min_rank": 335788,
+          "major_code": "A4",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "四川电影电视学院",
+          "min_score": null,
+          "min_rank": 253133,
+          "major_code": "1F",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "四川传媒学院",
+          "min_score": 484,
+          "min_rank": null,
+          "major_code": "24",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川电影电视学院",
+          "min_score": 485,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "燕京理工学院",
+          "min_score": 443,
+          "min_rank": null,
+          "major_code": "71",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川传媒学院",
+          "min_score": 508,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "燕京理工学院",
+          "min_score": 485,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京电影学院",
+          "min_score": 626,
+          "min_rank": 28590,
+          "major_code": "021",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京传媒学院",
+          "min_score": 561,
+          "min_rank": 101978,
+          "major_code": "022",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "青岛电影学院",
+          "min_score": 518,
+          "min_rank": 156436,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "河南开封科技传媒学院",
+          "min_score": 540,
+          "min_rank": 127914,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "四川传媒学院",
+          "min_score": 462,
+          "min_rank": null,
+          "major_code": "544",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川传媒学院",
+          "min_score": 485,
+          "min_rank": null,
+          "major_code": "138",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

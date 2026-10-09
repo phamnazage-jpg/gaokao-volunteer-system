@@ -1,0 +1,111 @@
+{
+  "major_name": "海洋药学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 11,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国药科大学",
+          "min_score": null,
+          "min_rank": 25713,
+          "major_code": "25",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "临沂大学",
+          "min_score": null,
+          "min_rank": 211496,
+          "major_code": "P6",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "海南医科大学",
+          "min_score": null,
+          "min_rank": 192550,
+          "major_code": "14",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "厦门医学院",
+          "min_score": null,
+          "min_rank": 172519,
+          "major_code": "11",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "厦门医学院",
+          "min_score": 520,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "厦门医学院",
+          "min_score": 551,
+          "min_rank": 114340,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "广东药科大学",
+          "min_score": 540,
+          "min_rank": 128098,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "海南医科大学",
+          "min_score": 540,
+          "min_rank": 127608,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "厦门医学院",
+          "min_score": 477,
+          "min_rank": 80143,
+          "major_code": "507",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国药科大学",
+          "min_score": 600,
+          "min_rank": 11285,
+          "major_code": "512",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "厦门医学院",
+          "min_score": 513,
+          "min_rank": null,
+          "major_code": "511",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

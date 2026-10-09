@@ -1,0 +1,132 @@
+{
+  "major_name": "海洋信息工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 14,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "江苏科技大学",
+          "min_score": null,
+          "min_rank": 44680,
+          "major_code": "50",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东科技大学",
+          "min_score": null,
+          "min_rank": 69287,
+          "major_code": "82",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "齐鲁工业大学",
+          "min_score": null,
+          "min_rank": 89708,
+          "major_code": "26",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "烟台科技学院",
+          "min_score": null,
+          "min_rank": 298512,
+          "major_code": "E1",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "江苏海洋大学",
+          "min_score": 561,
+          "min_rank": null,
+          "major_code": "18",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "江苏科技大学",
+          "min_score": 595,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "齐鲁工业大学",
+          "min_score": 569,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山东科技大学",
+          "min_score": 582,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "江苏海洋大学",
+          "min_score": 578,
+          "min_rank": 80037,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "山东科技大学",
+          "min_score": 565,
+          "min_rank": 96032,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "齐鲁工业大学",
+          "min_score": 559,
+          "min_rank": 104156,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "江苏海洋大学",
+          "min_score": 519,
+          "min_rank": 48569,
+          "major_code": "511",
+          "batch": "本科批"
+        },
+        {
+          "school": "江苏科技大学",
+          "min_score": 553,
+          "min_rank": 29377,
+          "major_code": "535",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "江苏科技大学",
+          "min_score": 571,
+          "min_rank": null,
+          "major_code": "550",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

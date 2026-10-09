@@ -1,0 +1,106 @@
+{
+  "major_name": "法学(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 11,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "大连海事大学",
+          "min_score": null,
+          "min_rank": 30184,
+          "major_code": "W4",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中国海洋大学",
+          "min_score": null,
+          "min_rank": 28500,
+          "major_code": "50",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西南政法大学",
+          "min_score": null,
+          "min_rank": 23372,
+          "major_code": "H1",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "烟台大学",
+          "min_score": null,
+          "min_rank": 94272,
+          "major_code": "H1",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "大连海事大学",
+          "min_score": 592,
+          "min_rank": null,
+          "major_code": "23",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "大连海事大学",
+          "min_score": 611,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国海洋大学",
+          "min_score": 619,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "大连海事大学",
+          "min_score": 635,
+          "min_rank": 21762,
+          "major_code": "017",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西南政法大学",
+          "min_score": 645,
+          "min_rank": 15214,
+          "major_code": "026",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西南政法大学(中外合作)",
+          "min_score": 573,
+          "min_rank": null,
+          "major_code": "502",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南政法大学(中外合作)",
+          "min_score": 588,
+          "min_rank": null,
+          "major_code": "149",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

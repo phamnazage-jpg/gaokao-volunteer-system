@@ -1,0 +1,125 @@
+{
+  "major_name": "电影制作",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 13,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "浙江传媒学院",
+          "min_score": null,
+          "min_rank": 175786,
+          "major_code": "40",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "辽宁传媒学院",
+          "min_score": null,
+          "min_rank": 353242,
+          "major_code": "1D",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "浙江传媒学院",
+          "min_score": 492,
+          "min_rank": null,
+          "major_code": "27",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆移通学院",
+          "min_score": 479,
+          "min_rank": null,
+          "major_code": "30",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湖南涉外经济学院",
+          "min_score": 449,
+          "min_rank": null,
+          "major_code": "28",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "昆明传媒学院",
+          "min_score": 470,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川传媒学院",
+          "min_score": 481,
+          "min_rank": null,
+          "major_code": "18",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江传媒学院",
+          "min_score": 550,
+          "min_rank": 115860,
+          "major_code": "031",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "重庆移通学院",
+          "min_score": 440,
+          "min_rank": 114586,
+          "major_code": "512",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "浙江传媒学院",
+          "min_score": 523,
+          "min_rank": null,
+          "major_code": "540",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆移通学院",
+          "min_score": 429,
+          "min_rank": null,
+          "major_code": "5X4",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆工程学院",
+          "min_score": 410,
+          "min_rank": null,
+          "major_code": "518",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川传媒学院",
+          "min_score": 463,
+          "min_rank": null,
+          "major_code": "5LH",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

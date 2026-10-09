@@ -1,0 +1,111 @@
+{
+  "major_name": "金属材料工程(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 11,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "河北科技大学",
+          "min_score": null,
+          "min_rank": 265894,
+          "major_code": "B4",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "沈阳理工大学",
+          "min_score": null,
+          "min_rank": 251167,
+          "major_code": "46",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西安工业大学",
+          "min_score": null,
+          "min_rank": 160434,
+          "major_code": "P2",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河北科技大学",
+          "min_score": 508,
+          "min_rank": null,
+          "major_code": "62",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "沈阳理工大学",
+          "min_score": 525,
+          "min_rank": null,
+          "major_code": "45",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安工业大学",
+          "min_score": 547,
+          "min_rank": null,
+          "major_code": "31",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "河北科技大学",
+          "min_score": 518,
+          "min_rank": 155426,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "沈阳理工大学",
+          "min_score": 524,
+          "min_rank": 148897,
+          "major_code": "023",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西安工业大学",
+          "min_score": 569,
+          "min_rank": 91150,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "沈阳理工大学",
+          "min_score": 496,
+          "min_rank": 63952,
+          "major_code": "542",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西安工业大学(中外合作)",
+          "min_score": 516,
+          "min_rank": null,
+          "major_code": "5Z2",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

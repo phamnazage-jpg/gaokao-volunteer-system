@@ -1,0 +1,106 @@
+{
+  "major_name": "电子信息科学与技术(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 11,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "江苏科技大学",
+          "min_score": null,
+          "min_rank": 81464,
+          "major_code": "54",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西北大学",
+          "min_score": null,
+          "min_rank": 45740,
+          "major_code": "82",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "陕西师范大学",
+          "min_score": null,
+          "min_rank": 54085,
+          "major_code": "19",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "陕西师范大学",
+          "min_score": 575,
+          "min_rank": null,
+          "major_code": "25",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西北大学",
+          "min_score": 589,
+          "min_rank": null,
+          "major_code": "36",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "江苏科技大学",
+          "min_score": 585,
+          "min_rank": 72023,
+          "major_code": "025",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "河南大学",
+          "min_score": 587,
+          "min_rank": 69124,
+          "major_code": "029",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "陕西师范大学",
+          "min_score": 606,
+          "min_rank": 47779,
+          "major_code": "021",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西北大学",
+          "min_score": 620,
+          "min_rank": 34000,
+          "major_code": "019",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "陕西师范大学(中外合作)",
+          "min_score": 561,
+          "min_rank": null,
+          "major_code": "519",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西北大学(中外合作)",
+          "min_score": 581,
+          "min_rank": null,
+          "major_code": "582",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

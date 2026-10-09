@@ -1,6 +1,6 @@
 {
   "year": 2024,
-  "version": "2024.16",
+  "version": "2024.17",
   "coverage_mode": "official_full",
   "source": "教育部普通高等学校本科专业目录（2023年整理，2024版）",
   "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
@@ -9899,7 +9899,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "国家控制布点",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养中医学理论与临床能力的专业人才",
+      "core_courses": [
+        "中医基础",
+        "中医诊断",
+        "中药学",
+        "方剂学",
+        "针灸推拿"
+      ],
+      "employment": [
+        "中医师",
+        "针灸推拿",
+        "中医院",
+        "中医养生"
+      ]
     },
     {
       "code": "100502K",
@@ -9912,7 +9926,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "国家控制布点",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养针灸推拿与康复治疗能力的人才",
+      "core_courses": [
+        "针灸学",
+        "推拿学",
+        "经络腧穴",
+        "康复医学",
+        "中医养生"
+      ],
+      "employment": [
+        "针灸推拿",
+        "康复治疗",
+        "中医诊所",
+        "养生保健"
+      ]
     },
     {
       "code": "100503K",
@@ -9990,7 +10018,20 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "国家控制布点",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养中西医临床结合能力的专业人才",
+      "core_courses": [
+        "中西医结合",
+        "中医内科学",
+        "西医内科学",
+        "临床医学",
+        "中药学"
+      ],
+      "employment": [
+        "中西医结合医师",
+        "综合医院",
+        "中医院"
+      ]
     },
     {
       "code": "100701",
@@ -10043,7 +10084,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养药事管理与药品监管能力的人才",
+      "core_courses": [
+        "药事管理",
+        "药品监管",
+        "药品注册",
+        "药物法规",
+        "药品营销"
+      ],
+      "employment": [
+        "药监局",
+        "药企管理",
+        "药品注册",
+        "医药咨询"
+      ]
     },
     {
       "code": "100705T",
@@ -10056,7 +10111,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养药物分析与质量控制能力的人才",
+      "core_courses": [
+        "药物分析",
+        "仪器分析",
+        "质量控制",
+        "药品检验",
+        "分析化学"
+      ],
+      "employment": [
+        "药品检验",
+        "质量控制",
+        "药企QC",
+        "检测机构"
+      ]
     },
     {
       "code": "100706T",
@@ -10069,7 +10138,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养化妆品科学与技术能力的人才",
+      "core_courses": [
+        "化妆品学",
+        "皮肤科学",
+        "化妆品配方",
+        "化妆品法规",
+        "美容学"
+      ],
+      "employment": [
+        "化妆品企业",
+        "化妆品研发",
+        "美容行业",
+        "化妆品检测"
+      ]
     },
     {
       "code": "100707T",

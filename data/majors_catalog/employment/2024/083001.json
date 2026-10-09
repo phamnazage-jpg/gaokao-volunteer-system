@@ -1,0 +1,64 @@
+{
+  "major_name": "生物工程",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.89,
+    "avg_salary": 9500,
+    "salary_p25": 6500,
+    "salary_p50": 8500,
+    "salary_p75": 12500,
+    "salary_p90": 18500,
+    "job_match_rate": 0.7,
+    "satisfaction": 3.6,
+    "unemployment_rate": 0.045,
+    "further_study_rate": 0.32
+  },
+  "top_industries": [
+    {
+      "industry": "生物制药",
+      "ratio": 0.32
+    },
+    {
+      "industry": "食品",
+      "ratio": 0.18
+    },
+    {
+      "industry": "环保",
+      "ratio": 0.12
+    }
+  ],
+  "top_employers": [
+    "药明康德",
+    "恒瑞医药",
+    "华大基因",
+    "安琪酵母",
+    "中粮"
+  ],
+  "top_cities": [
+    {
+      "city": "上海",
+      "ratio": 0.18
+    },
+    {
+      "city": "北京",
+      "ratio": 0.12
+    },
+    {
+      "city": "深圳",
+      "ratio": 0.1
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "生物研发",
+      "avg_salary": 11000,
+      "growth": "研发→高级→研发总监"
+    },
+    {
+      "title": "生物工艺",
+      "avg_salary": 10000,
+      "growth": "工艺员→工程师→总工"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "major_name": "智能视觉工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 14,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "安阳师范学院",
+          "min_score": null,
+          "min_rank": 244794,
+          "major_code": "31",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "桂林电子科技大学",
+          "min_score": null,
+          "min_rank": 40949,
+          "major_code": "55",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "安阳师范学院",
+          "min_score": 524,
+          "min_rank": null,
+          "major_code": "22",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "桂林电子科技大学",
+          "min_score": 594,
+          "min_rank": null,
+          "major_code": "31",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "辽宁科技学院",
+          "min_score": 541,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "泉州师范学院",
+          "min_score": 526,
+          "min_rank": null,
+          "major_code": "24",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安理工大学",
+          "min_score": 604,
+          "min_rank": null,
+          "major_code": "21",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "哈尔滨剑桥学院",
+          "min_score": 454,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安思源学院",
+          "min_score": 461,
+          "min_rank": null,
+          "major_code": "45",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "桂林电子科技大学",
+          "min_score": 601,
+          "min_rank": 53457,
+          "major_code": "021",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西安理工大学",
+          "min_score": 608,
+          "min_rank": 45177,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "辽宁科技学院",
+          "min_score": 481,
+          "min_rank": 76482,
+          "major_code": "528",
+          "batch": "本科批"
+        },
+        {
+          "school": "泉州师范学院",
+          "min_score": 483,
+          "min_rank": 74744,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "西安思源学院",
+          "min_score": 398,
+          "min_rank": 154543,
+          "major_code": "514",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

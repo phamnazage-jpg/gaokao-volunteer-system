@@ -1,0 +1,64 @@
+{
+  "major_name": "动物医学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.9,
+    "avg_salary": 9500,
+    "salary_p25": 6500,
+    "salary_p50": 8500,
+    "salary_p75": 12500,
+    "salary_p90": 18000,
+    "job_match_rate": 0.78,
+    "satisfaction": 3.7,
+    "unemployment_rate": 0.035,
+    "further_study_rate": 0.2
+  },
+  "top_industries": [
+    {
+      "industry": "宠物医疗",
+      "ratio": 0.38
+    },
+    {
+      "industry": "畜牧兽医",
+      "ratio": 0.25
+    },
+    {
+      "industry": "制药",
+      "ratio": 0.12
+    }
+  ],
+  "top_employers": [
+    "瑞鹏宠物",
+    "新瑞鹏",
+    "各地动物医院",
+    "牧原集团",
+    "温氏股份"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.15
+    },
+    {
+      "city": "上海",
+      "ratio": 0.15
+    },
+    {
+      "city": "广州",
+      "ratio": 0.1
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "宠物医生",
+      "avg_salary": 12000,
+      "growth": "实习→执业→主治→院长"
+    },
+    {
+      "title": "兽医研究员",
+      "avg_salary": 10000,
+      "growth": "助理→副研→研究员"
+    }
+  ]
+}

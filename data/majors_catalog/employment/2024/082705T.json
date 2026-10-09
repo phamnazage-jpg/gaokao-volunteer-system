@@ -1,0 +1,64 @@
+{
+  "major_name": "酿酒工程",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.9,
+    "avg_salary": 9500,
+    "salary_p25": 6500,
+    "salary_p50": 8500,
+    "salary_p75": 12500,
+    "salary_p90": 18000,
+    "job_match_rate": 0.78,
+    "satisfaction": 3.7,
+    "unemployment_rate": 0.035,
+    "further_study_rate": 0.15
+  },
+  "top_industries": [
+    {
+      "industry": "酿酒/食品",
+      "ratio": 0.52
+    },
+    {
+      "industry": "检测",
+      "ratio": 0.15
+    },
+    {
+      "industry": "餐饮",
+      "ratio": 0.1
+    }
+  ],
+  "top_employers": [
+    "茅台",
+    "五粮液",
+    "青岛啤酒",
+    "泸州老窖",
+    "张裕"
+  ],
+  "top_cities": [
+    {
+      "city": "上海",
+      "ratio": 0.12
+    },
+    {
+      "city": "北京",
+      "ratio": 0.1
+    },
+    {
+      "city": "成都",
+      "ratio": 0.1
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "酿酒工程师",
+      "avg_salary": 10500,
+      "growth": "工艺员→工程师→技术总监"
+    },
+    {
+      "title": "品控经理",
+      "avg_salary": 10000,
+      "growth": "品控→经理→质量总监"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "major_name": "监狱学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 13,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "上海政法学院",
+          "min_score": null,
+          "min_rank": 29157,
+          "major_code": "0F",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "贵州警察学院",
+          "min_score": null,
+          "min_rank": 63972,
+          "major_code": "02",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "新疆政法学院",
+          "min_score": null,
+          "min_rank": 116911,
+          "major_code": "H0",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "上海政法学院",
+          "min_score": 583,
+          "min_rank": null,
+          "major_code": "28",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海政法学院",
+          "min_score": 608,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "上海政法学院",
+          "min_score": 640,
+          "min_rank": 18498,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "新疆政法学院",
+          "min_score": 567,
+          "min_rank": 94018,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州警察学院",
+          "min_score": 531,
+          "min_rank": 41197,
+          "major_code": "524",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州警察学院",
+          "min_score": 534,
+          "min_rank": 8646,
+          "major_code": "114",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "陕西警察学院",
+          "min_score": 539,
+          "min_rank": null,
+          "major_code": "503",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆政法学院",
+          "min_score": 519,
+          "min_rank": null,
+          "major_code": "5H2",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "陕西警察学院",
+          "min_score": 544,
+          "min_rank": null,
+          "major_code": "102",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆政法学院",
+          "min_score": 529,
+          "min_rank": null,
+          "major_code": "1H1",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

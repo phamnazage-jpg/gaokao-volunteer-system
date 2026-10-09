@@ -1,0 +1,132 @@
+{
+  "major_name": "土地整治工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 14,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山西农业大学",
+          "min_score": null,
+          "min_rank": 222311,
+          "major_code": "24",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "东北农业大学",
+          "min_score": null,
+          "min_rank": 63745,
+          "major_code": "40",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "伊犁师范大学",
+          "min_score": null,
+          "min_rank": 267446,
+          "major_code": "P1",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中国地质大学(北京)",
+          "min_score": null,
+          "min_rank": 36007,
+          "major_code": "50",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东农业工程学院",
+          "min_score": null,
+          "min_rank": 260206,
+          "major_code": "18",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "东北农业大学",
+          "min_score": 580,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北农业大学",
+          "min_score": 523,
+          "min_rank": null,
+          "major_code": "50",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山西农业大学",
+          "min_score": 516,
+          "min_rank": null,
+          "major_code": "40",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "伊犁师范大学",
+          "min_score": 492,
+          "min_rank": null,
+          "major_code": "51",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国地质大学",
+          "min_score": 604,
+          "min_rank": null,
+          "major_code": "46",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中国地质大学(北京)",
+          "min_score": 625,
+          "min_rank": 29317,
+          "major_code": "039",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "山西农业大学",
+          "min_score": 534,
+          "min_rank": 135683,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "东北农业大学",
+          "min_score": 527,
+          "min_rank": 43371,
+          "major_code": "530",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "山西农业大学",
+          "min_score": 501,
+          "min_rank": null,
+          "major_code": "524",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

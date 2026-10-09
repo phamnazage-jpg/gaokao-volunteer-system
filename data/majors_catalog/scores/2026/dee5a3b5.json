@@ -1,0 +1,108 @@
+{
+  "major_name": "学前教育(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 12,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "白城师范学院",
+          "min_score": null,
+          "min_rank": 223771,
+          "major_code": "GA",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "白城师范学院",
+          "min_score": 444,
+          "min_rank": null,
+          "major_code": "35",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "琼台师范学院",
+          "min_score": 451,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "咸阳师范学院",
+          "min_score": 444,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "白城师范学院",
+          "min_score": 493,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "长春师范大学",
+          "min_score": 524,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉林师范大学",
+          "min_score": 530,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "琼台师范学院",
+          "min_score": 485,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "渭南师范学院",
+          "min_score": 495,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "咸阳师范学院",
+          "min_score": 500,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "白城师范学院",
+          "min_score": 538,
+          "min_rank": 131237,
+          "major_code": "012",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海师范大学天华学院",
+          "min_score": 520,
+          "min_rank": 153582,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "major_name": "物理学(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 12,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "吉林大学",
+          "min_score": null,
+          "min_rank": 24322,
+          "major_code": "84",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中国海洋大学",
+          "min_score": null,
+          "min_rank": 45807,
+          "major_code": "72",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "陕西师范大学",
+          "min_score": null,
+          "min_rank": 64897,
+          "major_code": "4J",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "昆明学院",
+          "min_score": null,
+          "min_rank": 296157,
+          "major_code": "2B",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "成都师范学院",
+          "min_score": null,
+          "min_rank": 314645,
+          "major_code": "BB",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "吉林大学",
+          "min_score": 618,
+          "min_rank": null,
+          "major_code": "A3",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "陕西师范大学",
+          "min_score": 564,
+          "min_rank": null,
+          "major_code": "24",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国海洋大学",
+          "min_score": 596,
+          "min_rank": null,
+          "major_code": "50",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "吉林大学",
+          "min_score": 642,
+          "min_rank": 16978,
+          "major_code": "022",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "中国海洋大学",
+          "min_score": 640,
+          "min_rank": 18064,
+          "major_code": "041",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "陕西师范大学",
+          "min_score": 598,
+          "min_rank": 56281,
+          "major_code": "024",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "吉林大学(中外合作)",
+          "min_score": 607,
+          "min_rank": null,
+          "major_code": "584",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

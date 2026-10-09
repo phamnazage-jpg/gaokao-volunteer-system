@@ -1,0 +1,118 @@
+{
+  "major_name": "装甲车辆工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 12,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中北大学",
+          "min_score": null,
+          "min_rank": 37922,
+          "major_code": "05",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "重庆理工大学",
+          "min_score": null,
+          "min_rank": 48066,
+          "major_code": "03",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "重庆理工大学",
+          "min_score": 596,
+          "min_rank": null,
+          "major_code": "49",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "沈阳理工大学",
+          "min_score": 597,
+          "min_rank": null,
+          "major_code": "35",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中北大学",
+          "min_score": 599,
+          "min_rank": null,
+          "major_code": "59",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "沈阳理工大学",
+          "min_score": 603,
+          "min_rank": 50924,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "重庆理工大学",
+          "min_score": 597,
+          "min_rank": 57040,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "重庆理工大学",
+          "min_score": 585,
+          "min_rank": 16033,
+          "major_code": "511",
+          "batch": "本科批"
+        },
+        {
+          "school": "沈阳理工大学",
+          "min_score": 580,
+          "min_rank": 17851,
+          "major_code": "534",
+          "batch": "本科批"
+        },
+        {
+          "school": "中北大学",
+          "min_score": 610,
+          "min_rank": 8500,
+          "major_code": "517",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中北大学",
+          "min_score": 582,
+          "min_rank": null,
+          "major_code": "505",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆理工大学",
+          "min_score": 567,
+          "min_rank": null,
+          "major_code": "532",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

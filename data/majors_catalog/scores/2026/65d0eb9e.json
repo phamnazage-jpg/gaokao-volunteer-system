@@ -1,0 +1,118 @@
+{
+  "major_name": "饲料工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 12,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "河南工业大学",
+          "min_score": null,
+          "min_rank": 173427,
+          "major_code": "67",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "河南农业大学",
+          "min_score": null,
+          "min_rank": 210906,
+          "major_code": "34",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "吉林工商学院",
+          "min_score": null,
+          "min_rank": 255131,
+          "major_code": "26",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河北农业大学",
+          "min_score": 525,
+          "min_rank": null,
+          "major_code": "66",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河南工业大学",
+          "min_score": 533,
+          "min_rank": null,
+          "major_code": "53",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河南农业大学",
+          "min_score": 538,
+          "min_rank": null,
+          "major_code": "35",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉林工商学院",
+          "min_score": 498,
+          "min_rank": null,
+          "major_code": "48",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "河南工业大学",
+          "min_score": 536,
+          "min_rank": 132880,
+          "major_code": "038",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "河南农业大学",
+          "min_score": 497,
+          "min_rank": 63298,
+          "major_code": "515",
+          "batch": "本科批"
+        },
+        {
+          "school": "吉林工商学院",
+          "min_score": 448,
+          "min_rank": 106605,
+          "major_code": "531",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "河南工业大学",
+          "min_score": 507,
+          "min_rank": null,
+          "major_code": "567",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河南农业大学",
+          "min_score": 509,
+          "min_rank": null,
+          "major_code": "534",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "major_name": "合成生物技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 11,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "广东轻工职业技术大学",
+          "min_score": null,
+          "min_rank": 193680,
+          "major_code": "27",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "北京科技职业大学",
+          "min_score": null,
+          "min_rank": 168865,
+          "major_code": "11",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "滨州职业技术大学",
+          "min_score": null,
+          "min_rank": 256808,
+          "major_code": "G3",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "上海中侨职业技术大学",
+          "min_score": null,
+          "min_rank": 314236,
+          "major_code": "14",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "广东轻工职业技术大学",
+          "min_score": 521,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海中侨职业技术大学",
+          "min_score": 451,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江药科职业大学",
+          "min_score": 524,
+          "min_rank": 148284,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海中侨职业技术大学",
+          "min_score": 495,
+          "min_rank": 182808,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "广东轻工职业技术大学",
+          "min_score": 523,
+          "min_rank": 149894,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "上海中侨职业技术大学",
+          "min_score": 438,
+          "min_rank": null,
+          "major_code": "514",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "广东轻工职业技术大学",
+          "min_score": 487,
+          "min_rank": null,
+          "major_code": "527",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

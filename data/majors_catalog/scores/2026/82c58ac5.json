@@ -1,0 +1,111 @@
+{
+  "major_name": "放射医学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 11,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "苏州大学",
+          "min_score": null,
+          "min_rank": 19801,
+          "major_code": "2Q",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东第一医科大学",
+          "min_score": null,
+          "min_rank": 65490,
+          "major_code": "2A",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "吉林大学",
+          "min_score": 626,
+          "min_rank": null,
+          "major_code": "89",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "苏州大学",
+          "min_score": 628,
+          "min_rank": null,
+          "major_code": "33",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "温州医科大学",
+          "min_score": 606,
+          "min_rank": 47741,
+          "major_code": "020",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "福建医科大学",
+          "min_score": 602,
+          "min_rank": 51660,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "河南医药大学",
+          "min_score": 550,
+          "min_rank": 115072,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "福建医科大学",
+          "min_score": 579,
+          "min_rank": 18403,
+          "major_code": "513",
+          "batch": "本科批"
+        },
+        {
+          "school": "苏州大学",
+          "min_score": 609,
+          "min_rank": 8909,
+          "major_code": "544",
+          "batch": "本科批"
+        },
+        {
+          "school": "温州医科大学",
+          "min_score": 557,
+          "min_rank": 27616,
+          "major_code": "513",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "温州医科大学",
+          "min_score": 564,
+          "min_rank": null,
+          "major_code": "536",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "major_name": "临床医学(卓越班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 13,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东第二医科大学",
+          "min_score": null,
+          "min_rank": 62696,
+          "major_code": "01",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东医药大学",
+          "min_score": null,
+          "min_rank": 62727,
+          "major_code": "A2",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "长江大学",
+          "min_score": null,
+          "min_rank": 59117,
+          "major_code": "69",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "深圳大学",
+          "min_score": null,
+          "min_rank": 24717,
+          "major_code": "C7",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "长江大学",
+          "min_score": 586,
+          "min_rank": null,
+          "major_code": "66",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山东医药大学",
+          "min_score": 592,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "深圳大学",
+          "min_score": 622,
+          "min_rank": null,
+          "major_code": "26",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "长江大学",
+          "min_score": 609,
+          "min_rank": 44026,
+          "major_code": "027",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "深圳大学",
+          "min_score": 639,
+          "min_rank": 19212,
+          "major_code": "041",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "深圳大学",
+          "min_score": 628,
+          "min_rank": 4654,
+          "major_code": "513",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "山东医药大学",
+          "min_score": 553,
+          "min_rank": null,
+          "major_code": "5A2",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "长江大学",
+          "min_score": 565,
+          "min_rank": null,
+          "major_code": "569",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "深圳大学",
+          "min_score": 604,
+          "min_rank": null,
+          "major_code": "5C7",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "major_name": "工科试验班(未来信息)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 13,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "重庆大学",
+          "min_score": null,
+          "min_rank": 8987,
+          "major_code": "D5",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "哈尔滨工业大学(深圳)",
+          "min_score": null,
+          "min_rank": 1398,
+          "major_code": "01",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "哈尔滨工业大学(威海)",
+          "min_score": null,
+          "min_rank": 8679,
+          "major_code": "0A",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "重庆大学",
+          "min_score": 649,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": 672,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": 653,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "哈尔滨工业大学(威海)",
+          "min_score": 662,
+          "min_rank": 7124,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "哈尔滨工业大学(深圳)",
+          "min_score": 672,
+          "min_rank": 3701,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "重庆大学",
+          "min_score": 659,
+          "min_rank": 8293,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "重庆大学",
+          "min_score": 642,
+          "min_rank": 2539,
+          "major_code": "516",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "哈尔滨工业大学(威海)",
+          "min_score": 653,
+          "min_rank": null,
+          "major_code": "502",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "哈尔滨工业大学(深圳)",
+          "min_score": 665,
+          "min_rank": null,
+          "major_code": "501",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆大学",
+          "min_score": 631,
+          "min_rank": null,
+          "major_code": "5D5",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

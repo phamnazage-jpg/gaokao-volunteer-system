@@ -1,0 +1,111 @@
+{
+  "major_name": "法学(国际经济法方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 11,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "上海对外经贸大学",
+          "min_score": null,
+          "min_rank": 21431,
+          "major_code": "23",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "上海政法学院",
+          "min_score": null,
+          "min_rank": 29229,
+          "major_code": "09",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "上海政法学院",
+          "min_score": 593,
+          "min_rank": null,
+          "major_code": "25",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海政法学院",
+          "min_score": 610,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 646,
+          "min_rank": 14829,
+          "major_code": "020",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海政法学院",
+          "min_score": 639,
+          "min_rank": 19114,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 592,
+          "min_rank": 13908,
+          "major_code": "512",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海政法学院",
+          "min_score": 584,
+          "min_rank": 16473,
+          "major_code": "505",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海政法学院",
+          "min_score": 587,
+          "min_rank": 2394,
+          "major_code": "115",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 591,
+          "min_rank": null,
+          "major_code": "123",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海政法学院",
+          "min_score": 583,
+          "min_rank": null,
+          "major_code": "107",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

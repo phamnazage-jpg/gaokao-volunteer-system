@@ -1,0 +1,118 @@
+{
+  "major_name": "食品营养与检验教育",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 12,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "新疆理工学院",
+          "min_score": null,
+          "min_rank": 264358,
+          "major_code": "1F",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青岛工学院",
+          "min_score": null,
+          "min_rank": 336807,
+          "major_code": "21",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "齐齐哈尔医学院",
+          "min_score": 510,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆理工学院",
+          "min_score": 491,
+          "min_rank": null,
+          "major_code": "42",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "延安大学西安创新学院",
+          "min_score": 468,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "新疆理工学院",
+          "min_score": 505,
+          "min_rank": 171316,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵阳信息科技学院",
+          "min_score": 409,
+          "min_rank": 144620,
+          "major_code": "522",
+          "batch": "本科批"
+        },
+        {
+          "school": "齐齐哈尔医学院",
+          "min_score": 451,
+          "min_rank": 103639,
+          "major_code": "506",
+          "batch": "本科批"
+        },
+        {
+          "school": "新疆理工学院",
+          "min_score": 450,
+          "min_rank": 104445,
+          "major_code": "529",
+          "batch": "本科批"
+        },
+        {
+          "school": "遵义师范学院",
+          "min_score": 460,
+          "min_rank": 95005,
+          "major_code": "527",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "齐齐哈尔医学院",
+          "min_score": 501,
+          "min_rank": null,
+          "major_code": "527",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆理工学院",
+          "min_score": 479,
+          "min_rank": null,
+          "major_code": "51F",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

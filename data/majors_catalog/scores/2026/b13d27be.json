@@ -1,0 +1,106 @@
+{
+  "major_name": "波兰语",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 11,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京第二外国语学院",
+          "min_score": null,
+          "min_rank": 42028,
+          "major_code": "0U",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "成都外国语学院",
+          "min_score": null,
+          "min_rank": 234897,
+          "major_code": "0K",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "哈尔滨师范大学",
+          "min_score": 515,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "哈尔滨师范大学",
+          "min_score": 546,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "成都外国语学院",
+          "min_score": 501,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京第二外国语学院",
+          "min_score": 612,
+          "min_rank": 41579,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "哈尔滨师范大学",
+          "min_score": 561,
+          "min_rank": 102011,
+          "major_code": "016",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "成都外国语学院",
+          "min_score": 526,
+          "min_rank": 146295,
+          "major_code": "019",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "哈尔滨师范大学",
+          "min_score": 487,
+          "min_rank": null,
+          "major_code": "509",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "哈尔滨师范大学",
+          "min_score": 501,
+          "min_rank": null,
+          "major_code": "108",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "成都外国语学院",
+          "min_score": 453,
+          "min_rank": null,
+          "major_code": "10K",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

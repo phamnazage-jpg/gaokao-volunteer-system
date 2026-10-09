@@ -1,0 +1,106 @@
+{
+  "major_name": "建筑环境与能源工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 11,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "江苏建筑职业技术大学",
+          "min_score": null,
+          "min_rank": 201121,
+          "major_code": "8W",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "哈尔滨建筑科技职业大学",
+          "min_score": null,
+          "min_rank": 272848,
+          "major_code": "05",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "河北石油职业技术大学",
+          "min_score": null,
+          "min_rank": 267547,
+          "major_code": "09",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "哈尔滨建筑科技职业大学",
+          "min_score": 491,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北石油职业技术大学",
+          "min_score": 497,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "内蒙古建筑职业技术大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "内蒙古建筑职业技术大学",
+          "min_score": 524,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江广厦建设职业技术大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "032",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "内蒙古建筑职业技术大学",
+          "min_score": 469,
+          "min_rank": null,
+          "major_code": "5V8",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "哈尔滨建筑科技职业大学",
+          "min_score": 473,
+          "min_rank": null,
+          "major_code": "505",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "内蒙古建筑职业技术大学",
+          "min_score": 485,
+          "min_rank": null,
+          "major_code": "1V7",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "major_name": "康复作业治疗",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 13,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "首都医科大学",
+          "min_score": null,
+          "min_rank": 36654,
+          "major_code": "23",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "福建中医药大学",
+          "min_score": null,
+          "min_rank": 134190,
+          "major_code": "0M",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东第二医科大学",
+          "min_score": null,
+          "min_rank": 200869,
+          "major_code": "21",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东医药大学",
+          "min_score": null,
+          "min_rank": 205115,
+          "major_code": "15",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东中医药大学",
+          "min_score": null,
+          "min_rank": 178001,
+          "major_code": "27",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "康复大学",
+          "min_score": null,
+          "min_rank": 55749,
+          "major_code": "02",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "康复大学",
+          "min_score": 586,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "首都医科大学",
+          "min_score": 604,
+          "min_rank": null,
+          "major_code": "21",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "首都医科大学",
+          "min_score": 612,
+          "min_rank": 41090,
+          "major_code": "015",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "广州医科大学",
+          "min_score": 588,
+          "min_rank": 67716,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "广州医科大学",
+          "min_score": 530,
+          "min_rank": 41652,
+          "major_code": "505",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "沈阳医学院",
+          "min_score": 516,
+          "min_rank": null,
+          "major_code": "50J",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "广州医科大学",
+          "min_score": 548,
+          "min_rank": null,
+          "major_code": "507",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "major_name": "生物质科学与工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 12,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国农业大学",
+          "min_score": null,
+          "min_rank": 30676,
+          "major_code": "50",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西南大学",
+          "min_score": null,
+          "min_rank": 33323,
+          "major_code": "R2",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东农业工程学院",
+          "min_score": null,
+          "min_rank": 257120,
+          "major_code": "24",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "西南大学",
+          "min_score": 605,
+          "min_rank": null,
+          "major_code": "55",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国农业大学",
+          "min_score": 625,
+          "min_rank": null,
+          "major_code": "40",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "西南大学",
+          "min_score": 639,
+          "min_rank": 19112,
+          "major_code": "029",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "哈尔滨学院",
+          "min_score": 445,
+          "min_rank": 109440,
+          "major_code": "526",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南大学",
+          "min_score": 596,
+          "min_rank": 12637,
+          "major_code": "560",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国农业大学",
+          "min_score": 615,
+          "min_rank": 7362,
+          "major_code": "529",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国农业大学",
+          "min_score": 609,
+          "min_rank": null,
+          "major_code": "550",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "哈尔滨学院",
+          "min_score": 493,
+          "min_rank": null,
+          "major_code": "52U",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南大学",
+          "min_score": 586,
+          "min_rank": null,
+          "major_code": "5R2",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

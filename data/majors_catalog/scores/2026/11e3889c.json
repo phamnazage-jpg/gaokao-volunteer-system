@@ -1,0 +1,132 @@
+{
+  "major_name": "心理学类",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 14,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "江西师范大学",
+          "min_score": null,
+          "min_rank": 90981,
+          "major_code": "AL",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "陕西师范大学",
+          "min_score": null,
+          "min_rank": 40692,
+          "major_code": "0Y",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "华中师范大学",
+          "min_score": 617,
+          "min_rank": null,
+          "major_code": "28",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "江西师范大学",
+          "min_score": 508,
+          "min_rank": null,
+          "major_code": "46",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "陕西师范大学",
+          "min_score": 606,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "江西师范大学",
+          "min_score": 575,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西北师范大学",
+          "min_score": 568,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "江西师范大学",
+          "min_score": 607,
+          "min_rank": 46805,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "华中师范大学",
+          "min_score": 637,
+          "min_rank": 20228,
+          "major_code": "030",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "陕西师范大学",
+          "min_score": 628,
+          "min_rank": 26877,
+          "major_code": "019",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "华东师范大学",
+          "min_score": 639,
+          "min_rank": 2867,
+          "major_code": "511",
+          "batch": "本科批"
+        },
+        {
+          "school": "江西师范大学",
+          "min_score": 588,
+          "min_rank": 15153,
+          "major_code": "508",
+          "batch": "本科批"
+        },
+        {
+          "school": "江西师范大学",
+          "min_score": 564,
+          "min_rank": 4399,
+          "major_code": "107",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "江西师范大学",
+          "min_score": 539,
+          "min_rank": null,
+          "major_code": "5AL",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "major_name": "林业工程类",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 11,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京林业大学",
+          "min_score": null,
+          "min_rank": 36005,
+          "major_code": "43",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "东北林业大学",
+          "min_score": null,
+          "min_rank": 41717,
+          "major_code": "06",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": null,
+          "min_rank": 37479,
+          "major_code": "27",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京林业大学",
+          "min_score": 609,
+          "min_rank": null,
+          "major_code": "35",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": 607,
+          "min_rank": null,
+          "major_code": "31",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京林业大学",
+          "min_score": 625,
+          "min_rank": 29607,
+          "major_code": "028",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "东北林业大学",
+          "min_score": 612,
+          "min_rank": 41333,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京林业大学",
+          "min_score": 590,
+          "min_rank": 14398,
+          "major_code": "520",
+          "batch": "本科批"
+        },
+        {
+          "school": "东北林业大学",
+          "min_score": 563,
+          "min_rank": 24838,
+          "major_code": "504",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "北京林业大学",
+          "min_score": 587,
+          "min_rank": null,
+          "major_code": "511",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": 595,
+          "min_rank": null,
+          "major_code": "527",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

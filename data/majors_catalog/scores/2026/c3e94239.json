@@ -1,0 +1,108 @@
+{
+  "major_name": "教育学(师范)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 12,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "长江大学",
+          "min_score": 550,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "天津师范大学",
+          "min_score": 583,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "天津师范大学",
+          "min_score": 602,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "天津师范大学",
+          "min_score": 598,
+          "min_rank": 56742,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海师范大学",
+          "min_score": 617,
+          "min_rank": 36803,
+          "major_code": "019",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "苏州大学",
+          "min_score": 649,
+          "min_rank": 13171,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "赣南师范大学",
+          "min_score": 578,
+          "min_rank": 80771,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "商丘师范学院",
+          "min_score": 562,
+          "min_rank": 99724,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖南科技大学",
+          "min_score": 578,
+          "min_rank": 79904,
+          "major_code": "047",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "重庆师范大学",
+          "min_score": 587,
+          "min_rank": 69933,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "四川师范大学",
+          "min_score": 594,
+          "min_rank": 61658,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "长江大学",
+          "min_score": 530,
+          "min_rank": null,
+          "major_code": "562",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

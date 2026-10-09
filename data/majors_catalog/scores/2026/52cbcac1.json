@@ -1,0 +1,132 @@
+{
+  "major_name": "草坪科学与工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 14,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国农业大学",
+          "min_score": null,
+          "min_rank": 41894,
+          "major_code": "39",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青岛农业大学",
+          "min_score": null,
+          "min_rank": 209795,
+          "major_code": "44",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "青岛农业大学",
+          "min_score": 519,
+          "min_rank": null,
+          "major_code": "18",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川农业大学",
+          "min_score": 587,
+          "min_rank": null,
+          "major_code": "35",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆农业大学",
+          "min_score": 497,
+          "min_rank": null,
+          "major_code": "57",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国农业大学",
+          "min_score": 613,
+          "min_rank": null,
+          "major_code": "47",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "青岛农业大学",
+          "min_score": 532,
+          "min_rank": 138909,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "新疆农业大学",
+          "min_score": 505,
+          "min_rank": 171319,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "青岛农业大学",
+          "min_score": 467,
+          "min_rank": 88325,
+          "major_code": "503",
+          "batch": "本科批"
+        },
+        {
+          "school": "新疆农业大学",
+          "min_score": 449,
+          "min_rank": 105720,
+          "major_code": "512",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国农业大学",
+          "min_score": 608,
+          "min_rank": 9099,
+          "major_code": "520",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国农业大学",
+          "min_score": 604,
+          "min_rank": null,
+          "major_code": "539",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "青岛农业大学",
+          "min_score": 495,
+          "min_rank": null,
+          "major_code": "544",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川农业大学",
+          "min_score": 557,
+          "min_rank": null,
+          "major_code": "512",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

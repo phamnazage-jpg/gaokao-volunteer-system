@@ -1,0 +1,127 @@
+{
+  "major_name": "智能体育工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 14,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京体育大学",
+          "min_score": null,
+          "min_rank": 34890,
+          "major_code": "14",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "天津体育学院",
+          "min_score": null,
+          "min_rank": 163137,
+          "major_code": "2D",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "哈尔滨体育学院",
+          "min_score": null,
+          "min_rank": 206256,
+          "major_code": "07",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东体育学院",
+          "min_score": null,
+          "min_rank": 199741,
+          "major_code": "07",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "武汉体育学院",
+          "min_score": null,
+          "min_rank": 328906,
+          "major_code": "22",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西安体育学院",
+          "min_score": null,
+          "min_rank": 183705,
+          "major_code": "38",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京体育大学",
+          "min_score": 607,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "哈尔滨体育学院",
+          "min_score": 506,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "武汉体育学院",
+          "min_score": 533,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安体育学院",
+          "min_score": 519,
+          "min_rank": null,
+          "major_code": "01",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京体育大学",
+          "min_score": 639,
+          "min_rank": 18591,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "天津体育学院",
+          "min_score": 570,
+          "min_rank": 90574,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "武汉体育学院",
+          "min_score": 558,
+          "min_rank": 105506,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "武汉体育学院",
+          "min_score": 471,
+          "min_rank": 85249,
+          "major_code": "505",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

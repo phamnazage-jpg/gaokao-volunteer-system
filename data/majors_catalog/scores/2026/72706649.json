@@ -1,0 +1,101 @@
+{
+  "major_name": "教育学类(师范类)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 11,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "湖北师范大学",
+          "min_score": null,
+          "min_rank": 116271,
+          "major_code": "32",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "海南师范大学",
+          "min_score": null,
+          "min_rank": 130023,
+          "major_code": "04",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "海南师范大学",
+          "min_score": 516,
+          "min_rank": 50392,
+          "major_code": "505",
+          "batch": "本科批"
+        },
+        {
+          "school": "海南师范大学",
+          "min_score": 530,
+          "min_rank": 9365,
+          "major_code": "108",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖北师范大学",
+          "min_score": 533,
+          "min_rank": 8823,
+          "major_code": "103",
+          "batch": "本科批"
+        },
+        {
+          "school": "华东师范大学",
+          "min_score": 623,
+          "min_rank": 613,
+          "major_code": "113",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "东北师范大学",
+          "min_score": 596,
+          "min_rank": null,
+          "major_code": "508",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "海南师范大学",
+          "min_score": 510,
+          "min_rank": null,
+          "major_code": "508",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "东北师范大学",
+          "min_score": 587,
+          "min_rank": null,
+          "major_code": "109",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "华东师范大学",
+          "min_score": 629,
+          "min_rank": null,
+          "major_code": "146",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "海南师范大学",
+          "min_score": 537,
+          "min_rank": null,
+          "major_code": "105",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

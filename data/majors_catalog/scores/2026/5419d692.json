@@ -1,0 +1,106 @@
+{
+  "major_name": "供应链管理(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 11,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "天津大学",
+          "min_score": null,
+          "min_rank": 30874,
+          "major_code": "73",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西南财经大学",
+          "min_score": null,
+          "min_rank": 52180,
+          "major_code": "A6",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东大学威海分校",
+          "min_score": null,
+          "min_rank": 36170,
+          "major_code": "06",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "山东大学威海分校",
+          "min_score": 602,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南财经大学",
+          "min_score": 581,
+          "min_rank": null,
+          "major_code": "46",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "天津大学",
+          "min_score": 606,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "天津大学",
+          "min_score": 639,
+          "min_rank": 19217,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "山东大学威海分校",
+          "min_score": 641,
+          "min_rank": 17563,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西南财经大学",
+          "min_score": 605,
+          "min_rank": 48198,
+          "major_code": "040",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西南财经大学(中外合作)",
+          "min_score": 571,
+          "min_rank": null,
+          "major_code": "5A6",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "天津大学(中外合作)",
+          "min_score": 585,
+          "min_rank": null,
+          "major_code": "173",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

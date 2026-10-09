@@ -1,0 +1,120 @@
+{
+  "major_name": "俄语(师范类)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 13,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "天津师范大学",
+          "min_score": null,
+          "min_rank": 74422,
+          "major_code": "34",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "东北师范大学",
+          "min_score": null,
+          "min_rank": 39192,
+          "major_code": "B8",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "长春师范大学",
+          "min_score": null,
+          "min_rank": 160073,
+          "major_code": "42",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "齐齐哈尔大学",
+          "min_score": null,
+          "min_rank": 139243,
+          "major_code": "10",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西北师范大学",
+          "min_score": null,
+          "min_rank": 130828,
+          "major_code": "21",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "黑河学院",
+          "min_score": null,
+          "min_rank": 202033,
+          "major_code": "49",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "黑河学院",
+          "min_score": 485,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "黑河学院",
+          "min_score": 527,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "长春师范大学",
+          "min_score": 487,
+          "min_rank": 20413,
+          "major_code": "110",
+          "batch": "本科批"
+        },
+        {
+          "school": "哈尔滨师范大学",
+          "min_score": 511,
+          "min_rank": 13361,
+          "major_code": "109",
+          "batch": "本科批"
+        },
+        {
+          "school": "齐齐哈尔大学",
+          "min_score": 486,
+          "min_rank": 20670,
+          "major_code": "109",
+          "batch": "本科批"
+        },
+        {
+          "school": "天津师范大学",
+          "min_score": 517,
+          "min_rank": 12112,
+          "major_code": "114",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西北师范大学",
+          "min_score": 510,
+          "min_rank": null,
+          "major_code": "121",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

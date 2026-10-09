@@ -1,0 +1,118 @@
+{
+  "major_name": "会计学(国际会计方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 12,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "东北财经大学",
+          "min_score": null,
+          "min_rank": 23117,
+          "major_code": "42",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "东北财经大学",
+          "min_score": 616,
+          "min_rank": null,
+          "major_code": "36",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 613,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "东北财经大学",
+          "min_score": 624,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "东北财经大学",
+          "min_score": 638,
+          "min_rank": 19829,
+          "major_code": "015",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 646,
+          "min_rank": 14460,
+          "major_code": "022",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "东北财经大学",
+          "min_score": 596,
+          "min_rank": 12428,
+          "major_code": "507",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 593,
+          "min_rank": 13407,
+          "major_code": "513",
+          "batch": "本科批"
+        },
+        {
+          "school": "东北财经大学",
+          "min_score": 596,
+          "min_rank": 1750,
+          "major_code": "106",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 586,
+          "min_rank": 2441,
+          "major_code": "112",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "东北财经大学",
+          "min_score": 582,
+          "min_rank": null,
+          "major_code": "502",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 592,
+          "min_rank": null,
+          "major_code": "530",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

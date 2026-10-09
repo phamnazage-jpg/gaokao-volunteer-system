@@ -1,0 +1,120 @@
+{
+  "major_name": "广告学(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 13,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国传媒大学",
+          "min_score": null,
+          "min_rank": 30957,
+          "major_code": "H4",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "河北大学",
+          "min_score": null,
+          "min_rank": 189399,
+          "major_code": "H2",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "武汉轻工大学",
+          "min_score": null,
+          "min_rank": 179278,
+          "major_code": "1K",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河北大学",
+          "min_score": 487,
+          "min_rank": null,
+          "major_code": "A0",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北大学",
+          "min_score": 531,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "武汉轻工大学",
+          "min_score": 543,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙江万里学院",
+          "min_score": 525,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国传媒大学",
+          "min_score": 608,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江万里学院",
+          "min_score": 559,
+          "min_rank": 103873,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "宁波大学科学技术学院",
+          "min_score": 532,
+          "min_rank": 138075,
+          "major_code": "031",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "中国传媒大学",
+          "min_score": 641,
+          "min_rank": 17807,
+          "major_code": "049",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "武汉轻工大学",
+          "min_score": 562,
+          "min_rank": 100690,
+          "major_code": "017",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "武汉轻工大学",
+          "min_score": 466,
+          "min_rank": 27553,
+          "major_code": "105",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

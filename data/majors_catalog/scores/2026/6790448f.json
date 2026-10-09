@@ -1,0 +1,125 @@
+{
+  "major_name": "气象技术与工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 13,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "南京信息工程大学",
+          "min_score": null,
+          "min_rank": 24822,
+          "major_code": "08",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "成都信息工程大学",
+          "min_score": null,
+          "min_rank": 47434,
+          "major_code": "0H",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "成都信息工程大学",
+          "min_score": 595,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京信息工程大学",
+          "min_score": 614,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "北京工业大学耿丹学院",
+          "min_score": 444,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京工业大学耿丹学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京信息工程大学",
+          "min_score": 636,
+          "min_rank": 20824,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "成都信息工程大学",
+          "min_score": 598,
+          "min_rank": 55978,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "成都信息工程大学",
+          "min_score": 584,
+          "min_rank": 16687,
+          "major_code": "514",
+          "batch": "本科批"
+        },
+        {
+          "school": "重庆交通大学",
+          "min_score": 572,
+          "min_rank": 21063,
+          "major_code": "531",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京信息工程大学",
+          "min_score": 591,
+          "min_rank": 14113,
+          "major_code": "510",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "重庆交通大学",
+          "min_score": 553,
+          "min_rank": null,
+          "major_code": "504",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "成都信息工程大学",
+          "min_score": 576,
+          "min_rank": null,
+          "major_code": "50H",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

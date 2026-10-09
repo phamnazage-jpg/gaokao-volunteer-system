@@ -1,0 +1,127 @@
+{
+  "major_name": "植物生产类",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 14,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "吉林大学",
+          "min_score": null,
+          "min_rank": 25612,
+          "major_code": "BZ",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "东北农业大学",
+          "min_score": null,
+          "min_rank": 55505,
+          "major_code": "01",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "广西大学",
+          "min_score": null,
+          "min_rank": 76578,
+          "major_code": "34",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西南大学",
+          "min_score": null,
+          "min_rank": 43217,
+          "major_code": "Y2",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "石河子大学",
+          "min_score": null,
+          "min_rank": 92234,
+          "major_code": "0P",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "东北农业大学",
+          "min_score": 587,
+          "min_rank": null,
+          "major_code": "25",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河南科技大学",
+          "min_score": 535,
+          "min_rank": null,
+          "major_code": "25",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "石河子大学",
+          "min_score": 567,
+          "min_rank": null,
+          "major_code": "59",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南大学",
+          "min_score": 594,
+          "min_rank": null,
+          "major_code": "51",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "河南科技大学",
+          "min_score": 450,
+          "min_rank": 105127,
+          "major_code": "515",
+          "batch": "本科批"
+        },
+        {
+          "school": "石河子大学",
+          "min_score": 523,
+          "min_rank": 45823,
+          "major_code": "518",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南大学",
+          "min_score": 576,
+          "min_rank": 19534,
+          "major_code": "556",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西南大学",
+          "min_score": 568,
+          "min_rank": null,
+          "major_code": "507",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "石河子大学",
+          "min_score": 543,
+          "min_rank": null,
+          "major_code": "50P",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

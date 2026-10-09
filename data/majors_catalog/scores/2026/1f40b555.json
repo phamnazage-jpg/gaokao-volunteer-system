@@ -1,0 +1,111 @@
+{
+  "major_name": "集成电路科学与工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 11,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "南京邮电大学",
+          "min_score": null,
+          "min_rank": 18989,
+          "major_code": "0E",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "郑州轻工业大学",
+          "min_score": null,
+          "min_rank": 87158,
+          "major_code": "60",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西南交通大学",
+          "min_score": null,
+          "min_rank": 14975,
+          "major_code": "26",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "南京邮电大学",
+          "min_score": 631,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南交通大学",
+          "min_score": 636,
+          "min_rank": null,
+          "major_code": "59",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "郑州轻工业大学",
+          "min_score": 579,
+          "min_rank": null,
+          "major_code": "53",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "郑州轻工业大学",
+          "min_score": 568,
+          "min_rank": 92725,
+          "major_code": "022",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西南交通大学",
+          "min_score": 649,
+          "min_rank": 12957,
+          "major_code": "025",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "南京邮电大学",
+          "min_score": 624,
+          "min_rank": 5372,
+          "major_code": "512",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南交通大学",
+          "min_score": 627,
+          "min_rank": 4835,
+          "major_code": "530",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西南交通大学",
+          "min_score": 623,
+          "min_rank": null,
+          "major_code": "526",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}
