@@ -1,0 +1,188 @@
+{
+  "major_name": "智能科学与技术(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 22,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京邮电大学",
+          "min_score": null,
+          "min_rank": 12230,
+          "major_code": "0U",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中国传媒大学",
+          "min_score": null,
+          "min_rank": 48555,
+          "major_code": "H3",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "河北师范大学",
+          "min_score": null,
+          "min_rank": 264577,
+          "major_code": "12",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "海南大学",
+          "min_score": null,
+          "min_rank": 49859,
+          "major_code": "2P",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "桂林电子科技大学",
+          "min_score": null,
+          "min_rank": 119093,
+          "major_code": "66",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西安邮电大学",
+          "min_score": null,
+          "min_rank": 66770,
+          "major_code": "H3",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京邮电大学",
+          "min_score": 639,
+          "min_rank": null,
+          "major_code": "18",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "桂林电子科技大学",
+          "min_score": 558,
+          "min_rank": null,
+          "major_code": "55",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "海南大学",
+          "min_score": 580,
+          "min_rank": null,
+          "major_code": "66",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北师范大学",
+          "min_score": 490,
+          "min_rank": null,
+          "major_code": "87",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安邮电大学",
+          "min_score": 573,
+          "min_rank": null,
+          "major_code": "22",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国传媒大学",
+          "min_score": 587,
+          "min_rank": null,
+          "major_code": "34",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京邮电大学",
+          "min_score": 656,
+          "min_rank": 9471,
+          "major_code": "013",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "中国传媒大学",
+          "min_score": 616,
+          "min_rank": 37432,
+          "major_code": "048",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "海南大学",
+          "min_score": 605,
+          "min_rank": 48580,
+          "major_code": "072",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京邮电大学",
+          "min_score": 630,
+          "min_rank": 4309,
+          "major_code": "512",
+          "batch": "本科批"
+        },
+        {
+          "school": "桂林电子科技大学",
+          "min_score": 528,
+          "min_rank": 42800,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "海南大学",
+          "min_score": 571,
+          "min_rank": 21296,
+          "major_code": "550",
+          "batch": "本科批"
+        },
+        {
+          "school": "西北大学",
+          "min_score": 574,
+          "min_rank": 20231,
+          "major_code": "517",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "北京邮电大学(中外合作)",
+          "min_score": 628,
+          "min_rank": null,
+          "major_code": "50U",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "海南大学(中外合作)",
+          "min_score": 567,
+          "min_rank": null,
+          "major_code": "52P",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安邮电大学(中外合作)",
+          "min_score": 546,
+          "min_rank": null,
+          "major_code": "5H3",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

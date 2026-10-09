@@ -1,0 +1,174 @@
+{
+  "major_name": "临床医学(五年制)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 20,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东大学",
+          "min_score": null,
+          "min_rank": 11418,
+          "major_code": "YE",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中南大学",
+          "min_score": null,
+          "min_rank": 10421,
+          "major_code": "86",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "四川大学",
+          "min_score": null,
+          "min_rank": 6791,
+          "major_code": "20",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "重庆大学",
+          "min_score": null,
+          "min_rank": 13674,
+          "major_code": "98",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "上海交通大学医学院",
+          "min_score": null,
+          "min_rank": 2081,
+          "major_code": "07",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "山东大学",
+          "min_score": 636,
+          "min_rank": null,
+          "major_code": "34",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海交通大学医学院",
+          "min_score": 655,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川大学",
+          "min_score": 646,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中南大学",
+          "min_score": 636,
+          "min_rank": null,
+          "major_code": "25",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中南大学",
+          "min_score": 657,
+          "min_rank": 9121,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "重庆大学",
+          "min_score": 634,
+          "min_rank": 3564,
+          "major_code": "512",
+          "batch": "本科批"
+        },
+        {
+          "school": "山东大学",
+          "min_score": 631,
+          "min_rank": 4154,
+          "major_code": "515",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海交通大学医学院",
+          "min_score": 657,
+          "min_rank": 1094,
+          "major_code": "504",
+          "batch": "本科批"
+        },
+        {
+          "school": "四川大学",
+          "min_score": 641,
+          "min_rank": 2609,
+          "major_code": "516",
+          "batch": "本科批"
+        },
+        {
+          "school": "中南大学",
+          "min_score": 632,
+          "min_rank": 3935,
+          "major_code": "525",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "上海交通大学医学院",
+          "min_score": 659,
+          "min_rank": null,
+          "major_code": "504",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山东大学",
+          "min_score": 631,
+          "min_rank": null,
+          "major_code": "550",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中南大学",
+          "min_score": 634,
+          "min_rank": null,
+          "major_code": "586",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆大学",
+          "min_score": 631,
+          "min_rank": null,
+          "major_code": "598",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川大学",
+          "min_score": 637,
+          "min_rank": null,
+          "major_code": "520",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

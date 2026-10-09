@@ -1,0 +1,174 @@
+{
+  "major_name": "烟草",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 20,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东农业大学",
+          "min_score": null,
+          "min_rank": 128165,
+          "major_code": "11",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "河南农业大学",
+          "min_score": null,
+          "min_rank": 77192,
+          "major_code": "49",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "贵州大学",
+          "min_score": null,
+          "min_rank": 48913,
+          "major_code": "8A",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "云南农业大学",
+          "min_score": null,
+          "min_rank": 130589,
+          "major_code": "0X",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "湖南农业大学",
+          "min_score": 564,
+          "min_rank": null,
+          "major_code": "47",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山东农业大学",
+          "min_score": 564,
+          "min_rank": null,
+          "major_code": "56",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "云南农业大学",
+          "min_score": 560,
+          "min_rank": null,
+          "major_code": "22",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "丽江文化旅游学院",
+          "min_score": 458,
+          "min_rank": null,
+          "major_code": "37",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "山东农业大学",
+          "min_score": 560,
+          "min_rank": 102531,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "河南农业大学",
+          "min_score": 576,
+          "min_rank": 83328,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "云南农业大学",
+          "min_score": 555,
+          "min_rank": 109021,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州大学",
+          "min_score": 566,
+          "min_rank": 23520,
+          "major_code": "571",
+          "batch": "本科批"
+        },
+        {
+          "school": "河南农业大学",
+          "min_score": 562,
+          "min_rank": 25403,
+          "major_code": "512",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖南农业大学",
+          "min_score": 570,
+          "min_rank": 21780,
+          "major_code": "511",
+          "batch": "本科批"
+        },
+        {
+          "school": "丽江文化旅游学院",
+          "min_score": 416,
+          "min_rank": 138018,
+          "major_code": "521",
+          "batch": "本科批"
+        },
+        {
+          "school": "西昌学院",
+          "min_score": 518,
+          "min_rank": 48889,
+          "major_code": "502",
+          "batch": "本科批"
+        },
+        {
+          "school": "云南农业大学",
+          "min_score": 561,
+          "min_rank": 25505,
+          "major_code": "518",
+          "batch": "本科批"
+        },
+        {
+          "school": "郑州轻工业大学",
+          "min_score": 570,
+          "min_rank": 21606,
+          "major_code": "513",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "云南农业大学",
+          "min_score": 579,
+          "min_rank": null,
+          "major_code": "50X",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "丽江文化旅游学院",
+          "min_score": 435,
+          "min_rank": null,
+          "major_code": "534",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

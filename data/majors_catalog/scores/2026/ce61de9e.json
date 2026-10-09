@@ -1,0 +1,167 @@
+{
+  "major_name": "信息对抗技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 19,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中北大学",
+          "min_score": null,
+          "min_rank": 38486,
+          "major_code": "27",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "沈阳理工大学",
+          "min_score": null,
+          "min_rank": 39404,
+          "major_code": "34",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "长春理工大学",
+          "min_score": null,
+          "min_rank": 43884,
+          "major_code": "B5",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西安工业大学",
+          "min_score": null,
+          "min_rank": 39181,
+          "major_code": "30",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西安邮电大学",
+          "min_score": null,
+          "min_rank": 33822,
+          "major_code": "D3",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南昌航空大学科技学院",
+          "min_score": null,
+          "min_rank": 237136,
+          "major_code": "55",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "长春理工大学",
+          "min_score": 601,
+          "min_rank": null,
+          "major_code": "43",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "沈阳理工大学",
+          "min_score": 599,
+          "min_rank": null,
+          "major_code": "36",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安工业大学",
+          "min_score": 604,
+          "min_rank": null,
+          "major_code": "27",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安邮电大学",
+          "min_score": 608,
+          "min_rank": null,
+          "major_code": "18",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中北大学",
+          "min_score": 605,
+          "min_rank": null,
+          "major_code": "60",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "南昌航空大学科技学院",
+          "min_score": 515,
+          "min_rank": 159255,
+          "major_code": "026",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西安邮电大学",
+          "min_score": 609,
+          "min_rank": 43927,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "沈阳理工大学",
+          "min_score": 575,
+          "min_rank": 19889,
+          "major_code": "521",
+          "batch": "本科批"
+        },
+        {
+          "school": "西安工业大学",
+          "min_score": 583,
+          "min_rank": 17016,
+          "major_code": "530",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中北大学",
+          "min_score": 588,
+          "min_rank": null,
+          "major_code": "527",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "沈阳理工大学",
+          "min_score": 568,
+          "min_rank": null,
+          "major_code": "534",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南昌航空大学科技学院",
+          "min_score": 488,
+          "min_rank": null,
+          "major_code": "555",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安工业大学",
+          "min_score": 581,
+          "min_rank": null,
+          "major_code": "530",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

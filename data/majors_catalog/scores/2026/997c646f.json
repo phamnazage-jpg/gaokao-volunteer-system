@@ -1,0 +1,174 @@
+{
+  "major_name": "能源化学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 20,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山西师范大学",
+          "min_score": null,
+          "min_rank": 172424,
+          "major_code": "97",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "吉林化工大学",
+          "min_score": null,
+          "min_rank": 177940,
+          "major_code": "36",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "温州大学",
+          "min_score": null,
+          "min_rank": 65266,
+          "major_code": "50",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青岛科技大学",
+          "min_score": null,
+          "min_rank": 98925,
+          "major_code": "0U",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "聊城大学",
+          "min_score": null,
+          "min_rank": 189633,
+          "major_code": "1M",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "湘潭大学",
+          "min_score": null,
+          "min_rank": 50576,
+          "major_code": "54",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "重庆文理学院",
+          "min_score": 531,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉林化工大学",
+          "min_score": 535,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "内蒙古科技大学包头师范学院",
+          "min_score": 513,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山西师范大学",
+          "min_score": 552,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湘潭大学",
+          "min_score": 591,
+          "min_rank": null,
+          "major_code": "36",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "温州大学",
+          "min_score": 581,
+          "min_rank": 76136,
+          "major_code": "048",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "内蒙古科技大学包头师范学院",
+          "min_score": 513,
+          "min_rank": 161664,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湘潭大学",
+          "min_score": 606,
+          "min_rank": 47108,
+          "major_code": "027",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "重庆文理学院",
+          "min_score": 537,
+          "min_rank": 132071,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "吉林化工大学",
+          "min_score": 469,
+          "min_rank": 86537,
+          "major_code": "534",
+          "batch": "本科批"
+        },
+        {
+          "school": "聊城大学",
+          "min_score": 485,
+          "min_rank": 73264,
+          "major_code": "506",
+          "batch": "本科批"
+        },
+        {
+          "school": "温州大学",
+          "min_score": 548,
+          "min_rank": 31877,
+          "major_code": "528",
+          "batch": "本科批"
+        },
+        {
+          "school": "盐城工学院",
+          "min_score": 482,
+          "min_rank": 75098,
+          "major_code": "514",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "重庆文理学院",
+          "min_score": 506,
+          "min_rank": null,
+          "major_code": "55C",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

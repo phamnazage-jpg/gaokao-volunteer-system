@@ -1,0 +1,167 @@
+{
+  "major_name": "资源环境大数据工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 19,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "河北地质大学",
+          "min_score": null,
+          "min_rank": 142162,
+          "major_code": "03",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "河南理工大学",
+          "min_score": null,
+          "min_rank": 173222,
+          "major_code": "11",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "长江大学",
+          "min_score": null,
+          "min_rank": 113167,
+          "major_code": "16",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中国地质大学(武汉)",
+          "min_score": null,
+          "min_rank": 29787,
+          "major_code": "06",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "新疆大学",
+          "min_score": null,
+          "min_rank": 91776,
+          "major_code": "96",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "齐鲁师范学院",
+          "min_score": null,
+          "min_rank": 244006,
+          "major_code": "14",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "长江大学",
+          "min_score": 554,
+          "min_rank": null,
+          "major_code": "49",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北地质大学",
+          "min_score": 539,
+          "min_rank": null,
+          "major_code": "33",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河南理工大学",
+          "min_score": 546,
+          "min_rank": null,
+          "major_code": "55",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安建筑科技大学",
+          "min_score": 558,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆大学",
+          "min_score": 574,
+          "min_rank": null,
+          "major_code": "57",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国地质大学",
+          "min_score": 607,
+          "min_rank": null,
+          "major_code": "45",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "长江大学",
+          "min_score": 565,
+          "min_rank": 96165,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "长江大学",
+          "min_score": 525,
+          "min_rank": 44309,
+          "major_code": "519",
+          "batch": "本科批"
+        },
+        {
+          "school": "河南理工大学",
+          "min_score": 514,
+          "min_rank": 51331,
+          "major_code": "515",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "河北地质大学",
+          "min_score": 511,
+          "min_rank": null,
+          "major_code": "503",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "长江大学",
+          "min_score": 551,
+          "min_rank": null,
+          "major_code": "516",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安建筑科技大学",
+          "min_score": 532,
+          "min_rank": null,
+          "major_code": "518",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆大学",
+          "min_score": 542,
+          "min_rank": null,
+          "major_code": "596",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

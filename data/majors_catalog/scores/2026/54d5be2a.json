@@ -1,0 +1,195 @@
+{
+  "major_name": "环境科学(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 23,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中央民族大学",
+          "min_score": null,
+          "min_rank": 37690,
+          "major_code": "60",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "天津理工大学",
+          "min_score": null,
+          "min_rank": 262148,
+          "major_code": "S2",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "河北科技大学",
+          "min_score": null,
+          "min_rank": 281161,
+          "major_code": "K4",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "河南农业大学",
+          "min_score": null,
+          "min_rank": 251705,
+          "major_code": "91",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "贵州大学",
+          "min_score": null,
+          "min_rank": 116908,
+          "major_code": "P6",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西安建筑科技大学",
+          "min_score": null,
+          "min_rank": 271080,
+          "major_code": "H4",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "北师香港浸会大学",
+          "min_score": null,
+          "min_rank": 75908,
+          "major_code": "0A",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "温州肯恩大学",
+          "min_score": null,
+          "min_rank": 105162,
+          "major_code": "35",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "贵州大学",
+          "min_score": 551,
+          "min_rank": null,
+          "major_code": "49",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北科技大学",
+          "min_score": 496,
+          "min_rank": null,
+          "major_code": "66",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河南农业大学",
+          "min_score": 511,
+          "min_rank": null,
+          "major_code": "46",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "天津理工大学",
+          "min_score": 515,
+          "min_rank": null,
+          "major_code": "28",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安建筑科技大学",
+          "min_score": 456,
+          "min_rank": null,
+          "major_code": "39",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中央民族大学",
+          "min_score": 595,
+          "min_rank": null,
+          "major_code": "32",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中央民族大学",
+          "min_score": 631,
+          "min_rank": 24606,
+          "major_code": "043",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "河北科技大学",
+          "min_score": 502,
+          "min_rank": 175061,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "河南农业大学",
+          "min_score": 517,
+          "min_rank": 156615,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "北师香港浸会大学",
+          "min_score": 603,
+          "min_rank": 50818,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "贵州大学",
+          "min_score": 571,
+          "min_rank": 88576,
+          "major_code": "023",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西安建筑科技大学",
+          "min_score": 529,
+          "min_rank": 141571,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州大学",
+          "min_score": 499,
+          "min_rank": 62198,
+          "major_code": "594",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "湖南农业大学(中外合作)",
+          "min_score": 469,
+          "min_rank": null,
+          "major_code": "5ZX",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "贵州大学(中外合作)",
+          "min_score": 537,
+          "min_rank": null,
+          "major_code": "5Z6",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

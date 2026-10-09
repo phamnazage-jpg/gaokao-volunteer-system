@@ -1,0 +1,188 @@
+{
+  "major_name": "飞行器适航技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 22,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国民航大学",
+          "min_score": null,
+          "min_rank": 35348,
+          "major_code": "10",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南京航空航天大学",
+          "min_score": null,
+          "min_rank": 11113,
+          "major_code": "1Z",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东航空学院",
+          "min_score": null,
+          "min_rank": 194715,
+          "major_code": "06",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "郑州航空工业管理学院",
+          "min_score": null,
+          "min_rank": 112567,
+          "major_code": "09",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中国民用航空飞行学院",
+          "min_score": null,
+          "min_rank": 59519,
+          "major_code": "0N",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "江西飞行学院",
+          "min_score": null,
+          "min_rank": 195563,
+          "major_code": "02",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "江西飞行学院",
+          "min_score": 538,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京航空航天大学",
+          "min_score": 643,
+          "min_rank": null,
+          "major_code": "33",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "沈阳航空航天大学",
+          "min_score": 605,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国民航大学",
+          "min_score": 605,
+          "min_rank": null,
+          "major_code": "24",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国民用航空飞行学院",
+          "min_score": 580,
+          "min_rank": null,
+          "major_code": "35",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中国民航大学",
+          "min_score": 613,
+          "min_rank": 39946,
+          "major_code": "012",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京航空航天大学",
+          "min_score": 657,
+          "min_rank": 9263,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江西飞行学院",
+          "min_score": 554,
+          "min_rank": 110618,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "中国民用航空飞行学院",
+          "min_score": 592,
+          "min_rank": 62965,
+          "major_code": "020",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "江西飞行学院",
+          "min_score": 492,
+          "min_rank": 66981,
+          "major_code": "506",
+          "batch": "本科批"
+        },
+        {
+          "school": "南昌航空大学",
+          "min_score": 570,
+          "min_rank": 21997,
+          "major_code": "506",
+          "batch": "本科批"
+        },
+        {
+          "school": "沈阳航空航天大学",
+          "min_score": 561,
+          "min_rank": 25570,
+          "major_code": "511",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国民航大学",
+          "min_score": 591,
+          "min_rank": 14288,
+          "major_code": "516",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国民航大学",
+          "min_score": 604,
+          "min_rank": null,
+          "major_code": "510",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京航空航天大学",
+          "min_score": 637,
+          "min_rank": null,
+          "major_code": "51Z",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国民用航空飞行学院",
+          "min_score": 565,
+          "min_rank": null,
+          "major_code": "50N",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

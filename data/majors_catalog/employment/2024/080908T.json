@@ -1,0 +1,64 @@
+{
+  "major_name": "空间信息与数字技术",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.91,
+    "avg_salary": 11000,
+    "salary_p25": 7500,
+    "salary_p50": 10000,
+    "salary_p75": 15000,
+    "salary_p90": 21000,
+    "job_match_rate": 0.75,
+    "satisfaction": 3.8,
+    "unemployment_rate": 0.035,
+    "further_study_rate": 0.2
+  },
+  "top_industries": [
+    {
+      "industry": "GIS/遥感",
+      "ratio": 0.35
+    },
+    {
+      "industry": "互联网",
+      "ratio": 0.22
+    },
+    {
+      "industry": "国土",
+      "ratio": 0.15
+    }
+  ],
+  "top_employers": [
+    "超图软件",
+    "四维图新",
+    "中地数码",
+    "阿里",
+    "华为"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.22
+    },
+    {
+      "city": "武汉",
+      "ratio": 0.15
+    },
+    {
+      "city": "上海",
+      "ratio": 0.12
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "GIS开发",
+      "avg_salary": 12000,
+      "growth": "开发→高级→架构师"
+    },
+    {
+      "title": "遥感工程师",
+      "avg_salary": 11000,
+      "growth": "工程师→高级→专家"
+    }
+  ]
+}

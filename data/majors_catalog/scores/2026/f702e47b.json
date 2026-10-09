@@ -1,0 +1,188 @@
+{
+  "major_name": "生物育种技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 22,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "内蒙古大学",
+          "min_score": null,
+          "min_rank": 67875,
+          "major_code": "3L",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "内蒙古民族大学",
+          "min_score": null,
+          "min_rank": 233735,
+          "major_code": "63",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "大连海洋大学",
+          "min_score": null,
+          "min_rank": 124708,
+          "major_code": "K3",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "东北农业大学",
+          "min_score": null,
+          "min_rank": 49279,
+          "major_code": "04",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "新疆农业大学",
+          "min_score": null,
+          "min_rank": 240935,
+          "major_code": "16",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "江汉大学",
+          "min_score": null,
+          "min_rank": 159020,
+          "major_code": "18",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "吉林农业科技学院",
+          "min_score": null,
+          "min_rank": 252347,
+          "major_code": "0P",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "齐鲁师范学院",
+          "min_score": null,
+          "min_rank": 252394,
+          "major_code": "39",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京农学院",
+          "min_score": 552,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "东北农业大学",
+          "min_score": 593,
+          "min_rank": null,
+          "major_code": "32",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉林农业科技学院",
+          "min_score": 504,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "内蒙古大学",
+          "min_score": 592,
+          "min_rank": null,
+          "major_code": "70",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "内蒙古民族大学",
+          "min_score": 512,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆农业大学",
+          "min_score": 509,
+          "min_rank": null,
+          "major_code": "49",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙江万里学院",
+          "min_score": 507,
+          "min_rank": null,
+          "major_code": "47",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江万里学院",
+          "min_score": 534,
+          "min_rank": 135476,
+          "major_code": "046",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京农学院",
+          "min_score": 516,
+          "min_rank": 50140,
+          "major_code": "504",
+          "batch": "本科批"
+        },
+        {
+          "school": "大连海洋大学",
+          "min_score": 480,
+          "min_rank": 76997,
+          "major_code": "514",
+          "batch": "本科批"
+        },
+        {
+          "school": "辽东学院",
+          "min_score": 446,
+          "min_rank": 108659,
+          "major_code": "522",
+          "batch": "本科批"
+        },
+        {
+          "school": "新疆农业大学",
+          "min_score": 454,
+          "min_rank": 100655,
+          "major_code": "506",
+          "batch": "本科批"
+        },
+        {
+          "school": "云南农业大学",
+          "min_score": 524,
+          "min_rank": 45163,
+          "major_code": "528",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "新疆农业大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "516",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

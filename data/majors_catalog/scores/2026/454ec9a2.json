@@ -1,0 +1,176 @@
+{
+  "major_name": "土地科学与技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 21,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "宜春学院",
+          "min_score": null,
+          "min_rank": 257682,
+          "major_code": "L7",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "赣南师范大学",
+          "min_score": null,
+          "min_rank": 241526,
+          "major_code": "70",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青岛农业大学",
+          "min_score": null,
+          "min_rank": 197461,
+          "major_code": "48",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "湖南农业大学",
+          "min_score": null,
+          "min_rank": 196240,
+          "major_code": "23",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "四川农业大学",
+          "min_score": null,
+          "min_rank": 51252,
+          "major_code": "23",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": null,
+          "min_rank": 30422,
+          "major_code": "15",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "新疆农业大学",
+          "min_score": null,
+          "min_rank": 254886,
+          "major_code": "5W",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东农业工程学院",
+          "min_score": null,
+          "min_rank": 260268,
+          "major_code": "20",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "赣南师范大学",
+          "min_score": 522,
+          "min_rank": null,
+          "major_code": "52",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湖南农业大学",
+          "min_score": 526,
+          "min_rank": null,
+          "major_code": "50",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "青岛农业大学",
+          "min_score": 521,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": 606,
+          "min_rank": null,
+          "major_code": "51",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "宜春学院",
+          "min_score": 498,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "云南农业大学",
+          "min_score": 518,
+          "min_rank": null,
+          "major_code": "26",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "宜春学院",
+          "min_score": 527,
+          "min_rank": 144763,
+          "major_code": "034",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "四川农业大学",
+          "min_score": 599,
+          "min_rank": 55105,
+          "major_code": "015",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": 631,
+          "min_rank": 24286,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "新疆农业大学",
+          "min_score": 506,
+          "min_rank": 170669,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "赣南师范大学",
+          "min_score": 451,
+          "min_rank": 103886,
+          "major_code": "521",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖南农业大学",
+          "min_score": 472,
+          "min_rank": 84192,
+          "major_code": "513",
+          "batch": "本科批"
+        },
+        {
+          "school": "云南农业大学",
+          "min_score": 474,
+          "min_rank": 82408,
+          "major_code": "529",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

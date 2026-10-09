@@ -1,0 +1,181 @@
+{
+  "major_name": "旅游管理类",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 21,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "浙江工商大学",
+          "min_score": null,
+          "min_rank": 67701,
+          "major_code": "44",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "湖南工商大学",
+          "min_score": null,
+          "min_rank": 120348,
+          "major_code": "70",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "北京城市学院",
+          "min_score": null,
+          "min_rank": 250479,
+          "major_code": "81",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "海口经济学院",
+          "min_score": null,
+          "min_rank": 297476,
+          "major_code": "1F",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "重庆第二师范学院",
+          "min_score": null,
+          "min_rank": 182035,
+          "major_code": "35",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "天津商业大学",
+          "min_score": 572,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "北京城市学院",
+          "min_score": 518,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京城市学院",
+          "min_score": 531,
+          "min_rank": 139448,
+          "major_code": "029",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "天津商业大学",
+          "min_score": 573,
+          "min_rank": 87011,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖南工商大学",
+          "min_score": 577,
+          "min_rank": 81539,
+          "major_code": "020",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "湖南工商大学",
+          "min_score": 526,
+          "min_rank": 44042,
+          "major_code": "506",
+          "batch": "本科批"
+        },
+        {
+          "school": "天津商业大学",
+          "min_score": 463,
+          "min_rank": 92199,
+          "major_code": "504",
+          "batch": "本科批"
+        },
+        {
+          "school": "浙江工商大学",
+          "min_score": 509,
+          "min_rank": 54974,
+          "major_code": "506",
+          "batch": "本科批"
+        },
+        {
+          "school": "北京城市学院",
+          "min_score": 440,
+          "min_rank": 37500,
+          "major_code": "104",
+          "batch": "本科批"
+        },
+        {
+          "school": "海口经济学院",
+          "min_score": 448,
+          "min_rank": 34468,
+          "major_code": "101",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖南工商大学",
+          "min_score": 530,
+          "min_rank": 9389,
+          "major_code": "105",
+          "batch": "本科批"
+        },
+        {
+          "school": "天津商业大学",
+          "min_score": 491,
+          "min_rank": 19146,
+          "major_code": "106",
+          "batch": "本科批"
+        },
+        {
+          "school": "浙江工商大学",
+          "min_score": 535,
+          "min_rank": 8468,
+          "major_code": "101",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "天津商业大学",
+          "min_score": 500,
+          "min_rank": null,
+          "major_code": "509",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "天津商业大学",
+          "min_score": 515,
+          "min_rank": null,
+          "major_code": "101",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆第二师范学院",
+          "min_score": 501,
+          "min_rank": null,
+          "major_code": "162",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

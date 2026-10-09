@@ -1,0 +1,188 @@
+{
+  "major_name": "工商管理(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 22,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "天津理工大学",
+          "min_score": null,
+          "min_rank": 110305,
+          "major_code": "D7",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "江南大学",
+          "min_score": null,
+          "min_rank": 50215,
+          "major_code": "H2",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "成都理工大学",
+          "min_score": null,
+          "min_rank": 91684,
+          "major_code": "3L",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "北京交通大学(威海校区)",
+          "min_score": null,
+          "min_rank": 44287,
+          "major_code": "04",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "成都理工大学",
+          "min_score": 544,
+          "min_rank": null,
+          "major_code": "78",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "天津理工大学",
+          "min_score": 540,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "郑州西亚斯学院",
+          "min_score": 446,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "北京交通大学",
+          "min_score": 600,
+          "min_rank": null,
+          "major_code": "01",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "成都理工大学",
+          "min_score": 567,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "郑州西亚斯学院",
+          "min_score": 506,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "天津理工大学",
+          "min_score": 585,
+          "min_rank": 72144,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "东北财经大学",
+          "min_score": 603,
+          "min_rank": 51256,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海大学",
+          "min_score": 643,
+          "min_rank": 16048,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江南大学",
+          "min_score": 636,
+          "min_rank": 21096,
+          "major_code": "052",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "北京交通大学(威海校区)",
+          "min_score": 631,
+          "min_rank": 24827,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "郑州西亚斯学院",
+          "min_score": 522,
+          "min_rank": 151395,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "成都理工大学",
+          "min_score": 587,
+          "min_rank": 69369,
+          "major_code": "021",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "成都理工大学",
+          "min_score": 520,
+          "min_rank": 47752,
+          "major_code": "549",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "江南大学(中外合作)",
+          "min_score": 551,
+          "min_rank": null,
+          "major_code": "502",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "成都理工大学(中外合作)",
+          "min_score": 517,
+          "min_rank": null,
+          "major_code": "532",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海大学(中外合作)",
+          "min_score": 586,
+          "min_rank": null,
+          "major_code": "117",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "成都理工大学(中外合作)",
+          "min_score": 529,
+          "min_rank": null,
+          "major_code": "133",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "major_name": "听力与言语康复学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 22,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "浙江中医药大学",
+          "min_score": null,
+          "min_rank": 94599,
+          "major_code": "24",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "福建中医药大学",
+          "min_score": null,
+          "min_rank": 92073,
+          "major_code": "0N",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "赣南医科大学",
+          "min_score": null,
+          "min_rank": 164244,
+          "major_code": "93",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东医药大学",
+          "min_score": null,
+          "min_rank": 218502,
+          "major_code": "1R",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "重庆医科大学",
+          "min_score": null,
+          "min_rank": 61077,
+          "major_code": "0V",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "重庆医科大学",
+          "min_score": 574,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "福建中医药大学",
+          "min_score": 556,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙江中医药大学",
+          "min_score": 568,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "温州医科大学",
+          "min_score": 567,
+          "min_rank": 93477,
+          "major_code": "034",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "浙江中医药大学",
+          "min_score": 563,
+          "min_rank": 99050,
+          "major_code": "024",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "赣南医科大学",
+          "min_score": 554,
+          "min_rank": 110187,
+          "major_code": "017",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "重庆医科大学",
+          "min_score": 586,
+          "min_rank": 70267,
+          "major_code": "023",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "山东医药大学",
+          "min_score": 491,
+          "min_rank": 68294,
+          "major_code": "513",
+          "batch": "本科批"
+        },
+        {
+          "school": "重庆医科大学",
+          "min_score": 564,
+          "min_rank": 24374,
+          "major_code": "521",
+          "batch": "本科批"
+        },
+        {
+          "school": "福建中医药大学",
+          "min_score": 515,
+          "min_rank": 50967,
+          "major_code": "509",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海中医药大学",
+          "min_score": 537,
+          "min_rank": 37643,
+          "major_code": "511",
+          "batch": "本科批"
+        },
+        {
+          "school": "温州医科大学",
+          "min_score": 523,
+          "min_rank": 45518,
+          "major_code": "524",
+          "batch": "本科批"
+        },
+        {
+          "school": "浙江中医药大学",
+          "min_score": 520,
+          "min_rank": 47797,
+          "major_code": "514",
+          "batch": "本科批"
+        },
+        {
+          "school": "遵义医科大学",
+          "min_score": 480,
+          "min_rank": 76750,
+          "major_code": "546",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "赣南医科大学",
+          "min_score": 510,
+          "min_rank": null,
+          "major_code": "593",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆医科大学",
+          "min_score": 553,
+          "min_rank": null,
+          "major_code": "555",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "川北医学院",
+          "min_score": 531,
+          "min_rank": null,
+          "major_code": "521",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "major_name": "氢能科学与工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 22,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "华北电力大学(北京)",
+          "min_score": null,
+          "min_rank": 11980,
+          "major_code": "0J",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "华北电力大学(保定)",
+          "min_score": null,
+          "min_rank": 17988,
+          "major_code": "0L",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "东北电力大学",
+          "min_score": null,
+          "min_rank": 48531,
+          "major_code": "E1",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "安徽工业大学",
+          "min_score": null,
+          "min_rank": 67039,
+          "major_code": "16",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "临沂大学",
+          "min_score": null,
+          "min_rank": 151407,
+          "major_code": "ME",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "郑州轻工业大学",
+          "min_score": null,
+          "min_rank": 89792,
+          "major_code": "72",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "云南大学",
+          "min_score": null,
+          "min_rank": 31100,
+          "major_code": "2Z",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "东北电力大学",
+          "min_score": 597,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "华北电力大学",
+          "min_score": 627,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "华北电力大学",
+          "min_score": 636,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "云南大学",
+          "min_score": 605,
+          "min_rank": null,
+          "major_code": "39",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "郑州轻工业大学",
+          "min_score": 578,
+          "min_rank": null,
+          "major_code": "27",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "华北电力大学(北京)",
+          "min_score": 656,
+          "min_rank": 9450,
+          "major_code": "017",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "华北电力大学(保定)",
+          "min_score": 645,
+          "min_rank": 14920,
+          "major_code": "019",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江苏大学",
+          "min_score": 621,
+          "min_rank": 32995,
+          "major_code": "050",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "安徽工业大学",
+          "min_score": 599,
+          "min_rank": 55166,
+          "major_code": "015",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "云南大学",
+          "min_score": 635,
+          "min_rank": 21819,
+          "major_code": "058",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "华北电力大学(保定)",
+          "min_score": 625,
+          "min_rank": 5230,
+          "major_code": "511",
+          "batch": "本科批"
+        },
+        {
+          "school": "华北电力大学(北京)",
+          "min_score": 626,
+          "min_rank": 4958,
+          "major_code": "523",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "华北电力大学(北京)",
+          "min_score": 627,
+          "min_rank": null,
+          "major_code": "50J",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "华北电力大学(保定)",
+          "min_score": 617,
+          "min_rank": null,
+          "major_code": "50L",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "临沂大学",
+          "min_score": 539,
+          "min_rank": null,
+          "major_code": "5ME",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

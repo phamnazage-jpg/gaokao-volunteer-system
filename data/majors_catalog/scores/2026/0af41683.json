@@ -1,0 +1,181 @@
+{
+  "major_name": "生物医学科学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 21,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "吉林大学",
+          "min_score": null,
+          "min_rank": 13944,
+          "major_code": "AS",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "赣南医科大学",
+          "min_score": null,
+          "min_rank": 197191,
+          "major_code": "75",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东第一医科大学",
+          "min_score": null,
+          "min_rank": 148871,
+          "major_code": "4A",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "临沂大学",
+          "min_score": null,
+          "min_rank": 213355,
+          "major_code": "MJ",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "齐鲁医药学院",
+          "min_score": null,
+          "min_rank": 292816,
+          "major_code": "07",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "赣南医科大学",
+          "min_score": 532,
+          "min_rank": null,
+          "major_code": "01",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉林大学",
+          "min_score": 634,
+          "min_rank": null,
+          "major_code": "84",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山东第一医科大学",
+          "min_score": 563,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西北大学",
+          "min_score": 606,
+          "min_rank": null,
+          "major_code": "30",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "齐鲁医药学院",
+          "min_score": 495,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "吉林大学",
+          "min_score": 648,
+          "min_rank": 13444,
+          "major_code": "052",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "赣南医科大学",
+          "min_score": 537,
+          "min_rank": 131382,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "齐鲁医药学院",
+          "min_score": 511,
+          "min_rank": 164362,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "山东第一医科大学",
+          "min_score": 567,
+          "min_rank": 93411,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "河南大学",
+          "min_score": 578,
+          "min_rank": 80068,
+          "major_code": "016",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "临沂大学",
+          "min_score": 486,
+          "min_rank": 71777,
+          "major_code": "506",
+          "batch": "本科批"
+        },
+        {
+          "school": "齐鲁医药学院",
+          "min_score": 422,
+          "min_rank": 132727,
+          "major_code": "504",
+          "batch": "本科批"
+        },
+        {
+          "school": "山东第一医科大学",
+          "min_score": 500,
+          "min_rank": 61464,
+          "major_code": "504",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "赣南医科大学",
+          "min_score": 510,
+          "min_rank": null,
+          "major_code": "575",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "临沂大学",
+          "min_score": 465,
+          "min_rank": null,
+          "major_code": "5MJ",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山东第一医科大学",
+          "min_score": 523,
+          "min_rank": null,
+          "major_code": "54A",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}
