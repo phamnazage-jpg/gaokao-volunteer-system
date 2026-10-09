@@ -1,0 +1,146 @@
+{
+  "major_name": "护理学(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 16,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "辽宁中医药大学",
+          "min_score": null,
+          "min_rank": 278426,
+          "major_code": "28",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "丽水学院",
+          "min_score": null,
+          "min_rank": 263251,
+          "major_code": "07",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "福建中医药大学",
+          "min_score": null,
+          "min_rank": 185583,
+          "major_code": "0H",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东第一医科大学",
+          "min_score": null,
+          "min_rank": 237640,
+          "major_code": "PY",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "昆明医科大学",
+          "min_score": null,
+          "min_rank": 243575,
+          "major_code": "31",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "海南医科大学",
+          "min_score": null,
+          "min_rank": 309277,
+          "major_code": "28",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "福建中医药大学",
+          "min_score": 511,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "海南医科大学",
+          "min_score": 510,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "丽水学院",
+          "min_score": 516,
+          "min_rank": 158394,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "辽宁中医药大学",
+          "min_score": 501,
+          "min_rank": 176175,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "福建中医药大学",
+          "min_score": 570,
+          "min_rank": 90126,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "海南医科大学",
+          "min_score": 515,
+          "min_rank": 159382,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "昆明医科大学",
+          "min_score": 532,
+          "min_rank": 138326,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "昆明医科大学",
+          "min_score": 469,
+          "min_rank": 87153,
+          "major_code": "511",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "海南医科大学(中外合作)",
+          "min_score": 505,
+          "min_rank": null,
+          "major_code": "528",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "昆明医科大学(中外合作)",
+          "min_score": 512,
+          "min_rank": null,
+          "major_code": "531",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

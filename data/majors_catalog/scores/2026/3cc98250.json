@@ -1,0 +1,146 @@
+{
+  "major_name": "理科试验班",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 16,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京交通大学",
+          "min_score": null,
+          "min_rank": 12302,
+          "major_code": "10",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "北京师范大学",
+          "min_score": null,
+          "min_rank": 8594,
+          "major_code": "B7",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "上海理工大学",
+          "min_score": null,
+          "min_rank": 31085,
+          "major_code": "04",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "北京师范大学(珠海校区)",
+          "min_score": null,
+          "min_rank": 15321,
+          "major_code": "04",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京交通大学",
+          "min_score": 638,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "北京师范大学",
+          "min_score": 647,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海理工大学",
+          "min_score": 607,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京交通大学",
+          "min_score": 655,
+          "min_rank": 9914,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "北京师范大学",
+          "min_score": 663,
+          "min_rank": 6807,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海理工大学",
+          "min_score": 633,
+          "min_rank": 23432,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京交通大学",
+          "min_score": 625,
+          "min_rank": 5149,
+          "major_code": "509",
+          "batch": "本科批"
+        },
+        {
+          "school": "北京师范大学",
+          "min_score": 640,
+          "min_rank": 2795,
+          "major_code": "510",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海理工大学",
+          "min_score": 566,
+          "min_rank": 23428,
+          "major_code": "504",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "北京交通大学",
+          "min_score": 628,
+          "min_rank": null,
+          "major_code": "510",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "北京师范大学",
+          "min_score": 638,
+          "min_rank": null,
+          "major_code": "5B7",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海理工大学",
+          "min_score": 592,
+          "min_rank": null,
+          "major_code": "504",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

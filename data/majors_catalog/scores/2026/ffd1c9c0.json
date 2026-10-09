@@ -1,0 +1,139 @@
+{
+  "major_name": "会计学(数智会计方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 15,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "河南师范大学",
+          "min_score": null,
+          "min_rank": 73241,
+          "major_code": "1F",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "黑龙江财经学院",
+          "min_score": null,
+          "min_rank": 247599,
+          "major_code": "23",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "兰州工商学院",
+          "min_score": null,
+          "min_rank": 268485,
+          "major_code": "32",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "武汉学院",
+          "min_score": null,
+          "min_rank": 170985,
+          "major_code": "01",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "黑龙江财经学院",
+          "min_score": 473,
+          "min_rank": null,
+          "major_code": "42",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "武汉学院",
+          "min_score": 501,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "黑龙江财经学院",
+          "min_score": 510,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "武汉学院",
+          "min_score": 542,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "黑龙江财经学院",
+          "min_score": 529,
+          "min_rank": 141781,
+          "major_code": "012",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "兰州工商学院",
+          "min_score": 524,
+          "min_rank": 148473,
+          "major_code": "013",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "黑龙江财经学院",
+          "min_score": 422,
+          "min_rank": 132085,
+          "major_code": "514",
+          "batch": "本科批"
+        },
+        {
+          "school": "武汉学院",
+          "min_score": 442,
+          "min_rank": 112201,
+          "major_code": "503",
+          "batch": "本科批"
+        },
+        {
+          "school": "黑龙江财经学院",
+          "min_score": 460,
+          "min_rank": 29669,
+          "major_code": "117",
+          "batch": "本科批"
+        },
+        {
+          "school": "武汉学院",
+          "min_score": 474,
+          "min_rank": 24429,
+          "major_code": "102",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "黑龙江财经学院",
+          "min_score": 462,
+          "min_rank": null,
+          "major_code": "512",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

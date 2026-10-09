@@ -1,0 +1,139 @@
+{
+  "major_name": "金融科技(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 15,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "深圳大学",
+          "min_score": null,
+          "min_rank": 35810,
+          "major_code": "79",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "云南财经大学",
+          "min_score": null,
+          "min_rank": 293237,
+          "major_code": "98",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "潍坊学院",
+          "min_score": null,
+          "min_rank": 352658,
+          "major_code": "57",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "宁波诺丁汉大学",
+          "min_score": null,
+          "min_rank": 32150,
+          "major_code": "05",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "深圳北理莫斯科大学",
+          "min_score": null,
+          "min_rank": 82506,
+          "major_code": "0L",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "宁波诺丁汉大学",
+          "min_score": 589,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "深圳北理莫斯科大学",
+          "min_score": 545,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "云南财经大学",
+          "min_score": 449,
+          "min_rank": null,
+          "major_code": "48",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "宁波诺丁汉大学",
+          "min_score": 630,
+          "min_rank": 25391,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "深圳大学",
+          "min_score": 629,
+          "min_rank": 25690,
+          "major_code": "027",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "深圳北理莫斯科大学",
+          "min_score": 596,
+          "min_rank": 58868,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "云南财经大学",
+          "min_score": 500,
+          "min_rank": 177422,
+          "major_code": "036",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "宁波诺丁汉大学",
+          "min_score": 584,
+          "min_rank": 16403,
+          "major_code": "501",
+          "batch": "本科批"
+        },
+        {
+          "school": "深圳大学",
+          "min_score": 600,
+          "min_rank": 11179,
+          "major_code": "515",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "深圳大学(中外合作)",
+          "min_score": 600,
+          "min_rank": null,
+          "major_code": "579",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

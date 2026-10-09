@@ -1,0 +1,139 @@
+{
+  "major_name": "水务工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 15,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "河海大学",
+          "min_score": null,
+          "min_rank": 22844,
+          "major_code": "A2",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "云南农业大学",
+          "min_score": null,
+          "min_rank": 224421,
+          "major_code": "12",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "皖江工学院",
+          "min_score": null,
+          "min_rank": 338464,
+          "major_code": "04",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "贵州工程应用技术学院",
+          "min_score": 497,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河海大学",
+          "min_score": 618,
+          "min_rank": null,
+          "major_code": "39",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湖南工业大学",
+          "min_score": 530,
+          "min_rank": null,
+          "major_code": "46",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "皖江工学院",
+          "min_score": 469,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "河海大学",
+          "min_score": 647,
+          "min_rank": 14040,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖南工业大学",
+          "min_score": 540,
+          "min_rank": 127710,
+          "major_code": "025",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "河海大学",
+          "min_score": 610,
+          "min_rank": 8600,
+          "major_code": "506",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖北工业大学",
+          "min_score": 505,
+          "min_rank": 57401,
+          "major_code": "520",
+          "batch": "本科批"
+        },
+        {
+          "school": "华北水利水电大学",
+          "min_score": 543,
+          "min_rank": 34286,
+          "major_code": "522",
+          "batch": "本科批"
+        },
+        {
+          "school": "三峡大学科技学院",
+          "min_score": 431,
+          "min_rank": 123328,
+          "major_code": "519",
+          "batch": "本科批"
+        },
+        {
+          "school": "厦门理工学院",
+          "min_score": 508,
+          "min_rank": 55569,
+          "major_code": "538",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "河海大学",
+          "min_score": 606,
+          "min_rank": null,
+          "major_code": "5A2",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

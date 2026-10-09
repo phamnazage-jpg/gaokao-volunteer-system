@@ -1,0 +1,148 @@
+{
+  "major_name": "会计学(注册会计师方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 17,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "东北财经大学",
+          "min_score": null,
+          "min_rank": 19493,
+          "major_code": "41",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "武昌工学院",
+          "min_score": null,
+          "min_rank": 234498,
+          "major_code": "26",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "兰州工商学院",
+          "min_score": null,
+          "min_rank": 255905,
+          "major_code": "30",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "东北财经大学",
+          "min_score": 621,
+          "min_rank": null,
+          "major_code": "35",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "郑州航空工业管理学院",
+          "min_score": 565,
+          "min_rank": null,
+          "major_code": "41",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "兰州工商学院",
+          "min_score": 485,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "东北财经大学",
+          "min_score": 623,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "武汉工程大学邮电与信息工程学院",
+          "min_score": 523,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "兰州工商学院",
+          "min_score": 507,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "武昌工学院",
+          "min_score": 516,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "东北财经大学",
+          "min_score": 639,
+          "min_rank": 19014,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "武昌工学院",
+          "min_score": 541,
+          "min_rank": 127281,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "兰州工商学院",
+          "min_score": 520,
+          "min_rank": 153409,
+          "major_code": "012",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "兰州工商学院",
+          "min_score": 408,
+          "min_rank": 145815,
+          "major_code": "502",
+          "batch": "本科批"
+        },
+        {
+          "school": "黄淮学院",
+          "min_score": 508,
+          "min_rank": 14075,
+          "major_code": "101",
+          "batch": "本科批"
+        },
+        {
+          "school": "兰州工商学院",
+          "min_score": 439,
+          "min_rank": 37768,
+          "major_code": "101",
+          "batch": "本科批"
+        },
+        {
+          "school": "武昌工学院",
+          "min_score": 451,
+          "min_rank": 32966,
+          "major_code": "103",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "major_name": "影视摄影与制作",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 15,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "上海戏剧学院",
+          "min_score": null,
+          "min_rank": 61425,
+          "major_code": "24",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南京艺术学院",
+          "min_score": null,
+          "min_rank": 96927,
+          "major_code": "06",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "厦门理工学院",
+          "min_score": null,
+          "min_rank": 159990,
+          "major_code": "1K",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山西传媒学院",
+          "min_score": null,
+          "min_rank": 190694,
+          "major_code": "20",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "山西传媒学院",
+          "min_score": 503,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京艺术学院",
+          "min_score": 576,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山西传媒学院",
+          "min_score": 532,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "山西传媒学院",
+          "min_score": 561,
+          "min_rank": 101069,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京艺术学院",
+          "min_score": 592,
+          "min_rank": 63164,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "山西传媒学院",
+          "min_score": 475,
+          "min_rank": 81305,
+          "major_code": "501",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海戏剧学院",
+          "min_score": 618,
+          "min_rank": 6590,
+          "major_code": "503",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海戏剧学院",
+          "min_score": 550,
+          "min_rank": 6210,
+          "major_code": "104",
+          "batch": "本科批"
+        },
+        {
+          "school": "厦门理工学院",
+          "min_score": 492,
+          "min_rank": 18804,
+          "major_code": "111",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "山西传媒学院",
+          "min_score": 498,
+          "min_rank": null,
+          "major_code": "120",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京艺术学院",
+          "min_score": 553,
+          "min_rank": null,
+          "major_code": "106",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

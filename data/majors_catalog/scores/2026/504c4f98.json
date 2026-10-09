@@ -1,0 +1,139 @@
+{
+  "major_name": "印刷工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 15,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京印刷学院",
+          "min_score": null,
+          "min_rank": 97502,
+          "major_code": "31",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "荆楚理工学院",
+          "min_score": null,
+          "min_rank": 241580,
+          "major_code": "0E",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青岛恒星科技学院",
+          "min_score": null,
+          "min_rank": 354444,
+          "major_code": "2P",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京印刷学院",
+          "min_score": 569,
+          "min_rank": null,
+          "major_code": "26",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湖南工业大学",
+          "min_score": 523,
+          "min_rank": null,
+          "major_code": "50",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京印刷学院",
+          "min_score": 552,
+          "min_rank": 112582,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖南工业大学",
+          "min_score": 538,
+          "min_rank": 130165,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西安理工大学",
+          "min_score": 577,
+          "min_rank": 81071,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京印刷学院",
+          "min_score": 525,
+          "min_rank": 44347,
+          "major_code": "502",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖南工业大学",
+          "min_score": 519,
+          "min_rank": 48168,
+          "major_code": "523",
+          "batch": "本科批"
+        },
+        {
+          "school": "荆楚理工学院",
+          "min_score": 461,
+          "min_rank": 93851,
+          "major_code": "522",
+          "batch": "本科批"
+        },
+        {
+          "school": "西安理工大学",
+          "min_score": 557,
+          "min_rank": 27479,
+          "major_code": "512",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "北京印刷学院",
+          "min_score": 544,
+          "min_rank": null,
+          "major_code": "531",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湖南工业大学",
+          "min_score": 514,
+          "min_rank": null,
+          "major_code": "548",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安理工大学",
+          "min_score": 565,
+          "min_rank": null,
+          "major_code": "541",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

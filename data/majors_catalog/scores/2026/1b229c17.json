@@ -1,0 +1,146 @@
+{
+  "major_name": "辐射防护与核安全",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 16,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "华北电力大学(北京)",
+          "min_score": null,
+          "min_rank": 15486,
+          "major_code": "0Q",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南华大学",
+          "min_score": null,
+          "min_rank": 32906,
+          "major_code": "0M",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "成都理工大学",
+          "min_score": null,
+          "min_rank": 34755,
+          "major_code": "3K",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西南科技大学",
+          "min_score": null,
+          "min_rank": 54704,
+          "major_code": "09",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "成都理工大学",
+          "min_score": 601,
+          "min_rank": null,
+          "major_code": "64",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "华北电力大学",
+          "min_score": 634,
+          "min_rank": null,
+          "major_code": "33",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南华大学",
+          "min_score": 606,
+          "min_rank": null,
+          "major_code": "36",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "沈阳工程学院",
+          "min_score": 572,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南科技大学",
+          "min_score": 580,
+          "min_rank": null,
+          "major_code": "42",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "南华大学",
+          "min_score": 617,
+          "min_rank": 36343,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西南科技大学",
+          "min_score": 581,
+          "min_rank": 76724,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "成都理工大学",
+          "min_score": 581,
+          "min_rank": 17458,
+          "major_code": "516",
+          "batch": "本科批"
+        },
+        {
+          "school": "华北电力大学(北京)",
+          "min_score": 623,
+          "min_rank": 5532,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "兰州大学",
+          "min_score": 629,
+          "min_rank": 4456,
+          "major_code": "517",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "华北电力大学(北京)",
+          "min_score": 617,
+          "min_rank": null,
+          "major_code": "511",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南科技大学",
+          "min_score": 576,
+          "min_rank": null,
+          "major_code": "509",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

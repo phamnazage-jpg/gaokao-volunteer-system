@@ -1,0 +1,141 @@
+{
+  "major_name": "生物医学工程(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 16,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "东北大学",
+          "min_score": null,
+          "min_rank": 28798,
+          "major_code": "H2",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南昌航空大学",
+          "min_score": null,
+          "min_rank": 228265,
+          "major_code": "86",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "河南科技大学",
+          "min_score": null,
+          "min_rank": 218494,
+          "major_code": "2Y",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南方科技大学",
+          "min_score": null,
+          "min_rank": 20379,
+          "major_code": "05",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "大连理工大学(盘锦校区)",
+          "min_score": null,
+          "min_rank": 27592,
+          "major_code": "08",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "大连理工大学",
+          "min_score": 608,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "东北大学",
+          "min_score": 603,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北工业大学",
+          "min_score": 577,
+          "min_rank": null,
+          "major_code": "78",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河南科技大学",
+          "min_score": 519,
+          "min_rank": null,
+          "major_code": "34",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南昌航空大学",
+          "min_score": 509,
+          "min_rank": null,
+          "major_code": "55",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "河北工业大学",
+          "min_score": 618,
+          "min_rank": 35190,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "东北大学",
+          "min_score": 641,
+          "min_rank": 17290,
+          "major_code": "026",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "大连理工大学(盘锦校区)",
+          "min_score": 637,
+          "min_rank": 20150,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南昌航空大学",
+          "min_score": 525,
+          "min_rank": 147511,
+          "major_code": "030",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南方科技大学",
+          "min_score": 645,
+          "min_rank": 14850,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "南昌航空大学",
+          "min_score": 404,
+          "min_rank": 148785,
+          "major_code": "535",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

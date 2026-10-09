@@ -1,0 +1,143 @@
+{
+  "major_name": "农业电气化",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 17,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山西农业大学",
+          "min_score": null,
+          "min_rank": 147674,
+          "major_code": "35",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "内蒙古农业大学",
+          "min_score": null,
+          "min_rank": 155937,
+          "major_code": "71",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "黑龙江八一农垦大学",
+          "min_score": null,
+          "min_rank": 170428,
+          "major_code": "B2",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "江苏大学",
+          "min_score": null,
+          "min_rank": 40084,
+          "major_code": "49",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南京农业大学",
+          "min_score": null,
+          "min_rank": 24416,
+          "major_code": "46",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "河南科技大学",
+          "min_score": null,
+          "min_rank": 144098,
+          "major_code": "0F",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "塔里木大学",
+          "min_score": null,
+          "min_rank": 207875,
+          "major_code": "39",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河北农业大学",
+          "min_score": 565,
+          "min_rank": null,
+          "major_code": "48",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河南科技大学",
+          "min_score": 564,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "黑龙江八一农垦大学",
+          "min_score": 549,
+          "min_rank": null,
+          "major_code": "25",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京农业大学",
+          "min_score": 619,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "内蒙古农业大学",
+          "min_score": 558,
+          "min_rank": null,
+          "major_code": "21",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山西农业大学",
+          "min_score": 563,
+          "min_rank": null,
+          "major_code": "38",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "河南科技大学",
+          "min_score": 508,
+          "min_rank": 55603,
+          "major_code": "514",
+          "batch": "本科批"
+        },
+        {
+          "school": "黑龙江八一农垦大学",
+          "min_score": 483,
+          "min_rank": 74400,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "江苏大学",
+          "min_score": 579,
+          "min_rank": 18394,
+          "major_code": "516",
+          "batch": "本科批"
+        },
+        {
+          "school": "塔里木大学",
+          "min_score": 475,
+          "min_rank": 81414,
+          "major_code": "508",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

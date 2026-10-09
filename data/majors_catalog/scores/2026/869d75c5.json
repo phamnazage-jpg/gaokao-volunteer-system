@@ -1,0 +1,139 @@
+{
+  "major_name": "金融数学(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 15,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "西南财经大学",
+          "min_score": null,
+          "min_rank": 36814,
+          "major_code": "A4",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西北大学",
+          "min_score": null,
+          "min_rank": 52896,
+          "major_code": "85",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "北师香港浸会大学",
+          "min_score": null,
+          "min_rank": 69605,
+          "major_code": "0C",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北师香港浸会大学",
+          "min_score": 555,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "广西财经学院",
+          "min_score": 473,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西北大学",
+          "min_score": 584,
+          "min_rank": null,
+          "major_code": "34",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南财经大学",
+          "min_score": 599,
+          "min_rank": null,
+          "major_code": "41",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "河南大学",
+          "min_score": 559,
+          "min_rank": 104121,
+          "major_code": "028",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "北师香港浸会大学",
+          "min_score": 605,
+          "min_rank": 48168,
+          "major_code": "012",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "广西财经学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西南财经大学",
+          "min_score": 635,
+          "min_rank": 21302,
+          "major_code": "038",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西北大学",
+          "min_score": 606,
+          "min_rank": 47489,
+          "major_code": "021",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "广西财经学院",
+          "min_score": 437,
+          "min_rank": 118106,
+          "major_code": "507",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "广西财经学院(中外合作)",
+          "min_score": 434,
+          "min_rank": null,
+          "major_code": "5H3",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南财经大学(中外合作)",
+          "min_score": 591,
+          "min_rank": null,
+          "major_code": "5A4",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

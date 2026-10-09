@@ -1,0 +1,139 @@
+{
+  "major_name": "计算金融",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 15,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "南京财经大学",
+          "min_score": null,
+          "min_rank": 74598,
+          "major_code": "3A",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "郑州轻工业大学",
+          "min_score": null,
+          "min_rank": 105650,
+          "major_code": "82",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "商丘师范学院",
+          "min_score": null,
+          "min_rank": 238025,
+          "major_code": "13",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东女子学院",
+          "min_score": null,
+          "min_rank": 246104,
+          "major_code": "25",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "烟台南山学院",
+          "min_score": null,
+          "min_rank": 298134,
+          "major_code": "B6",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "商丘师范学院",
+          "min_score": 513,
+          "min_rank": null,
+          "major_code": "43",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "郑州轻工业大学",
+          "min_score": 539,
+          "min_rank": null,
+          "major_code": "52",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "烟台南山学院",
+          "min_score": 482,
+          "min_rank": null,
+          "major_code": "30",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "烟台南山学院",
+          "min_score": 496,
+          "min_rank": 181483,
+          "major_code": "015",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "郑州轻工业大学",
+          "min_score": 527,
+          "min_rank": 144103,
+          "major_code": "028",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "商丘师范学院",
+          "min_score": 519,
+          "min_rank": 154267,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "郑州轻工业大学",
+          "min_score": 501,
+          "min_rank": 60848,
+          "major_code": "501",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "北京工商大学",
+          "min_score": 555,
+          "min_rank": null,
+          "major_code": "503",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "郑州轻工业大学",
+          "min_score": 493,
+          "min_rank": null,
+          "major_code": "582",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "商丘师范学院",
+          "min_score": 488,
+          "min_rank": null,
+          "major_code": "513",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

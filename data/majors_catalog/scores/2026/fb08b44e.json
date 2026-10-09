@@ -1,0 +1,139 @@
+{
+  "major_name": "会展经济与管理(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 15,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "海南大学",
+          "min_score": null,
+          "min_rank": 79711,
+          "major_code": "2J",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "贵州商学院",
+          "min_score": null,
+          "min_rank": 228331,
+          "major_code": "41",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "海南大学",
+          "min_score": 557,
+          "min_rank": null,
+          "major_code": "70",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "海南大学",
+          "min_score": 581,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙江万里学院",
+          "min_score": 518,
+          "min_rank": null,
+          "major_code": "21",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江万里学院",
+          "min_score": 559,
+          "min_rank": 104558,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "浙大城市学院",
+          "min_score": 574,
+          "min_rank": 84755,
+          "major_code": "032",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "海南大学",
+          "min_score": 600,
+          "min_rank": 54143,
+          "major_code": "068",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "贵州商学院",
+          "min_score": 541,
+          "min_rank": 126971,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州商学院",
+          "min_score": 434,
+          "min_rank": 121031,
+          "major_code": "534",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州商学院",
+          "min_score": 460,
+          "min_rank": 29769,
+          "major_code": "120",
+          "batch": "本科批"
+        },
+        {
+          "school": "海南大学",
+          "min_score": 550,
+          "min_rank": 6238,
+          "major_code": "119",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "贵州商学院(中外合作)",
+          "min_score": 461,
+          "min_rank": null,
+          "major_code": "500",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "海南大学(中外合作)",
+          "min_score": 539,
+          "min_rank": null,
+          "major_code": "12J",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "贵州商学院(中外合作)",
+          "min_score": 487,
+          "min_rank": null,
+          "major_code": "101",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

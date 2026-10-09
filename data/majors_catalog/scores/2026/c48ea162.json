@@ -1,0 +1,141 @@
+{
+  "major_name": "应用化学(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 16,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "温州大学",
+          "min_score": null,
+          "min_rank": 244650,
+          "major_code": "P3",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "湖南理工大学",
+          "min_score": null,
+          "min_rank": 200725,
+          "major_code": "0W",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南宁师范大学",
+          "min_score": null,
+          "min_rank": 351551,
+          "major_code": "AN",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南阳理工学院",
+          "min_score": null,
+          "min_rank": 270369,
+          "major_code": "65",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "大连理工大学(盘锦校区)",
+          "min_score": null,
+          "min_rank": 31488,
+          "major_code": "0B",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "大连理工大学",
+          "min_score": 608,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湖南理工大学",
+          "min_score": 516,
+          "min_rank": null,
+          "major_code": "24",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南宁师范大学",
+          "min_score": 444,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南阳理工学院",
+          "min_score": 489,
+          "min_rank": null,
+          "major_code": "30",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "台州学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "052",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "温州大学",
+          "min_score": 560,
+          "min_rank": 102175,
+          "major_code": "065",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "大连理工大学(盘锦校区)",
+          "min_score": 637,
+          "min_rank": 19903,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京信息工程大学",
+          "min_score": 600,
+          "min_rank": 54337,
+          "major_code": "047",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖南理工大学",
+          "min_score": 527,
+          "min_rank": 144977,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南宁师范大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "012",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "南阳理工学院(中外合作)",
+          "min_score": 472,
+          "min_rank": null,
+          "major_code": "565",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

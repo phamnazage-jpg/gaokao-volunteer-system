@@ -1,0 +1,139 @@
+{
+  "major_name": "交通管理",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 15,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "大连海事大学",
+          "min_score": null,
+          "min_rank": 24725,
+          "major_code": "WM",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "重庆交通大学",
+          "min_score": null,
+          "min_rank": 61590,
+          "major_code": "20",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东交通学院",
+          "min_score": null,
+          "min_rank": 156741,
+          "major_code": "86",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "重庆交通大学",
+          "min_score": 579,
+          "min_rank": null,
+          "major_code": "37",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "大连海事大学",
+          "min_score": 611,
+          "min_rank": null,
+          "major_code": "21",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "大连海事大学",
+          "min_score": 615,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山东交通学院",
+          "min_score": 559,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海工程技术大学",
+          "min_score": 584,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "大连海事大学",
+          "min_score": 636,
+          "min_rank": 21109,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海工程技术大学",
+          "min_score": 609,
+          "min_rank": 44286,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "重庆交通大学",
+          "min_score": 599,
+          "min_rank": 55766,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "大连海事大学",
+          "min_score": 592,
+          "min_rank": 13946,
+          "major_code": "508",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "大连海事大学",
+          "min_score": 595,
+          "min_rank": null,
+          "major_code": "526",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆交通大学",
+          "min_score": 568,
+          "min_rank": null,
+          "major_code": "510",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆交通大学",
+          "min_score": 558,
+          "min_rank": null,
+          "major_code": "1B1",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

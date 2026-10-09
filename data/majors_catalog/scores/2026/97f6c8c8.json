@@ -1,0 +1,141 @@
+{
+  "major_name": "生物制药技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 16,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东商业职业技术大学",
+          "min_score": null,
+          "min_rank": 257197,
+          "major_code": "B3",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "黑龙江农业工程职业技术大学",
+          "min_score": null,
+          "min_rank": 264616,
+          "major_code": "A6",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京科技职业大学",
+          "min_score": 545,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "长春职业技术大学",
+          "min_score": 498,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "杭州职业技术大学",
+          "min_score": 534,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "黑龙江农业工程职业技术大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "金华职业技术大学",
+          "min_score": 517,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙江药科职业大学",
+          "min_score": 521,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "杭州职业技术大学",
+          "min_score": 532,
+          "min_rank": 137818,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "金华职业技术大学",
+          "min_score": 532,
+          "min_rank": 138688,
+          "major_code": "019",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "金华职业技术大学",
+          "min_score": 520,
+          "min_rank": 153999,
+          "major_code": "535",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "浙江药科职业大学",
+          "min_score": 526,
+          "min_rank": 145331,
+          "major_code": "015",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "天津生物工程职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "501",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "安徽第二医学院",
+          "min_score": 508,
+          "min_rank": 167655,
+          "major_code": "513",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "杭州职业技术大学",
+          "min_score": 462,
+          "min_rank": 93011,
+          "major_code": "501",
+          "batch": "本科批"
+        },
+        {
+          "school": "金华职业技术大学",
+          "min_score": 461,
+          "min_rank": 94513,
+          "major_code": "515",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "major_name": "光电信息科学与工程(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 15,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "长春理工大学",
+          "min_score": null,
+          "min_rank": 71205,
+          "major_code": "A5",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "长春理工大学",
+          "min_score": null,
+          "min_rank": 60608,
+          "major_code": "B6",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "江苏科技大学",
+          "min_score": null,
+          "min_rank": 83836,
+          "major_code": "53",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南昌航空大学",
+          "min_score": null,
+          "min_rank": 122475,
+          "major_code": "87",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "长春理工大学",
+          "min_score": 567,
+          "min_rank": null,
+          "major_code": "52",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "长春理工大学",
+          "min_score": 583,
+          "min_rank": null,
+          "major_code": "53",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南昌航空大学",
+          "min_score": 546,
+          "min_rank": null,
+          "major_code": "52",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京理工大学",
+          "min_score": 658,
+          "min_rank": 8602,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "长春理工大学",
+          "min_score": 580,
+          "min_rank": 77271,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "长春理工大学",
+          "min_score": 588,
+          "min_rank": 67855,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江苏科技大学",
+          "min_score": 586,
+          "min_rank": 70518,
+          "major_code": "024",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南昌航空大学",
+          "min_score": 587,
+          "min_rank": 69363,
+          "major_code": "031",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "长春理工大学",
+          "min_score": 568,
+          "min_rank": 22725,
+          "major_code": "523",
+          "batch": "本科批"
+        },
+        {
+          "school": "长春理工大学",
+          "min_score": 572,
+          "min_rank": 21181,
+          "major_code": "524",
+          "batch": "本科批"
+        },
+        {
+          "school": "南昌航空大学",
+          "min_score": 512,
+          "min_rank": 52931,
+          "major_code": "536",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}
