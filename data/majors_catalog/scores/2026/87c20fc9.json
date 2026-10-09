@@ -1,0 +1,83 @@
+{
+  "major_name": "劳动关系",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东管理学院",
+          "min_score": null,
+          "min_rank": 184196,
+          "major_code": "01",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "中国劳动关系学院",
+          "min_score": 557,
+          "min_rank": null,
+          "major_code": "33",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国劳动关系学院",
+          "min_score": 591,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中国劳动关系学院",
+          "min_score": 597,
+          "min_rank": 57553,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "中国劳动关系学院",
+          "min_score": 558,
+          "min_rank": 5145,
+          "major_code": "103",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国劳动关系学院",
+          "min_score": 545,
+          "min_rank": null,
+          "major_code": "501",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国劳动关系学院",
+          "min_score": 565,
+          "min_rank": null,
+          "major_code": "100",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

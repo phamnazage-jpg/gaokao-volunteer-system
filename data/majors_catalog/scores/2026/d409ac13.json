@@ -1,0 +1,70 @@
+{
+  "major_name": "管理科学与工程类(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "大连海事大学",
+          "min_score": 580,
+          "min_rank": 18033,
+          "major_code": "515",
+          "batch": "本科批"
+        },
+        {
+          "school": "东北财经大学",
+          "min_score": 539,
+          "min_rank": 36431,
+          "major_code": "515",
+          "batch": "本科批"
+        },
+        {
+          "school": "华中科技大学",
+          "min_score": 636,
+          "min_rank": 3297,
+          "major_code": "534",
+          "batch": "本科批"
+        },
+        {
+          "school": "山东大学",
+          "min_score": 596,
+          "min_rank": 12496,
+          "major_code": "517",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南财经大学",
+          "min_score": 598,
+          "min_rank": 12052,
+          "major_code": "535",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南大学(荣昌校区)",
+          "min_score": 577,
+          "min_rank": 19157,
+          "major_code": "509",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国石油大学(华东)",
+          "min_score": 582,
+          "min_rank": 17074,
+          "major_code": "519",
+          "batch": "本科批"
+        },
+        {
+          "school": "中央财经大学",
+          "min_score": 606,
+          "min_rank": 9596,
+          "major_code": "517",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

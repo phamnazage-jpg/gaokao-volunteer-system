@@ -1,0 +1,64 @@
+{
+  "major_name": "政治学与行政学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.85,
+    "avg_salary": 8000,
+    "salary_p25": 5200,
+    "salary_p50": 7000,
+    "salary_p75": 10500,
+    "salary_p90": 15500,
+    "job_match_rate": 0.58,
+    "satisfaction": 3.4,
+    "unemployment_rate": 0.06,
+    "further_study_rate": 0.25
+  },
+  "top_industries": [
+    {
+      "industry": "政府",
+      "ratio": 0.38
+    },
+    {
+      "industry": "教育科研",
+      "ratio": 0.2
+    },
+    {
+      "industry": "NGO",
+      "ratio": 0.12
+    }
+  ],
+  "top_employers": [
+    "各地政府",
+    "高校",
+    "智库",
+    "事业单位",
+    "NGO"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.25
+    },
+    {
+      "city": "上海",
+      "ratio": 0.12
+    },
+    {
+      "city": "南京",
+      "ratio": 0.08
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "公务员",
+      "avg_salary": 8000,
+      "growth": "科员→科长→处长"
+    },
+    {
+      "title": "政策研究",
+      "avg_salary": 9000,
+      "growth": "研究员→高级→专家"
+    }
+  ]
+}

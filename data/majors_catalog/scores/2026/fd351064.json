@@ -1,0 +1,83 @@
+{
+  "major_name": "药学(拔尖创新班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国药科大学",
+          "min_score": null,
+          "min_rank": 9523,
+          "major_code": "02",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "石河子大学",
+          "min_score": null,
+          "min_rank": 63717,
+          "major_code": "3E",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "石河子大学",
+          "min_score": 580,
+          "min_rank": null,
+          "major_code": "75",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国药科大学",
+          "min_score": 639,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中国药科大学",
+          "min_score": 656,
+          "min_rank": 9639,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "中国药科大学",
+          "min_score": 634,
+          "min_rank": 3561,
+          "major_code": "503",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国药科大学",
+          "min_score": 631,
+          "min_rank": null,
+          "major_code": "502",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

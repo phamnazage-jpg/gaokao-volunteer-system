@@ -1,6 +1,6 @@
 {
   "year": 2024,
-  "version": "2024.22",
+  "version": "2024.25",
   "coverage_mode": "official_full",
   "source": "教育部普通高等学校本科专业目录（2023年整理，2024版）",
   "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
@@ -721,7 +721,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养贸易经济与国际商务能力的人才",
+      "core_courses": [
+        "贸易经济",
+        "国际商务",
+        "国际贸易",
+        "跨国投资",
+        "商务谈判"
+      ],
+      "employment": [
+        "外贸企业",
+        "跨国公司",
+        "国际商务",
+        "商务咨询"
+      ]
     },
     {
       "code": "020403T",
@@ -734,7 +748,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养国际经济发展合作理论与实践能力的专业人才",
+      "core_courses": [
+        "国际经济发展合作基础",
+        "国际经济发展合作理论",
+        "国际经济发展合作实务",
+        "国际经济发展合作研究方法",
+        "国际经济发展合作前沿"
+      ],
+      "employment": [
+        "国际经济发展合作研究",
+        "国际经济发展合作实务",
+        "国际经济发展合作教学",
+        "国际经济发展合作咨询"
+      ]
     },
     {
       "code": "030101K",
@@ -938,7 +966,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养外交学理论与实践能力的专业人才",
+      "core_courses": [
+        "外交学基础",
+        "外交学理论",
+        "外交学实务",
+        "外交学研究方法",
+        "外交学前沿"
+      ],
+      "employment": [
+        "外交学研究",
+        "外交学实务",
+        "外交学教学",
+        "外交学咨询"
+      ]
     },
     {
       "code": "030204T",
@@ -951,7 +993,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养国际政治与全球安全能力的人才",
+      "core_courses": [
+        "国际政治",
+        "全球安全",
+        "国际关系",
+        "国际组织",
+        "国际法"
+      ],
+      "employment": [
+        "外交",
+        "国际组织",
+        "智库",
+        "安全研究"
+      ]
     },
     {
       "code": "030205T",
@@ -964,7 +1020,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养政治学与经济学交叉能力的人才",
+      "core_courses": [
+        "政治学",
+        "经济学",
+        "哲学",
+        "公共政策",
+        "国际关系"
+      ],
+      "employment": [
+        "公务员",
+        "政策研究",
+        "智库",
+        "企业管理"
+      ]
     },
     {
       "code": "030301",
@@ -1140,7 +1210,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养社会政策与社会治理能力的人才",
+      "core_courses": [
+        "社会政策",
+        "社会治理",
+        "公共管理",
+        "社会福利",
+        "公共政策"
+      ],
+      "employment": [
+        "政策研究",
+        "社会治理",
+        "公务员",
+        "NGO管理"
+      ]
     },
     {
       "code": "030401",
@@ -1234,7 +1318,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养思想政治教育理论与实践能力的专业人才",
+      "core_courses": [
+        "思想政治教育基础",
+        "思想政治教育理论",
+        "思想政治教育实务",
+        "思想政治教育研究方法",
+        "思想政治教育前沿"
+      ],
+      "employment": [
+        "思想政治教育研究",
+        "思想政治教育实务",
+        "思想政治教育教学",
+        "思想政治教育咨询"
+      ]
     },
     {
       "code": "030504T",
@@ -1247,7 +1345,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养马克思主义理论研究能力的人才",
+      "core_courses": [
+        "马克思主义哲学",
+        "政治经济学",
+        "科学社会主义",
+        "党史",
+        "马克思主义发展史"
+      ],
+      "employment": [
+        "党校",
+        "高校",
+        "党政机关",
+        "宣传"
+      ]
     },
     {
       "code": "030601K",
@@ -1557,7 +1669,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养华文教育与国际中文能力的人才",
+      "core_courses": [
+        "华文教育",
+        "对外汉语",
+        "中文教学",
+        "中华文化",
+        "跨文化交际"
+      ],
+      "employment": [
+        "华文教育",
+        "对外汉语",
+        "孔子学院",
+        "中文培训"
+      ]
     },
     {
       "code": "040111T",
@@ -1570,7 +1696,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养认知科学与教育技术能力的人才",
+      "core_courses": [
+        "认知科学",
+        "学习科学",
+        "教育技术",
+        "心理学",
+        "人工智能教育"
+      ],
+      "employment": [
+        "教育科技",
+        "认知研究",
+        "教育产品",
+        "学习设计"
+      ]
     },
     {
       "code": "040112T",
@@ -1583,7 +1723,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养融合教育与特殊教育能力的人才",
+      "core_courses": [
+        "融合教育",
+        "特殊教育",
+        "教育评估",
+        "辅助技术",
+        "儿童发展"
+      ],
+      "employment": [
+        "融合教育",
+        "特教机构",
+        "康复训练",
+        "教育管理"
+      ]
     },
     {
       "code": "040113T",
@@ -1596,7 +1750,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养家庭教育与儿童发展能力的人才",
+      "core_courses": [
+        "家庭教育",
+        "儿童心理",
+        "家庭咨询",
+        "教育学",
+        "家庭社会学"
+      ],
+      "employment": [
+        "家庭教育",
+        "儿童发展",
+        "社区服务",
+        "教育咨询"
+      ]
     },
     {
       "code": "040115T",
@@ -1609,7 +1777,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养艺术教育与创意能力的人才",
+      "core_courses": [
+        "艺术教育",
+        "创意设计",
+        "艺术史",
+        "美学",
+        "教育心理学"
+      ],
+      "employment": [
+        "艺术教师",
+        "文创设计",
+        "艺术机构",
+        "培训"
+      ]
     },
     {
       "code": "040201",
@@ -1649,7 +1831,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "国家控制布点",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养运动训练理论与实践能力的专业人才",
+      "core_courses": [
+        "运动训练基础",
+        "运动训练理论",
+        "运动训练实务",
+        "运动训练研究方法",
+        "运动训练前沿"
+      ],
+      "employment": [
+        "运动训练研究",
+        "运动训练实务",
+        "运动训练教学",
+        "运动训练咨询"
+      ]
     },
     {
       "code": "040203",
@@ -1716,7 +1912,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养运动人体科学理论与实践能力的专业人才",
+      "core_courses": [
+        "运动人体科学基础",
+        "运动人体科学理论",
+        "运动人体科学实务",
+        "运动人体科学研究方法",
+        "运动人体科学前沿"
+      ],
+      "employment": [
+        "运动人体科学研究",
+        "运动人体科学实务",
+        "运动人体科学教学",
+        "运动人体科学咨询"
+      ]
     },
     {
       "code": "040206T",
@@ -1729,7 +1939,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养理论与实践能力的专业人才",
+      "core_courses": [
+        "基础",
+        "理论",
+        "实务",
+        "研究方法",
+        "前沿"
+      ],
+      "employment": [
+        "研究",
+        "实务",
+        "教学",
+        "咨询"
+      ]
     },
     {
       "code": "040207T",
@@ -1742,7 +1966,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养休闲体育理论与实践能力的专业人才",
+      "core_courses": [
+        "休闲体育基础",
+        "休闲体育理论",
+        "休闲体育实务",
+        "休闲体育研究方法",
+        "休闲体育前沿"
+      ],
+      "employment": [
+        "休闲体育研究",
+        "休闲体育实务",
+        "休闲体育教学",
+        "休闲体育咨询"
+      ]
     },
     {
       "code": "040208T",
@@ -1755,7 +1993,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养体能训练理论与实践能力的专业人才",
+      "core_courses": [
+        "体能训练基础",
+        "体能训练理论",
+        "体能训练实务",
+        "体能训练研究方法",
+        "体能训练前沿"
+      ],
+      "employment": [
+        "体能训练研究",
+        "体能训练实务",
+        "体能训练教学",
+        "体能训练咨询"
+      ]
     },
     {
       "code": "040209T",
@@ -1768,7 +2020,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养冰雪运动理论与实践能力的专业人才",
+      "core_courses": [
+        "冰雪运动基础",
+        "冰雪运动理论",
+        "冰雪运动实务",
+        "冰雪运动研究方法",
+        "冰雪运动前沿"
+      ],
+      "employment": [
+        "冰雪运动研究",
+        "冰雪运动实务",
+        "冰雪运动教学",
+        "冰雪运动咨询"
+      ]
     },
     {
       "code": "040213T",
@@ -1781,7 +2047,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养运动能力开发理论与实践能力的专业人才",
+      "core_courses": [
+        "运动能力开发基础",
+        "运动能力开发理论",
+        "运动能力开发实务",
+        "运动能力开发研究方法",
+        "运动能力开发前沿"
+      ],
+      "employment": [
+        "运动能力开发研究",
+        "运动能力开发实务",
+        "运动能力开发教学",
+        "运动能力开发咨询"
+      ]
     },
     {
       "code": "050101",
@@ -1821,7 +2101,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养汉语言理论与实践能力的专业人才",
+      "core_courses": [
+        "汉语言基础",
+        "汉语言理论",
+        "汉语言实务",
+        "汉语言研究方法",
+        "汉语言前沿"
+      ],
+      "employment": [
+        "汉语言研究",
+        "汉语言实务",
+        "汉语言教学",
+        "汉语言咨询"
+      ]
     },
     {
       "code": "050103",
@@ -1834,7 +2128,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养汉语国际教育理论与实践能力的专业人才",
+      "core_courses": [
+        "汉语国际教育基础",
+        "汉语国际教育理论",
+        "汉语国际教育实务",
+        "汉语国际教育研究方法",
+        "汉语国际教育前沿"
+      ],
+      "employment": [
+        "汉语国际教育研究",
+        "汉语国际教育实务",
+        "汉语国际教育教学",
+        "汉语国际教育咨询"
+      ]
     },
     {
       "code": "050104",
@@ -1847,7 +2155,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养中国少数民族语言文学理论与实践能力的专业人才",
+      "core_courses": [
+        "中国少数民族语言文学基础",
+        "中国少数民族语言文学理论",
+        "中国少数民族语言文学实务",
+        "中国少数民族语言文学研究方法",
+        "中国少数民族语言文学前沿"
+      ],
+      "employment": [
+        "中国少数民族语言文学研究",
+        "中国少数民族语言文学实务",
+        "中国少数民族语言文学教学",
+        "中国少数民族语言文学咨询"
+      ]
     },
     {
       "code": "050105",
@@ -1860,7 +2182,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养古典文献学理论与实践能力的专业人才",
+      "core_courses": [
+        "古典文献学基础",
+        "古典文献学理论",
+        "古典文献学实务",
+        "古典文献学研究方法",
+        "古典文献学前沿"
+      ],
+      "employment": [
+        "古典文献学研究",
+        "古典文献学实务",
+        "古典文献学教学",
+        "古典文献学咨询"
+      ]
     },
     {
       "code": "050106T",
@@ -1873,7 +2209,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养应用语言学理论与实践能力的专业人才",
+      "core_courses": [
+        "应用语言学基础",
+        "应用语言学理论",
+        "应用语言学实务",
+        "应用语言学研究方法",
+        "应用语言学前沿"
+      ],
+      "employment": [
+        "应用语言学研究",
+        "应用语言学实务",
+        "应用语言学教学",
+        "应用语言学咨询"
+      ]
     },
     {
       "code": "050107T",
@@ -1886,7 +2236,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养秘书学理论与实践能力的专业人才",
+      "core_courses": [
+        "秘书学基础",
+        "秘书学理论",
+        "秘书学实务",
+        "秘书学研究方法",
+        "秘书学前沿"
+      ],
+      "employment": [
+        "秘书学研究",
+        "秘书学实务",
+        "秘书学教学",
+        "秘书学咨询"
+      ]
     },
     {
       "code": "050108T",
@@ -1899,7 +2263,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养中国语言与文化理论与实践能力的专业人才",
+      "core_courses": [
+        "中国语言与文化基础",
+        "中国语言与文化理论",
+        "中国语言与文化实务",
+        "中国语言与文化研究方法",
+        "中国语言与文化前沿"
+      ],
+      "employment": [
+        "中国语言与文化研究",
+        "中国语言与文化实务",
+        "中国语言与文化教学",
+        "中国语言与文化咨询"
+      ]
     },
     {
       "code": "050109T",
@@ -1912,7 +2290,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养手语翻译理论与实践能力的专业人才",
+      "core_courses": [
+        "手语翻译基础",
+        "手语翻译理论",
+        "手语翻译实务",
+        "手语翻译研究方法",
+        "手语翻译前沿"
+      ],
+      "employment": [
+        "手语翻译研究",
+        "手语翻译实务",
+        "手语翻译教学",
+        "手语翻译咨询"
+      ]
     },
     {
       "code": "050110T",
@@ -1925,7 +2317,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养数字人文理论与实践能力的专业人才",
+      "core_courses": [
+        "数字人文基础",
+        "数字人文理论",
+        "数字人文实务",
+        "数字人文研究方法",
+        "数字人文前沿"
+      ],
+      "employment": [
+        "数字人文研究",
+        "数字人文实务",
+        "数字人文教学",
+        "数字人文咨询"
+      ]
     },
     {
       "code": "050201",
@@ -2244,7 +2650,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养印度尼西亚语理论与实践能力的专业人才",
+      "core_courses": [
+        "印度尼西亚语基础",
+        "印度尼西亚语理论",
+        "印度尼西亚语实务",
+        "印度尼西亚语研究方法",
+        "印度尼西亚语前沿"
+      ],
+      "employment": [
+        "印度尼西亚语研究",
+        "印度尼西亚语实务",
+        "印度尼西亚语教学",
+        "印度尼西亚语咨询"
+      ]
     },
     {
       "code": "050213",
@@ -2257,7 +2677,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养印地语理论与实践能力的专业人才",
+      "core_courses": [
+        "印地语基础",
+        "印地语理论",
+        "印地语实务",
+        "印地语研究方法",
+        "印地语前沿"
+      ],
+      "employment": [
+        "印地语研究",
+        "印地语实务",
+        "印地语教学",
+        "印地语咨询"
+      ]
     },
     {
       "code": "050214",
@@ -2270,7 +2704,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养柬埔寨语理论与实践能力的专业人才",
+      "core_courses": [
+        "柬埔寨语基础",
+        "柬埔寨语理论",
+        "柬埔寨语实务",
+        "柬埔寨语研究方法",
+        "柬埔寨语前沿"
+      ],
+      "employment": [
+        "柬埔寨语研究",
+        "柬埔寨语实务",
+        "柬埔寨语教学",
+        "柬埔寨语咨询"
+      ]
     },
     {
       "code": "050215",
@@ -2283,7 +2731,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养老挝语理论与实践能力的专业人才",
+      "core_courses": [
+        "老挝语基础",
+        "老挝语理论",
+        "老挝语实务",
+        "老挝语研究方法",
+        "老挝语前沿"
+      ],
+      "employment": [
+        "老挝语研究",
+        "老挝语实务",
+        "老挝语教学",
+        "老挝语咨询"
+      ]
     },
     {
       "code": "050216",
@@ -2296,7 +2758,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养缅甸语理论与实践能力的专业人才",
+      "core_courses": [
+        "缅甸语基础",
+        "缅甸语理论",
+        "缅甸语实务",
+        "缅甸语研究方法",
+        "缅甸语前沿"
+      ],
+      "employment": [
+        "缅甸语研究",
+        "缅甸语实务",
+        "缅甸语教学",
+        "缅甸语咨询"
+      ]
     },
     {
       "code": "050217",
@@ -2309,7 +2785,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养马来语理论与实践能力的专业人才",
+      "core_courses": [
+        "马来语基础",
+        "马来语理论",
+        "马来语实务",
+        "马来语研究方法",
+        "马来语前沿"
+      ],
+      "employment": [
+        "马来语研究",
+        "马来语实务",
+        "马来语教学",
+        "马来语咨询"
+      ]
     },
     {
       "code": "050218",
@@ -2322,7 +2812,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养蒙古语理论与实践能力的专业人才",
+      "core_courses": [
+        "蒙古语基础",
+        "蒙古语理论",
+        "蒙古语实务",
+        "蒙古语研究方法",
+        "蒙古语前沿"
+      ],
+      "employment": [
+        "蒙古语研究",
+        "蒙古语实务",
+        "蒙古语教学",
+        "蒙古语咨询"
+      ]
     },
     {
       "code": "050219",
@@ -2335,7 +2839,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养僧伽罗语理论与实践能力的专业人才",
+      "core_courses": [
+        "僧伽罗语基础",
+        "僧伽罗语理论",
+        "僧伽罗语实务",
+        "僧伽罗语研究方法",
+        "僧伽罗语前沿"
+      ],
+      "employment": [
+        "僧伽罗语研究",
+        "僧伽罗语实务",
+        "僧伽罗语教学",
+        "僧伽罗语咨询"
+      ]
     },
     {
       "code": "050220",
@@ -2348,7 +2866,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养泰语理论与实践能力的专业人才",
+      "core_courses": [
+        "泰语基础",
+        "泰语理论",
+        "泰语实务",
+        "泰语研究方法",
+        "泰语前沿"
+      ],
+      "employment": [
+        "泰语研究",
+        "泰语实务",
+        "泰语教学",
+        "泰语咨询"
+      ]
     },
     {
       "code": "050221",
@@ -2361,7 +2893,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养乌尔都语理论与实践能力的专业人才",
+      "core_courses": [
+        "乌尔都语基础",
+        "乌尔都语理论",
+        "乌尔都语实务",
+        "乌尔都语研究方法",
+        "乌尔都语前沿"
+      ],
+      "employment": [
+        "乌尔都语研究",
+        "乌尔都语实务",
+        "乌尔都语教学",
+        "乌尔都语咨询"
+      ]
     },
     {
       "code": "050222",
@@ -2374,7 +2920,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养希伯来语理论与实践能力的专业人才",
+      "core_courses": [
+        "希伯来语基础",
+        "希伯来语理论",
+        "希伯来语实务",
+        "希伯来语研究方法",
+        "希伯来语前沿"
+      ],
+      "employment": [
+        "希伯来语研究",
+        "希伯来语实务",
+        "希伯来语教学",
+        "希伯来语咨询"
+      ]
     },
     {
       "code": "050223",

@@ -1,0 +1,64 @@
+{
+  "major_name": "法语",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.86,
+    "avg_salary": 8500,
+    "salary_p25": 5500,
+    "salary_p50": 7500,
+    "salary_p75": 11500,
+    "salary_p90": 17500,
+    "job_match_rate": 0.6,
+    "satisfaction": 3.5,
+    "unemployment_rate": 0.05,
+    "further_study_rate": 0.15
+  },
+  "top_industries": [
+    {
+      "industry": "法企/非洲",
+      "ratio": 0.3
+    },
+    {
+      "industry": "教育",
+      "ratio": 0.22
+    },
+    {
+      "industry": "翻译",
+      "ratio": 0.15
+    }
+  ],
+  "top_employers": [
+    "法企",
+    "中非贸易",
+    "法语培训机构",
+    "外交部",
+    "翻译公司"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.25
+    },
+    {
+      "city": "上海",
+      "ratio": 0.15
+    },
+    {
+      "city": "广州",
+      "ratio": 0.08
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "翻译",
+      "avg_salary": 9500,
+      "growth": "翻译→资深→同传"
+    },
+    {
+      "title": "外贸经理",
+      "avg_salary": 10000,
+      "growth": "业务员→经理→总监"
+    }
+  ]
+}

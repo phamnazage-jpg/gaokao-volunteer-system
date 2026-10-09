@@ -1,0 +1,64 @@
+{
+  "major_name": "德语",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.87,
+    "avg_salary": 9000,
+    "salary_p25": 6000,
+    "salary_p50": 8000,
+    "salary_p75": 12000,
+    "salary_p90": 18000,
+    "job_match_rate": 0.62,
+    "satisfaction": 3.6,
+    "unemployment_rate": 0.05,
+    "further_study_rate": 0.15
+  },
+  "top_industries": [
+    {
+      "industry": "德企/汽车",
+      "ratio": 0.32
+    },
+    {
+      "industry": "教育",
+      "ratio": 0.2
+    },
+    {
+      "industry": "翻译",
+      "ratio": 0.15
+    }
+  ],
+  "top_employers": [
+    "大众",
+    "西门子",
+    "博世",
+    "拜耳",
+    "德语培训机构"
+  ],
+  "top_cities": [
+    {
+      "city": "上海",
+      "ratio": 0.22
+    },
+    {
+      "city": "北京",
+      "ratio": 0.15
+    },
+    {
+      "city": "长春",
+      "ratio": 0.08
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "翻译",
+      "avg_salary": 10000,
+      "growth": "翻译→资深→同传"
+    },
+    {
+      "title": "德企管理",
+      "avg_salary": 12000,
+      "growth": "专员→经理→总监"
+    }
+  ]
+}

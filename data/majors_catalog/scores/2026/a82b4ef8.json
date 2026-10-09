@@ -1,0 +1,92 @@
+{
+  "major_name": "应用俄语",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 9,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东外国语职业技术大学",
+          "min_score": null,
+          "min_rank": 307808,
+          "major_code": "F4",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "新疆天山职业技术大学",
+          "min_score": null,
+          "min_rank": 241601,
+          "major_code": "0Y",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "新疆天山职业技术大学",
+          "min_score": null,
+          "min_rank": 232254,
+          "major_code": "8N",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "新疆天山职业技术大学",
+          "min_score": 478,
+          "min_rank": null,
+          "major_code": "54",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆天山职业技术大学",
+          "min_score": 481,
+          "min_rank": null,
+          "major_code": "55",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆天山职业技术大学",
+          "min_score": 505,
+          "min_rank": null,
+          "major_code": "18",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆天山职业技术大学",
+          "min_score": 504,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江旅游职业学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "505",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "新疆天山职业技术大学",
+          "min_score": 463,
+          "min_rank": 28455,
+          "major_code": "109",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

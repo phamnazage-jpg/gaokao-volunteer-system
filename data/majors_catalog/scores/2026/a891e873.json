@@ -1,0 +1,90 @@
+{
+  "major_name": "土木工程(卓越工程师班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "云南农业大学",
+          "min_score": null,
+          "min_rank": 226981,
+          "major_code": "1P",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "沈阳建筑大学",
+          "min_score": 548,
+          "min_rank": null,
+          "major_code": "22",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "云南农业大学",
+          "min_score": 518,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "云南农业大学",
+          "min_score": 527,
+          "min_rank": 144046,
+          "major_code": "020",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "山东理工大学",
+          "min_score": 499,
+          "min_rank": 61906,
+          "major_code": "506",
+          "batch": "本科批"
+        },
+        {
+          "school": "沈阳建筑大学",
+          "min_score": 498,
+          "min_rank": 63107,
+          "major_code": "514",
+          "batch": "本科批"
+        },
+        {
+          "school": "云南农业大学",
+          "min_score": 512,
+          "min_rank": 52583,
+          "major_code": "524",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "山东理工大学",
+          "min_score": 503,
+          "min_rank": null,
+          "major_code": "533",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

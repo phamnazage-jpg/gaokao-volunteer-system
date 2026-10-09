@@ -1,0 +1,90 @@
+{
+  "major_name": "电子信息类(集成电路)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "西北工业大学",
+          "min_score": null,
+          "min_rank": 3269,
+          "major_code": "14",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西安电子科技大学",
+          "min_score": null,
+          "min_rank": 6731,
+          "major_code": "12",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "西安电子科技大学",
+          "min_score": 650,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西北工业大学",
+          "min_score": 662,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "西安电子科技大学",
+          "min_score": 659,
+          "min_rank": 8114,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "西安电子科技大学",
+          "min_score": 644,
+          "min_rank": 2252,
+          "major_code": "505",
+          "batch": "本科批"
+        },
+        {
+          "school": "西北工业大学",
+          "min_score": 655,
+          "min_rank": 1205,
+          "major_code": "507",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西安电子科技大学",
+          "min_score": 645,
+          "min_rank": null,
+          "major_code": "512",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "major_name": "英语(民族班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "安顺学院",
+          "min_score": 471,
+          "min_rank": 85307,
+          "major_code": "530",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 521,
+          "min_rank": 47174,
+          "major_code": "588",
+          "batch": "本科批"
+        },
+        {
+          "school": "安顺学院",
+          "min_score": 487,
+          "min_rank": 20331,
+          "major_code": "115",
+          "batch": "本科批"
+        },
+        {
+          "school": "东南大学",
+          "min_score": 607,
+          "min_rank": 1208,
+          "major_code": "104",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 536,
+          "min_rank": 8323,
+          "major_code": "146",
+          "batch": "本科批"
+        },
+        {
+          "school": "华东理工大学",
+          "min_score": 587,
+          "min_rank": 2387,
+          "major_code": "106",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南大学",
+          "min_score": 597,
+          "min_rank": 1693,
+          "major_code": "138",
+          "batch": "本科批"
+        },
+        {
+          "school": "中南大学",
+          "min_score": 603,
+          "min_rank": 1425,
+          "major_code": "110",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

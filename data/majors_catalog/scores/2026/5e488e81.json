@@ -1,0 +1,70 @@
+{
+  "major_name": "电子信息类(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "长安大学",
+          "min_score": 617,
+          "min_rank": 6789,
+          "major_code": "540",
+          "batch": "本科批"
+        },
+        {
+          "school": "大连海事大学",
+          "min_score": 610,
+          "min_rank": 8597,
+          "major_code": "521",
+          "batch": "本科批"
+        },
+        {
+          "school": "大连理工大学",
+          "min_score": 648,
+          "min_rank": 1860,
+          "major_code": "511",
+          "batch": "本科批"
+        },
+        {
+          "school": "福州大学",
+          "min_score": 618,
+          "min_rank": 6655,
+          "major_code": "554",
+          "batch": "本科批"
+        },
+        {
+          "school": "华中师范大学",
+          "min_score": 613,
+          "min_rank": 7728,
+          "major_code": "521",
+          "batch": "本科批"
+        },
+        {
+          "school": "清华大学",
+          "min_score": 690,
+          "min_rank": 59,
+          "major_code": "526",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海师范大学",
+          "min_score": 565,
+          "min_rank": 23718,
+          "major_code": "521",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国海洋大学",
+          "min_score": 631,
+          "min_rank": 4167,
+          "major_code": "532",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

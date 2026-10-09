@@ -1,0 +1,90 @@
+{
+  "major_name": "口腔医学(五年制)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东大学",
+          "min_score": null,
+          "min_rank": 11435,
+          "major_code": "43",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "四川大学",
+          "min_score": null,
+          "min_rank": 5866,
+          "major_code": "22",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "山东大学",
+          "min_score": 641,
+          "min_rank": null,
+          "major_code": "36",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川大学",
+          "min_score": 654,
+          "min_rank": null,
+          "major_code": "31",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中南大学",
+          "min_score": 654,
+          "min_rank": 10495,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "四川大学",
+          "min_score": 655,
+          "min_rank": 1224,
+          "major_code": "517",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "山东大学",
+          "min_score": 643,
+          "min_rank": null,
+          "major_code": "543",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川大学",
+          "min_score": 649,
+          "min_rank": null,
+          "major_code": "522",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

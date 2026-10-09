@@ -1,0 +1,78 @@
+{
+  "major_name": "电气工程及其自动化(创新实验班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "河北工业大学",
+          "min_score": null,
+          "min_rank": 10561,
+          "major_code": "2F",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青岛城市学院",
+          "min_score": null,
+          "min_rank": 285524,
+          "major_code": "04",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河北工业大学",
+          "min_score": 639,
+          "min_rank": null,
+          "major_code": "40",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "武昌首义学院",
+          "min_score": 516,
+          "min_rank": null,
+          "major_code": "32",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "青岛城市学院",
+          "min_score": 521,
+          "min_rank": 151878,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "武昌首义学院",
+          "min_score": 524,
+          "min_rank": 148051,
+          "major_code": "028",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "青岛城市学院",
+          "min_score": 468,
+          "min_rank": null,
+          "major_code": "504",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

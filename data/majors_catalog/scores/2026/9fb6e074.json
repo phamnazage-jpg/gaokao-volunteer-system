@@ -1,0 +1,90 @@
+{
+  "major_name": "海事管理",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "大连海事大学",
+          "min_score": null,
+          "min_rank": 20121,
+          "major_code": "12",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "海南热带海洋学院",
+          "min_score": null,
+          "min_rank": 147461,
+          "major_code": "12",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "大连海事大学",
+          "min_score": 611,
+          "min_rank": null,
+          "major_code": "22",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "海南热带海洋学院",
+          "min_score": 550,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "大连海事大学",
+          "min_score": 643,
+          "min_rank": 16137,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "海南热带海洋学院",
+          "min_score": 571,
+          "min_rank": 89199,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "海南热带海洋学院",
+          "min_score": 508,
+          "min_rank": 14233,
+          "major_code": "109",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "大连海事大学",
+          "min_score": 595,
+          "min_rank": null,
+          "major_code": "512",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

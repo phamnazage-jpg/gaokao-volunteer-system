@@ -1,0 +1,85 @@
+{
+  "major_name": "家庭教育",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "临沂大学",
+          "min_score": null,
+          "min_rank": 169294,
+          "major_code": "MB",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中华女子学院",
+          "min_score": null,
+          "min_rank": 116292,
+          "major_code": "21",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "重庆第二师范学院",
+          "min_score": null,
+          "min_rank": 179382,
+          "major_code": "38",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "临沂大学",
+          "min_score": 568,
+          "min_rank": 93202,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "临沂大学",
+          "min_score": 502,
+          "min_rank": 15798,
+          "major_code": "101",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "重庆第二师范学院",
+          "min_score": 495,
+          "min_rank": null,
+          "major_code": "549",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中华女子学院",
+          "min_score": 540,
+          "min_rank": null,
+          "major_code": "121",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆第二师范学院",
+          "min_score": 506,
+          "min_rank": null,
+          "major_code": "186",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "major_name": "动物科学(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 9,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "内蒙古农业大学",
+          "min_score": null,
+          "min_rank": 353217,
+          "major_code": "2T",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "吉林农业大学",
+          "min_score": null,
+          "min_rank": 265206,
+          "major_code": "66",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "临沂大学",
+          "min_score": null,
+          "min_rank": 334228,
+          "major_code": "PM",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "河南农业大学",
+          "min_score": null,
+          "min_rank": 233388,
+          "major_code": "90",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河南农业大学",
+          "min_score": 511,
+          "min_rank": null,
+          "major_code": "49",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉林农业大学",
+          "min_score": 478,
+          "min_rank": null,
+          "major_code": "58",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "内蒙古农业大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "临沂大学",
+          "min_score": 494,
+          "min_rank": 183861,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "河南农业大学",
+          "min_score": 521,
+          "min_rank": 152049,
+          "major_code": "013",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

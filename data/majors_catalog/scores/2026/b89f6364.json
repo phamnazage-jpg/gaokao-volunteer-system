@@ -1,0 +1,90 @@
+{
+  "major_name": "土木、水利与交通工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "潍坊学院",
+          "min_score": null,
+          "min_rank": 245936,
+          "major_code": "96",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青海理工学院",
+          "min_score": null,
+          "min_rank": 264286,
+          "major_code": "0E",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "内江师范学院",
+          "min_score": 511,
+          "min_rank": null,
+          "major_code": "22",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "青海理工学院",
+          "min_score": 498,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "南昌工学院",
+          "min_score": 496,
+          "min_rank": 181511,
+          "major_code": "021",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "南昌工学院",
+          "min_score": 412,
+          "min_rank": 141862,
+          "major_code": "512",
+          "batch": "本科批"
+        },
+        {
+          "school": "青海理工学院",
+          "min_score": 450,
+          "min_rank": 104905,
+          "major_code": "511",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "内江师范学院",
+          "min_score": 498,
+          "min_rank": null,
+          "major_code": "551",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

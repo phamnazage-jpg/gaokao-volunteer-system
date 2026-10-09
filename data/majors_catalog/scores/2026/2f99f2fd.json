@@ -1,0 +1,90 @@
+{
+  "major_name": "乌尔都语",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "塔里木大学",
+          "min_score": null,
+          "min_rank": 204594,
+          "major_code": "92",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "新疆师范大学",
+          "min_score": null,
+          "min_rank": 191316,
+          "major_code": "55",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "新疆师范大学",
+          "min_score": 500,
+          "min_rank": null,
+          "major_code": "36",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "塔里木大学",
+          "min_score": 533,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆师范大学",
+          "min_score": 544,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "新疆师范大学",
+          "min_score": 554,
+          "min_rank": 110346,
+          "major_code": "025",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "新疆师范大学",
+          "min_score": 479,
+          "min_rank": 23017,
+          "major_code": "118",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "新疆师范大学",
+          "min_score": 500,
+          "min_rank": null,
+          "major_code": "155",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

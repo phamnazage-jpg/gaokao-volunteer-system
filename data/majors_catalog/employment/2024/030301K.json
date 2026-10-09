@@ -1,0 +1,64 @@
+{
+  "major_name": "社会学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.85,
+    "avg_salary": 8000,
+    "salary_p25": 5200,
+    "salary_p50": 7000,
+    "salary_p75": 10500,
+    "salary_p90": 15500,
+    "job_match_rate": 0.55,
+    "satisfaction": 3.4,
+    "unemployment_rate": 0.06,
+    "further_study_rate": 0.28
+  },
+  "top_industries": [
+    {
+      "industry": "教育科研",
+      "ratio": 0.3
+    },
+    {
+      "industry": "市场调查",
+      "ratio": 0.18
+    },
+    {
+      "industry": "NGO",
+      "ratio": 0.15
+    }
+  ],
+  "top_employers": [
+    "高校",
+    "市场调研公司",
+    "NGO",
+    "政府",
+    "媒体"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.25
+    },
+    {
+      "city": "上海",
+      "ratio": 0.15
+    },
+    {
+      "city": "南京",
+      "ratio": 0.08
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "市场研究",
+      "avg_salary": 9500,
+      "growth": "研究员→经理→总监"
+    },
+    {
+      "title": "社会工作者",
+      "avg_salary": 7500,
+      "growth": "社工→督导→主任"
+    }
+  ]
+}

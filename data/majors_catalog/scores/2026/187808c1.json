@@ -1,0 +1,85 @@
+{
+  "major_name": "化学测量学与技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "吉林化工大学",
+          "min_score": null,
+          "min_rank": 207913,
+          "major_code": "14",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "临沂大学",
+          "min_score": null,
+          "min_rank": 207497,
+          "major_code": "MC",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "吉林化工大学",
+          "min_score": 530,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "临沂大学",
+          "min_score": 542,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "吉林化工大学",
+          "min_score": 526,
+          "min_rank": 145629,
+          "major_code": "013",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "临沂大学",
+          "min_score": 532,
+          "min_rank": 138102,
+          "major_code": "015",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "吉林化工大学",
+          "min_score": 463,
+          "min_rank": 92225,
+          "major_code": "532",
+          "batch": "本科批"
+        },
+        {
+          "school": "江苏第二师范学院",
+          "min_score": 472,
+          "min_rank": 84073,
+          "major_code": "517",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

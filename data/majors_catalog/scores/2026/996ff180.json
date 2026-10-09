@@ -1,0 +1,85 @@
+{
+  "major_name": "园林景观工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "哈尔滨建筑科技职业大学",
+          "min_score": null,
+          "min_rank": 204058,
+          "major_code": "06",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "甘肃林业职业技术大学",
+          "min_score": null,
+          "min_rank": 268484,
+          "major_code": "06",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "甘肃林业职业技术大学",
+          "min_score": 491,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "哈尔滨建筑科技职业大学",
+          "min_score": 489,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "哈尔滨建筑科技职业大学",
+          "min_score": 519,
+          "min_rank": null,
+          "major_code": "01",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江广厦建设职业技术大学",
+          "min_score": 527,
+          "min_rank": 144841,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "甘肃林业职业技术大学",
+          "min_score": 504,
+          "min_rank": 172345,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "哈尔滨建筑科技职业大学",
+          "min_score": 486,
+          "min_rank": null,
+          "major_code": "106",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "major_name": "药学(中澳学分互认联合培养项目)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "广西医科大学",
+          "min_score": null,
+          "min_rank": 301690,
+          "major_code": "17",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "桂林医科大学",
+          "min_score": null,
+          "min_rank": 326433,
+          "major_code": "34",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "桂林医科大学",
+          "min_score": 499,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "广西医科大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "桂林医科大学",
+          "min_score": 499,
+          "min_rank": 178242,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "桂林医科大学",
+          "min_score": 445,
+          "min_rank": 109740,
+          "major_code": "508",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "广西医科大学",
+          "min_score": 487,
+          "min_rank": null,
+          "major_code": "517",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "桂林医科大学",
+          "min_score": 491,
+          "min_rank": null,
+          "major_code": "534",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

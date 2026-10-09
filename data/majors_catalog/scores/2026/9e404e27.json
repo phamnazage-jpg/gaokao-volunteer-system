@@ -1,0 +1,90 @@
+{
+  "major_name": "职业卫生工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "南京工业大学",
+          "min_score": null,
+          "min_rank": 55823,
+          "major_code": "03",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "安徽理工大学",
+          "min_score": null,
+          "min_rank": 175290,
+          "major_code": "1R",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东科技大学",
+          "min_score": null,
+          "min_rank": 118564,
+          "major_code": "UA",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "安徽理工大学",
+          "min_score": 535,
+          "min_rank": null,
+          "major_code": "55",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国劳动关系学院",
+          "min_score": 544,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "安徽理工大学",
+          "min_score": 551,
+          "min_rank": 113845,
+          "major_code": "022",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "中国劳动关系学院",
+          "min_score": 505,
+          "min_rank": 57997,
+          "major_code": "511",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "安徽理工大学",
+          "min_score": 508,
+          "min_rank": null,
+          "major_code": "51R",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

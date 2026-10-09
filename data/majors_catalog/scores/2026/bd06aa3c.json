@@ -1,0 +1,85 @@
+{
+  "major_name": "智能电网工程技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "新疆能源铁道职业技术大学",
+          "min_score": null,
+          "min_rank": 261682,
+          "major_code": "1K",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "新疆理工职业大学",
+          "min_score": null,
+          "min_rank": 267518,
+          "major_code": "16",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "兰州资源环境职业技术大学",
+          "min_score": null,
+          "min_rank": 234263,
+          "major_code": "B9",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "兰州资源环境职业技术大学",
+          "min_score": 516,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆理工职业大学",
+          "min_score": 503,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "海口经济学院",
+          "min_score": 447,
+          "min_rank": null,
+          "major_code": "A7",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "海口经济学院",
+          "min_score": 397,
+          "min_rank": 155506,
+          "major_code": "501",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "新疆理工职业大学",
+          "min_score": 478,
+          "min_rank": null,
+          "major_code": "516",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

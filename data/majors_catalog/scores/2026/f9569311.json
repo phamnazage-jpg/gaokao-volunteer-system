@@ -1,0 +1,85 @@
+{
+  "major_name": "经济林",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "河南农业大学",
+          "min_score": null,
+          "min_rank": 210986,
+          "major_code": "15",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "云南农业大学",
+          "min_score": null,
+          "min_rank": 220608,
+          "major_code": "4M",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河南农业大学",
+          "min_score": 517,
+          "min_rank": null,
+          "major_code": "41",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南林业大学",
+          "min_score": 516,
+          "min_rank": null,
+          "major_code": "26",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "大连民族大学",
+          "min_score": 461,
+          "min_rank": 93857,
+          "major_code": "541",
+          "batch": "本科批"
+        },
+        {
+          "school": "云南农业大学",
+          "min_score": 499,
+          "min_rank": 62386,
+          "major_code": "530",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "云南农业大学",
+          "min_score": 512,
+          "min_rank": null,
+          "major_code": "54M",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南林业大学",
+          "min_score": 507,
+          "min_rank": null,
+          "major_code": "532",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

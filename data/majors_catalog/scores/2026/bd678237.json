@@ -1,0 +1,70 @@
+{
+  "major_name": "计算机类(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京语言大学",
+          "min_score": 586,
+          "min_rank": 15842,
+          "major_code": "520",
+          "batch": "本科批"
+        },
+        {
+          "school": "电子科技大学",
+          "min_score": 656,
+          "min_rank": 1162,
+          "major_code": "521",
+          "batch": "本科批"
+        },
+        {
+          "school": "东北师范大学",
+          "min_score": 601,
+          "min_rank": 11108,
+          "major_code": "514",
+          "batch": "本科批"
+        },
+        {
+          "school": "华中师范大学",
+          "min_score": 619,
+          "min_rank": 6374,
+          "major_code": "524",
+          "batch": "本科批"
+        },
+        {
+          "school": "清华大学",
+          "min_score": 689,
+          "min_rank": 66,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "西安电子科技大学",
+          "min_score": 644,
+          "min_rank": 2288,
+          "major_code": "520",
+          "batch": "本科批"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": 620,
+          "min_rank": 6193,
+          "major_code": "544",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南财经大学",
+          "min_score": 615,
+          "min_rank": 7312,
+          "major_code": "537",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

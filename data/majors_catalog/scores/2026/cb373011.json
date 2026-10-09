@@ -1,0 +1,75 @@
+{
+  "major_name": "心理学(师范)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "华南师范大学",
+          "min_score": 600,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "廊坊师范学院",
+          "min_score": 561,
+          "min_rank": 101110,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "东北师范大学",
+          "min_score": 633,
+          "min_rank": 23082,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "安徽师范大学",
+          "min_score": 594,
+          "min_rank": 61081,
+          "major_code": "016",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上饶师范学院",
+          "min_score": 566,
+          "min_rank": 95523,
+          "major_code": "017",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "周口师范学院",
+          "min_score": 560,
+          "min_rank": 102996,
+          "major_code": "021",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "四川师范大学",
+          "min_score": 598,
+          "min_rank": 56087,
+          "major_code": "015",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "新疆师范大学",
+          "min_score": 509,
+          "min_rank": 166981,
+          "major_code": "033",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

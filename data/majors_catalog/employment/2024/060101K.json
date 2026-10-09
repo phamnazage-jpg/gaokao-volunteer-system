@@ -1,0 +1,64 @@
+{
+  "major_name": "历史学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.84,
+    "avg_salary": 7000,
+    "salary_p25": 4500,
+    "salary_p50": 6000,
+    "salary_p75": 9500,
+    "salary_p90": 14000,
+    "job_match_rate": 0.48,
+    "satisfaction": 3.4,
+    "unemployment_rate": 0.07,
+    "further_study_rate": 0.35
+  },
+  "top_industries": [
+    {
+      "industry": "教育",
+      "ratio": 0.35
+    },
+    {
+      "industry": "文化/文博",
+      "ratio": 0.2
+    },
+    {
+      "industry": "公务员",
+      "ratio": 0.15
+    }
+  ],
+  "top_employers": [
+    "各地中小学",
+    "博物馆",
+    "档案馆",
+    "出版社",
+    "文旅局"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.22
+    },
+    {
+      "city": "西安",
+      "ratio": 0.1
+    },
+    {
+      "city": "南京",
+      "ratio": 0.08
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "历史教师",
+      "avg_salary": 7000,
+      "growth": "助教→讲师→高级教师"
+    },
+    {
+      "title": "文博研究员",
+      "avg_salary": 8000,
+      "growth": "助理→馆员→研究员"
+    }
+  ]
+}

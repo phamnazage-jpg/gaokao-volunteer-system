@@ -1,0 +1,90 @@
+{
+  "major_name": "行星科学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国地质大学(武汉)",
+          "min_score": null,
+          "min_rank": 26371,
+          "major_code": "03",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "贵州大学",
+          "min_score": 591,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国地质大学",
+          "min_score": 606,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中国地质大学(武汉)",
+          "min_score": 641,
+          "min_rank": 17795,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "贵州大学",
+          "min_score": 610,
+          "min_rank": 42875,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州大学",
+          "min_score": 562,
+          "min_rank": 25342,
+          "major_code": "579",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国地质大学(武汉)",
+          "min_score": 600,
+          "min_rank": null,
+          "major_code": "503",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "贵州大学",
+          "min_score": 580,
+          "min_rank": null,
+          "major_code": "52D",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

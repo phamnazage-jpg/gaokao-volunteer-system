@@ -1,0 +1,80 @@
+{
+  "major_name": "防灾减灾科学与工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "东华理工大学",
+          "min_score": null,
+          "min_rank": 181553,
+          "major_code": "0G",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东科技大学",
+          "min_score": null,
+          "min_rank": 163439,
+          "major_code": "T8",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "应急管理大学",
+          "min_score": null,
+          "min_rank": 142540,
+          "major_code": "0J",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "东华理工大学",
+          "min_score": 538,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北地质大学",
+          "min_score": 543,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "应急管理大学",
+          "min_score": 553,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "应急管理大学",
+          "min_score": 520,
+          "min_rank": 47696,
+          "major_code": "522",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京工业大学",
+          "min_score": 535,
+          "min_rank": 38695,
+          "major_code": "538",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

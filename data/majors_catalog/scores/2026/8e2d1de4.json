@@ -1,0 +1,70 @@
+{
+  "major_name": "社会学类(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "华中师范大学",
+          "min_score": 584,
+          "min_rank": 16545,
+          "major_code": "520",
+          "batch": "本科批"
+        },
+        {
+          "school": "厦门大学",
+          "min_score": 607,
+          "min_rank": 9285,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "北京大学",
+          "min_score": 666,
+          "min_rank": 18,
+          "major_code": "111",
+          "batch": "本科批"
+        },
+        {
+          "school": "华中师范大学",
+          "min_score": 580,
+          "min_rank": 2922,
+          "major_code": "116",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京农业大学",
+          "min_score": 571,
+          "min_rank": 3694,
+          "major_code": "103",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南民族大学",
+          "min_score": 533,
+          "min_rank": 8836,
+          "major_code": "129",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国人民大学",
+          "min_score": 643,
+          "min_rank": 155,
+          "major_code": "119",
+          "batch": "本科批"
+        },
+        {
+          "school": "中央财经大学",
+          "min_score": 594,
+          "min_rank": 1902,
+          "major_code": "109",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

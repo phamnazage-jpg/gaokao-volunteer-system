@@ -1,0 +1,83 @@
+{
+  "major_name": "理科试验班类",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "上海大学",
+          "min_score": null,
+          "min_rank": 16649,
+          "major_code": "50",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中国科学技术大学",
+          "min_score": null,
+          "min_rank": 743,
+          "major_code": "C9",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "上海大学",
+          "min_score": 629,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国科学技术大学",
+          "min_score": 683,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "上海大学",
+          "min_score": 652,
+          "min_rank": 11219,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "上海大学",
+          "min_score": 610,
+          "min_rank": 8503,
+          "major_code": "504",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "上海大学",
+          "min_score": 616,
+          "min_rank": null,
+          "major_code": "550",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

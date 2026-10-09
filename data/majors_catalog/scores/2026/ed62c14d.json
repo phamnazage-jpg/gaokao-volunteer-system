@@ -1,0 +1,83 @@
+{
+  "major_name": "康复辅助器具技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "民政职业大学",
+          "min_score": null,
+          "min_rank": 232143,
+          "major_code": "02",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "民政职业大学",
+          "min_score": 517,
+          "min_rank": null,
+          "major_code": "27",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江特殊教育职业学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "508",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "民政职业大学",
+          "min_score": 526,
+          "min_rank": 145663,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "民政职业大学",
+          "min_score": 479,
+          "min_rank": 77738,
+          "major_code": "503",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵阳康养职业大学",
+          "min_score": 448,
+          "min_rank": 106435,
+          "major_code": "519",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "民政职业大学",
+          "min_score": 506,
+          "min_rank": null,
+          "major_code": "502",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

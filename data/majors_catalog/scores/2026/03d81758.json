@@ -1,0 +1,85 @@
+{
+  "major_name": "电信工程及管理",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "洛阳师范学院",
+          "min_score": null,
+          "min_rank": 216141,
+          "major_code": "62",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "泰山科技学院",
+          "min_score": null,
+          "min_rank": 342361,
+          "major_code": "18",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "保定学院",
+          "min_score": 515,
+          "min_rank": null,
+          "major_code": "35",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "洛阳师范学院",
+          "min_score": 528,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "泰山科技学院",
+          "min_score": 447,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "保定学院",
+          "min_score": 483,
+          "min_rank": 74555,
+          "major_code": "504",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "洛阳师范学院",
+          "min_score": 500,
+          "min_rank": null,
+          "major_code": "562",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安邮电大学",
+          "min_score": 583,
+          "min_rank": null,
+          "major_code": "5A7",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "major_name": "应用中文",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "兰州工商学院",
+          "min_score": null,
+          "min_rank": 271911,
+          "major_code": "13",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "兰州工商学院",
+          "min_score": 496,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "西安建筑科技大学",
+          "min_score": 588,
+          "min_rank": 68003,
+          "major_code": "023",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "兰州工商学院",
+          "min_score": 524,
+          "min_rank": 148420,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "哈尔滨师范大学",
+          "min_score": 490,
+          "min_rank": 19388,
+          "major_code": "114",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "哈尔滨师范大学",
+          "min_score": 490,
+          "min_rank": null,
+          "major_code": "505",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "哈尔滨师范大学",
+          "min_score": 506,
+          "min_rank": null,
+          "major_code": "104",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

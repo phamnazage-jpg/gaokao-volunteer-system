@@ -1,0 +1,85 @@
+{
+  "major_name": "高速铁路动车组技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "兰州交通大学",
+          "min_score": null,
+          "min_rank": 102296,
+          "major_code": "84",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "吉林铁道职业技术大学",
+          "min_score": null,
+          "min_rank": 205251,
+          "major_code": "05",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "吉林铁道职业技术大学",
+          "min_score": 535,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "兰州交通大学",
+          "min_score": 579,
+          "min_rank": null,
+          "major_code": "64",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "唐山工业职业技术大学",
+          "min_score": 520,
+          "min_rank": null,
+          "major_code": "40",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "兰州交通大学",
+          "min_score": 568,
+          "min_rank": 92355,
+          "major_code": "036",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "青海职业技术大学",
+          "min_score": 487,
+          "min_rank": 71469,
+          "major_code": "507",
+          "batch": "本科批"
+        },
+        {
+          "school": "青海职业技术大学",
+          "min_score": 497,
+          "min_rank": 17385,
+          "major_code": "103",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

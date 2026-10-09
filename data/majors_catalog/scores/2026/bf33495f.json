@@ -1,0 +1,83 @@
+{
+  "major_name": "医学试验班",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "同济大学",
+          "min_score": null,
+          "min_rank": 3890,
+          "major_code": "12",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "复旦大学医学院",
+          "min_score": null,
+          "min_rank": 2050,
+          "major_code": "B6",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "同济大学",
+          "min_score": 649,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "同济大学",
+          "min_score": 665,
+          "min_rank": 5928,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "复旦大学医学院",
+          "min_score": 671,
+          "min_rank": 4138,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "同济大学",
+          "min_score": 647,
+          "min_rank": 1928,
+          "major_code": "515",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "复旦大学医学院",
+          "min_score": 660,
+          "min_rank": null,
+          "major_code": "5B6",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

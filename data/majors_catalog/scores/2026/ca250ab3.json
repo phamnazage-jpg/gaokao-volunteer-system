@@ -1,0 +1,80 @@
+{
+  "major_name": "作物生产与品质改良",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": null,
+          "min_rank": 206026,
+          "major_code": "AB",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "黑龙江农业工程职业技术大学",
+          "min_score": null,
+          "min_rank": 201308,
+          "major_code": "A1",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "黑龙江农业工程职业技术大学",
+          "min_score": 492,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": 489,
+          "min_rank": null,
+          "major_code": "21",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "黑龙江农业工程职业技术大学",
+          "min_score": 526,
+          "min_rank": null,
+          "major_code": "01",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": 519,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": 478,
+          "min_rank": null,
+          "major_code": "516",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": 496,
+          "min_rank": null,
+          "major_code": "117",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

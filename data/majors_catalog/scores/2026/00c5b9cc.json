@@ -1,0 +1,87 @@
+{
+  "major_name": "铁道机车智能运用技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 9,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "兰州交通大学",
+          "min_score": null,
+          "min_rank": 97786,
+          "major_code": "83",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青海职业技术大学",
+          "min_score": null,
+          "min_rank": 167073,
+          "major_code": "34",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "吉林铁道职业技术大学",
+          "min_score": null,
+          "min_rank": 173248,
+          "major_code": "07",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "新疆能源铁道职业技术大学",
+          "min_score": null,
+          "min_rank": 256809,
+          "major_code": "4K",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "吉林铁道职业技术大学",
+          "min_score": 538,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "兰州交通大学",
+          "min_score": 574,
+          "min_rank": null,
+          "major_code": "65",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "青海职业技术大学",
+          "min_score": 518,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "吉林铁道职业技术大学",
+          "min_score": 539,
+          "min_rank": 129273,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "兰州交通大学",
+          "min_score": 566,
+          "min_rank": 95231,
+          "major_code": "035",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

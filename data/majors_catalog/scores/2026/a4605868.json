@@ -1,0 +1,90 @@
+{
+  "major_name": "交通管理(国航)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 8,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "上海海事大学",
+          "min_score": null,
+          "min_rank": 24782,
+          "major_code": "09",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "上海海事大学",
+          "min_score": 601,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海海事大学",
+          "min_score": 607,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "上海海事大学",
+          "min_score": 638,
+          "min_rank": 19855,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "上海海事大学",
+          "min_score": 585,
+          "min_rank": 16154,
+          "major_code": "505",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海海事大学",
+          "min_score": 578,
+          "min_rank": 3083,
+          "major_code": "101",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "上海海事大学",
+          "min_score": 588,
+          "min_rank": null,
+          "major_code": "507",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海海事大学",
+          "min_score": 584,
+          "min_rank": null,
+          "major_code": "108",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}
