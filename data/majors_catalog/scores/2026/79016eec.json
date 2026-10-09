@@ -1,0 +1,94 @@
+{
+  "major_name": "零售业管理",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 10,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "福建商学院",
+          "min_score": 512,
+          "min_rank": null,
+          "major_code": "45",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海商学院",
+          "min_score": 544,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "福建商学院",
+          "min_score": 542,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海商学院",
+          "min_score": 567,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "福建商学院",
+          "min_score": 468,
+          "min_rank": 88029,
+          "major_code": "523",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海商学院",
+          "min_score": 482,
+          "min_rank": 75411,
+          "major_code": "510",
+          "batch": "本科批"
+        },
+        {
+          "school": "福建商学院",
+          "min_score": 494,
+          "min_rank": 18166,
+          "major_code": "120",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海商学院",
+          "min_score": 505,
+          "min_rank": 15005,
+          "major_code": "113",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "上海商学院",
+          "min_score": 518,
+          "min_rank": null,
+          "major_code": "503",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海商学院",
+          "min_score": 547,
+          "min_rank": null,
+          "major_code": "102",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

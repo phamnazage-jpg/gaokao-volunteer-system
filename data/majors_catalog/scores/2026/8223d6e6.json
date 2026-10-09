@@ -1,0 +1,92 @@
+{
+  "major_name": "生态修复学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 9,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "华北水利水电大学",
+          "min_score": null,
+          "min_rank": 187274,
+          "major_code": "45",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南京林业大学",
+          "min_score": null,
+          "min_rank": 58546,
+          "major_code": "15",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "福建农林大学",
+          "min_score": null,
+          "min_rank": 178829,
+          "major_code": "98",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": null,
+          "min_rank": 34306,
+          "major_code": "31",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "华北水利水电大学",
+          "min_score": 546,
+          "min_rank": null,
+          "major_code": "35",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "内蒙古农业大学",
+          "min_score": 511,
+          "min_rank": null,
+          "major_code": "43",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": 607,
+          "min_rank": null,
+          "major_code": "52",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "宁夏师范大学",
+          "min_score": 443,
+          "min_rank": 111536,
+          "major_code": "515",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "福建农林大学",
+          "min_score": 505,
+          "min_rank": null,
+          "major_code": "598",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

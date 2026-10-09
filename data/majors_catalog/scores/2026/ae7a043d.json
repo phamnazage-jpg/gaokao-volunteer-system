@@ -1,0 +1,97 @@
+{
+  "major_name": "建筑环境与能源应用工程(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 9,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "吉林建筑大学",
+          "min_score": null,
+          "min_rank": 326924,
+          "major_code": "G5",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中国矿业大学",
+          "min_score": null,
+          "min_rank": 56678,
+          "major_code": "1V",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "吉林建筑大学",
+          "min_score": 464,
+          "min_rank": null,
+          "major_code": "37",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国矿业大学",
+          "min_score": 582,
+          "min_rank": null,
+          "major_code": "35",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "吉林建筑大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "035",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "中国矿业大学",
+          "min_score": 608,
+          "min_rank": 45280,
+          "major_code": "027",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "河南城建学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "中国矿业大学",
+          "min_score": 555,
+          "min_rank": 28197,
+          "major_code": "524",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国矿业大学(中外合作)",
+          "min_score": 551,
+          "min_rank": null,
+          "major_code": "51V",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

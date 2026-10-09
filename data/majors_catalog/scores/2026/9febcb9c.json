@@ -1,0 +1,97 @@
+{
+  "major_name": "土木、水利与海洋工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 9,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "天津理工大学",
+          "min_score": null,
+          "min_rank": 80654,
+          "major_code": "R1",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "江苏海洋大学",
+          "min_score": null,
+          "min_rank": 144486,
+          "major_code": "13",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "江苏海洋大学",
+          "min_score": 536,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "天津理工大学",
+          "min_score": 587,
+          "min_rank": null,
+          "major_code": "22",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "江苏海洋大学",
+          "min_score": 573,
+          "min_rank": 85832,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "江苏海洋大学",
+          "min_score": 496,
+          "min_rank": 64358,
+          "major_code": "512",
+          "batch": "本科批"
+        },
+        {
+          "school": "南通理工学院",
+          "min_score": 397,
+          "min_rank": 155267,
+          "major_code": "509",
+          "batch": "本科批"
+        },
+        {
+          "school": "天津理工大学",
+          "min_score": 511,
+          "min_rank": 53477,
+          "major_code": "545",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "江苏海洋大学",
+          "min_score": 519,
+          "min_rank": null,
+          "major_code": "513",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

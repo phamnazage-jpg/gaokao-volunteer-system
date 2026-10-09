@@ -1,0 +1,97 @@
+{
+  "major_name": "机械类(智能制造)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 9,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "武汉理工大学",
+          "min_score": null,
+          "min_rank": 18656,
+          "major_code": "19",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "长安大学",
+          "min_score": null,
+          "min_rank": 23243,
+          "major_code": "5A",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "长安大学",
+          "min_score": 623,
+          "min_rank": null,
+          "major_code": "23",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "武汉理工大学",
+          "min_score": 633,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "武汉理工大学",
+          "min_score": 647,
+          "min_rank": 13896,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "长安大学",
+          "min_score": 640,
+          "min_rank": 18316,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "长安大学",
+          "min_score": 610,
+          "min_rank": 8649,
+          "major_code": "514",
+          "batch": "本科批"
+        },
+        {
+          "school": "武汉理工大学",
+          "min_score": 623,
+          "min_rank": 5566,
+          "major_code": "513",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "武汉理工大学",
+          "min_score": 619,
+          "min_rank": null,
+          "major_code": "519",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

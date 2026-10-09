@@ -1,0 +1,99 @@
+{
+  "major_name": "建筑设计",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 10,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "泉州职业技术大学",
+          "min_score": null,
+          "min_rank": 302092,
+          "major_code": "02",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东工程职业技术大学",
+          "min_score": null,
+          "min_rank": 294024,
+          "major_code": "3A",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山西工程科技职业大学",
+          "min_score": null,
+          "min_rank": 269687,
+          "major_code": "01",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "内蒙古建筑职业技术大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "内蒙古建筑职业技术大学",
+          "min_score": 523,
+          "min_rank": null,
+          "major_code": "01",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江广厦建设职业技术大学",
+          "min_score": 526,
+          "min_rank": 146005,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "浙江同济科技职业学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "529",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "泉州职业技术大学",
+          "min_score": 525,
+          "min_rank": 147555,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "内蒙古建筑职业技术大学",
+          "min_score": 470,
+          "min_rank": null,
+          "major_code": "5V2",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "内蒙古建筑职业技术大学",
+          "min_score": 486,
+          "min_rank": null,
+          "major_code": "1V1",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

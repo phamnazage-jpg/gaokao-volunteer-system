@@ -1,0 +1,99 @@
+{
+  "major_name": "资源与环境经济学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 10,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山西财经大学",
+          "min_score": null,
+          "min_rank": 178361,
+          "major_code": "45",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "内蒙古工业大学",
+          "min_score": null,
+          "min_rank": 251405,
+          "major_code": "1P",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "江西财经大学",
+          "min_score": null,
+          "min_rank": 56053,
+          "major_code": "39",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "贵州财经大学",
+          "min_score": null,
+          "min_rank": 170038,
+          "major_code": "03",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "内蒙古工业大学",
+          "min_score": 522,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山西财经大学",
+          "min_score": 541,
+          "min_rank": null,
+          "major_code": "27",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "山西财经大学",
+          "min_score": 543,
+          "min_rank": 124623,
+          "major_code": "024",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州财经大学",
+          "min_score": 497,
+          "min_rank": 63380,
+          "major_code": "503",
+          "batch": "本科批"
+        },
+        {
+          "school": "山西财经大学",
+          "min_score": 508,
+          "min_rank": 55330,
+          "major_code": "518",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国人民大学",
+          "min_score": 654,
+          "min_rank": 66,
+          "major_code": "111",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

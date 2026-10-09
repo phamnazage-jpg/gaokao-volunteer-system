@@ -1,0 +1,99 @@
+{
+  "major_name": "环境生态工程(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 10,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "台州学院",
+          "min_score": null,
+          "min_rank": 334518,
+          "major_code": "56",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "四川农业大学",
+          "min_score": null,
+          "min_rank": 85259,
+          "major_code": "W2",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东农业工程学院",
+          "min_score": null,
+          "min_rank": 307072,
+          "major_code": "23",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "大连理工大学(盘锦校区)",
+          "min_score": null,
+          "min_rank": 36986,
+          "major_code": "0D",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "大连理工大学",
+          "min_score": 595,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "邯郸学院",
+          "min_score": 443,
+          "min_rank": null,
+          "major_code": "54",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "台州学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "050",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "大连理工大学(盘锦校区)",
+          "min_score": 634,
+          "min_rank": 22367,
+          "major_code": "013",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "四川农业大学",
+          "min_score": 577,
+          "min_rank": 81551,
+          "major_code": "046",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "四川农业大学(中外合作)",
+          "min_score": 524,
+          "min_rank": null,
+          "major_code": "5W2",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

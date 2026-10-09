@@ -1,0 +1,97 @@
+{
+  "major_name": "武器发射工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 9,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中北大学",
+          "min_score": null,
+          "min_rank": 37104,
+          "major_code": "02",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "沈阳理工大学",
+          "min_score": null,
+          "min_rank": 40112,
+          "major_code": "29",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "沈阳理工大学",
+          "min_score": 598,
+          "min_rank": null,
+          "major_code": "31",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中北大学",
+          "min_score": 601,
+          "min_rank": null,
+          "major_code": "53",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中北大学",
+          "min_score": 615,
+          "min_rank": 38129,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "沈阳理工大学",
+          "min_score": 580,
+          "min_rank": 17839,
+          "major_code": "531",
+          "batch": "本科批"
+        },
+        {
+          "school": "中北大学",
+          "min_score": 599,
+          "min_rank": 11501,
+          "major_code": "516",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中北大学",
+          "min_score": 581,
+          "min_rank": null,
+          "major_code": "502",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "沈阳理工大学",
+          "min_score": 575,
+          "min_rank": null,
+          "major_code": "529",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

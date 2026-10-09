@@ -1,0 +1,99 @@
+{
+  "major_name": "材料智能技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 10,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "暨南大学",
+          "min_score": null,
+          "min_rank": 17521,
+          "major_code": "68",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西安工业大学",
+          "min_score": null,
+          "min_rank": 58338,
+          "major_code": "11",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "河南城建学院",
+          "min_score": null,
+          "min_rank": 250064,
+          "major_code": "10",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河南城建学院",
+          "min_score": 508,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "暨南大学",
+          "min_score": 620,
+          "min_rank": null,
+          "major_code": "26",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安工业大学",
+          "min_score": 593,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "暨南大学",
+          "min_score": 606,
+          "min_rank": 9499,
+          "major_code": "514",
+          "batch": "本科批"
+        },
+        {
+          "school": "西安工业大学",
+          "min_score": 552,
+          "min_rank": 29824,
+          "major_code": "525",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "河南城建学院",
+          "min_score": 485,
+          "min_rank": null,
+          "major_code": "510",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "暨南大学",
+          "min_score": 610,
+          "min_rank": null,
+          "major_code": "568",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

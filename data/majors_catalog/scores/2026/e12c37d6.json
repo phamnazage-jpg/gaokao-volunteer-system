@@ -1,0 +1,101 @@
+{
+  "major_name": "创业管理",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 11,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京第二外国语学院中瑞酒店管理学院",
+          "min_score": 486,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安翻译学院",
+          "min_score": 450,
+          "min_rank": null,
+          "major_code": "27",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海财经大学浙江学院",
+          "min_score": 519,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安翻译学院",
+          "min_score": 491,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "宁波财经学院",
+          "min_score": 535,
+          "min_rank": 134695,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "温州理工学院",
+          "min_score": 574,
+          "min_rank": 84728,
+          "major_code": "028",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海财经大学浙江学院",
+          "min_score": 545,
+          "min_rank": 122049,
+          "major_code": "015",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "北京第二外国语学院中瑞酒店管理学院",
+          "min_score": 517,
+          "min_rank": 156964,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西安翻译学院",
+          "min_score": 524,
+          "min_rank": 148642,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "上海财经大学浙江学院",
+          "min_score": 444,
+          "min_rank": 36008,
+          "major_code": "114",
+          "batch": "本科批"
+        },
+        {
+          "school": "温州理工学院",
+          "min_score": 503,
+          "min_rank": 15644,
+          "major_code": "108",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

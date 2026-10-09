@@ -1,0 +1,104 @@
+{
+  "major_name": "安全科学与工程类",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 10,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国矿业大学",
+          "min_score": null,
+          "min_rank": 28725,
+          "major_code": "1Y",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中国矿业大学(北京)",
+          "min_score": null,
+          "min_rank": 29416,
+          "major_code": "21",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "中国矿业大学",
+          "min_score": 615,
+          "min_rank": null,
+          "major_code": "31",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国矿业大学",
+          "min_score": 610,
+          "min_rank": null,
+          "major_code": "28",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中国矿业大学(北京)",
+          "min_score": 635,
+          "min_rank": 21297,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "中国矿业大学",
+          "min_score": 640,
+          "min_rank": 17950,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "中国矿业大学",
+          "min_score": 599,
+          "min_rank": 11683,
+          "major_code": "513",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国矿业大学(北京)",
+          "min_score": 594,
+          "min_rank": 13051,
+          "major_code": "505",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国矿业大学(北京)",
+          "min_score": 600,
+          "min_rank": null,
+          "major_code": "521",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国矿业大学",
+          "min_score": 600,
+          "min_rank": null,
+          "major_code": "512",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

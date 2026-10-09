@@ -1,0 +1,64 @@
+{
+  "major_name": "麻醉学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.94,
+    "avg_salary": 11500,
+    "salary_p25": 8000,
+    "salary_p50": 10500,
+    "salary_p75": 15500,
+    "salary_p90": 22000,
+    "job_match_rate": 0.9,
+    "satisfaction": 3.8,
+    "unemployment_rate": 0.02,
+    "further_study_rate": 0.25
+  },
+  "top_industries": [
+    {
+      "industry": "医院",
+      "ratio": 0.62
+    },
+    {
+      "industry": "医疗美容",
+      "ratio": 0.12
+    },
+    {
+      "industry": "疼痛科",
+      "ratio": 0.08
+    }
+  ],
+  "top_employers": [
+    "三甲医院",
+    "私立医院",
+    "医美机构",
+    "口腔医院",
+    "体检中心"
+  ],
+  "top_cities": [
+    {
+      "city": "上海",
+      "ratio": 0.18
+    },
+    {
+      "city": "北京",
+      "ratio": 0.15
+    },
+    {
+      "city": "广州",
+      "ratio": 0.1
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "麻醉医师",
+      "avg_salary": 13000,
+      "growth": "住院医→主治→副主任→主任"
+    },
+    {
+      "title": "疼痛管理",
+      "avg_salary": 12000,
+      "growth": "医师→主治→疼痛专家"
+    }
+  ]
+}

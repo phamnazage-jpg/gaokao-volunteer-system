@@ -1,0 +1,104 @@
+{
+  "major_name": "捷克语",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 10,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "天津外国语大学",
+          "min_score": null,
+          "min_rank": 55943,
+          "major_code": "11",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "成都外国语学院",
+          "min_score": null,
+          "min_rank": 279675,
+          "major_code": "0L",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "天津外国语大学",
+          "min_score": 592,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "成都外国语学院",
+          "min_score": 495,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江越秀外国语学院",
+          "min_score": 526,
+          "min_rank": 145834,
+          "major_code": "017",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "天津外国语大学",
+          "min_score": 581,
+          "min_rank": 77082,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "成都外国语学院",
+          "min_score": 533,
+          "min_rank": 137191,
+          "major_code": "020",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "成都外国语学院",
+          "min_score": 442,
+          "min_rank": 36532,
+          "major_code": "106",
+          "batch": "本科批"
+        },
+        {
+          "school": "天津外国语大学",
+          "min_score": 527,
+          "min_rank": 9973,
+          "major_code": "115",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "成都外国语学院",
+          "min_score": 444,
+          "min_rank": null,
+          "major_code": "10L",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "major_name": "现代畜牧",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 10,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": null,
+          "min_rank": 273983,
+          "major_code": "AE",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "酒泉职业技术大学",
+          "min_score": null,
+          "min_rank": 272976,
+          "major_code": "B4",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "黑龙江农业工程职业技术大学",
+          "min_score": null,
+          "min_rank": 275046,
+          "major_code": "A3",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "长春职业技术大学",
+          "min_score": null,
+          "min_rank": 274017,
+          "major_code": "10",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "长春职业技术大学",
+          "min_score": 488,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "黑龙江农业工程职业技术大学",
+          "min_score": 491,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": 488,
+          "min_rank": null,
+          "major_code": "26",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "铜仁职业技术大学",
+          "min_score": 445,
+          "min_rank": 110158,
+          "major_code": "503",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "襄阳职业技术大学",
+          "min_score": 476,
+          "min_rank": null,
+          "major_code": "504",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": 477,
+          "min_rank": null,
+          "major_code": "5AE",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

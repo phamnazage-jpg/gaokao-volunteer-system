@@ -1,0 +1,97 @@
+{
+  "major_name": "宠物医疗",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 9,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": null,
+          "min_rank": 267493,
+          "major_code": "AM",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "上海立达学院",
+          "min_score": null,
+          "min_rank": 354085,
+          "major_code": "27",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "昆明城市学院",
+          "min_score": null,
+          "min_rank": 346172,
+          "major_code": "36",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "25",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "昆明城市学院",
+          "min_score": 489,
+          "min_rank": null,
+          "major_code": "27",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "上海立达学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "013",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "昆明城市学院",
+          "min_score": 499,
+          "min_rank": 178528,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "昆明城市学院",
+          "min_score": 443,
+          "min_rank": 111268,
+          "major_code": "505",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": 483,
+          "min_rank": null,
+          "major_code": "5AM",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

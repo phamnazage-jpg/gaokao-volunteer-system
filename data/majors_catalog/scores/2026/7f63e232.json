@@ -1,0 +1,97 @@
+{
+  "major_name": "马来语",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 9,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "云南民族大学",
+          "min_score": null,
+          "min_rank": 158097,
+          "major_code": "28",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "成都外国语学院",
+          "min_score": null,
+          "min_rank": 271724,
+          "major_code": "0G",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "成都外国语学院",
+          "min_score": 504,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "广西民族大学",
+          "min_score": 568,
+          "min_rank": 93271,
+          "major_code": "013",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "成都外国语学院",
+          "min_score": 530,
+          "min_rank": 141350,
+          "major_code": "016",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "云南民族大学",
+          "min_score": 558,
+          "min_rank": 105948,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "成都外国语学院",
+          "min_score": 447,
+          "min_rank": 34803,
+          "major_code": "112",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "成都外国语学院",
+          "min_score": 465,
+          "min_rank": null,
+          "major_code": "10G",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "云南民族大学",
+          "min_score": 500,
+          "min_rank": null,
+          "major_code": "128",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "major_name": "建设工程管理",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 9,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东工程职业技术大学",
+          "min_score": null,
+          "min_rank": 348454,
+          "major_code": "3E",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "河北石油职业技术大学",
+          "min_score": null,
+          "min_rank": 264838,
+          "major_code": "0A",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河北石油职业技术大学",
+          "min_score": 497,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "内蒙古建筑职业技术大学",
+          "min_score": 490,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙江广厦建设职业技术大学",
+          "min_score": 446,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江广厦建设职业技术大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京工业职业技术大学",
+          "min_score": 555,
+          "min_rank": 109365,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "内蒙古建筑职业技术大学",
+          "min_score": 467,
+          "min_rank": null,
+          "major_code": "5VB",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川建筑职业技术大学",
+          "min_score": 474,
+          "min_rank": null,
+          "major_code": "561",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

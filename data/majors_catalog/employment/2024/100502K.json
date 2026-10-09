@@ -1,0 +1,64 @@
+{
+  "major_name": "针灸推拿学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.87,
+    "avg_salary": 8500,
+    "salary_p25": 5500,
+    "salary_p50": 7500,
+    "salary_p75": 11500,
+    "salary_p90": 17500,
+    "job_match_rate": 0.8,
+    "satisfaction": 3.6,
+    "unemployment_rate": 0.05,
+    "further_study_rate": 0.28
+  },
+  "top_industries": [
+    {
+      "industry": "医院",
+      "ratio": 0.48
+    },
+    {
+      "industry": "康复/养生",
+      "ratio": 0.22
+    },
+    {
+      "industry": "中医馆",
+      "ratio": 0.12
+    }
+  ],
+  "top_employers": [
+    "中医院",
+    "康复中心",
+    "针灸推拿诊所",
+    "养生会所",
+    "三甲医院"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.15
+    },
+    {
+      "city": "上海",
+      "ratio": 0.12
+    },
+    {
+      "city": "广州",
+      "ratio": 0.1
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "针灸推拿师",
+      "avg_salary": 9500,
+      "growth": "技师→医师→高级→专家"
+    },
+    {
+      "title": "康复治疗师",
+      "avg_salary": 9000,
+      "growth": "治疗师→高级→康复主任"
+    }
+  ]
+}

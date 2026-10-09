@@ -1,0 +1,104 @@
+{
+  "major_name": "食品工程技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 10,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": null,
+          "min_rank": 265629,
+          "major_code": "AG",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "日照职业技术大学",
+          "min_score": null,
+          "min_rank": 254735,
+          "major_code": "06",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "新疆工业职业技术大学",
+          "min_score": null,
+          "min_rank": 272808,
+          "major_code": "D4",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "广西农业职业技术大学",
+          "min_score": null,
+          "min_rank": 265337,
+          "major_code": "11",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "长春职业技术大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": 489,
+          "min_rank": null,
+          "major_code": "30",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江药科职业大学",
+          "min_score": 528,
+          "min_rank": 143163,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州轻工职业大学",
+          "min_score": 450,
+          "min_rank": 104684,
+          "major_code": "503",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": 479,
+          "min_rank": null,
+          "major_code": "5AG",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆工业职业技术大学",
+          "min_score": 476,
+          "min_rank": null,
+          "major_code": "5D4",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

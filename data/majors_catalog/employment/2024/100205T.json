@@ -1,0 +1,64 @@
+{
+  "major_name": "精神医学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.89,
+    "avg_salary": 9500,
+    "salary_p25": 6500,
+    "salary_p50": 8500,
+    "salary_p75": 12500,
+    "salary_p90": 18500,
+    "job_match_rate": 0.82,
+    "satisfaction": 3.6,
+    "unemployment_rate": 0.035,
+    "further_study_rate": 0.28
+  },
+  "top_industries": [
+    {
+      "industry": "医院",
+      "ratio": 0.52
+    },
+    {
+      "industry": "心理咨询",
+      "ratio": 0.2
+    },
+    {
+      "industry": "康复",
+      "ratio": 0.1
+    }
+  ],
+  "top_employers": [
+    "精神卫生中心",
+    "三甲医院",
+    "心理咨询机构",
+    "高校",
+    "康复中心"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.18
+    },
+    {
+      "city": "上海",
+      "ratio": 0.15
+    },
+    {
+      "city": "广州",
+      "ratio": 0.08
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "精神科医师",
+      "avg_salary": 10500,
+      "growth": "住院医→主治→副主任→主任"
+    },
+    {
+      "title": "心理治疗师",
+      "avg_salary": 9500,
+      "growth": "治疗师→高级→督导"
+    }
+  ]
+}

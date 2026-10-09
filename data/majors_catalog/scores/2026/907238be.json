@@ -1,0 +1,84 @@
+{
+  "major_name": "生物科学类(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 10,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "东北林业大学",
+          "min_score": 568,
+          "min_rank": 22778,
+          "major_code": "541",
+          "batch": "本科批"
+        },
+        {
+          "school": "华中科技大学",
+          "min_score": 640,
+          "min_rank": 2748,
+          "major_code": "528",
+          "batch": "本科批"
+        },
+        {
+          "school": "华中师范大学",
+          "min_score": 605,
+          "min_rank": 9735,
+          "major_code": "522",
+          "batch": "本科批"
+        },
+        {
+          "school": "宁波大学",
+          "min_score": 549,
+          "min_rank": 31108,
+          "major_code": "524",
+          "batch": "本科批"
+        },
+        {
+          "school": "山东大学",
+          "min_score": 612,
+          "min_rank": 8133,
+          "major_code": "518",
+          "batch": "本科批"
+        },
+        {
+          "school": "浙江理工大学",
+          "min_score": 545,
+          "min_rank": 33014,
+          "major_code": "526",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国海洋大学",
+          "min_score": 611,
+          "min_rank": 8389,
+          "major_code": "530",
+          "batch": "本科批"
+        },
+        {
+          "school": "中南民族大学",
+          "min_score": 523,
+          "min_rank": 45949,
+          "major_code": "549",
+          "batch": "本科批"
+        },
+        {
+          "school": "中山大学",
+          "min_score": 631,
+          "min_rank": 4127,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "中央民族大学",
+          "min_score": 605,
+          "min_rank": 9891,
+          "major_code": "517",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

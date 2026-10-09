@@ -1,0 +1,89 @@
+{
+  "major_name": "土木工程(地方专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 10,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "济南大学",
+          "min_score": null,
+          "min_rank": 198231,
+          "major_code": "5C",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青岛理工大学",
+          "min_score": null,
+          "min_rank": 203429,
+          "major_code": "YS",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东建筑大学",
+          "min_score": null,
+          "min_rank": 220482,
+          "major_code": "D1",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东农业大学",
+          "min_score": null,
+          "min_rank": 177488,
+          "major_code": "DF",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青岛农业大学",
+          "min_score": null,
+          "min_rank": 226001,
+          "major_code": "N9",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "聊城大学",
+          "min_score": null,
+          "min_rank": 222724,
+          "major_code": "3K",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州大学",
+          "min_score": 524,
+          "min_rank": 45283,
+          "major_code": "5F8",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州理工学院",
+          "min_score": 465,
+          "min_rank": 90374,
+          "major_code": "550",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 467,
+          "min_rank": 88401,
+          "major_code": "579",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州师范大学",
+          "min_score": 487,
+          "min_rank": 71222,
+          "major_code": "585",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

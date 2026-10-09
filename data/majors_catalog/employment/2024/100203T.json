@@ -1,0 +1,64 @@
+{
+  "major_name": "医学影像学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.93,
+    "avg_salary": 10500,
+    "salary_p25": 7200,
+    "salary_p50": 9500,
+    "salary_p75": 14000,
+    "salary_p90": 20000,
+    "job_match_rate": 0.88,
+    "satisfaction": 3.8,
+    "unemployment_rate": 0.025,
+    "further_study_rate": 0.3
+  },
+  "top_industries": [
+    {
+      "industry": "医院",
+      "ratio": 0.55
+    },
+    {
+      "industry": "医疗器械",
+      "ratio": 0.15
+    },
+    {
+      "industry": "体检中心",
+      "ratio": 0.1
+    }
+  ],
+  "top_employers": [
+    "三甲医院",
+    "联影医疗",
+    "西门子医疗",
+    "美年大健康",
+    "GE医疗"
+  ],
+  "top_cities": [
+    {
+      "city": "上海",
+      "ratio": 0.18
+    },
+    {
+      "city": "北京",
+      "ratio": 0.15
+    },
+    {
+      "city": "广州",
+      "ratio": 0.1
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "影像科医师",
+      "avg_salary": 12000,
+      "growth": "住院医→主治→副主任→主任"
+    },
+    {
+      "title": "医学物理师",
+      "avg_salary": 11000,
+      "growth": "物理师→高级→首席"
+    }
+  ]
+}

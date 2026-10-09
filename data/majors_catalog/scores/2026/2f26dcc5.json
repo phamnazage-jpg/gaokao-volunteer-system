@@ -1,0 +1,104 @@
+{
+  "major_name": "智慧社区管理",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 10,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "民政职业大学",
+          "min_score": null,
+          "min_rank": 159249,
+          "major_code": "05",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东青年政治学院",
+          "min_score": null,
+          "min_rank": 194305,
+          "major_code": "39",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "民政职业大学",
+          "min_score": 521,
+          "min_rank": null,
+          "major_code": "30",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "安徽职业技术大学",
+          "min_score": 525,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "民政职业大学",
+          "min_score": 548,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "民政职业大学",
+          "min_score": 568,
+          "min_rank": 92902,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "民政职业大学",
+          "min_score": 478,
+          "min_rank": 79179,
+          "major_code": "502",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "民政职业大学",
+          "min_score": 495,
+          "min_rank": null,
+          "major_code": "505",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆城市管理职业大学",
+          "min_score": 478,
+          "min_rank": null,
+          "major_code": "578",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆城市管理职业大学",
+          "min_score": 489,
+          "min_rank": null,
+          "major_code": "129",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

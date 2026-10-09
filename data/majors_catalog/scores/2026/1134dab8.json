@@ -1,0 +1,106 @@
+{
+  "major_name": "生物质能源与材料",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 11,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "大连工业大学",
+          "min_score": null,
+          "min_rank": 126757,
+          "major_code": "Q6",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "临沂大学",
+          "min_score": null,
+          "min_rank": 210330,
+          "major_code": "MG",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中南林业科技大学",
+          "min_score": null,
+          "min_rank": 150430,
+          "major_code": "37",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "华南农业大学",
+          "min_score": null,
+          "min_rank": 49698,
+          "major_code": "M1",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "大连工业大学",
+          "min_score": 559,
+          "min_rank": null,
+          "major_code": "27",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "临沂大学",
+          "min_score": 548,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中南林业科技大学",
+          "min_score": 545,
+          "min_rank": null,
+          "major_code": "47",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "大连工业大学",
+          "min_score": 546,
+          "min_rank": 120656,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "中南林业科技大学",
+          "min_score": 541,
+          "min_rank": 126556,
+          "major_code": "024",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "华南农业大学",
+          "min_score": 604,
+          "min_rank": 50198,
+          "major_code": "021",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "大连工业大学",
+          "min_score": 499,
+          "min_rank": 61766,
+          "major_code": "510",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "major_name": "应用心理学(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 10,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东医药大学",
+          "min_score": null,
+          "min_rank": 229425,
+          "major_code": "8D",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "北师香港浸会大学",
+          "min_score": null,
+          "min_rank": 70794,
+          "major_code": "08",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北师香港浸会大学",
+          "min_score": 547,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "北师香港浸会大学",
+          "min_score": 561,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山东医药大学",
+          "min_score": 521,
+          "min_rank": null,
+          "major_code": "01",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "上海师范大学天华学院",
+          "min_score": 524,
+          "min_rank": 149025,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "山东医药大学",
+          "min_score": 543,
+          "min_rank": 124927,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "北师香港浸会大学",
+          "min_score": 605,
+          "min_rank": 49128,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北师香港浸会大学",
+          "min_score": 496,
+          "min_rank": 64247,
+          "major_code": "505",
+          "batch": "本科批"
+        },
+        {
+          "school": "北师香港浸会大学",
+          "min_score": 461,
+          "min_rank": 29227,
+          "major_code": "104",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

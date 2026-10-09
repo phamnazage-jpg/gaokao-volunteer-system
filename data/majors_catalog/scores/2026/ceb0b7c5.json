@@ -1,0 +1,92 @@
+{
+  "major_name": "药物化学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 9,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "长治学院",
+          "min_score": null,
+          "min_rank": 231205,
+          "major_code": "0Q",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "沈阳药科大学",
+          "min_score": null,
+          "min_rank": 68452,
+          "major_code": "09",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "上海工程技术大学",
+          "min_score": null,
+          "min_rank": 64182,
+          "major_code": "25",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "辽宁师范大学",
+          "min_score": 543,
+          "min_rank": null,
+          "major_code": "22",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "沈阳药科大学",
+          "min_score": 586,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "沈阳药科大学",
+          "min_score": 608,
+          "min_rank": 45594,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海工程技术大学",
+          "min_score": 594,
+          "min_rank": 61271,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "上海工程技术大学",
+          "min_score": 508,
+          "min_rank": 55748,
+          "major_code": "523",
+          "batch": "本科批"
+        },
+        {
+          "school": "沈阳药科大学",
+          "min_score": 473,
+          "min_rank": 83242,
+          "major_code": "507",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

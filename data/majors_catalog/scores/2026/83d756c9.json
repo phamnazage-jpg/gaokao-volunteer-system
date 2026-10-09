@@ -1,0 +1,92 @@
+{
+  "major_name": "公共事业管理(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 9,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山西医科大学",
+          "min_score": null,
+          "min_rank": 216464,
+          "major_code": "51",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "广西医科大学",
+          "min_score": null,
+          "min_rank": 181480,
+          "major_code": "69",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "莆田学院",
+          "min_score": null,
+          "min_rank": 200985,
+          "major_code": "61",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "莆田学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "莆田学院",
+          "min_score": 516,
+          "min_rank": null,
+          "major_code": "01",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山西医科大学",
+          "min_score": 534,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "广西医科大学",
+          "min_score": 562,
+          "min_rank": 100774,
+          "major_code": "012",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "莆田学院(中外合作)",
+          "min_score": 482,
+          "min_rank": null,
+          "major_code": "500",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "莆田学院(中外合作)",
+          "min_score": 492,
+          "min_rank": null,
+          "major_code": "101",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "year": 2024,
-  "version": "2024.17",
+  "version": "2024.18",
   "coverage_mode": "official_full",
   "source": "教育部普通高等学校本科专业目录（2023年整理，2024版）",
   "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
@@ -10217,7 +10217,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养藏药学与藏医药能力的人才",
+      "core_courses": [
+        "藏药学",
+        "藏医基础",
+        "藏药鉴定",
+        "藏药炮制",
+        "藏医临床"
+      ],
+      "employment": [
+        "藏医院",
+        "藏药企业",
+        "藏医诊所",
+        "藏药研发"
+      ]
     },
     {
       "code": "100804T",
@@ -10230,7 +10244,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养蒙药学与蒙医药能力的人才",
+      "core_courses": [
+        "蒙药学",
+        "蒙医基础",
+        "蒙药鉴定",
+        "蒙药炮制",
+        "蒙医临床"
+      ],
+      "employment": [
+        "蒙医院",
+        "蒙药企业",
+        "蒙医诊所",
+        "蒙药研发"
+      ]
     },
     {
       "code": "100805T",
@@ -10243,7 +10271,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养维药学与维医药能力的人才",
+      "core_courses": [
+        "维药学",
+        "维医基础",
+        "维药鉴定",
+        "维药炮制",
+        "维医临床"
+      ],
+      "employment": [
+        "维医院",
+        "维药企业",
+        "维医诊所",
+        "维药研发"
+      ]
     },
     {
       "code": "100806T",
@@ -10464,7 +10506,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养助产与母婴护理能力的人才",
+      "core_courses": [
+        "助产学",
+        "妇产科护理",
+        "新生儿护理",
+        "妇幼保健",
+        "围产医学"
+      ],
+      "employment": [
+        "妇产科",
+        "助产士",
+        "月子中心",
+        "母婴保健"
+      ]
     },
     {
       "code": "120101",

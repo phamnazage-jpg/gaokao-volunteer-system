@@ -1,0 +1,84 @@
+{
+  "major_name": "化学类(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 10,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "东北大学",
+          "min_score": 599,
+          "min_rank": 11648,
+          "major_code": "525",
+          "batch": "本科批"
+        },
+        {
+          "school": "东北林业大学",
+          "min_score": 559,
+          "min_rank": 26414,
+          "major_code": "547",
+          "batch": "本科批"
+        },
+        {
+          "school": "东华大学",
+          "min_score": 594,
+          "min_rank": 13040,
+          "major_code": "521",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖南大学",
+          "min_score": 615,
+          "min_rank": 7289,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "华中科技大学",
+          "min_score": 633,
+          "min_rank": 3836,
+          "major_code": "525",
+          "batch": "本科批"
+        },
+        {
+          "school": "华中师范大学",
+          "min_score": 608,
+          "min_rank": 9113,
+          "major_code": "523",
+          "batch": "本科批"
+        },
+        {
+          "school": "江苏大学",
+          "min_score": 555,
+          "min_rank": 28225,
+          "major_code": "551",
+          "batch": "本科批"
+        },
+        {
+          "school": "辽宁大学",
+          "min_score": 578,
+          "min_rank": 18590,
+          "major_code": "530",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国农业大学",
+          "min_score": 615,
+          "min_rank": 7246,
+          "major_code": "539",
+          "batch": "本科批"
+        },
+        {
+          "school": "中南民族大学",
+          "min_score": 547,
+          "min_rank": 32273,
+          "major_code": "547",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

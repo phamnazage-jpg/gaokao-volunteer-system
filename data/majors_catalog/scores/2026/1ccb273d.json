@@ -1,0 +1,99 @@
+{
+  "major_name": "财务管理(智能财务方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 10,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "华侨大学",
+          "min_score": null,
+          "min_rank": 42391,
+          "major_code": "55",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "甘肃政法大学",
+          "min_score": null,
+          "min_rank": 100380,
+          "major_code": "30",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南阳理工学院",
+          "min_score": null,
+          "min_rank": 134466,
+          "major_code": "44",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "华侨大学",
+          "min_score": 579,
+          "min_rank": null,
+          "major_code": "64",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "武昌工学院",
+          "min_score": 514,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "华侨大学",
+          "min_score": 612,
+          "min_rank": 41073,
+          "major_code": "049",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "武昌工学院",
+          "min_score": 537,
+          "min_rank": 132170,
+          "major_code": "012",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "武汉华夏理工学院",
+          "min_score": 542,
+          "min_rank": 125629,
+          "major_code": "019",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "华侨大学",
+          "min_score": 551,
+          "min_rank": null,
+          "major_code": "502",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "华侨大学",
+          "min_score": 562,
+          "min_rank": null,
+          "major_code": "100",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "major_name": "中医学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.88,
+    "avg_salary": 8500,
+    "salary_p25": 5500,
+    "salary_p50": 7500,
+    "salary_p75": 11500,
+    "salary_p90": 17500,
+    "job_match_rate": 0.82,
+    "satisfaction": 3.6,
+    "unemployment_rate": 0.045,
+    "further_study_rate": 0.3
+  },
+  "top_industries": [
+    {
+      "industry": "医院",
+      "ratio": 0.52
+    },
+    {
+      "industry": "中医养生",
+      "ratio": 0.15
+    },
+    {
+      "industry": "教育科研",
+      "ratio": 0.12
+    }
+  ],
+  "top_employers": [
+    "中医院",
+    "三甲医院中医科",
+    "中医馆",
+    "养生机构",
+    "高校"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.18
+    },
+    {
+      "city": "上海",
+      "ratio": 0.15
+    },
+    {
+      "city": "广州",
+      "ratio": 0.12
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "中医师",
+      "avg_salary": 10000,
+      "growth": "住院医→主治→副主任→主任"
+    },
+    {
+      "title": "中医养生",
+      "avg_salary": 9000,
+      "growth": "技师→高级→专家"
+    }
+  ]
+}

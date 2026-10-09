@@ -1,0 +1,97 @@
+{
+  "major_name": "蜂学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 9,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "福建农林大学",
+          "min_score": null,
+          "min_rank": 228498,
+          "major_code": "38",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "云南农业大学",
+          "min_score": null,
+          "min_rank": 233718,
+          "major_code": "08",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "福建农林大学",
+          "min_score": 515,
+          "min_rank": null,
+          "major_code": "26",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "福建农林大学",
+          "min_score": 543,
+          "min_rank": 124509,
+          "major_code": "013",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "云南农业大学",
+          "min_score": 523,
+          "min_rank": 149374,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "福建农林大学",
+          "min_score": 472,
+          "min_rank": 84197,
+          "major_code": "528",
+          "batch": "本科批"
+        },
+        {
+          "school": "云南农业大学",
+          "min_score": 483,
+          "min_rank": 74335,
+          "major_code": "509",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "福建农林大学",
+          "min_score": 504,
+          "min_rank": null,
+          "major_code": "538",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "云南农业大学",
+          "min_score": 507,
+          "min_rank": null,
+          "major_code": "508",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

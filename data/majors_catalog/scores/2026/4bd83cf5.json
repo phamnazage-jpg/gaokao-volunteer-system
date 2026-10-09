@@ -1,0 +1,104 @@
+{
+  "major_name": "临床医学(八年制本博连读)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 10,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京大学医学部",
+          "min_score": null,
+          "min_rank": 363,
+          "major_code": "02",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "上海交通大学医学院",
+          "min_score": null,
+          "min_rank": 546,
+          "major_code": "01",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京大学医学部",
+          "min_score": 689,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海交通大学医学院",
+          "min_score": 685,
+          "min_rank": null,
+          "major_code": "01",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京大学医学部",
+          "min_score": 696,
+          "min_rank": 216,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海交通大学医学院",
+          "min_score": 694,
+          "min_rank": 321,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京大学医学部",
+          "min_score": 685,
+          "min_rank": 92,
+          "major_code": "501",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海交通大学医学院",
+          "min_score": 683,
+          "min_rank": 124,
+          "major_code": "503",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "北京大学医学部",
+          "min_score": 685,
+          "min_rank": null,
+          "major_code": "502",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海交通大学医学院",
+          "min_score": 681,
+          "min_rank": null,
+          "major_code": "501",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

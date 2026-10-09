@@ -1,0 +1,97 @@
+{
+  "major_name": "仪器类",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 9,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "吉林大学",
+          "min_score": null,
+          "min_rank": 10838,
+          "major_code": "AP",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "东北大学秦皇岛分校",
+          "min_score": null,
+          "min_rank": 15267,
+          "major_code": "0C",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "东北大学秦皇岛分校",
+          "min_score": 631,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉林大学",
+          "min_score": 647,
+          "min_rank": null,
+          "major_code": "46",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "东北大学秦皇岛分校",
+          "min_score": 651,
+          "min_rank": 11849,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "吉林大学",
+          "min_score": 654,
+          "min_rank": 10229,
+          "major_code": "049",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "东北大学秦皇岛分校",
+          "min_score": 620,
+          "min_rank": 6322,
+          "major_code": "510",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "东北大学秦皇岛分校",
+          "min_score": 619,
+          "min_rank": null,
+          "major_code": "50C",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉林大学",
+          "min_score": 631,
+          "min_rank": null,
+          "major_code": "5AP",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

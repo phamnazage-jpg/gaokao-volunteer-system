@@ -1,0 +1,92 @@
+{
+  "major_name": "城市轨道交通设备与控制技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 9,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "南京工业职业技术大学",
+          "min_score": null,
+          "min_rank": 121164,
+          "major_code": "23",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "新疆交通职业技术大学",
+          "min_score": null,
+          "min_rank": 266908,
+          "major_code": "04",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "吉林铁道职业技术大学",
+          "min_score": null,
+          "min_rank": 208512,
+          "major_code": "11",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "吉林铁道职业技术大学",
+          "min_score": 530,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆交通职业技术大学",
+          "min_score": 496,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙江机电职业技术大学",
+          "min_score": 537,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江机电职业技术大学",
+          "min_score": 586,
+          "min_rank": 70367,
+          "major_code": "012",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "南京工业职业技术大学",
+          "min_score": 531,
+          "min_rank": null,
+          "major_code": "523",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆交通职业技术大学",
+          "min_score": 476,
+          "min_rank": null,
+          "major_code": "504",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

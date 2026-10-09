@@ -1,0 +1,104 @@
+{
+  "major_name": "特种能源技术与工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 10,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中北大学",
+          "min_score": null,
+          "min_rank": 44911,
+          "major_code": "53",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "沈阳理工大学",
+          "min_score": null,
+          "min_rank": 46258,
+          "major_code": "32",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "沈阳理工大学",
+          "min_score": 595,
+          "min_rank": null,
+          "major_code": "34",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南科技大学",
+          "min_score": 581,
+          "min_rank": null,
+          "major_code": "40",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中北大学",
+          "min_score": 600,
+          "min_rank": null,
+          "major_code": "57",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中北大学",
+          "min_score": 611,
+          "min_rank": 42251,
+          "major_code": "034",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西南科技大学",
+          "min_score": 575,
+          "min_rank": 83877,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "沈阳理工大学",
+          "min_score": 571,
+          "min_rank": 21326,
+          "major_code": "524",
+          "batch": "本科批"
+        },
+        {
+          "school": "中北大学",
+          "min_score": 584,
+          "min_rank": 16668,
+          "major_code": "504",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "沈阳理工大学",
+          "min_score": 572,
+          "min_rank": null,
+          "major_code": "532",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "major_name": "日语(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 9,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "东北林业大学",
+          "min_score": 531,
+          "min_rank": 41222,
+          "major_code": "534",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州师范大学",
+          "min_score": 508,
+          "min_rank": 55822,
+          "major_code": "557",
+          "batch": "本科批"
+        },
+        {
+          "school": "天津外国语大学",
+          "min_score": 524,
+          "min_rank": 45288,
+          "major_code": "528",
+          "batch": "本科批"
+        },
+        {
+          "school": "福州大学",
+          "min_score": 545,
+          "min_rank": 6774,
+          "major_code": "106",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州师范大学",
+          "min_score": 521,
+          "min_rank": 11219,
+          "major_code": "130",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖南大学",
+          "min_score": 596,
+          "min_rank": 1781,
+          "major_code": "106",
+          "batch": "本科批"
+        },
+        {
+          "school": "华东理工大学",
+          "min_score": 553,
+          "min_rank": 5827,
+          "major_code": "101",
+          "batch": "本科批"
+        },
+        {
+          "school": "天津工业大学",
+          "min_score": 530,
+          "min_rank": 9363,
+          "major_code": "109",
+          "batch": "本科批"
+        },
+        {
+          "school": "天津外国语大学",
+          "min_score": 531,
+          "min_rank": 9210,
+          "major_code": "128",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "major_name": "菌物科学与工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 9,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "天津农学院",
+          "min_score": null,
+          "min_rank": 192810,
+          "major_code": "A5",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "吉林农业大学",
+          "min_score": null,
+          "min_rank": 213067,
+          "major_code": "07",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "鲁东大学",
+          "min_score": null,
+          "min_rank": 185959,
+          "major_code": "50",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "吉林农业大学",
+          "min_score": 519,
+          "min_rank": null,
+          "major_code": "36",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "天津农学院",
+          "min_score": 528,
+          "min_rank": null,
+          "major_code": "35",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "天津农学院",
+          "min_score": 525,
+          "min_rank": 146995,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "吉林农业大学",
+          "min_score": 515,
+          "min_rank": 159376,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "吉林农业大学",
+          "min_score": 459,
+          "min_rank": 96538,
+          "major_code": "522",
+          "batch": "本科批"
+        },
+        {
+          "school": "天津农学院",
+          "min_score": 451,
+          "min_rank": 103338,
+          "major_code": "518",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "major_name": "软件工程(NIIT班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 10,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "石河子大学",
+          "min_score": null,
+          "min_rank": 53384,
+          "major_code": "12",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "海南师范大学",
+          "min_score": null,
+          "min_rank": 162033,
+          "major_code": "39",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "海南师范大学",
+          "min_score": 545,
+          "min_rank": null,
+          "major_code": "46",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "石河子大学",
+          "min_score": 593,
+          "min_rank": null,
+          "major_code": "43",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "海南师范大学",
+          "min_score": 549,
+          "min_rank": 116430,
+          "major_code": "015",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "石河子大学",
+          "min_score": 587,
+          "min_rank": 69645,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "海南师范大学",
+          "min_score": 497,
+          "min_rank": 63872,
+          "major_code": "522",
+          "batch": "本科批"
+        },
+        {
+          "school": "石河子大学",
+          "min_score": 566,
+          "min_rank": 23344,
+          "major_code": "517",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "海南师范大学",
+          "min_score": 525,
+          "min_rank": null,
+          "major_code": "539",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "石河子大学",
+          "min_score": 573,
+          "min_rank": null,
+          "major_code": "512",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

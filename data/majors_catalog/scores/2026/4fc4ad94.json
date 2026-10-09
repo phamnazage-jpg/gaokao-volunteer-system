@@ -1,0 +1,104 @@
+{
+  "major_name": "心理学(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 10,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "西南大学",
+          "min_score": null,
+          "min_rank": 50549,
+          "major_code": "P4",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "温州肯恩大学",
+          "min_score": null,
+          "min_rank": 98884,
+          "major_code": "27",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "温州肯恩大学",
+          "min_score": 533,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南大学",
+          "min_score": 553,
+          "min_rank": null,
+          "major_code": "63",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "温州肯恩大学",
+          "min_score": 541,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南大学",
+          "min_score": 597,
+          "min_rank": null,
+          "major_code": "18",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "温州肯恩大学",
+          "min_score": 582,
+          "min_rank": 75814,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西南大学",
+          "min_score": 629,
+          "min_rank": 26276,
+          "major_code": "045",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "温州肯恩大学",
+          "min_score": 510,
+          "min_rank": 13713,
+          "major_code": "103",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西南大学(中外合作)",
+          "min_score": 553,
+          "min_rank": null,
+          "major_code": "572",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}
