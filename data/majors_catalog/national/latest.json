@@ -1,6 +1,6 @@
 {
   "year": 2024,
-  "version": "2024.18",
+  "version": "2024.22",
   "coverage_mode": "official_full",
   "source": "教育部普通高等学校本科专业目录（2023年整理，2024版）",
   "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
@@ -369,7 +369,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "国家控制布点",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养财政与税收管理能力的专业人才",
+      "core_courses": [
+        "财政学",
+        "税收学",
+        "政府预算",
+        "国有资产管理",
+        "国际税收"
+      ],
+      "employment": [
+        "税务机关",
+        "财政局",
+        "会计师事务所",
+        "企业财税"
+      ]
     },
     {
       "code": "020202",
@@ -409,7 +423,22 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "国家控制布点",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养金融理论与实务兼备的金融人才",
+      "core_courses": [
+        "货币银行学",
+        "证券投资",
+        "国际金融",
+        "公司金融",
+        "风险管理"
+      ],
+      "employment": [
+        "银行",
+        "证券",
+        "保险",
+        "基金",
+        "金融监管"
+      ]
     },
     {
       "code": "020302",
@@ -718,7 +747,23 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "国家控制布点",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养具备法律实务与理论研究能力的法律人才",
+      "core_courses": [
+        "宪法学",
+        "民法学",
+        "刑法学",
+        "商法学",
+        "诉讼法学",
+        "国际法"
+      ],
+      "employment": [
+        "律师",
+        "法官",
+        "检察官",
+        "企业法务",
+        "合规"
+      ]
     },
     {
       "code": "030102T",
@@ -1458,7 +1503,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养小学教育与全科教学能力的人才",
+      "core_courses": [
+        "小学教育",
+        "儿童心理",
+        "小学课程",
+        "教育技术",
+        "班级管理"
+      ],
+      "employment": [
+        "小学教师",
+        "教育管理",
+        "培训",
+        "教研"
+      ]
     },
     {
       "code": "040108",
@@ -1471,7 +1530,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": null,
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养特殊教育与融合教育能力的人才",
+      "core_courses": [
+        "特殊教育学",
+        "特殊儿童心理",
+        "康复训练",
+        "融合教育",
+        "手语"
+      ],
+      "employment": [
+        "特教教师",
+        "康复训练",
+        "融合教育",
+        "特教管理"
+      ]
     },
     {
       "code": "040109T",
@@ -10415,7 +10488,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养听力与言语康复技术能力的人才",
+      "core_courses": [
+        "听力学",
+        "言语康复",
+        "听觉康复",
+        "语言障碍",
+        "康复工程"
+      ],
+      "employment": [
+        "听力中心",
+        "康复机构",
+        "助听器企业",
+        "医院"
+      ]
     },
     {
       "code": "101009T",
@@ -10428,7 +10515,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养康复作业治疗能力的人才",
+      "core_courses": [
+        "作业治疗",
+        "康复评定",
+        "功能训练",
+        "辅助技术",
+        "职业康复"
+      ],
+      "employment": [
+        "康复中心",
+        "医院康复科",
+        "康复设备",
+        "特殊教育"
+      ]
     },
     {
       "code": "101010T",
@@ -10441,7 +10542,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养智能医学工程与AI医疗能力的人才",
+      "core_courses": [
+        "医学AI",
+        "医学图像",
+        "深度学习",
+        "医学机器人",
+        "精准医疗"
+      ],
+      "employment": [
+        "医疗AI",
+        "医学影像AI",
+        "手术机器人",
+        "精准医疗"
+      ]
     },
     {
       "code": "101011T",
@@ -10454,7 +10569,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养生物医药数据科学能力的人才",
+      "core_courses": [
+        "生物信息学",
+        "医学大数据",
+        "机器学习",
+        "统计遗传",
+        "临床数据"
+      ],
+      "employment": [
+        "生物信息",
+        "医学大数据",
+        "医药研发",
+        "精准医疗"
+      ]
     },
     {
       "code": "101012T",
@@ -10467,7 +10596,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养智能影像工程与医学影像AI能力的人才",
+      "core_courses": [
+        "医学影像AI",
+        "深度学习",
+        "影像组学",
+        "医学图像",
+        "计算机视觉"
+      ],
+      "employment": [
+        "医学影像AI",
+        "医疗设备",
+        "影像诊断",
+        "AI研发"
+      ]
     },
     {
       "code": "101013T",
@@ -11324,7 +11467,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养健康服务与健康保险能力的人才",
+      "core_courses": [
+        "健康管理",
+        "健康保险",
+        "健康评估",
+        "健康促进",
+        "医疗保险"
+      ],
+      "employment": [
+        "健康保险",
+        "健康管理",
+        "保险公司",
+        "健康科技"
+      ]
     },
     {
       "code": "120413T",
@@ -11337,7 +11494,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养医疗产品管理与监管能力的人才",
+      "core_courses": [
+        "医疗器械管理",
+        "药品监管",
+        "GMP",
+        "医疗法规",
+        "质量体系"
+      ],
+      "employment": [
+        "医疗器械",
+        "药品注册",
+        "医疗监管",
+        "质量管理"
+      ]
     },
     {
       "code": "120414T",
@@ -11350,7 +11521,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养慈善管理与公益组织能力的人才",
+      "core_courses": [
+        "慈善管理",
+        "公益组织",
+        "非营利管理",
+        "项目管理",
+        "社会企业"
+      ],
+      "employment": [
+        "慈善机构",
+        "公益组织",
+        "基金会",
+        "社会企业"
+      ]
     },
     {
       "code": "120417T",
@@ -11363,7 +11548,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养公益慈善与社会影响力管理能力的人才",
+      "core_courses": [
+        "公益慈善",
+        "社会企业",
+        "项目管理",
+        "筹款管理",
+        "影响力投资"
+      ],
+      "employment": [
+        "公益机构",
+        "慈善基金会",
+        "社会企业",
+        "CSR"
+      ]
     },
     {
       "code": "120418T",
@@ -11376,7 +11575,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养全球治理与国际组织能力的人才",
+      "core_courses": [
+        "全球治理",
+        "国际组织",
+        "全球政治",
+        "国际经济",
+        "国际法"
+      ],
+      "employment": [
+        "国际组织",
+        "外交",
+        "智库",
+        "跨国机构"
+      ]
     },
     {
       "code": "120501",
