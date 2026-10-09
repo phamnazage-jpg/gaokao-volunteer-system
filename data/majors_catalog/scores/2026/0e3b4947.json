@@ -1,0 +1,223 @@
+{
+  "major_name": "编辑出版学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 27,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山西师范大学",
+          "min_score": null,
+          "min_rank": 89516,
+          "major_code": "0N",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "辽宁大学",
+          "min_score": null,
+          "min_rank": 38911,
+          "major_code": "11",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "吉林师范大学",
+          "min_score": null,
+          "min_rank": 133003,
+          "major_code": "E2",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "吉林工程技术师范学院",
+          "min_score": null,
+          "min_rank": 201454,
+          "major_code": "X2",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "浙江传媒学院",
+          "min_score": null,
+          "min_rank": 68066,
+          "major_code": "34",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东工商学院",
+          "min_score": null,
+          "min_rank": 171949,
+          "major_code": "19",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东政法学院",
+          "min_score": null,
+          "min_rank": 152699,
+          "major_code": "0S",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "浙江传媒学院",
+          "min_score": 556,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北传媒学院",
+          "min_score": 479,
+          "min_rank": null,
+          "major_code": "28",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙江越秀外国语学院",
+          "min_score": 446,
+          "min_rank": null,
+          "major_code": "25",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉林工程技术师范学院",
+          "min_score": 525,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山东工商学院",
+          "min_score": 551,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山西师范大学",
+          "min_score": 575,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙江传媒学院",
+          "min_score": 595,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北传媒学院",
+          "min_score": 510,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江越秀外国语学院",
+          "min_score": 534,
+          "min_rank": 136104,
+          "major_code": "032",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "山西师范大学",
+          "min_score": 569,
+          "min_rank": 91004,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "浙江传媒学院",
+          "min_score": 525,
+          "min_rank": 44239,
+          "major_code": "506",
+          "batch": "本科批"
+        },
+        {
+          "school": "浙江越秀外国语学院",
+          "min_score": 395,
+          "min_rank": 157285,
+          "major_code": "509",
+          "batch": "本科批"
+        },
+        {
+          "school": "吉林工程技术师范学院",
+          "min_score": 476,
+          "min_rank": 23799,
+          "major_code": "105",
+          "batch": "本科批"
+        },
+        {
+          "school": "吉林师范大学",
+          "min_score": 499,
+          "min_rank": 16578,
+          "major_code": "104",
+          "batch": "本科批"
+        },
+        {
+          "school": "山东工商学院",
+          "min_score": 500,
+          "min_rank": 16282,
+          "major_code": "108",
+          "batch": "本科批"
+        },
+        {
+          "school": "山西师范大学",
+          "min_score": 515,
+          "min_rank": 12530,
+          "major_code": "103",
+          "batch": "本科批"
+        },
+        {
+          "school": "浙江传媒学院",
+          "min_score": 551,
+          "min_rank": 6055,
+          "major_code": "105",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "浙江传媒学院",
+          "min_score": 553,
+          "min_rank": null,
+          "major_code": "526",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "辽宁大学",
+          "min_score": 576,
+          "min_rank": null,
+          "major_code": "111",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙江传媒学院",
+          "min_score": 561,
+          "min_rank": null,
+          "major_code": "125",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

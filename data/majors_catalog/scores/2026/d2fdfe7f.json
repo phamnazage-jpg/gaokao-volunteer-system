@@ -1,0 +1,216 @@
+{
+  "major_name": "航空航天类",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 26,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "哈尔滨工程大学",
+          "min_score": null,
+          "min_rank": 15794,
+          "major_code": "12",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南京航空航天大学",
+          "min_score": null,
+          "min_rank": 10865,
+          "major_code": "1A",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南京理工大学",
+          "min_score": null,
+          "min_rank": 12067,
+          "major_code": "18",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "华中科技大学",
+          "min_score": null,
+          "min_rank": 2702,
+          "major_code": "22",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中山大学",
+          "min_score": null,
+          "min_rank": 5020,
+          "major_code": "35",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "国防科技大学",
+          "min_score": null,
+          "min_rank": 3909,
+          "major_code": "03",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "哈尔滨工程大学",
+          "min_score": 635,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京航空航天大学",
+          "min_score": 644,
+          "min_rank": null,
+          "major_code": "31",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京理工大学",
+          "min_score": 640,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川大学",
+          "min_score": 648,
+          "min_rank": null,
+          "major_code": "27",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西华大学",
+          "min_score": 590,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中山大学",
+          "min_score": 653,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "南京航空航天大学",
+          "min_score": 656,
+          "min_rank": 9365,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京理工大学",
+          "min_score": 653,
+          "min_rank": 10788,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "华中科技大学",
+          "min_score": 666,
+          "min_rank": 5443,
+          "major_code": "021",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西华大学",
+          "min_score": 585,
+          "min_rank": 71540,
+          "major_code": "012",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "国防科技大学",
+          "min_score": 648,
+          "min_rank": 1849,
+          "major_code": "550",
+          "batch": "本科批"
+        },
+        {
+          "school": "华中科技大学",
+          "min_score": 656,
+          "min_rank": 1128,
+          "major_code": "508",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京航空航天大学",
+          "min_score": 632,
+          "min_rank": 3849,
+          "major_code": "505",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京理工大学",
+          "min_score": 631,
+          "min_rank": 4134,
+          "major_code": "506",
+          "batch": "本科批"
+        },
+        {
+          "school": "西华大学",
+          "min_score": 577,
+          "min_rank": 19250,
+          "major_code": "507",
+          "batch": "本科批"
+        },
+        {
+          "school": "中山大学",
+          "min_score": 650,
+          "min_rank": 1596,
+          "major_code": "523",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "南京航空航天大学",
+          "min_score": 635,
+          "min_rank": null,
+          "major_code": "51A",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "华中科技大学",
+          "min_score": 654,
+          "min_rank": null,
+          "major_code": "522",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中山大学",
+          "min_score": 651,
+          "min_rank": null,
+          "major_code": "505",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川大学",
+          "min_score": 637,
+          "min_rank": null,
+          "major_code": "516",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

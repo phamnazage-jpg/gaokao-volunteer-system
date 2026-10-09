@@ -1,0 +1,209 @@
+{
+  "major_name": "生物工程类",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 25,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "东北大学",
+          "min_score": null,
+          "min_rank": 17116,
+          "major_code": "AV",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "华东理工大学",
+          "min_score": null,
+          "min_rank": 24102,
+          "major_code": "16",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南京林业大学",
+          "min_score": null,
+          "min_rank": 43315,
+          "major_code": "19",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "浙江工业大学",
+          "min_score": null,
+          "min_rank": 42712,
+          "major_code": "10",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "河南科技大学",
+          "min_score": null,
+          "min_rank": 147583,
+          "major_code": "14",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "武汉轻工大学",
+          "min_score": null,
+          "min_rank": 128999,
+          "major_code": "0G",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "浙江万里学院",
+          "min_score": null,
+          "min_rank": 210978,
+          "major_code": "50",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "东北大学",
+          "min_score": 631,
+          "min_rank": null,
+          "major_code": "28",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河南科技大学",
+          "min_score": 554,
+          "min_rank": null,
+          "major_code": "24",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "华东理工大学",
+          "min_score": 622,
+          "min_rank": null,
+          "major_code": "22",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京林业大学",
+          "min_score": 596,
+          "min_rank": null,
+          "major_code": "36",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "武汉轻工大学",
+          "min_score": 556,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙江工业大学",
+          "min_score": 593,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙江万里学院",
+          "min_score": 506,
+          "min_rank": null,
+          "major_code": "46",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江工业大学",
+          "min_score": 617,
+          "min_rank": 36111,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "浙江万里学院",
+          "min_score": 535,
+          "min_rank": 134026,
+          "major_code": "023",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "华东理工大学",
+          "min_score": 643,
+          "min_rank": 16014,
+          "major_code": "015",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "东北大学",
+          "min_score": 622,
+          "min_rank": 5856,
+          "major_code": "519",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京林业大学",
+          "min_score": 546,
+          "min_rank": 32682,
+          "major_code": "510",
+          "batch": "本科批"
+        },
+        {
+          "school": "武汉轻工大学",
+          "min_score": 518,
+          "min_rank": 48744,
+          "major_code": "522",
+          "batch": "本科批"
+        },
+        {
+          "school": "浙江工业大学",
+          "min_score": 568,
+          "min_rank": 22560,
+          "major_code": "505",
+          "batch": "本科批"
+        },
+        {
+          "school": "浙江万里学院",
+          "min_score": 437,
+          "min_rank": 117445,
+          "major_code": "518",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "华东理工大学",
+          "min_score": 610,
+          "min_rank": null,
+          "major_code": "516",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙江工业大学",
+          "min_score": 582,
+          "min_rank": null,
+          "major_code": "510",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河南科技大学",
+          "min_score": 513,
+          "min_rank": null,
+          "major_code": "514",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "major_name": "粮食工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 24,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "沈阳师范大学",
+          "min_score": null,
+          "min_rank": 215041,
+          "major_code": "79",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "吉林农业大学",
+          "min_score": null,
+          "min_rank": 187562,
+          "major_code": "30",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "江苏科技大学",
+          "min_score": null,
+          "min_rank": 125789,
+          "major_code": "46",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青岛农业大学",
+          "min_score": null,
+          "min_rank": 187935,
+          "major_code": "34",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "河南工业大学",
+          "min_score": null,
+          "min_rank": 105070,
+          "major_code": "14",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "吉林工商学院",
+          "min_score": null,
+          "min_rank": 231210,
+          "major_code": "23",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河南工业大学",
+          "min_score": 570,
+          "min_rank": null,
+          "major_code": "49",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉林工商学院",
+          "min_score": 508,
+          "min_rank": null,
+          "major_code": "45",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉林农业大学",
+          "min_score": 536,
+          "min_rank": null,
+          "major_code": "26",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉林农业科技学院",
+          "min_score": 503,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "江苏科技大学",
+          "min_score": 562,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "沈阳师范大学",
+          "min_score": 524,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湖北大学知行学院",
+          "min_score": 497,
+          "min_rank": null,
+          "major_code": "21",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "吉林农业大学",
+          "min_score": 527,
+          "min_rank": 144154,
+          "major_code": "019",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江苏科技大学",
+          "min_score": 571,
+          "min_rank": 88550,
+          "major_code": "021",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖北大学知行学院",
+          "min_score": 497,
+          "min_rank": 180518,
+          "major_code": "026",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "河南工业大学",
+          "min_score": 577,
+          "min_rank": 81340,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "河南工业大学",
+          "min_score": 558,
+          "min_rank": 27216,
+          "major_code": "516",
+          "batch": "本科批"
+        },
+        {
+          "school": "黑龙江八一农垦大学",
+          "min_score": 450,
+          "min_rank": 104618,
+          "major_code": "518",
+          "batch": "本科批"
+        },
+        {
+          "school": "吉林工商学院",
+          "min_score": 448,
+          "min_rank": 106671,
+          "major_code": "526",
+          "batch": "本科批"
+        },
+        {
+          "school": "吉林农业大学",
+          "min_score": 442,
+          "min_rank": 112474,
+          "major_code": "511",
+          "batch": "本科批"
+        },
+        {
+          "school": "吉林农业科技学院",
+          "min_score": 450,
+          "min_rank": 104833,
+          "major_code": "514",
+          "batch": "本科批"
+        },
+        {
+          "school": "江苏科技大学",
+          "min_score": 515,
+          "min_rank": 50623,
+          "major_code": "534",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "河南工业大学",
+          "min_score": 567,
+          "min_rank": null,
+          "major_code": "514",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "major_name": "书法学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.84,
+    "avg_salary": 8000,
+    "salary_p25": 5200,
+    "salary_p50": 7000,
+    "salary_p75": 10500,
+    "salary_p90": 15500,
+    "job_match_rate": 0.65,
+    "satisfaction": 3.5,
+    "unemployment_rate": 0.07,
+    "further_study_rate": 0.15
+  },
+  "top_industries": [
+    {
+      "industry": "教育",
+      "ratio": 0.45
+    },
+    {
+      "industry": "文化",
+      "ratio": 0.18
+    },
+    {
+      "industry": "文创",
+      "ratio": 0.12
+    }
+  ],
+  "top_employers": [
+    "中小学",
+    "书法培训机构",
+    "博物馆",
+    "文化馆",
+    "美术馆"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.18
+    },
+    {
+      "city": "上海",
+      "ratio": 0.12
+    },
+    {
+      "city": "杭州",
+      "ratio": 0.1
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "书法教师",
+      "avg_salary": 7500,
+      "growth": "助教→讲师→高级"
+    },
+    {
+      "title": "书法家",
+      "avg_salary": 8500,
+      "growth": "创作→签约→知名书法家"
+    }
+  ]
+}

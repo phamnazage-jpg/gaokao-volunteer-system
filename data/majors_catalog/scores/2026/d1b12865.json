@@ -1,0 +1,209 @@
+{
+  "major_name": "智能飞行器技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 25,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "沈阳航空航天大学",
+          "min_score": null,
+          "min_rank": 30332,
+          "major_code": "0Y",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南京航空航天大学",
+          "min_score": null,
+          "min_rank": 10001,
+          "major_code": "1C",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西南科技大学",
+          "min_score": null,
+          "min_rank": 58412,
+          "major_code": "12",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "文华学院",
+          "min_score": null,
+          "min_rank": 299446,
+          "major_code": "20",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青岛黄海学院",
+          "min_score": null,
+          "min_rank": 326840,
+          "major_code": "11",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青岛城市学院",
+          "min_score": null,
+          "min_rank": 316637,
+          "major_code": "07",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "江西飞行学院",
+          "min_score": null,
+          "min_rank": 186464,
+          "major_code": "04",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "江西飞行学院",
+          "min_score": 540,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京航空航天大学",
+          "min_score": 644,
+          "min_rank": null,
+          "major_code": "36",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "沈阳航空航天大学",
+          "min_score": 604,
+          "min_rank": null,
+          "major_code": "31",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南科技大学",
+          "min_score": 584,
+          "min_rank": null,
+          "major_code": "39",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "广西民族大学相思湖学院",
+          "min_score": 450,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "青岛黄海学院",
+          "min_score": 484,
+          "min_rank": null,
+          "major_code": "24",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "文华学院",
+          "min_score": 495,
+          "min_rank": null,
+          "major_code": "21",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "南京航空航天大学",
+          "min_score": 658,
+          "min_rank": 8701,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "青岛黄海学院",
+          "min_score": 500,
+          "min_rank": 177017,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江西飞行学院",
+          "min_score": 550,
+          "min_rank": 114869,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "文华学院",
+          "min_score": 504,
+          "min_rank": 172947,
+          "major_code": "017",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "江西飞行学院",
+          "min_score": 502,
+          "min_rank": 59620,
+          "major_code": "508",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京航空航天大学",
+          "min_score": 634,
+          "min_rank": 3597,
+          "major_code": "510",
+          "batch": "本科批"
+        },
+        {
+          "school": "沈阳航空航天大学",
+          "min_score": 561,
+          "min_rank": 25766,
+          "major_code": "532",
+          "batch": "本科批"
+        },
+        {
+          "school": "文华学院",
+          "min_score": 446,
+          "min_rank": 109048,
+          "major_code": "512",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "南京航空航天大学",
+          "min_score": 638,
+          "min_rank": null,
+          "major_code": "51C",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "青岛城市学院",
+          "min_score": 452,
+          "min_rank": null,
+          "major_code": "507",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南科技大学",
+          "min_score": 571,
+          "min_rank": null,
+          "major_code": "512",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

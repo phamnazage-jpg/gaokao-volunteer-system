@@ -1,0 +1,202 @@
+{
+  "major_name": "社会科学试验班",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 24,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京航空航天大学",
+          "min_score": null,
+          "min_rank": 6045,
+          "major_code": "20",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "北京科技大学",
+          "min_score": null,
+          "min_rank": 16130,
+          "major_code": "28",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "北京师范大学",
+          "min_score": null,
+          "min_rank": 7215,
+          "major_code": "B4",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "东华大学",
+          "min_score": null,
+          "min_rank": 21199,
+          "major_code": "19",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "北京师范大学(珠海校区)",
+          "min_score": null,
+          "min_rank": 11739,
+          "major_code": "0K",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京师范大学",
+          "min_score": 645,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "北京航空航天大学",
+          "min_score": 644,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "北京科技大学",
+          "min_score": 622,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "北京师范大学",
+          "min_score": 649,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京大学",
+          "min_score": 652,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京航空航天大学",
+          "min_score": 663,
+          "min_rank": 6673,
+          "major_code": "013",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "北京科技大学",
+          "min_score": 647,
+          "min_rank": 14135,
+          "major_code": "020",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "北京师范大学",
+          "min_score": 662,
+          "min_rank": 6943,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "东华大学",
+          "min_score": 649,
+          "min_rank": 12973,
+          "major_code": "015",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京大学",
+          "min_score": 674,
+          "min_rank": 3311,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京师范大学",
+          "min_score": 640,
+          "min_rank": 2779,
+          "major_code": "508",
+          "batch": "本科批"
+        },
+        {
+          "school": "北京航空航天大学",
+          "min_score": 628,
+          "min_rank": 452,
+          "major_code": "101",
+          "batch": "本科批"
+        },
+        {
+          "school": "北京科技大学",
+          "min_score": 603,
+          "min_rank": 1392,
+          "major_code": "104",
+          "batch": "本科批"
+        },
+        {
+          "school": "北京师范大学",
+          "min_score": 637,
+          "min_rank": 243,
+          "major_code": "103",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京大学",
+          "min_score": 644,
+          "min_rank": 143,
+          "major_code": "106",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "北京师范大学",
+          "min_score": 634,
+          "min_rank": null,
+          "major_code": "506",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "北京航空航天大学",
+          "min_score": 634,
+          "min_rank": null,
+          "major_code": "120",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "北京科技大学",
+          "min_score": 602,
+          "min_rank": null,
+          "major_code": "128",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京大学",
+          "min_score": 651,
+          "min_rank": null,
+          "major_code": "109",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

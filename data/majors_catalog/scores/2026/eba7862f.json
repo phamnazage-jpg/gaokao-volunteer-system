@@ -1,0 +1,202 @@
+{
+  "major_name": "标准化工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 24,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国计量大学",
+          "min_score": null,
+          "min_rank": 45181,
+          "major_code": "33",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "济南大学",
+          "min_score": null,
+          "min_rank": 107905,
+          "major_code": "1V",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "大理大学",
+          "min_score": null,
+          "min_rank": 223140,
+          "major_code": "1E",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青岛大学",
+          "min_score": null,
+          "min_rank": 69268,
+          "major_code": "80",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东华宇工学院",
+          "min_score": null,
+          "min_rank": 328245,
+          "major_code": "39",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "济南大学",
+          "min_score": 559,
+          "min_rank": null,
+          "major_code": "54",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海第二工业大学",
+          "min_score": 560,
+          "min_rank": null,
+          "major_code": "30",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "宜宾学院",
+          "min_score": 524,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国计量大学",
+          "min_score": 590,
+          "min_rank": null,
+          "major_code": "34",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国计量大学现代科技学院",
+          "min_score": 484,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南通理工学院",
+          "min_score": 473,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中国计量大学",
+          "min_score": 602,
+          "min_rank": 51534,
+          "major_code": "033",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "中国计量大学现代科技学院",
+          "min_score": 524,
+          "min_rank": 147894,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海第二工业大学",
+          "min_score": 600,
+          "min_rank": 54074,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "大理大学",
+          "min_score": 531,
+          "min_rank": 139083,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "大理大学",
+          "min_score": 509,
+          "min_rank": 54576,
+          "major_code": "501",
+          "batch": "本科批"
+        },
+        {
+          "school": "辽宁工业大学",
+          "min_score": 487,
+          "min_rank": 71083,
+          "major_code": "501",
+          "batch": "本科批"
+        },
+        {
+          "school": "南通理工学院",
+          "min_score": 405,
+          "min_rank": 147857,
+          "major_code": "506",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海第二工业大学",
+          "min_score": 524,
+          "min_rank": 44949,
+          "major_code": "501",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国计量大学",
+          "min_score": 570,
+          "min_rank": 21840,
+          "major_code": "502",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国计量大学",
+          "min_score": 580,
+          "min_rank": null,
+          "major_code": "533",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "济南大学",
+          "min_score": 529,
+          "min_rank": null,
+          "major_code": "51V",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "宜宾学院",
+          "min_score": 508,
+          "min_rank": null,
+          "major_code": "546",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "大理大学",
+          "min_score": 501,
+          "min_rank": null,
+          "major_code": "51E",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

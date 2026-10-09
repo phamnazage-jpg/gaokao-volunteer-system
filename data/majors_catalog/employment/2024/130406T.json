@@ -1,0 +1,64 @@
+{
+  "major_name": "中国画",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.83,
+    "avg_salary": 8500,
+    "salary_p25": 5500,
+    "salary_p50": 7500,
+    "salary_p75": 11000,
+    "salary_p90": 17000,
+    "job_match_rate": 0.62,
+    "satisfaction": 3.5,
+    "unemployment_rate": 0.08,
+    "further_study_rate": 0.18
+  },
+  "top_industries": [
+    {
+      "industry": "艺术创作",
+      "ratio": 0.38
+    },
+    {
+      "industry": "教育",
+      "ratio": 0.25
+    },
+    {
+      "industry": "文创",
+      "ratio": 0.12
+    }
+  ],
+  "top_employers": [
+    "画廊",
+    "美术馆",
+    "艺术机构",
+    "画室",
+    "文创企业"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.25
+    },
+    {
+      "city": "上海",
+      "ratio": 0.15
+    },
+    {
+      "city": "杭州",
+      "ratio": 0.12
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "国画家",
+      "avg_salary": 8500,
+      "growth": "创作→签约→知名画家"
+    },
+    {
+      "title": "美术教师",
+      "avg_salary": 7500,
+      "growth": "助教→讲师→高级"
+    }
+  ]
+}
