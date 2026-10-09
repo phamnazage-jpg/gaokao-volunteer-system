@@ -1,0 +1,160 @@
+{
+  "major_name": "旅游地学与规划工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 18,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "东华理工大学",
+          "min_score": null,
+          "min_rank": 207593,
+          "major_code": "08",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青海民族大学",
+          "min_score": null,
+          "min_rank": 258034,
+          "major_code": "1R",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "湖南女子学院",
+          "min_score": null,
+          "min_rank": 203126,
+          "major_code": "50",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "新疆科技学院",
+          "min_score": null,
+          "min_rank": 275759,
+          "major_code": "17",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "齐鲁师范学院",
+          "min_score": null,
+          "min_rank": 256533,
+          "major_code": "13",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "东华理工大学",
+          "min_score": 531,
+          "min_rank": null,
+          "major_code": "35",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湖南女子学院",
+          "min_score": 501,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉林建筑大学",
+          "min_score": 503,
+          "min_rank": null,
+          "major_code": "26",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "武夷学院",
+          "min_score": 496,
+          "min_rank": null,
+          "major_code": "24",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆科技学院",
+          "min_score": 487,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "武夷学院",
+          "min_score": 529,
+          "min_rank": 141904,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "东华理工大学",
+          "min_score": 544,
+          "min_rank": 123141,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "新疆科技学院",
+          "min_score": 494,
+          "min_rank": 184567,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "湖南女子学院",
+          "min_score": 446,
+          "min_rank": 108477,
+          "major_code": "504",
+          "batch": "本科批"
+        },
+        {
+          "school": "吉林建筑大学",
+          "min_score": 436,
+          "min_rank": 118704,
+          "major_code": "518",
+          "batch": "本科批"
+        },
+        {
+          "school": "齐鲁师范学院",
+          "min_score": 446,
+          "min_rank": 108604,
+          "major_code": "504",
+          "batch": "本科批"
+        },
+        {
+          "school": "武夷学院",
+          "min_score": 454,
+          "min_rank": 100476,
+          "major_code": "517",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "新疆科技学院",
+          "min_score": 469,
+          "min_rank": null,
+          "major_code": "517",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

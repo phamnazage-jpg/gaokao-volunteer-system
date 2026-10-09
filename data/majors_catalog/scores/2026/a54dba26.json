@@ -1,0 +1,167 @@
+{
+  "major_name": "健康与医疗保障",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 19,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "长春中医药大学",
+          "min_score": null,
+          "min_rank": 262098,
+          "major_code": "0N",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "安徽中医药大学",
+          "min_score": null,
+          "min_rank": 218336,
+          "major_code": "35",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东第一医科大学",
+          "min_score": null,
+          "min_rank": 165702,
+          "major_code": "6B",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "新疆第二医学院",
+          "min_score": null,
+          "min_rank": 279866,
+          "major_code": "HQ",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "长春中医药大学",
+          "min_score": 522,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "大连医科大学",
+          "min_score": 531,
+          "min_rank": null,
+          "major_code": "25",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山东第一医科大学",
+          "min_score": 546,
+          "min_rank": null,
+          "major_code": "18",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆第二医学院",
+          "min_score": 491,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "温州医科大学",
+          "min_score": 573,
+          "min_rank": 86367,
+          "major_code": "048",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "长春中医药大学",
+          "min_score": 447,
+          "min_rank": 107463,
+          "major_code": "518",
+          "batch": "本科批"
+        },
+        {
+          "school": "重庆医科大学",
+          "min_score": 539,
+          "min_rank": 36529,
+          "major_code": "524",
+          "batch": "本科批"
+        },
+        {
+          "school": "大连医科大学",
+          "min_score": 475,
+          "min_rank": 81147,
+          "major_code": "519",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州医科大学",
+          "min_score": 464,
+          "min_rank": 91443,
+          "major_code": "535",
+          "batch": "本科批"
+        },
+        {
+          "school": "黑龙江中医药大学",
+          "min_score": 458,
+          "min_rank": 96674,
+          "major_code": "512",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖北医药学院",
+          "min_score": 434,
+          "min_rank": 121071,
+          "major_code": "517",
+          "batch": "本科批"
+        },
+        {
+          "school": "温州医科大学",
+          "min_score": 486,
+          "min_rank": 72387,
+          "major_code": "534",
+          "batch": "本科批"
+        },
+        {
+          "school": "新疆第二医学院",
+          "min_score": 440,
+          "min_rank": 114582,
+          "major_code": "511",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "重庆医科大学",
+          "min_score": 542,
+          "min_rank": null,
+          "major_code": "511",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆第二医学院",
+          "min_score": 488,
+          "min_rank": null,
+          "major_code": "5HW",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "major_name": "电子与计算机工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 17,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "赣南师范大学科技学院",
+          "min_score": null,
+          "min_rank": 263020,
+          "major_code": "06",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "重庆第二师范学院",
+          "min_score": null,
+          "min_rank": 172898,
+          "major_code": "23",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "陕西学前师范学院",
+          "min_score": null,
+          "min_rank": 223895,
+          "major_code": "18",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "重庆第二师范学院",
+          "min_score": 543,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "沈阳工业大学",
+          "min_score": 586,
+          "min_rank": null,
+          "major_code": "24",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "赣南师范大学科技学院",
+          "min_score": 501,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆移通学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "28",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "江西科技学院",
+          "min_score": 480,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "江西科技学院",
+          "min_score": 506,
+          "min_rank": 170765,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "电子科技大学成都学院",
+          "min_score": 528,
+          "min_rank": 143389,
+          "major_code": "015",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "闽南理工学院",
+          "min_score": 424,
+          "min_rank": 130648,
+          "major_code": "505",
+          "batch": "本科批"
+        },
+        {
+          "school": "沈阳工业大学",
+          "min_score": 537,
+          "min_rank": 37298,
+          "major_code": "536",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "江西科技学院",
+          "min_score": 436,
+          "min_rank": null,
+          "major_code": "514",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆移通学院",
+          "min_score": 448,
+          "min_rank": null,
+          "major_code": "573",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆第二师范学院",
+          "min_score": 515,
+          "min_rank": null,
+          "major_code": "523",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "电子科技大学成都学院",
+          "min_score": 481,
+          "min_rank": null,
+          "major_code": "50Y",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安工商学院",
+          "min_score": 414,
+          "min_rank": null,
+          "major_code": "501",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "major_name": "地下水科学与工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 17,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "东华理工大学",
+          "min_score": null,
+          "min_rank": 202708,
+          "major_code": "0P",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中国地质大学(武汉)",
+          "min_score": null,
+          "min_rank": 35817,
+          "major_code": "10",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "成都理工大学",
+          "min_score": null,
+          "min_rank": 59266,
+          "major_code": "14",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中国地质大学(北京)",
+          "min_score": null,
+          "min_rank": 34089,
+          "major_code": "21",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "成都理工大学",
+          "min_score": 580,
+          "min_rank": null,
+          "major_code": "59",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "东华理工大学",
+          "min_score": 530,
+          "min_rank": null,
+          "major_code": "34",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "桂林理工大学",
+          "min_score": 524,
+          "min_rank": null,
+          "major_code": "26",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "应急管理大学",
+          "min_score": 531,
+          "min_rank": null,
+          "major_code": "36",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国地质大学",
+          "min_score": 611,
+          "min_rank": null,
+          "major_code": "42",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国地质大学",
+          "min_score": 600,
+          "min_rank": null,
+          "major_code": "44",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "东华理工大学",
+          "min_score": 550,
+          "min_rank": 115048,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "中国地质大学(武汉)",
+          "min_score": 636,
+          "min_rank": 20582,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "成都理工大学",
+          "min_score": 558,
+          "min_rank": 26899,
+          "major_code": "528",
+          "batch": "本科批"
+        },
+        {
+          "school": "合肥工业大学",
+          "min_score": 565,
+          "min_rank": 23757,
+          "major_code": "519",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国地质大学(北京)",
+          "min_score": 587,
+          "min_rank": 15364,
+          "major_code": "518",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "东华理工大学",
+          "min_score": 513,
+          "min_rank": null,
+          "major_code": "50P",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "桂林理工大学",
+          "min_score": 515,
+          "min_rank": null,
+          "major_code": "508",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

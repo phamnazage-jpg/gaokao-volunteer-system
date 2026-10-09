@@ -1,0 +1,150 @@
+{
+  "major_name": "日语(师范类)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 18,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "天津师范大学",
+          "min_score": null,
+          "min_rank": 88714,
+          "major_code": "59",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山西师范大学",
+          "min_score": null,
+          "min_rank": 114680,
+          "major_code": "0K",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "东北师范大学",
+          "min_score": null,
+          "min_rank": 38606,
+          "major_code": "G7",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "曲阜师范大学",
+          "min_score": null,
+          "min_rank": 130807,
+          "major_code": "2W",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "周口师范学院",
+          "min_score": null,
+          "min_rank": 201601,
+          "major_code": "51",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "商丘师范学院",
+          "min_score": null,
+          "min_rank": 186978,
+          "major_code": "05",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "湖北师范大学",
+          "min_score": null,
+          "min_rank": 139237,
+          "major_code": "36",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "长江师范学院",
+          "min_score": null,
+          "min_rank": 161640,
+          "major_code": "11",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西北师范大学",
+          "min_score": null,
+          "min_rank": 160307,
+          "major_code": "04",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "长江师范学院",
+          "min_score": 481,
+          "min_rank": 76281,
+          "major_code": "501",
+          "batch": "本科批"
+        },
+        {
+          "school": "内蒙古师范大学",
+          "min_score": 447,
+          "min_rank": 107348,
+          "major_code": "504",
+          "batch": "本科批"
+        },
+        {
+          "school": "长春师范大学",
+          "min_score": 488,
+          "min_rank": 19947,
+          "major_code": "111",
+          "batch": "本科批"
+        },
+        {
+          "school": "长江师范学院",
+          "min_score": 500,
+          "min_rank": 16343,
+          "major_code": "101",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖北师范大学",
+          "min_score": 510,
+          "min_rank": 13805,
+          "major_code": "109",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "山西师范大学",
+          "min_score": 523,
+          "min_rank": null,
+          "major_code": "10K",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山东师范大学",
+          "min_score": 530,
+          "min_rank": null,
+          "major_code": "1H5",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "商丘师范学院",
+          "min_score": 500,
+          "min_rank": null,
+          "major_code": "105",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "长江师范学院",
+          "min_score": 504,
+          "min_rank": null,
+          "major_code": "151",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

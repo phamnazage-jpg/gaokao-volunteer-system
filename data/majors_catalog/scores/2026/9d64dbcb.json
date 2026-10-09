@@ -1,0 +1,153 @@
+{
+  "major_name": "英语(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 17,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国政法大学",
+          "min_score": null,
+          "min_rank": 40082,
+          "major_code": "90",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "宁波诺丁汉大学",
+          "min_score": null,
+          "min_rank": 59307,
+          "major_code": "10",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "北师香港浸会大学",
+          "min_score": null,
+          "min_rank": 78969,
+          "major_code": "03",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "温州肯恩大学",
+          "min_score": null,
+          "min_rank": 100347,
+          "major_code": "26",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "温州肯恩大学",
+          "min_score": 527,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "北师香港浸会大学",
+          "min_score": 560,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "宁波诺丁汉大学",
+          "min_score": 584,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "温州肯恩大学",
+          "min_score": 548,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国政法大学",
+          "min_score": 599,
+          "min_rank": null,
+          "major_code": "18",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "温州肯恩大学",
+          "min_score": 581,
+          "min_rank": 76878,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "宁波诺丁汉大学",
+          "min_score": 618,
+          "min_rank": 35203,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "中国政法大学",
+          "min_score": 633,
+          "min_rank": 23031,
+          "major_code": "023",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "辽宁师范大学",
+          "min_score": 555,
+          "min_rank": 109742,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "郑州西亚斯学院",
+          "min_score": 521,
+          "min_rank": 152571,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "北师香港浸会大学",
+          "min_score": 603,
+          "min_rank": 50905,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "温州肯恩大学",
+          "min_score": 471,
+          "min_rank": 85483,
+          "major_code": "503",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "温州肯恩大学(中外合作)",
+          "min_score": 503,
+          "min_rank": null,
+          "major_code": "100",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

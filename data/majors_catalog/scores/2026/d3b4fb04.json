@@ -1,0 +1,153 @@
+{
+  "major_name": "应用物理学(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 17,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "大连理工大学",
+          "min_score": null,
+          "min_rank": 22158,
+          "major_code": "61",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "长春理工大学",
+          "min_score": null,
+          "min_rank": 127223,
+          "major_code": "P1",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": null,
+          "min_rank": 13712,
+          "major_code": "17",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南京航空航天大学",
+          "min_score": null,
+          "min_rank": 23531,
+          "major_code": "2W",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "安徽大学",
+          "min_score": null,
+          "min_rank": 46011,
+          "major_code": "2U",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "安徽大学",
+          "min_score": 590,
+          "min_rank": null,
+          "major_code": "31",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "长春理工大学",
+          "min_score": 555,
+          "min_rank": null,
+          "major_code": "49",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "大连理工大学",
+          "min_score": 624,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": 639,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京航空航天大学",
+          "min_score": 621,
+          "min_rank": null,
+          "major_code": "39",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "大连理工大学",
+          "min_score": 643,
+          "min_rank": 16085,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "长春理工大学",
+          "min_score": 555,
+          "min_rank": 108602,
+          "major_code": "050",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": 651,
+          "min_rank": 11711,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "安徽大学",
+          "min_score": 608,
+          "min_rank": 44970,
+          "major_code": "019",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": 627,
+          "min_rank": 4844,
+          "major_code": "522",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京航空航天大学",
+          "min_score": 611,
+          "min_rank": 8258,
+          "major_code": "523",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "安徽大学(中外合作)",
+          "min_score": 562,
+          "min_rank": null,
+          "major_code": "52U",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

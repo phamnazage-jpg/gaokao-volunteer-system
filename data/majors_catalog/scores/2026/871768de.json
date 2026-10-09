@@ -1,0 +1,160 @@
+{
+  "major_name": "美术学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 18,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中央美术学院",
+          "min_score": null,
+          "min_rank": 44145,
+          "major_code": "11",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南京艺术学院",
+          "min_score": null,
+          "min_rank": 83805,
+          "major_code": "01",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东艺术学院",
+          "min_score": null,
+          "min_rank": 206979,
+          "major_code": "11",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "广西艺术学院",
+          "min_score": null,
+          "min_rank": 211166,
+          "major_code": "81",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "四川美术学院",
+          "min_score": null,
+          "min_rank": 153024,
+          "major_code": "0G",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西安美术学院",
+          "min_score": null,
+          "min_rank": 165060,
+          "major_code": "0U",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "广西艺术学院",
+          "min_score": 518,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京艺术学院",
+          "min_score": 562,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川美术学院",
+          "min_score": 564,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安美术学院",
+          "min_score": 543,
+          "min_rank": null,
+          "major_code": "01",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "南京艺术学院",
+          "min_score": 573,
+          "min_rank": 86967,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "广西艺术学院",
+          "min_score": 550,
+          "min_rank": 115759,
+          "major_code": "028",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "四川美术学院",
+          "min_score": 591,
+          "min_rank": 64140,
+          "major_code": "016",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西安美术学院",
+          "min_score": 568,
+          "min_rank": 93122,
+          "major_code": "022",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "四川美术学院",
+          "min_score": 540,
+          "min_rank": 7651,
+          "major_code": "102",
+          "batch": "本科批"
+        },
+        {
+          "school": "天津美术学院",
+          "min_score": 484,
+          "min_rank": 21402,
+          "major_code": "102",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "南京艺术学院",
+          "min_score": 554,
+          "min_rank": null,
+          "major_code": "101",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川美术学院",
+          "min_score": 510,
+          "min_rank": null,
+          "major_code": "10G",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

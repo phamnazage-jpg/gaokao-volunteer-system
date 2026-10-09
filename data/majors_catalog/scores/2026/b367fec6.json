@@ -1,0 +1,153 @@
+{
+  "major_name": "交通设备与控制工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 17,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "洛阳师范学院",
+          "min_score": null,
+          "min_rank": 231602,
+          "major_code": "63",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "重庆交通大学",
+          "min_score": null,
+          "min_rank": 54520,
+          "major_code": "18",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南京工程学院",
+          "min_score": null,
+          "min_rank": 61966,
+          "major_code": "35",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "重庆交通大学",
+          "min_score": 590,
+          "min_rank": null,
+          "major_code": "30",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "大连交通大学",
+          "min_score": 593,
+          "min_rank": null,
+          "major_code": "37",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湖北文理学院",
+          "min_score": 542,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湖南工业大学",
+          "min_score": 560,
+          "min_rank": null,
+          "major_code": "51",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "南通大学",
+          "min_score": 591,
+          "min_rank": 64592,
+          "major_code": "026",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "重庆交通大学",
+          "min_score": 595,
+          "min_rank": 59879,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "大连交通大学",
+          "min_score": 564,
+          "min_rank": 24350,
+          "major_code": "520",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖北文理学院",
+          "min_score": 493,
+          "min_rank": 66423,
+          "major_code": "520",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖南工业大学",
+          "min_score": 543,
+          "min_rank": 34447,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京工程学院",
+          "min_score": 528,
+          "min_rank": 42418,
+          "major_code": "519",
+          "batch": "本科批"
+        },
+        {
+          "school": "南通大学",
+          "min_score": 555,
+          "min_rank": 28615,
+          "major_code": "531",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "大连交通大学",
+          "min_score": 557,
+          "min_rank": null,
+          "major_code": "528",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湖南工业大学",
+          "min_score": 546,
+          "min_rank": null,
+          "major_code": "566",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆交通大学",
+          "min_score": 555,
+          "min_rank": null,
+          "major_code": "547",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

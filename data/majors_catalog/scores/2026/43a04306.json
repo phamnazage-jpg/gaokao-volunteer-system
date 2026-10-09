@@ -1,0 +1,160 @@
+{
+  "major_name": "建筑类",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 18,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "东北大学",
+          "min_score": null,
+          "min_rank": 25082,
+          "major_code": "AW",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西安建筑科技大学",
+          "min_score": null,
+          "min_rank": 74015,
+          "major_code": "L1",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "海口经济学院",
+          "min_score": null,
+          "min_rank": 313199,
+          "major_code": "1B",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "东北大学",
+          "min_score": 622,
+          "min_rank": null,
+          "major_code": "27",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安建筑科技大学",
+          "min_score": 567,
+          "min_rank": null,
+          "major_code": "32",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "大连理工大学",
+          "min_score": 617,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "东北大学",
+          "min_score": 647,
+          "min_rank": 14299,
+          "major_code": "021",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "海口经济学院",
+          "min_score": 514,
+          "min_rank": 161149,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "重庆城市科技学院",
+          "min_score": 535,
+          "min_rank": 134215,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西安建筑科技大学",
+          "min_score": 589,
+          "min_rank": 66678,
+          "major_code": "019",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "重庆城市科技学院",
+          "min_score": 440,
+          "min_rank": 114431,
+          "major_code": "502",
+          "batch": "本科批"
+        },
+        {
+          "school": "西安建筑科技大学",
+          "min_score": 533,
+          "min_rank": 39731,
+          "major_code": "502",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "东北大学",
+          "min_score": 604,
+          "min_rank": null,
+          "major_code": "5AW",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆城市科技学院",
+          "min_score": 427,
+          "min_rank": null,
+          "major_code": "530",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安建筑科技大学",
+          "min_score": 533,
+          "min_rank": null,
+          "major_code": "5L1",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "华中科技大学",
+          "min_score": 611,
+          "min_rank": null,
+          "major_code": "123",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "海口经济学院",
+          "min_score": 415,
+          "min_rank": null,
+          "major_code": "11B",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆城市科技学院",
+          "min_score": 431,
+          "min_rank": null,
+          "major_code": "164",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

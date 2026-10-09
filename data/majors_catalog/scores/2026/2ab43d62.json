@@ -1,0 +1,153 @@
+{
+  "major_name": "中国共产党历史",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 17,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "赣南师范大学",
+          "min_score": null,
+          "min_rank": 109346,
+          "major_code": "25",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东师范大学",
+          "min_score": null,
+          "min_rank": 45537,
+          "major_code": "A3",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "湘潭大学",
+          "min_score": null,
+          "min_rank": 35096,
+          "major_code": "25",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "广西民族大学",
+          "min_score": null,
+          "min_rank": 123337,
+          "major_code": "10",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "黑龙江工业学院",
+          "min_score": null,
+          "min_rank": 179624,
+          "major_code": "37",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "赣南师范大学",
+          "min_score": 565,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "黑龙江工业学院",
+          "min_score": 531,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "井冈山大学",
+          "min_score": 562,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湘潭大学",
+          "min_score": 604,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "嘉兴大学",
+          "min_score": 593,
+          "min_rank": 62581,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "赣南师范大学",
+          "min_score": 587,
+          "min_rank": 69717,
+          "major_code": "022",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湘潭大学",
+          "min_score": 625,
+          "min_rank": 29614,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "赣南师范大学",
+          "min_score": 537,
+          "min_rank": 8064,
+          "major_code": "121",
+          "batch": "本科批"
+        },
+        {
+          "school": "黑龙江工业学院",
+          "min_score": 488,
+          "min_rank": 20095,
+          "major_code": "110",
+          "batch": "本科批"
+        },
+        {
+          "school": "嘉兴大学",
+          "min_score": 521,
+          "min_rank": 11072,
+          "major_code": "109",
+          "batch": "本科批"
+        },
+        {
+          "school": "延安大学",
+          "min_score": 517,
+          "min_rank": 12075,
+          "major_code": "102",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "赣南师范大学",
+          "min_score": 540,
+          "min_rank": null,
+          "major_code": "125",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

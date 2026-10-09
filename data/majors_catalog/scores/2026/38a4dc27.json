@@ -1,0 +1,153 @@
+{
+  "major_name": "资源环境科学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 17,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "太原科技大学",
+          "min_score": null,
+          "min_rank": 197866,
+          "major_code": "2L",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "昆明理工大学",
+          "min_score": null,
+          "min_rank": 138159,
+          "major_code": "44",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": null,
+          "min_rank": 29637,
+          "major_code": "14",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "昆明理工大学",
+          "min_score": 551,
+          "min_rank": null,
+          "major_code": "39",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "太原科技大学",
+          "min_score": 524,
+          "min_rank": null,
+          "major_code": "37",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": 609,
+          "min_rank": null,
+          "major_code": "33",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "肇庆学院",
+          "min_score": 511,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙江师范大学行知学院",
+          "min_score": 484,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江师范大学行知学院",
+          "min_score": 514,
+          "min_rank": 160366,
+          "major_code": "028",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "厦门大学嘉庚学院",
+          "min_score": 515,
+          "min_rank": 159032,
+          "major_code": "028",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": 638,
+          "min_rank": 19589,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州民族大学",
+          "min_score": 470,
+          "min_rank": 85652,
+          "major_code": "515",
+          "batch": "本科批"
+        },
+        {
+          "school": "三明学院",
+          "min_score": 457,
+          "min_rank": 98047,
+          "major_code": "525",
+          "batch": "本科批"
+        },
+        {
+          "school": "扬州大学",
+          "min_score": 533,
+          "min_rank": 39688,
+          "major_code": "537",
+          "batch": "本科批"
+        },
+        {
+          "school": "肇庆学院",
+          "min_score": 466,
+          "min_rank": 89431,
+          "major_code": "504",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "太原科技大学",
+          "min_score": 501,
+          "min_rank": null,
+          "major_code": "52L",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": 596,
+          "min_rank": null,
+          "major_code": "514",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

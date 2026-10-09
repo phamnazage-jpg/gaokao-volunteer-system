@@ -1,0 +1,155 @@
+{
+  "major_name": "化学(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 18,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "华北理工大学",
+          "min_score": null,
+          "min_rank": 256575,
+          "major_code": "75",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": null,
+          "min_rank": 18238,
+          "major_code": "18",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "东北林业大学",
+          "min_score": null,
+          "min_rank": 80194,
+          "major_code": "H3",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "曲阜师范大学",
+          "min_score": null,
+          "min_rank": 354729,
+          "major_code": "52",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "德州学院",
+          "min_score": null,
+          "min_rank": 339156,
+          "major_code": "6Y",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南宁师范大学",
+          "min_score": null,
+          "min_rank": 329444,
+          "major_code": "AM",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西北师范大学",
+          "min_score": null,
+          "min_rank": 268502,
+          "major_code": "30",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "成都师范学院",
+          "min_score": null,
+          "min_rank": 317629,
+          "major_code": "CC",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "温州肯恩大学",
+          "min_score": null,
+          "min_rank": 97422,
+          "major_code": "34",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "东北林业大学",
+          "min_score": 558,
+          "min_rank": null,
+          "major_code": "48",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": 627,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "华北理工大学",
+          "min_score": 509,
+          "min_rank": null,
+          "major_code": "81",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "华北理工大学",
+          "min_score": 511,
+          "min_rank": 163825,
+          "major_code": "023",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "东北林业大学",
+          "min_score": 595,
+          "min_rank": 60118,
+          "major_code": "029",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": 648,
+          "min_rank": 13361,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南宁师范大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西北师范大学",
+          "min_score": 513,
+          "min_rank": 161568,
+          "major_code": "013",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "成都师范学院(中外合作)",
+          "min_score": 428,
+          "min_rank": null,
+          "major_code": "5CC",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

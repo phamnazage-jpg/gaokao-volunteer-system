@@ -1,0 +1,153 @@
+{
+  "major_name": "化工与制药类",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 17,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国矿业大学",
+          "min_score": null,
+          "min_rank": 28052,
+          "major_code": "0T",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中国药科大学",
+          "min_score": null,
+          "min_rank": 26126,
+          "major_code": "27",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "齐鲁工业大学",
+          "min_score": null,
+          "min_rank": 100164,
+          "major_code": "1R",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西北大学",
+          "min_score": null,
+          "min_rank": 28386,
+          "major_code": "74",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西安建筑科技大学",
+          "min_score": null,
+          "min_rank": 94093,
+          "major_code": "37",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "齐鲁工业大学",
+          "min_score": 565,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安建筑科技大学",
+          "min_score": 568,
+          "min_rank": null,
+          "major_code": "28",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "燕山大学",
+          "min_score": 584,
+          "min_rank": null,
+          "major_code": "46",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "郑州大学",
+          "min_score": 607,
+          "min_rank": null,
+          "major_code": "25",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国矿业大学",
+          "min_score": 612,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国药科大学",
+          "min_score": 617,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中国药科大学",
+          "min_score": 638,
+          "min_rank": 19341,
+          "major_code": "012",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西北大学",
+          "min_score": 634,
+          "min_rank": 22548,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "西安建筑科技大学",
+          "min_score": 524,
+          "min_rank": 45333,
+          "major_code": "511",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国药科大学",
+          "min_score": 601,
+          "min_rank": 11129,
+          "major_code": "509",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国药科大学",
+          "min_score": 606,
+          "min_rank": null,
+          "major_code": "504",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安建筑科技大学",
+          "min_score": 541,
+          "min_rank": null,
+          "major_code": "537",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "major_name": "汉语言",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 19,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "河北师范大学",
+          "min_score": null,
+          "min_rank": 46471,
+          "major_code": "39",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东师范大学",
+          "min_score": null,
+          "min_rank": 42057,
+          "major_code": "F2",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "鲁东大学",
+          "min_score": null,
+          "min_rank": 98796,
+          "major_code": "06",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "云南财经大学",
+          "min_score": null,
+          "min_rank": 108386,
+          "major_code": "83",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "新疆农业大学",
+          "min_score": null,
+          "min_rank": 151047,
+          "major_code": "KQ",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "南京师范大学",
+          "min_score": 605,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "大连财经学院",
+          "min_score": 467,
+          "min_rank": null,
+          "major_code": "28",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北师范大学",
+          "min_score": 588,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "鲁东大学",
+          "min_score": 582,
+          "min_rank": null,
+          "major_code": "01",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "云南财经大学",
+          "min_score": 569,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "大连财经学院",
+          "min_score": 514,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "大连财经学院",
+          "min_score": 522,
+          "min_rank": 151252,
+          "major_code": "019",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "牡丹江师范学院",
+          "min_score": 558,
+          "min_rank": 105552,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "山东师范大学",
+          "min_score": 611,
+          "min_rank": 42656,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "新疆农业大学",
+          "min_score": 556,
+          "min_rank": 108082,
+          "major_code": "030",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "大连财经学院",
+          "min_score": 434,
+          "min_rank": 120848,
+          "major_code": "513",
+          "batch": "本科批"
+        },
+        {
+          "school": "大连财经学院",
+          "min_score": 460,
+          "min_rank": 29542,
+          "major_code": "110",
+          "batch": "本科批"
+        },
+        {
+          "school": "牡丹江师范学院",
+          "min_score": 493,
+          "min_rank": 18312,
+          "major_code": "105",
+          "batch": "本科批"
+        },
+        {
+          "school": "山东师范大学",
+          "min_score": 571,
+          "min_rank": 3695,
+          "major_code": "102",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

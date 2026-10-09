@@ -1,6 +1,6 @@
 {
   "year": 2024,
-  "version": "2024.14",
+  "version": "2024.15",
   "coverage_mode": "official_full",
   "source": "教育部普通高等学校本科专业目录（2023年整理，2024版）",
   "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
@@ -6789,7 +6789,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养水声工程与海洋信息技术的人才",
+      "core_courses": [
+        "声学原理",
+        "水声学",
+        "信号处理",
+        "海洋技术",
+        "声纳系统"
+      ],
+      "employment": [
+        "水声工程",
+        "海洋技术",
+        "声纳研发",
+        "船舶电子"
+      ]
     },
     {
       "code": "081106T",
@@ -6868,7 +6882,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养遥感科学与技术能力的人才",
+      "core_courses": [
+        "遥感原理",
+        "遥感图像处理",
+        "GIS",
+        "摄影测量",
+        "环境遥感"
+      ],
+      "employment": [
+        "遥感工程师",
+        "卫星应用",
+        "GIS开发",
+        "环境监测"
+      ]
     },
     {
       "code": "081205T",
@@ -6947,7 +6975,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养能源化学工程能力的人才",
+      "core_courses": [
+        "能源化学",
+        "化工热力学",
+        "催化",
+        "电化学",
+        "新能源化工"
+      ],
+      "employment": [
+        "能源化工",
+        "电池材料",
+        "催化研发",
+        "新能源"
+      ]
     },
     {
       "code": "081305T",
@@ -6960,7 +7002,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养化学工程与工业生物能力的人才",
+      "core_courses": [
+        "生物化工",
+        "发酵工程",
+        "酶工程",
+        "生物分离",
+        "生物反应器"
+      ],
+      "employment": [
+        "生物化工",
+        "发酵工程",
+        "生物制药",
+        "生物能源"
+      ]
     },
     {
       "code": "081306T",
@@ -7051,7 +7107,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养地下水科学与工程能力的人才",
+      "core_courses": [
+        "地下水动力学",
+        "水文地质",
+        "地下水污染",
+        "水文地球化学",
+        "水资源"
+      ],
+      "employment": [
+        "水文地质",
+        "水资源管理",
+        "环保",
+        "地质勘查"
+      ]
     },
     {
       "code": "081405T",
@@ -7064,7 +7134,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养旅游地学与规划工程能力的人才",
+      "core_courses": [
+        "旅游地学",
+        "旅游规划",
+        "地质公园",
+        "景观评价",
+        "旅游管理"
+      ],
+      "employment": [
+        "旅游规划",
+        "地质公园",
+        "文旅策划",
+        "景区管理"
+      ]
     },
     {
       "code": "081406T",
@@ -7155,7 +7239,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养海洋油气工程能力的人才",
+      "core_courses": [
+        "海洋石油",
+        "海洋钻井",
+        "海洋平台",
+        "海洋油气开发",
+        "海洋工程"
+      ],
+      "employment": [
+        "海洋石油",
+        "中海油",
+        "海洋工程",
+        "海上平台"
+      ]
     },
     {
       "code": "081506T",
@@ -7233,7 +7331,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养服装设计与工程能力的人才",
+      "core_courses": [
+        "服装设计",
+        "服装工艺",
+        "服装材料",
+        "服装营销",
+        "服装CAD"
+      ],
+      "employment": [
+        "服装设计",
+        "服装品牌",
+        "时尚买手",
+        "服装制造"
+      ]
     },
     {
       "code": "081605T",
@@ -7246,7 +7358,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养非织造材料与工程能力的人才",
+      "core_courses": [
+        "非织造",
+        "纤维材料",
+        "无纺布",
+        "复合材料",
+        "材料测试"
+      ],
+      "employment": [
+        "非织造材料",
+        "医疗材料",
+        "环保材料",
+        "新材料"
+      ]
     },
     {
       "code": "081701",
@@ -7312,7 +7438,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养轮机工程与船舶动力能力的人才",
+      "core_courses": [
+        "轮机工程",
+        "船舶动力",
+        "船舶辅机",
+        "轮机自动化",
+        "船舶管理"
+      ],
+      "employment": [
+        "轮机管理",
+        "船舶维修",
+        "船舶制造",
+        "海事"
+      ]
     },
     {
       "code": "081705T",
@@ -7325,7 +7465,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养飞行技术与航空管理能力的人才",
+      "core_courses": [
+        "飞行原理",
+        "航空气象",
+        "飞行技术",
+        "航空法规",
+        "航空英语"
+      ],
+      "employment": [
+        "飞行员",
+        "航空管理",
+        "飞行教员",
+        "航空安全"
+      ]
     },
     {
       "code": "081801",
@@ -7485,7 +7639,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养智能运输工程能力的人才",
+      "core_courses": [
+        "智能交通",
+        "自动驾驶",
+        "交通大数据",
+        "车联网",
+        "交通规划"
+      ],
+      "employment": [
+        "智能交通",
+        "自动驾驶",
+        "车联网",
+        "交通规划"
+      ]
     },
     {
       "code": "081810T",
@@ -7577,7 +7745,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养海洋资源开发技术能力的人才",
+      "core_courses": [
+        "海洋资源",
+        "海洋生物",
+        "海洋矿产",
+        "海洋能源",
+        "海洋开发"
+      ],
+      "employment": [
+        "海洋资源",
+        "海洋生物",
+        "海洋能源",
+        "海洋开发"
+      ]
     },
     {
       "code": "081904T",
@@ -7590,7 +7772,21 @@
       "year_added": 1998,
       "year_removed": null,
       "notes": "特设专业",
-      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf"
+      "source_url": "https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202403/W020240319305498791768.pdf",
+      "training": "培养海洋技术与海洋工程能力的人才",
+      "core_courses": [
+        "海洋技术",
+        "海洋观测",
+        "海洋工程",
+        "水声技术",
+        "海洋遥感"
+      ],
+      "employment": [
+        "海洋工程",
+        "海洋观测",
+        "海洋资源",
+        "海洋环保"
+      ]
     },
     {
       "code": "081905T",

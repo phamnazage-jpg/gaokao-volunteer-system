@@ -1,0 +1,150 @@
+{
+  "major_name": "特殊教育(师范)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 18,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京联合大学",
+          "min_score": 574,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "广州大学",
+          "min_score": 577,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙江师范大学",
+          "min_score": 588,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江师范大学",
+          "min_score": 605,
+          "min_rank": 49022,
+          "major_code": "021",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "杭州师范大学",
+          "min_score": 610,
+          "min_rank": 43641,
+          "major_code": "012",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "浙江特殊教育职业学院",
+          "min_score": 504,
+          "min_rank": 173259,
+          "major_code": "501",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京特殊教育师范学院",
+          "min_score": 598,
+          "min_rank": 56875,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "淮北师范大学",
+          "min_score": 587,
+          "min_rank": 69531,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "合肥幼儿师范高等专科学校",
+          "min_score": 503,
+          "min_rank": 174647,
+          "major_code": "502",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "泉州师范学院",
+          "min_score": 571,
+          "min_rank": 89502,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "豫章师范学院",
+          "min_score": 572,
+          "min_rank": 88100,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "济南大学",
+          "min_score": 585,
+          "min_rank": 71333,
+          "major_code": "022",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "郑州工程技术学院",
+          "min_score": 559,
+          "min_rank": 104421,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "乐山师范学院",
+          "min_score": 565,
+          "min_rank": 97086,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "四川师范大学",
+          "min_score": 595,
+          "min_rank": 59859,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西北师范大学",
+          "min_score": 586,
+          "min_rank": 70986,
+          "major_code": "015",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "新疆师范大学",
+          "min_score": 564,
+          "min_rank": 97302,
+          "major_code": "017",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "岭南师范学院",
+          "min_score": 517,
+          "min_rank": null,
+          "major_code": "112",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

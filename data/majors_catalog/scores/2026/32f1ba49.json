@@ -1,0 +1,160 @@
+{
+  "major_name": "水质科学与技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 18,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "南京工业大学",
+          "min_score": null,
+          "min_rank": 63359,
+          "major_code": "05",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "河南工业大学",
+          "min_score": null,
+          "min_rank": 164309,
+          "major_code": "83",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "四川文理学院",
+          "min_score": null,
+          "min_rank": 252400,
+          "major_code": "46",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南京工程学院",
+          "min_score": null,
+          "min_rank": 108489,
+          "major_code": "38",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "呼和浩特民族学院",
+          "min_score": null,
+          "min_rank": 264739,
+          "major_code": "28",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河北环境工程学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "21",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河南工业大学",
+          "min_score": 553,
+          "min_rank": null,
+          "major_code": "44",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "呼和浩特民族学院",
+          "min_score": 495,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京工业大学",
+          "min_score": 582,
+          "min_rank": null,
+          "major_code": "25",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "南京工业大学",
+          "min_score": 600,
+          "min_rank": 54109,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "河南工业大学",
+          "min_score": 541,
+          "min_rank": 126872,
+          "major_code": "045",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "河南工业大学",
+          "min_score": 531,
+          "min_rank": 41030,
+          "major_code": "526",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京工程学院",
+          "min_score": 514,
+          "min_rank": 51825,
+          "major_code": "521",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京工业大学",
+          "min_score": 551,
+          "min_rank": 30260,
+          "major_code": "510",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "南京工业大学",
+          "min_score": 588,
+          "min_rank": null,
+          "major_code": "505",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京工程学院",
+          "min_score": 529,
+          "min_rank": null,
+          "major_code": "538",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河南工业大学",
+          "min_score": 520,
+          "min_rank": null,
+          "major_code": "583",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川文理学院",
+          "min_score": 505,
+          "min_rank": null,
+          "major_code": "546",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "major_name": "应用英语",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 19,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东外国语职业技术大学",
+          "min_score": null,
+          "min_rank": 290116,
+          "major_code": "F1",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东外事职业大学",
+          "min_score": null,
+          "min_rank": 277022,
+          "major_code": "4U",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "山东外国语职业技术大学",
+          "min_score": 475,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南昌职业大学",
+          "min_score": 486,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山东外国语职业技术大学",
+          "min_score": 503,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江工商职业技术学院",
+          "min_score": 503,
+          "min_rank": 174293,
+          "major_code": "513",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "浙江经贸职业技术学院",
+          "min_score": 507,
+          "min_rank": 169572,
+          "major_code": "514",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "义乌工商职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "516",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "浙江越秀外国语学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "504",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "宁波城市职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "525",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "宁波幼儿师范高等专科学校",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "508",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "浙江药科职业大学",
+          "min_score": 563,
+          "min_rank": 98837,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海电子信息职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "501",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海行健职业学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "503",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "连云港师范学院",
+          "min_score": 500,
+          "min_rank": 177683,
+          "major_code": "509",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "广西农业职业技术大学",
+          "min_score": 481,
+          "min_rank": 22297,
+          "major_code": "101",
+          "batch": "本科批"
+        },
+        {
+          "school": "景德镇艺术职业大学",
+          "min_score": 454,
+          "min_rank": 32084,
+          "major_code": "102",
+          "batch": "本科批"
+        },
+        {
+          "school": "南昌职业大学",
+          "min_score": 441,
+          "min_rank": 36980,
+          "major_code": "102",
+          "batch": "本科批"
+        },
+        {
+          "school": "浙江药科职业大学",
+          "min_score": 486,
+          "min_rank": 20456,
+          "major_code": "102",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

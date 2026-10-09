@@ -1,0 +1,153 @@
+{
+  "major_name": "康复治疗",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 17,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "吉林体育学院",
+          "min_score": null,
+          "min_rank": 226125,
+          "major_code": "29",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "广西城市职业大学",
+          "min_score": null,
+          "min_rank": 245109,
+          "major_code": "0F",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "民政职业大学",
+          "min_score": null,
+          "min_rank": 226573,
+          "major_code": "01",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "运城职业技术大学",
+          "min_score": null,
+          "min_rank": 224689,
+          "major_code": "0G",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "贵阳康养职业大学",
+          "min_score": null,
+          "min_rank": 248994,
+          "major_code": "0E",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "吉林体育学院",
+          "min_score": 495,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "民政职业大学",
+          "min_score": 520,
+          "min_rank": null,
+          "major_code": "26",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "运城职业技术大学",
+          "min_score": 490,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "广西城市职业大学",
+          "min_score": 487,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "运城职业技术大学",
+          "min_score": 519,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "民政职业大学",
+          "min_score": 523,
+          "min_rank": 149474,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "民政职业大学",
+          "min_score": 498,
+          "min_rank": 63141,
+          "major_code": "506",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵阳康养职业大学",
+          "min_score": 460,
+          "min_rank": 94767,
+          "major_code": "518",
+          "batch": "本科批"
+        },
+        {
+          "school": "海南科技职业大学",
+          "min_score": 393,
+          "min_rank": 158258,
+          "major_code": "511",
+          "batch": "本科批"
+        },
+        {
+          "school": "广西城市职业大学",
+          "min_score": 450,
+          "min_rank": 33586,
+          "major_code": "105",
+          "batch": "本科批"
+        },
+        {
+          "school": "海南科技职业大学",
+          "min_score": 447,
+          "min_rank": 34598,
+          "major_code": "105",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "民政职业大学",
+          "min_score": 500,
+          "min_rank": null,
+          "major_code": "501",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

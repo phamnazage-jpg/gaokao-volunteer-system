@@ -1,0 +1,167 @@
+{
+  "major_name": "酒店管理(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 19,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "海南大学",
+          "min_score": null,
+          "min_rank": 84222,
+          "major_code": "2Q",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "桂林旅游学院",
+          "min_score": null,
+          "min_rank": 251160,
+          "major_code": "90",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "上海商学院",
+          "min_score": null,
+          "min_rank": 184541,
+          "major_code": "0V",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "桂林旅游学院",
+          "min_score": 444,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "海南大学",
+          "min_score": 551,
+          "min_rank": null,
+          "major_code": "69",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "桂林旅游学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "海南大学",
+          "min_score": 561,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "上海商学院",
+          "min_score": 557,
+          "min_rank": 107226,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京工业大学浦江学院",
+          "min_score": 532,
+          "min_rank": 138780,
+          "major_code": "020",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "巢湖学院",
+          "min_score": 554,
+          "min_rank": 110935,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "黄山学院",
+          "min_score": 549,
+          "min_rank": 117074,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "桂林旅游学院",
+          "min_score": 522,
+          "min_rank": 150951,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "海南大学",
+          "min_score": 594,
+          "min_rank": 61652,
+          "major_code": "073",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "桂林旅游学院",
+          "min_score": 420,
+          "min_rank": 134582,
+          "major_code": "507",
+          "batch": "本科批"
+        },
+        {
+          "school": "桂林旅游学院",
+          "min_score": 452,
+          "min_rank": 32921,
+          "major_code": "104",
+          "batch": "本科批"
+        },
+        {
+          "school": "海南大学",
+          "min_score": 504,
+          "min_rank": 15174,
+          "major_code": "118",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "海南大学(中外合作)",
+          "min_score": 535,
+          "min_rank": null,
+          "major_code": "521",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "桂林旅游学院(中外合作)",
+          "min_score": 474,
+          "min_rank": null,
+          "major_code": "105",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "海南大学(中外合作)",
+          "min_score": 523,
+          "min_rank": null,
+          "major_code": "118",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

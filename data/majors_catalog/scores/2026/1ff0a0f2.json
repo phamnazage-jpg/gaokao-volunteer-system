@@ -1,0 +1,153 @@
+{
+  "major_name": "中药学类",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 17,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "天津中医药大学",
+          "min_score": null,
+          "min_rank": 58184,
+          "major_code": "24",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中国药科大学",
+          "min_score": null,
+          "min_rank": 27446,
+          "major_code": "23",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "广州中医药大学",
+          "min_score": null,
+          "min_rank": 63833,
+          "major_code": "27",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "广州中医药大学",
+          "min_score": 579,
+          "min_rank": null,
+          "major_code": "22",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉林农业科技学院",
+          "min_score": 507,
+          "min_rank": null,
+          "major_code": "26",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "天津中医药大学",
+          "min_score": 582,
+          "min_rank": null,
+          "major_code": "25",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国药科大学",
+          "min_score": 611,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "天津中医药大学",
+          "min_score": 587,
+          "min_rank": 69007,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "中国药科大学",
+          "min_score": 638,
+          "min_rank": 19645,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "广州中医药大学",
+          "min_score": 596,
+          "min_rank": 58921,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "广州中医药大学",
+          "min_score": 568,
+          "min_rank": 22638,
+          "major_code": "514",
+          "batch": "本科批"
+        },
+        {
+          "school": "吉林农业科技学院",
+          "min_score": 453,
+          "min_rank": 102237,
+          "major_code": "523",
+          "batch": "本科批"
+        },
+        {
+          "school": "天津中医药大学",
+          "min_score": 534,
+          "min_rank": 39000,
+          "major_code": "518",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国药科大学",
+          "min_score": 599,
+          "min_rank": 11608,
+          "major_code": "508",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "天津中医药大学",
+          "min_score": 557,
+          "min_rank": null,
+          "major_code": "524",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国药科大学",
+          "min_score": 604,
+          "min_rank": null,
+          "major_code": "515",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "广州中医药大学",
+          "min_score": 596,
+          "min_rank": null,
+          "major_code": "527",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

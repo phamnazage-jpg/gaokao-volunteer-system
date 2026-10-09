@@ -1,0 +1,153 @@
+{
+  "major_name": "森林保护",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 17,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "河北农业大学",
+          "min_score": null,
+          "min_rank": 224015,
+          "major_code": "1B",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南京林业大学",
+          "min_score": null,
+          "min_rank": 53083,
+          "major_code": "12",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "重庆师范大学",
+          "min_score": null,
+          "min_rank": 200117,
+          "major_code": "4E",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "贵州大学",
+          "min_score": null,
+          "min_rank": 88920,
+          "major_code": "5B",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "新疆农业大学",
+          "min_score": null,
+          "min_rank": 260167,
+          "major_code": "22",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东农业工程学院",
+          "min_score": null,
+          "min_rank": 260858,
+          "major_code": "34",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河北农业大学",
+          "min_score": 523,
+          "min_rank": null,
+          "major_code": "72",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京林业大学",
+          "min_score": 586,
+          "min_rank": null,
+          "major_code": "44",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "重庆师范大学",
+          "min_score": 537,
+          "min_rank": 131760,
+          "major_code": "012",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "甘肃农业大学",
+          "min_score": 459,
+          "min_rank": 95995,
+          "major_code": "507",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州大学",
+          "min_score": 536,
+          "min_rank": 38030,
+          "major_code": "539",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京林业大学",
+          "min_score": 543,
+          "min_rank": 34313,
+          "major_code": "512",
+          "batch": "本科批"
+        },
+        {
+          "school": "四川农业大学",
+          "min_score": 564,
+          "min_rank": 24505,
+          "major_code": "524",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南林业大学",
+          "min_score": 510,
+          "min_rank": 53949,
+          "major_code": "532",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "重庆师范大学",
+          "min_score": 514,
+          "min_rank": null,
+          "major_code": "54E",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川农业大学",
+          "min_score": 558,
+          "min_rank": null,
+          "major_code": "516",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南林业大学",
+          "min_score": 513,
+          "min_rank": null,
+          "major_code": "531",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

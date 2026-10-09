@@ -1,0 +1,153 @@
+{
+  "major_name": "临床医学(5+3一体化，儿科学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 17,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "天津医科大学",
+          "min_score": null,
+          "min_rank": 14566,
+          "major_code": "2D",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "大连医科大学",
+          "min_score": null,
+          "min_rank": 21575,
+          "major_code": "05",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "吉林大学",
+          "min_score": null,
+          "min_rank": 16826,
+          "major_code": "BC",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南京医科大学",
+          "min_score": null,
+          "min_rank": 15956,
+          "major_code": "02",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "福建医科大学",
+          "min_score": null,
+          "min_rank": 29446,
+          "major_code": "02",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "大连医科大学",
+          "min_score": 620,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉林大学",
+          "min_score": 632,
+          "min_rank": null,
+          "major_code": "87",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京医科大学",
+          "min_score": 634,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "天津医科大学",
+          "min_score": 643,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国医科大学",
+          "min_score": 621,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "天津医科大学",
+          "min_score": 640,
+          "min_rank": 17892,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "大连医科大学",
+          "min_score": 624,
+          "min_rank": 29896,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "吉林大学",
+          "min_score": 645,
+          "min_rank": 15206,
+          "major_code": "054",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京医科大学",
+          "min_score": 652,
+          "min_rank": 11162,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "新疆医科大学",
+          "min_score": 606,
+          "min_rank": 47763,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "大连医科大学",
+          "min_score": 631,
+          "min_rank": 4111,
+          "major_code": "504",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "大连医科大学",
+          "min_score": 611,
+          "min_rank": null,
+          "major_code": "505",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

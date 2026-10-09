@@ -1,0 +1,64 @@
+{
+  "major_name": "资源勘查工程",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.9,
+    "avg_salary": 9500,
+    "salary_p25": 6500,
+    "salary_p50": 8500,
+    "salary_p75": 12500,
+    "salary_p90": 18000,
+    "job_match_rate": 0.78,
+    "satisfaction": 3.5,
+    "unemployment_rate": 0.035,
+    "further_study_rate": 0.18
+  },
+  "top_industries": [
+    {
+      "industry": "地质勘查",
+      "ratio": 0.42
+    },
+    {
+      "industry": "矿业",
+      "ratio": 0.22
+    },
+    {
+      "industry": "环保",
+      "ratio": 0.1
+    }
+  ],
+  "top_employers": [
+    "中国地质",
+    "紫金矿业",
+    "各省地质局",
+    "中冶",
+    "五矿"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.15
+    },
+    {
+      "city": "武汉",
+      "ratio": 0.12
+    },
+    {
+      "city": "长沙",
+      "ratio": 0.08
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "地质工程师",
+      "avg_salary": 10000,
+      "growth": "工程师→高级→总工"
+    },
+    {
+      "title": "采矿工程师",
+      "avg_salary": 10500,
+      "growth": "技术员→工程师→总工"
+    }
+  ]
+}

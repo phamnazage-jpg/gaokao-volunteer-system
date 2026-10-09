@@ -1,0 +1,153 @@
+{
+  "major_name": "建筑工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 17,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东工程职业技术大学",
+          "min_score": null,
+          "min_rank": 351725,
+          "major_code": "3B",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "运城职业技术大学",
+          "min_score": null,
+          "min_rank": 294030,
+          "major_code": "0A",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "新疆工程职业大学",
+          "min_score": null,
+          "min_rank": 275495,
+          "major_code": "K1",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河北科技工程职业技术大学",
+          "min_score": 491,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "内蒙古建筑职业技术大学",
+          "min_score": 493,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "陕西工业职业技术大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "陕西农林职业技术大学",
+          "min_score": 491,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆工程职业大学",
+          "min_score": 488,
+          "min_rank": null,
+          "major_code": "27",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "运城职业技术大学",
+          "min_score": 483,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙江广厦建设职业技术大学",
+          "min_score": 447,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江广厦建设职业技术大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "辽宁理工职业大学",
+          "min_score": 395,
+          "min_rank": 156692,
+          "major_code": "504",
+          "batch": "本科批"
+        },
+        {
+          "school": "南宁职业技术大学",
+          "min_score": 448,
+          "min_rank": 106182,
+          "major_code": "503",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "运城职业技术大学",
+          "min_score": 424,
+          "min_rank": null,
+          "major_code": "50A",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "内蒙古建筑职业技术大学",
+          "min_score": 468,
+          "min_rank": null,
+          "major_code": "5V5",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "陕西工业职业技术大学",
+          "min_score": 470,
+          "min_rank": null,
+          "major_code": "516",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "陕西农林职业技术大学",
+          "min_score": 471,
+          "min_rank": null,
+          "major_code": "564",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}
