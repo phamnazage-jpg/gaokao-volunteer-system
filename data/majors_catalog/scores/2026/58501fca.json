@@ -1,0 +1,63 @@
+{
+  "major_name": "动物科学(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "福建农林大学",
+          "min_score": 476,
+          "min_rank": 80249,
+          "major_code": "536",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州大学",
+          "min_score": 540,
+          "min_rank": 35961,
+          "major_code": "5B8",
+          "batch": "本科批"
+        },
+        {
+          "school": "吉林大学",
+          "min_score": 589,
+          "min_rank": 14743,
+          "major_code": "531",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京农业大学",
+          "min_score": 569,
+          "min_rank": 22161,
+          "major_code": "528",
+          "batch": "本科批"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": 596,
+          "min_rank": 12522,
+          "major_code": "549",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南大学(荣昌校区)",
+          "min_score": 549,
+          "min_rank": 31186,
+          "major_code": "511",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国农业大学",
+          "min_score": 613,
+          "min_rank": 7854,
+          "major_code": "533",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

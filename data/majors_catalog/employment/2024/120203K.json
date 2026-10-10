@@ -1,0 +1,64 @@
+{
+  "major_name": "会计学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.9,
+    "avg_salary": 8500,
+    "salary_p25": 5500,
+    "salary_p50": 7500,
+    "salary_p75": 12000,
+    "salary_p90": 18000,
+    "job_match_rate": 0.85,
+    "satisfaction": 3.7,
+    "unemployment_rate": 0.05,
+    "further_study_rate": 0.15
+  },
+  "top_industries": [
+    {
+      "industry": "金融",
+      "ratio": 0.28
+    },
+    {
+      "industry": "会计/审计",
+      "ratio": 0.25
+    },
+    {
+      "industry": "房地产",
+      "ratio": 0.12
+    }
+  ],
+  "top_employers": [
+    "四大会计师事务所",
+    "立信",
+    "瑞华",
+    "华为",
+    "中国银行"
+  ],
+  "top_cities": [
+    {
+      "city": "上海",
+      "ratio": 0.18
+    },
+    {
+      "city": "北京",
+      "ratio": 0.16
+    },
+    {
+      "city": "深圳",
+      "ratio": 0.12
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "会计师",
+      "avg_salary": 10000,
+      "growth": "助理→经理→高级经理→合伙人"
+    },
+    {
+      "title": "财务经理",
+      "avg_salary": 15000,
+      "growth": "出纳→会计→财务经理→CFO"
+    }
+  ]
+}

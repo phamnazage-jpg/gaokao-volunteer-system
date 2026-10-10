@@ -1,0 +1,56 @@
+{
+  "major_name": "生物技术(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "海南大学",
+          "min_score": 583,
+          "min_rank": 16742,
+          "major_code": "558",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖南大学",
+          "min_score": 611,
+          "min_rank": 8350,
+          "major_code": "530",
+          "batch": "本科批"
+        },
+        {
+          "school": "辽宁大学",
+          "min_score": 556,
+          "min_rank": 27741,
+          "major_code": "531",
+          "batch": "本科批"
+        },
+        {
+          "school": "青岛大学",
+          "min_score": 530,
+          "min_rank": 41674,
+          "major_code": "523",
+          "batch": "本科批"
+        },
+        {
+          "school": "苏州大学",
+          "min_score": 600,
+          "min_rank": 11258,
+          "major_code": "557",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南民族大学",
+          "min_score": 524,
+          "min_rank": 45136,
+          "major_code": "542",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

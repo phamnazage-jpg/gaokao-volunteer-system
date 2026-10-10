@@ -1,0 +1,71 @@
+{
+  "major_name": "会计学(双学士学位项目)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "东北大学",
+          "min_score": null,
+          "min_rank": 18048,
+          "major_code": "S2",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "重庆工商大学",
+          "min_score": 590,
+          "min_rank": null,
+          "major_code": "45",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "东北大学",
+          "min_score": 637,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "重庆工商大学",
+          "min_score": 574,
+          "min_rank": 20233,
+          "major_code": "523",
+          "batch": "本科批"
+        },
+        {
+          "school": "东北大学",
+          "min_score": 623,
+          "min_rank": 5516,
+          "major_code": "505",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "重庆工商大学",
+          "min_score": 547,
+          "min_rank": null,
+          "major_code": "524",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

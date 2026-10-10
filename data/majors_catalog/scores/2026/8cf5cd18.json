@@ -1,0 +1,71 @@
+{
+  "major_name": "农药化肥",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "吉林农业大学",
+          "min_score": null,
+          "min_rank": 223794,
+          "major_code": "20",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "塔里木大学",
+          "min_score": null,
+          "min_rank": 265031,
+          "major_code": "05",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "吉林农业大学",
+          "min_score": 518,
+          "min_rank": null,
+          "major_code": "37",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "塔里木大学",
+          "min_score": 501,
+          "min_rank": null,
+          "major_code": "57",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "吉林农业大学",
+          "min_score": 524,
+          "min_rank": 148865,
+          "major_code": "013",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "吉林农业大学",
+          "min_score": 469,
+          "min_rank": 86627,
+          "major_code": "507",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

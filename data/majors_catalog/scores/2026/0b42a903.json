@@ -1,0 +1,76 @@
+{
+  "major_name": "针灸推拿学(数智国际创新班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "湖北中医药大学",
+          "min_score": null,
+          "min_rank": 48899,
+          "major_code": "07",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "湖北中医药大学",
+          "min_score": 580,
+          "min_rank": null,
+          "major_code": "23",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "湖北中医药大学",
+          "min_score": 619,
+          "min_rank": 34728,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "湖北中医药大学",
+          "min_score": 559,
+          "min_rank": 26533,
+          "major_code": "503",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖北中医药大学",
+          "min_score": 567,
+          "min_rank": 4104,
+          "major_code": "105",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "湖北中医药大学",
+          "min_score": 573,
+          "min_rank": null,
+          "major_code": "507",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

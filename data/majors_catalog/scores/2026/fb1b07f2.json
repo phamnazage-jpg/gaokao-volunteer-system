@@ -1,0 +1,71 @@
+{
+  "major_name": "翻译(英语翻译)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "牡丹江师范学院",
+          "min_score": null,
+          "min_rank": 204636,
+          "major_code": "36",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "牡丹江师范学院",
+          "min_score": 488,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "牡丹江师范学院",
+          "min_score": 529,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "牡丹江师范学院",
+          "min_score": 555,
+          "min_rank": 109600,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "牡丹江师范学院",
+          "min_score": 449,
+          "min_rank": 105796,
+          "major_code": "504",
+          "batch": "本科批"
+        },
+        {
+          "school": "牡丹江师范学院",
+          "min_score": 480,
+          "min_rank": 22392,
+          "major_code": "110",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

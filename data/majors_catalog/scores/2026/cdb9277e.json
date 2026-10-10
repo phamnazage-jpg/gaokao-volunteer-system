@@ -1,0 +1,71 @@
+{
+  "major_name": "人工智能(拔尖创新班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "首都师范大学",
+          "min_score": null,
+          "min_rank": 26326,
+          "major_code": "48",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "齐鲁工业大学",
+          "min_score": null,
+          "min_rank": 54173,
+          "major_code": "1X",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "首都师范大学",
+          "min_score": 619,
+          "min_rank": null,
+          "major_code": "25",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "首都师范大学",
+          "min_score": 640,
+          "min_rank": 18020,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京航空航天大学",
+          "min_score": 663,
+          "min_rank": 6583,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "首都师范大学",
+          "min_score": 606,
+          "min_rank": null,
+          "major_code": "548",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

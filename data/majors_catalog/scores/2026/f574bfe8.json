@@ -1,0 +1,71 @@
+{
+  "major_name": "国际商务(中外合作办学)(亚澳商学院)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "辽宁大学",
+          "min_score": null,
+          "min_rank": 56314,
+          "major_code": "78",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "辽宁大学",
+          "min_score": 568,
+          "min_rank": null,
+          "major_code": "56",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "辽宁大学",
+          "min_score": 593,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "辽宁大学",
+          "min_score": 598,
+          "min_rank": 56208,
+          "major_code": "017",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "辽宁大学",
+          "min_score": 507,
+          "min_rank": 56036,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "辽宁大学",
+          "min_score": 526,
+          "min_rank": 10043,
+          "major_code": "112",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

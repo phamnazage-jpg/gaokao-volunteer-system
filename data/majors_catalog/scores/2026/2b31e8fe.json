@@ -1,0 +1,56 @@
+{
+  "major_name": "英语(师范类)(民族班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州师范学院",
+          "min_score": 471,
+          "min_rank": 85003,
+          "major_code": "543",
+          "batch": "本科批"
+        },
+        {
+          "school": "黔南民族师范学院",
+          "min_score": 469,
+          "min_rank": 87227,
+          "major_code": "536",
+          "batch": "本科批"
+        },
+        {
+          "school": "兴义民族师范学院",
+          "min_score": 470,
+          "min_rank": 86151,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州师范学院",
+          "min_score": 501,
+          "min_rank": 16091,
+          "major_code": "124",
+          "batch": "本科批"
+        },
+        {
+          "school": "黔南民族师范学院",
+          "min_score": 495,
+          "min_rank": 17930,
+          "major_code": "119",
+          "batch": "本科批"
+        },
+        {
+          "school": "兴义民族师范学院",
+          "min_score": 499,
+          "min_rank": 16580,
+          "major_code": "114",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

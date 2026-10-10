@@ -1,0 +1,71 @@
+{
+  "major_name": "现代粮食工程技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": null,
+          "min_rank": 267594,
+          "major_code": "AH",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "吉林工商学院",
+          "min_score": null,
+          "min_rank": 259584,
+          "major_code": "40",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "吉林工商学院",
+          "min_score": 498,
+          "min_rank": null,
+          "major_code": "60",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": 488,
+          "min_rank": null,
+          "major_code": "31",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "吉林工商学院",
+          "min_score": 448,
+          "min_rank": 106908,
+          "major_code": "529",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": 478,
+          "min_rank": null,
+          "major_code": "5AH",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

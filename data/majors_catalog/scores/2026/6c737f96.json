@@ -1,0 +1,56 @@
+{
+  "major_name": "资源勘查工程(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州大学",
+          "min_score": 540,
+          "min_rank": 36042,
+          "major_code": "5A6",
+          "batch": "本科批"
+        },
+        {
+          "school": "辽宁工程技术大学",
+          "min_score": 484,
+          "min_rank": 73444,
+          "major_code": "535",
+          "batch": "本科批"
+        },
+        {
+          "school": "山东科技大学",
+          "min_score": 513,
+          "min_rank": 52277,
+          "major_code": "507",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国石油大学(北京)",
+          "min_score": 588,
+          "min_rank": 15217,
+          "major_code": "515",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国石油大学(华东)",
+          "min_score": 588,
+          "min_rank": 15295,
+          "major_code": "522",
+          "batch": "本科批"
+        },
+        {
+          "school": "中南大学",
+          "min_score": 609,
+          "min_rank": 8926,
+          "major_code": "539",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

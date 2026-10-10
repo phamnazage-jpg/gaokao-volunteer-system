@@ -1,0 +1,64 @@
+{
+  "major_name": "金融学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.91,
+    "avg_salary": 11500,
+    "salary_p25": 7000,
+    "salary_p50": 10000,
+    "salary_p75": 16000,
+    "salary_p90": 25000,
+    "job_match_rate": 0.7,
+    "satisfaction": 3.9,
+    "unemployment_rate": 0.04,
+    "further_study_rate": 0.28
+  },
+  "top_industries": [
+    {
+      "industry": "银行",
+      "ratio": 0.32
+    },
+    {
+      "industry": "证券/基金",
+      "ratio": 0.22
+    },
+    {
+      "industry": "保险",
+      "ratio": 0.12
+    }
+  ],
+  "top_employers": [
+    "工商银行",
+    "招商银行",
+    "中信证券",
+    "中金公司",
+    "蚂蚁集团"
+  ],
+  "top_cities": [
+    {
+      "city": "上海",
+      "ratio": 0.22
+    },
+    {
+      "city": "北京",
+      "ratio": 0.2
+    },
+    {
+      "city": "深圳",
+      "ratio": 0.15
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "投资分析师",
+      "avg_salary": 15000,
+      "growth": "分析师→VP→Director→MD"
+    },
+    {
+      "title": "风控经理",
+      "avg_salary": 13000,
+      "growth": "风控专员→经理→总监"
+    }
+  ]
+}

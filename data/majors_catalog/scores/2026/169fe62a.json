@@ -1,0 +1,61 @@
+{
+  "major_name": "工商管理类(民族班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "兰州大学",
+          "min_score": 604,
+          "min_rank": 10124,
+          "major_code": "540",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海财经大学",
+          "min_score": 621,
+          "min_rank": 6085,
+          "major_code": "520",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南财经大学",
+          "min_score": 606,
+          "min_rank": 9604,
+          "major_code": "538",
+          "batch": "本科批"
+        },
+        {
+          "school": "南开大学",
+          "min_score": 631,
+          "min_rank": 364,
+          "major_code": "109",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西南财经大学",
+          "min_score": 591,
+          "min_rank": null,
+          "major_code": "147",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川大学",
+          "min_score": 612,
+          "min_rank": null,
+          "major_code": "131",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

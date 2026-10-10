@@ -1,0 +1,76 @@
+{
+  "major_name": "法学(卓越法治人才实验班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京林业大学",
+          "min_score": null,
+          "min_rank": 18207,
+          "major_code": "50",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京林业大学",
+          "min_score": 621,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "北京林业大学",
+          "min_score": 625,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京林业大学",
+          "min_score": 649,
+          "min_rank": 13120,
+          "major_code": "033",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京林业大学",
+          "min_score": 614,
+          "min_rank": 7720,
+          "major_code": "508",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "北京林业大学",
+          "min_score": 606,
+          "min_rank": null,
+          "major_code": "150",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

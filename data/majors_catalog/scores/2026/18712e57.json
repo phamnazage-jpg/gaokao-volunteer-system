@@ -1,0 +1,56 @@
+{
+  "major_name": "环境科学(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京林业大学",
+          "min_score": 573,
+          "min_rank": 20633,
+          "major_code": "531",
+          "batch": "本科批"
+        },
+        {
+          "school": "复旦大学",
+          "min_score": 658,
+          "min_rank": 979,
+          "major_code": "526",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州师范大学",
+          "min_score": 474,
+          "min_rank": 82493,
+          "major_code": "569",
+          "batch": "本科批"
+        },
+        {
+          "school": "海南大学",
+          "min_score": 571,
+          "min_rank": 21491,
+          "major_code": "563",
+          "batch": "本科批"
+        },
+        {
+          "school": "江南大学",
+          "min_score": 577,
+          "min_rank": 19086,
+          "major_code": "519",
+          "batch": "本科批"
+        },
+        {
+          "school": "厦门大学",
+          "min_score": 611,
+          "min_rank": 8331,
+          "major_code": "530",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

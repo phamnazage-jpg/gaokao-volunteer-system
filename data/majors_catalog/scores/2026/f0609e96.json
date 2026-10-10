@@ -1,0 +1,71 @@
+{
+  "major_name": "国际经济与贸易(数字经贸)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "江西师范大学",
+          "min_score": null,
+          "min_rank": 105416,
+          "major_code": "AX",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "江西师范大学",
+          "min_score": 553,
+          "min_rank": null,
+          "major_code": "31",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "江西师范大学",
+          "min_score": 582,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "江西师范大学",
+          "min_score": 598,
+          "min_rank": 56400,
+          "major_code": "025",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "江西师范大学",
+          "min_score": 510,
+          "min_rank": 54446,
+          "major_code": "506",
+          "batch": "本科批"
+        },
+        {
+          "school": "江西师范大学",
+          "min_score": 532,
+          "min_rank": 8962,
+          "major_code": "116",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

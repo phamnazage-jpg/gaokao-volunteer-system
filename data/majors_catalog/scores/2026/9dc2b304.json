@@ -1,0 +1,78 @@
+{
+  "major_name": "会计学(ACCA国际注册会计师方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "武汉工程大学",
+          "min_score": null,
+          "min_rank": 55219,
+          "major_code": "16",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "湖北民族大学",
+          "min_score": null,
+          "min_rank": 115421,
+          "major_code": "8E",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "武汉工程大学",
+          "min_score": 586,
+          "min_rank": null,
+          "major_code": "23",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "武汉工程大学",
+          "min_score": 598,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "湖北民族大学",
+          "min_score": 520,
+          "min_rank": 11415,
+          "major_code": "105",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "武汉工程大学",
+          "min_score": 555,
+          "min_rank": null,
+          "major_code": "116",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "湖北民族大学",
+          "min_score": 527,
+          "min_rank": null,
+          "major_code": "18E",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

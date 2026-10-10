@@ -1,0 +1,78 @@
+{
+  "major_name": "机械工艺技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "黑龙江科技大学",
+          "min_score": null,
+          "min_rank": 143935,
+          "major_code": "16",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青岛农业大学海都学院",
+          "min_score": null,
+          "min_rank": 298958,
+          "major_code": "63",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "黑龙江科技大学",
+          "min_score": 563,
+          "min_rank": null,
+          "major_code": "18",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "青岛农业大学海都学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "21",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "青岛农业大学海都学院",
+          "min_score": 502,
+          "min_rank": 175315,
+          "major_code": "012",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "黑龙江科技大学",
+          "min_score": 498,
+          "min_rank": 62596,
+          "major_code": "518",
+          "batch": "本科批"
+        },
+        {
+          "school": "营口理工学院",
+          "min_score": 464,
+          "min_rank": 91816,
+          "major_code": "508",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

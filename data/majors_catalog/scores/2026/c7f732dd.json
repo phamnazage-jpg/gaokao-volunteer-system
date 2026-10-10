@@ -1,0 +1,73 @@
+{
+  "major_name": "智能化农业装备技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": null,
+          "min_rank": 201424,
+          "major_code": "AK",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "黑龙江农业工程职业技术大学",
+          "min_score": null,
+          "min_rank": 253016,
+          "major_code": "A2",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "黑龙江农业工程职业技术大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": 492,
+          "min_rank": null,
+          "major_code": "23",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": 519,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": 478,
+          "min_rank": null,
+          "major_code": "507",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "106",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

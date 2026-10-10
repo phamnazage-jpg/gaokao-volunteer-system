@@ -1,0 +1,68 @@
+{
+  "major_name": "法学(地方专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "济南大学",
+          "min_score": null,
+          "min_rank": 55725,
+          "major_code": "53",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "齐鲁工业大学",
+          "min_score": null,
+          "min_rank": 62716,
+          "major_code": "31",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东师范大学",
+          "min_score": null,
+          "min_rank": 40171,
+          "major_code": "1C",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州财经大学",
+          "min_score": 541,
+          "min_rank": 35295,
+          "major_code": "598",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 540,
+          "min_rank": 35999,
+          "major_code": "581",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州财经大学",
+          "min_score": 548,
+          "min_rank": 6420,
+          "major_code": "142",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 559,
+          "min_rank": 5055,
+          "major_code": "137",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

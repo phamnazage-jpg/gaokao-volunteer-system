@@ -1,0 +1,71 @@
+{
+  "major_name": "经济动物学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山西农业大学",
+          "min_score": null,
+          "min_rank": 226869,
+          "major_code": "11",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "吉林农业大学",
+          "min_score": null,
+          "min_rank": 238984,
+          "major_code": "12",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "吉林农业大学",
+          "min_score": 514,
+          "min_rank": null,
+          "major_code": "42",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山西农业大学",
+          "min_score": 516,
+          "min_rank": null,
+          "major_code": "62",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "吉林农业大学",
+          "min_score": 514,
+          "min_rank": 160619,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "吉林农业大学",
+          "min_score": 490,
+          "min_rank": null,
+          "major_code": "512",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

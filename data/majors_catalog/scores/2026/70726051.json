@@ -1,0 +1,78 @@
+{
+  "major_name": "会计学(中外双学士出国2加2)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "重庆工商大学",
+          "min_score": null,
+          "min_rank": 89813,
+          "major_code": "78",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "重庆工商大学",
+          "min_score": 534,
+          "min_rank": null,
+          "major_code": "46",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆工商大学",
+          "min_score": 550,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "重庆工商大学",
+          "min_score": 556,
+          "min_rank": 27871,
+          "major_code": "514",
+          "batch": "本科批"
+        },
+        {
+          "school": "重庆工商大学",
+          "min_score": 501,
+          "min_rank": 16010,
+          "major_code": "120",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "重庆工商大学",
+          "min_score": 491,
+          "min_rank": null,
+          "major_code": "599",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆工商大学",
+          "min_score": 498,
+          "min_rank": null,
+          "major_code": "156",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "major_name": "工商管理(数智化管理方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "湖北大学知行学院",
+          "min_score": null,
+          "min_rank": 206650,
+          "major_code": "05",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "湖北大学知行学院",
+          "min_score": 536,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "嘉兴南湖学院",
+          "min_score": 575,
+          "min_rank": 84372,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "湖北大学知行学院",
+          "min_score": 446,
+          "min_rank": 108611,
+          "major_code": "502",
+          "batch": "本科批"
+        },
+        {
+          "school": "嘉兴南湖学院",
+          "min_score": 504,
+          "min_rank": 58377,
+          "major_code": "501",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖北大学知行学院",
+          "min_score": 467,
+          "min_rank": 26922,
+          "major_code": "107",
+          "batch": "本科批"
+        },
+        {
+          "school": "嘉兴南湖学院",
+          "min_score": 510,
+          "min_rank": 13782,
+          "major_code": "105",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

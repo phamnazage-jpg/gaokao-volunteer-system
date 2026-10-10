@@ -1,0 +1,73 @@
+{
+  "major_name": "市场营销(数字营销)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "宁波财经学院",
+          "min_score": 466,
+          "min_rank": null,
+          "major_code": "26",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "宁波财经学院",
+          "min_score": 496,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "宁波财经学院",
+          "min_score": 538,
+          "min_rank": 131279,
+          "major_code": "016",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "三亚学院",
+          "min_score": 522,
+          "min_rank": 150900,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "宁波财经学院",
+          "min_score": 396,
+          "min_rank": 156371,
+          "major_code": "511",
+          "batch": "本科批"
+        },
+        {
+          "school": "三亚学院",
+          "min_score": 402,
+          "min_rank": 150966,
+          "major_code": "511",
+          "batch": "本科批"
+        },
+        {
+          "school": "宁波财经学院",
+          "min_score": 439,
+          "min_rank": 37847,
+          "major_code": "108",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

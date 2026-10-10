@@ -1,0 +1,76 @@
+{
+  "major_name": "生物技术(中外高水平大学学生交流计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "贵州医科大学",
+          "min_score": null,
+          "min_rank": 318787,
+          "major_code": "10",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "贵州医科大学",
+          "min_score": 507,
+          "min_rank": null,
+          "major_code": "01",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川农业大学",
+          "min_score": 528,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "贵州医科大学",
+          "min_score": 503,
+          "min_rank": 173742,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州医科大学",
+          "min_score": 481,
+          "min_rank": 76213,
+          "major_code": "558",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "贵州医科大学",
+          "min_score": 472,
+          "min_rank": null,
+          "major_code": "510",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

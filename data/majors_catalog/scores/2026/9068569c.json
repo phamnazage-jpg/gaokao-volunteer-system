@@ -1,0 +1,78 @@
+{
+  "major_name": "应用统计学(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "安徽大学",
+          "min_score": null,
+          "min_rank": 43966,
+          "major_code": "2V",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "东北大学秦皇岛分校",
+          "min_score": null,
+          "min_rank": 40401,
+          "major_code": "P3",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "安徽大学",
+          "min_score": 596,
+          "min_rank": null,
+          "major_code": "32",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "东北大学秦皇岛分校",
+          "min_score": 570,
+          "min_rank": null,
+          "major_code": "22",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "东北大学秦皇岛分校",
+          "min_score": 635,
+          "min_rank": 21306,
+          "major_code": "019",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "安徽大学",
+          "min_score": 612,
+          "min_rank": 41469,
+          "major_code": "020",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "安徽大学(中外合作)",
+          "min_score": 563,
+          "min_rank": null,
+          "major_code": "52V",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

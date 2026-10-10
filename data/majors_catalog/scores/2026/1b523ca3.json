@@ -1,0 +1,83 @@
+{
+  "major_name": "城市设计",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中央美术学院",
+          "min_score": null,
+          "min_rank": 48009,
+          "major_code": "14",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "湖南城市学院",
+          "min_score": null,
+          "min_rank": 195124,
+          "major_code": "14",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "重庆交通大学",
+          "min_score": 537,
+          "min_rank": null,
+          "major_code": "34",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "湖南城市学院",
+          "min_score": 560,
+          "min_rank": 102741,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "重庆交通大学",
+          "min_score": 524,
+          "min_rank": 45359,
+          "major_code": "504",
+          "batch": "本科批"
+        },
+        {
+          "school": "内蒙古科技大学",
+          "min_score": 449,
+          "min_rank": 105875,
+          "major_code": "503",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "重庆交通大学",
+          "min_score": 520,
+          "min_rank": null,
+          "major_code": "538",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

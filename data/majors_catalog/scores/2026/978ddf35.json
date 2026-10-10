@@ -1,0 +1,83 @@
+{
+  "major_name": "会计学(中外合作办学)(国际会计方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "温州肯恩大学",
+          "min_score": null,
+          "min_rank": 90356,
+          "major_code": "24",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "温州肯恩大学",
+          "min_score": 534,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "温州肯恩大学",
+          "min_score": 554,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "温州肯恩大学",
+          "min_score": 584,
+          "min_rank": 72408,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "温州肯恩大学",
+          "min_score": 494,
+          "min_rank": 65622,
+          "major_code": "502",
+          "batch": "本科批"
+        },
+        {
+          "school": "温州肯恩大学",
+          "min_score": 486,
+          "min_rank": 20633,
+          "major_code": "102",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "温州肯恩大学(中外合作)",
+          "min_score": 508,
+          "min_rank": null,
+          "major_code": "102",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

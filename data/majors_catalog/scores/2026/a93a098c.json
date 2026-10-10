@@ -1,0 +1,76 @@
+{
+  "major_name": "咖啡科学与工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "云南农业大学",
+          "min_score": null,
+          "min_rank": 170594,
+          "major_code": "47",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "云南农业大学",
+          "min_score": null,
+          "min_rank": 173103,
+          "major_code": "4J",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "云南农业大学",
+          "min_score": 539,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "云南农业大学",
+          "min_score": 541,
+          "min_rank": 126735,
+          "major_code": "024",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "云南农业大学",
+          "min_score": 520,
+          "min_rank": 47740,
+          "major_code": "527",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "普洱学院",
+          "min_score": 488,
+          "min_rank": null,
+          "major_code": "518",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

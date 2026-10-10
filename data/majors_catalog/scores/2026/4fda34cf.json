@@ -1,0 +1,71 @@
+{
+  "major_name": "德语(法律德语实验班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国政法大学",
+          "min_score": null,
+          "min_rank": 16618,
+          "major_code": "14",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西南政法大学",
+          "min_score": null,
+          "min_rank": 30952,
+          "major_code": "38",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "中国政法大学",
+          "min_score": 623,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中国政法大学",
+          "min_score": 651,
+          "min_rank": 12077,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西南政法大学",
+          "min_score": 571,
+          "min_rank": null,
+          "major_code": "509",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南政法大学",
+          "min_score": 570,
+          "min_rank": null,
+          "major_code": "108",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "major_name": "食品科学与工程类(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "华中农业大学",
+          "min_score": 593,
+          "min_rank": 13336,
+          "major_code": "538",
+          "batch": "本科批"
+        },
+        {
+          "school": "吉林大学",
+          "min_score": 603,
+          "min_rank": 10465,
+          "major_code": "530",
+          "batch": "本科批"
+        },
+        {
+          "school": "江苏大学",
+          "min_score": 554,
+          "min_rank": 28746,
+          "major_code": "552",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京财经大学",
+          "min_score": 544,
+          "min_rank": 34011,
+          "major_code": "526",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南民族大学",
+          "min_score": 534,
+          "min_rank": 39262,
+          "major_code": "544",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国海洋大学",
+          "min_score": 610,
+          "min_rank": 8574,
+          "major_code": "529",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

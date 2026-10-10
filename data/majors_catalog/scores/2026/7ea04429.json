@@ -1,0 +1,76 @@
+{
+  "major_name": "古典文献学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "南京师范大学",
+          "min_score": null,
+          "min_rank": 21939,
+          "major_code": "34",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "金陵科技学院",
+          "min_score": null,
+          "min_rank": 94896,
+          "major_code": "16",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "金陵科技学院",
+          "min_score": 564,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "上海师范大学",
+          "min_score": 620,
+          "min_rank": 33945,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "金陵科技学院",
+          "min_score": 505,
+          "min_rank": 14874,
+          "major_code": "106",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "金陵科技学院",
+          "min_score": 531,
+          "min_rank": null,
+          "major_code": "116",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

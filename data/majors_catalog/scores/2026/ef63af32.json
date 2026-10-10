@@ -1,0 +1,71 @@
+{
+  "major_name": "葡萄与葡萄酒工程(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "鲁东大学",
+          "min_score": null,
+          "min_rank": 344238,
+          "major_code": "57",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "宁夏大学",
+          "min_score": null,
+          "min_rank": 133428,
+          "major_code": "64",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "鲁东大学",
+          "min_score": 485,
+          "min_rank": null,
+          "major_code": "30",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "宁夏大学",
+          "min_score": 533,
+          "min_rank": null,
+          "major_code": "41",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "宁夏大学",
+          "min_score": 564,
+          "min_rank": 97610,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "宁夏大学(中外合作)",
+          "min_score": 531,
+          "min_rank": null,
+          "major_code": "564",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

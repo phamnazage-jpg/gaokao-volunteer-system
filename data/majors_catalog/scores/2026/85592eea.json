@@ -1,0 +1,71 @@
+{
+  "major_name": "听力与言语康复学(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京语言大学",
+          "min_score": null,
+          "min_rank": 243815,
+          "major_code": "54",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南京特殊教育师范学院",
+          "min_score": null,
+          "min_rank": 316183,
+          "major_code": "63",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京语言大学",
+          "min_score": 462,
+          "min_rank": null,
+          "major_code": "36",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京语言大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "023",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京特殊教育师范学院",
+          "min_score": 525,
+          "min_rank": 146992,
+          "major_code": "029",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京语言大学",
+          "min_score": 432,
+          "min_rank": 122484,
+          "major_code": "515",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

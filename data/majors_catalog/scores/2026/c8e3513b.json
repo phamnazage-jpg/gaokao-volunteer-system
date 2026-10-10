@@ -1,0 +1,63 @@
+{
+  "major_name": "自动化(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州大学",
+          "min_score": 599,
+          "min_rank": 11554,
+          "major_code": "5C5",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 524,
+          "min_rank": 44838,
+          "major_code": "554",
+          "batch": "本科批"
+        },
+        {
+          "school": "华北电力大学(保定)",
+          "min_score": 630,
+          "min_rank": 4342,
+          "major_code": "533",
+          "batch": "本科批"
+        },
+        {
+          "school": "辽宁科技大学",
+          "min_score": 557,
+          "min_rank": 27667,
+          "major_code": "546",
+          "batch": "本科批"
+        },
+        {
+          "school": "沈阳工业大学",
+          "min_score": 573,
+          "min_rank": 20499,
+          "major_code": "540",
+          "batch": "本科批"
+        },
+        {
+          "school": "天津理工大学",
+          "min_score": 592,
+          "min_rank": 13685,
+          "major_code": "555",
+          "batch": "本科批"
+        },
+        {
+          "school": "浙江大学",
+          "min_score": 671,
+          "min_rank": 371,
+          "major_code": "531",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

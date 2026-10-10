@@ -1,0 +1,71 @@
+{
+  "major_name": "英语(国际财务复合拔尖班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "四川外国语大学",
+          "min_score": null,
+          "min_rank": 52418,
+          "major_code": "40",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "四川外国语大学",
+          "min_score": 597,
+          "min_rank": 57546,
+          "major_code": "017",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "四川外国语大学",
+          "min_score": 569,
+          "min_rank": 22132,
+          "major_code": "517",
+          "batch": "本科批"
+        },
+        {
+          "school": "四川外国语大学",
+          "min_score": 574,
+          "min_rank": 3409,
+          "major_code": "109",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "四川外国语大学",
+          "min_score": 545,
+          "min_rank": null,
+          "major_code": "51Q",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川外国语大学",
+          "min_score": 559,
+          "min_rank": null,
+          "major_code": "137",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

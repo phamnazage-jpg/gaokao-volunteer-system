@@ -1,0 +1,56 @@
+{
+  "major_name": "应用化学(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州民族大学",
+          "min_score": 486,
+          "min_rank": 72290,
+          "major_code": "550",
+          "batch": "本科批"
+        },
+        {
+          "school": "江南大学",
+          "min_score": 587,
+          "min_rank": 15529,
+          "major_code": "518",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京理工大学",
+          "min_score": 607,
+          "min_rank": 9227,
+          "major_code": "520",
+          "batch": "本科批"
+        },
+        {
+          "school": "青岛大学",
+          "min_score": 549,
+          "min_rank": 31411,
+          "major_code": "528",
+          "batch": "本科批"
+        },
+        {
+          "school": "同济大学",
+          "min_score": 636,
+          "min_rank": 3283,
+          "major_code": "524",
+          "batch": "本科批"
+        },
+        {
+          "school": "浙江理工大学",
+          "min_score": 548,
+          "min_rank": 31600,
+          "major_code": "523",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

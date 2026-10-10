@@ -1,0 +1,56 @@
+{
+  "major_name": "会计学(地方专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州财经大学",
+          "min_score": 549,
+          "min_rank": 31457,
+          "major_code": "5A1",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州大学",
+          "min_score": 570,
+          "min_rank": 21705,
+          "major_code": "5E9",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 546,
+          "min_rank": 32578,
+          "major_code": "565",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州财经大学",
+          "min_score": 553,
+          "min_rank": 5762,
+          "major_code": "144",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州大学",
+          "min_score": 577,
+          "min_rank": 3160,
+          "major_code": "143",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 550,
+          "min_rank": 6168,
+          "major_code": "134",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "major_name": "导航工程技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "江西软件职业技术大学",
+          "min_score": null,
+          "min_rank": 342161,
+          "major_code": "F1",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西安信息职业大学",
+          "min_score": null,
+          "min_rank": 331126,
+          "major_code": "01",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "长春汽车职业技术大学",
+          "min_score": 504,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安信息职业大学",
+          "min_score": 479,
+          "min_rank": null,
+          "major_code": "28",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "西安信息职业大学",
+          "min_score": 428,
+          "min_rank": 126635,
+          "major_code": "501",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西安信息职业大学",
+          "min_score": 416,
+          "min_rank": null,
+          "major_code": "501",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

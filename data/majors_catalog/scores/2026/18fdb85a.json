@@ -1,0 +1,63 @@
+{
+  "major_name": "建筑学(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京工业大学",
+          "min_score": 561,
+          "min_rank": 25492,
+          "major_code": "513",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州大学",
+          "min_score": 539,
+          "min_rank": 36522,
+          "major_code": "595",
+          "batch": "本科批"
+        },
+        {
+          "school": "海南大学",
+          "min_score": 567,
+          "min_rank": 23245,
+          "major_code": "551",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖南大学",
+          "min_score": 598,
+          "min_rank": 12037,
+          "major_code": "523",
+          "batch": "本科批"
+        },
+        {
+          "school": "西北工业大学",
+          "min_score": 580,
+          "min_rank": 17798,
+          "major_code": "519",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南交通大学",
+          "min_score": 578,
+          "min_rank": 18642,
+          "major_code": "566",
+          "batch": "本科批"
+        },
+        {
+          "school": "中南大学",
+          "min_score": 598,
+          "min_rank": 11900,
+          "major_code": "533",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

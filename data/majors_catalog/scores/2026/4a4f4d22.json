@@ -1,0 +1,78 @@
+{
+  "major_name": "中药学(创新班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "沈阳药科大学",
+          "min_score": null,
+          "min_rank": 68484,
+          "major_code": "0B",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "广州中医药大学",
+          "min_score": null,
+          "min_rank": 58282,
+          "major_code": "26",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "沈阳药科大学",
+          "min_score": 584,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "沈阳药科大学",
+          "min_score": 580,
+          "min_rank": 77630,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海中医药大学",
+          "min_score": 633,
+          "min_rank": 22933,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "广州中医药大学",
+          "min_score": 565,
+          "min_rank": 23999,
+          "major_code": "510",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海中医药大学",
+          "min_score": 587,
+          "min_rank": 15486,
+          "major_code": "510",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "major_name": "电子信息工程",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.93,
+    "avg_salary": 11000,
+    "salary_p25": 7500,
+    "salary_p50": 10000,
+    "salary_p75": 15000,
+    "salary_p90": 22000,
+    "job_match_rate": 0.72,
+    "satisfaction": 4.0,
+    "unemployment_rate": 0.035,
+    "further_study_rate": 0.22
+  },
+  "top_industries": [
+    {
+      "industry": "电子/半导体",
+      "ratio": 0.32
+    },
+    {
+      "industry": "通信/IT",
+      "ratio": 0.28
+    },
+    {
+      "industry": "制造业",
+      "ratio": 0.15
+    }
+  ],
+  "top_employers": [
+    "华为",
+    "中兴",
+    "海康威视",
+    "大疆",
+    "比亚迪"
+  ],
+  "top_cities": [
+    {
+      "city": "深圳",
+      "ratio": 0.22
+    },
+    {
+      "city": "上海",
+      "ratio": 0.16
+    },
+    {
+      "city": "北京",
+      "ratio": 0.14
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "硬件工程师",
+      "avg_salary": 13000,
+      "growth": "初级→高级→专家→技术总监"
+    },
+    {
+      "title": "嵌入式开发",
+      "avg_salary": 14000,
+      "growth": "初级→高级→架构师"
+    }
+  ]
+}

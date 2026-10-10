@@ -1,0 +1,68 @@
+{
+  "major_name": "计算机科学与技术(民族班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "安顺学院",
+          "min_score": 460,
+          "min_rank": 94912,
+          "major_code": "535",
+          "batch": "本科批"
+        },
+        {
+          "school": "东北大学",
+          "min_score": 635,
+          "min_rank": 3503,
+          "major_code": "534",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 542,
+          "min_rank": 34922,
+          "major_code": "5A6",
+          "batch": "本科批"
+        },
+        {
+          "school": "华东理工大学",
+          "min_score": 634,
+          "min_rank": 3599,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "六盘水师范学院",
+          "min_score": 484,
+          "min_rank": 73526,
+          "major_code": "537",
+          "batch": "本科批"
+        },
+        {
+          "school": "黔南民族师范学院",
+          "min_score": 470,
+          "min_rank": 85958,
+          "major_code": "541",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "长安大学",
+          "min_score": 618,
+          "min_rank": null,
+          "major_code": "536",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

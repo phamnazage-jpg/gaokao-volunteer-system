@@ -1,0 +1,73 @@
+{
+  "major_name": "城市设施智慧管理",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "河北石油职业技术大学",
+          "min_score": null,
+          "min_rank": 251418,
+          "major_code": "0B",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "河北科技工程职业技术大学",
+          "min_score": null,
+          "min_rank": 262081,
+          "major_code": "2A",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "河北工业职业技术大学",
+          "min_score": null,
+          "min_rank": 270459,
+          "major_code": "49",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河北工业职业技术大学",
+          "min_score": 498,
+          "min_rank": null,
+          "major_code": "27",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北科技工程职业技术大学",
+          "min_score": 491,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "河北石油职业技术大学",
+          "min_score": 497,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江广厦建设职业技术大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "major_name": "金融学(中外合作办学)(亚澳商学院)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "辽宁大学",
+          "min_score": null,
+          "min_rank": 46528,
+          "major_code": "77",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "辽宁大学",
+          "min_score": 579,
+          "min_rank": null,
+          "major_code": "52",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "辽宁大学",
+          "min_score": 598,
+          "min_rank": null,
+          "major_code": "18",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "辽宁大学",
+          "min_score": 609,
+          "min_rank": 44588,
+          "major_code": "016",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "辽宁大学",
+          "min_score": 551,
+          "min_rank": 30121,
+          "major_code": "529",
+          "batch": "本科批"
+        },
+        {
+          "school": "辽宁大学",
+          "min_score": 560,
+          "min_rank": 4838,
+          "major_code": "114",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

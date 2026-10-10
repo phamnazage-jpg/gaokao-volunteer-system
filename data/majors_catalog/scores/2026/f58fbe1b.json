@@ -1,0 +1,63 @@
+{
+  "major_name": "预防医学(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州医科大学",
+          "min_score": 515,
+          "min_rank": 50659,
+          "major_code": "579",
+          "batch": "本科批"
+        },
+        {
+          "school": "兰州大学",
+          "min_score": 598,
+          "min_rank": 11883,
+          "major_code": "536",
+          "batch": "本科批"
+        },
+        {
+          "school": "苏州大学",
+          "min_score": 593,
+          "min_rank": 13307,
+          "major_code": "558",
+          "batch": "本科批"
+        },
+        {
+          "school": "天津医科大学",
+          "min_score": 586,
+          "min_rank": 15991,
+          "major_code": "517",
+          "batch": "本科批"
+        },
+        {
+          "school": "厦门大学",
+          "min_score": 607,
+          "min_rank": 9278,
+          "major_code": "532",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国医科大学",
+          "min_score": 569,
+          "min_rank": 22019,
+          "major_code": "507",
+          "batch": "本科批"
+        },
+        {
+          "school": "中南大学",
+          "min_score": 598,
+          "min_rank": 11841,
+          "major_code": "548",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

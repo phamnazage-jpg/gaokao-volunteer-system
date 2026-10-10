@@ -1,0 +1,71 @@
+{
+  "major_name": "石油工程技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "新疆理工职业大学",
+          "min_score": null,
+          "min_rank": 272691,
+          "major_code": "15",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "河北石油职业技术大学",
+          "min_score": null,
+          "min_rank": 188665,
+          "major_code": "03",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河北石油职业技术大学",
+          "min_score": 516,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆理工职业大学",
+          "min_score": 500,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "新疆理工职业大学",
+          "min_score": 459,
+          "min_rank": 96060,
+          "major_code": "507",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "新疆理工职业大学",
+          "min_score": 478,
+          "min_rank": null,
+          "major_code": "515",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

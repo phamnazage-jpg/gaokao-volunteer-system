@@ -1,0 +1,83 @@
+{
+  "major_name": "金融学(中外合作办学)(国际金融方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "温州肯恩大学",
+          "min_score": null,
+          "min_rank": 83674,
+          "major_code": "22",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "温州肯恩大学",
+          "min_score": 543,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "温州肯恩大学",
+          "min_score": 550,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "温州肯恩大学",
+          "min_score": 582,
+          "min_rank": 74797,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "温州肯恩大学",
+          "min_score": 487,
+          "min_rank": 71074,
+          "major_code": "501",
+          "batch": "本科批"
+        },
+        {
+          "school": "温州肯恩大学",
+          "min_score": 472,
+          "min_rank": 25351,
+          "major_code": "101",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "温州肯恩大学(中外合作)",
+          "min_score": 518,
+          "min_rank": null,
+          "major_code": "104",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

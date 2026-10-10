@@ -1,0 +1,63 @@
+{
+  "major_name": "化学类(高校专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京大学",
+          "min_score": null,
+          "min_rank": 369,
+          "major_code": "38",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中国农业大学",
+          "min_score": null,
+          "min_rank": 19966,
+          "major_code": "19",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "复旦大学",
+          "min_score": null,
+          "min_rank": 1690,
+          "major_code": "41",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "东华大学",
+          "min_score": null,
+          "min_rank": 27435,
+          "major_code": "49",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中国科学技术大学",
+          "min_score": null,
+          "min_rank": 1337,
+          "major_code": "GA",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "华中科技大学",
+          "min_score": null,
+          "min_rank": 6475,
+          "major_code": "15",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "湖南大学",
+          "min_score": null,
+          "min_rank": 11603,
+          "major_code": "54",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    }
+  ]
+}

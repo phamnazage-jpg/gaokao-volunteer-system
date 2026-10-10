@@ -1,0 +1,68 @@
+{
+  "major_name": "法学(民族班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京林业大学",
+          "min_score": 593,
+          "min_rank": 13633,
+          "major_code": "539",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 549,
+          "min_rank": 31427,
+          "major_code": "5B6",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 560,
+          "min_rank": 4834,
+          "major_code": "148",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南财经大学",
+          "min_score": 603,
+          "min_rank": 1415,
+          "major_code": "130",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南大学",
+          "min_score": 603,
+          "min_rank": 1388,
+          "major_code": "134",
+          "batch": "本科批"
+        },
+        {
+          "school": "浙江大学",
+          "min_score": 650,
+          "min_rank": 91,
+          "major_code": "106",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西南大学",
+          "min_score": 597,
+          "min_rank": null,
+          "major_code": "143",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

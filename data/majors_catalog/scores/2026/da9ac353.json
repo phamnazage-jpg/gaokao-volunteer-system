@@ -1,0 +1,71 @@
+{
+  "major_name": "金融学类(保险方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "西南财经大学",
+          "min_score": null,
+          "min_rank": 20691,
+          "major_code": "09",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "西南财经大学",
+          "min_score": 647,
+          "min_rank": 14126,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "西南财经大学",
+          "min_score": 611,
+          "min_rank": 8326,
+          "major_code": "508",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南财经大学",
+          "min_score": 603,
+          "min_rank": 1407,
+          "major_code": "104",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西南财经大学",
+          "min_score": 604,
+          "min_rank": null,
+          "major_code": "562",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南财经大学",
+          "min_score": 605,
+          "min_rank": null,
+          "major_code": "111",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

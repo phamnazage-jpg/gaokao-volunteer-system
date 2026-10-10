@@ -1,0 +1,71 @@
+{
+  "major_name": "动物医学(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "内蒙古农业大学",
+          "min_score": null,
+          "min_rank": 309211,
+          "major_code": "3T",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "吉林农业科技学院",
+          "min_score": null,
+          "min_rank": 267784,
+          "major_code": "11",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "吉林农业科技学院",
+          "min_score": 495,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "温州科技职业学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "518",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "吉林农业科技学院",
+          "min_score": 521,
+          "min_rank": 152309,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "吉林农业科技学院",
+          "min_score": 429,
+          "min_rank": 125867,
+          "major_code": "527",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

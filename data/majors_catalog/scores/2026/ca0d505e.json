@@ -1,0 +1,71 @@
+{
+  "major_name": "护理学(卓越班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "南方医科大学",
+          "min_score": null,
+          "min_rank": 48344,
+          "major_code": "B7",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "南方医科大学",
+          "min_score": 575,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "温州医科大学",
+          "min_score": 580,
+          "min_rank": 77395,
+          "major_code": "038",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "浙江中医药大学",
+          "min_score": 580,
+          "min_rank": 77497,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南方医科大学",
+          "min_score": 615,
+          "min_rank": 38062,
+          "major_code": "016",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "南方医科大学",
+          "min_score": 553,
+          "min_rank": 29479,
+          "major_code": "512",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

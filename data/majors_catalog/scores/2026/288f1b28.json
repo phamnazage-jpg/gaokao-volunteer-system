@@ -1,0 +1,76 @@
+{
+  "major_name": "智能医学工程(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京邮电大学",
+          "min_score": null,
+          "min_rank": 24876,
+          "major_code": "0X",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "天津大学",
+          "min_score": null,
+          "min_rank": 11124,
+          "major_code": "71",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京邮电大学",
+          "min_score": 619,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京邮电大学",
+          "min_score": 644,
+          "min_rank": 15573,
+          "major_code": "016",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京邮电大学",
+          "min_score": 601,
+          "min_rank": 10990,
+          "major_code": "516",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "北京邮电大学(中外合作)",
+          "min_score": 607,
+          "min_rank": null,
+          "major_code": "50X",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "major_name": "工业软件",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "东华理工大学",
+          "min_score": null,
+          "min_rank": 156233,
+          "major_code": "2C",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "江西飞行学院",
+          "min_score": null,
+          "min_rank": 191071,
+          "major_code": "0M",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "东华理工大学",
+          "min_score": 558,
+          "min_rank": null,
+          "major_code": "24",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "江西飞行学院",
+          "min_score": 537,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "深圳技术大学",
+          "min_score": 611,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "江西飞行学院",
+          "min_score": 487,
+          "min_rank": 71659,
+          "major_code": "522",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

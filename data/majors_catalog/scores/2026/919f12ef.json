@@ -1,0 +1,63 @@
+{
+  "major_name": "城乡规划(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "大连民族大学",
+          "min_score": 463,
+          "min_rank": 92130,
+          "major_code": "543",
+          "batch": "本科批"
+        },
+        {
+          "school": "东北林业大学",
+          "min_score": 544,
+          "min_rank": 33736,
+          "major_code": "536",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州大学",
+          "min_score": 537,
+          "min_rank": 37543,
+          "major_code": "596",
+          "batch": "本科批"
+        },
+        {
+          "school": "合肥工业大学",
+          "min_score": 550,
+          "min_rank": 30975,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖南大学",
+          "min_score": 603,
+          "min_rank": 10338,
+          "major_code": "524",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国矿业大学",
+          "min_score": 568,
+          "min_rank": 22814,
+          "major_code": "539",
+          "batch": "本科批"
+        },
+        {
+          "school": "中南大学",
+          "min_score": 600,
+          "min_rank": 11314,
+          "major_code": "534",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

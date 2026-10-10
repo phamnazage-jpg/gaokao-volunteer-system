@@ -1,0 +1,83 @@
+{
+  "major_name": "海外利益安全",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "西南政法大学",
+          "min_score": null,
+          "min_rank": 17959,
+          "major_code": "06",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "湖北警官学院",
+          "min_score": null,
+          "min_rank": 98420,
+          "major_code": "0D",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "西南政法大学",
+          "min_score": 613,
+          "min_rank": null,
+          "major_code": "24",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "西南政法大学",
+          "min_score": 647,
+          "min_rank": 14033,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "湖北警官学院",
+          "min_score": 512,
+          "min_rank": 52913,
+          "major_code": "502",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖北警官学院",
+          "min_score": 513,
+          "min_rank": 13089,
+          "major_code": "102",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西南政法大学",
+          "min_score": 581,
+          "min_rank": null,
+          "major_code": "594",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

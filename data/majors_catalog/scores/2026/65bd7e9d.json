@@ -1,0 +1,66 @@
+{
+  "major_name": "人力资源管理(数智化人资)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "湖北工业大学",
+          "min_score": null,
+          "min_rank": 71778,
+          "major_code": "57",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "三峡大学",
+          "min_score": null,
+          "min_rank": 104180,
+          "major_code": "71",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "三峡大学",
+          "min_score": 558,
+          "min_rank": null,
+          "major_code": "47",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "三峡大学",
+          "min_score": 575,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "湖北工业大学",
+          "min_score": 537,
+          "min_rank": 37369,
+          "major_code": "508",
+          "batch": "本科批"
+        },
+        {
+          "school": "三峡大学",
+          "min_score": 536,
+          "min_rank": 8243,
+          "major_code": "103",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

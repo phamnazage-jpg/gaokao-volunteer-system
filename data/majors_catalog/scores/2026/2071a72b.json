@@ -1,0 +1,68 @@
+{
+  "major_name": "化学工程与工艺(民族班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "安顺学院",
+          "min_score": 454,
+          "min_rank": 101150,
+          "major_code": "538",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州理工学院",
+          "min_score": 496,
+          "min_rank": 63991,
+          "major_code": "568",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 507,
+          "min_rank": 56166,
+          "major_code": "595",
+          "batch": "本科批"
+        },
+        {
+          "school": "黔南民族师范学院",
+          "min_score": 456,
+          "min_rank": 99149,
+          "major_code": "540",
+          "batch": "本科批"
+        },
+        {
+          "school": "西北师范大学",
+          "min_score": 518,
+          "min_rank": 49127,
+          "major_code": "511",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "哈尔滨工程大学",
+          "min_score": 590,
+          "min_rank": null,
+          "major_code": "52T",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中山大学",
+          "min_score": 613,
+          "min_rank": null,
+          "major_code": "519",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

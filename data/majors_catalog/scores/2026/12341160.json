@@ -1,0 +1,61 @@
+{
+  "major_name": "环境工程(地方专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东科技大学",
+          "min_score": null,
+          "min_rank": 134842,
+          "major_code": "U5",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青岛科技大学",
+          "min_score": null,
+          "min_rank": 146219,
+          "major_code": "DB",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "济南大学",
+          "min_score": null,
+          "min_rank": 147292,
+          "major_code": "5G",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青岛理工大学",
+          "min_score": null,
+          "min_rank": 170306,
+          "major_code": "Z8",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东农业大学",
+          "min_score": null,
+          "min_rank": 172134,
+          "major_code": "D4",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州大学",
+          "min_score": 551,
+          "min_rank": 30404,
+          "major_code": "5G2",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

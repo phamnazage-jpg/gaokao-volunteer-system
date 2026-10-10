@@ -1,0 +1,78 @@
+{
+  "major_name": "计算机类(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "大连理工大学",
+          "min_score": null,
+          "min_rank": 21385,
+          "major_code": "64",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "北师香港浸会大学",
+          "min_score": null,
+          "min_rank": 66915,
+          "major_code": "04",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北师香港浸会大学",
+          "min_score": 560,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "大连理工大学",
+          "min_score": 626,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "大连理工大学",
+          "min_score": 643,
+          "min_rank": 16413,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "北师香港浸会大学",
+          "min_score": 605,
+          "min_rank": 48372,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北师香港浸会大学",
+          "min_score": 543,
+          "min_rank": 34282,
+          "major_code": "506",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

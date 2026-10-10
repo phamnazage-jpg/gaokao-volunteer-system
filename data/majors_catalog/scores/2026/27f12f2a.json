@@ -1,0 +1,71 @@
+{
+  "major_name": "法学(法律审计拔尖班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "西南政法大学",
+          "min_score": null,
+          "min_rank": 13060,
+          "major_code": "13",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "西南政法大学",
+          "min_score": 631,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南政法大学",
+          "min_score": 638,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "西南政法大学",
+          "min_score": 655,
+          "min_rank": 9883,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西南政法大学",
+          "min_score": 606,
+          "min_rank": null,
+          "major_code": "590",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南政法大学",
+          "min_score": 622,
+          "min_rank": null,
+          "major_code": "146",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

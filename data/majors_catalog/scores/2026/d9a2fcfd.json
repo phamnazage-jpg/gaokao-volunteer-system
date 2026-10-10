@@ -1,0 +1,78 @@
+{
+  "major_name": "会计学(中外高水平大学学生交流计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "东华理工大学",
+          "min_score": null,
+          "min_rank": 229876,
+          "major_code": "1Z",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "烟台大学",
+          "min_score": null,
+          "min_rank": 194877,
+          "major_code": "G2",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "成都大学",
+          "min_score": 525,
+          "min_rank": null,
+          "major_code": "39",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "成都大学",
+          "min_score": 582,
+          "min_rank": 75880,
+          "major_code": "027",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "四川师范大学",
+          "min_score": 478,
+          "min_rank": null,
+          "major_code": "554",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "成都大学",
+          "min_score": 495,
+          "min_rank": null,
+          "major_code": "5A9",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "四川师范大学",
+          "min_score": 497,
+          "min_rank": null,
+          "major_code": "153",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

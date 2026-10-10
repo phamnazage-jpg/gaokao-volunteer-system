@@ -1,0 +1,71 @@
+{
+  "major_name": "经济学(数理经济)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "江西财经大学",
+          "min_score": null,
+          "min_rank": 38383,
+          "major_code": "37",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "江西财经大学",
+          "min_score": 589,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "江西财经大学",
+          "min_score": 611,
+          "min_rank": null,
+          "major_code": "01",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "江西财经大学",
+          "min_score": 588,
+          "min_rank": 15261,
+          "major_code": "507",
+          "batch": "本科批"
+        },
+        {
+          "school": "江西财经大学",
+          "min_score": 574,
+          "min_rank": 3360,
+          "major_code": "106",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "江西财经大学",
+          "min_score": 587,
+          "min_rank": null,
+          "major_code": "137",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

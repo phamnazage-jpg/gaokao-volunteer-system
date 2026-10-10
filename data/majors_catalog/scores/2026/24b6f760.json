@@ -1,0 +1,63 @@
+{
+  "major_name": "园林(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京林业大学",
+          "min_score": 574,
+          "min_rank": 20104,
+          "major_code": "538",
+          "batch": "本科批"
+        },
+        {
+          "school": "东北林业大学",
+          "min_score": 515,
+          "min_rank": 50783,
+          "major_code": "550",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州大学",
+          "min_score": 535,
+          "min_rank": 38493,
+          "major_code": "5E7",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州师范大学",
+          "min_score": 478,
+          "min_rank": 79272,
+          "major_code": "571",
+          "batch": "本科批"
+        },
+        {
+          "school": "海南大学",
+          "min_score": 546,
+          "min_rank": 32773,
+          "major_code": "577",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国农业大学",
+          "min_score": 595,
+          "min_rank": 12752,
+          "major_code": "545",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州师范大学",
+          "min_score": 497,
+          "min_rank": 17107,
+          "major_code": "136",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

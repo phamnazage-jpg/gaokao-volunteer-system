@@ -1,0 +1,71 @@
+{
+  "major_name": "国际商务(全英文教学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "华侨大学",
+          "min_score": null,
+          "min_rank": 93229,
+          "major_code": "63",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "华侨大学",
+          "min_score": 539,
+          "min_rank": null,
+          "major_code": "65",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "华侨大学",
+          "min_score": 582,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "华侨大学",
+          "min_score": 510,
+          "min_rank": 13751,
+          "major_code": "108",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "华侨大学",
+          "min_score": 528,
+          "min_rank": null,
+          "major_code": "540",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "华侨大学",
+          "min_score": 528,
+          "min_rank": null,
+          "major_code": "137",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

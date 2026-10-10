@@ -1,0 +1,71 @@
+{
+  "major_name": "会计学(中英双语创新班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "广州商学院",
+          "min_score": null,
+          "min_rank": 219753,
+          "major_code": "1Q",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "广州商学院",
+          "min_score": 475,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "广州商学院",
+          "min_score": 508,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "广州商学院",
+          "min_score": 536,
+          "min_rank": 133577,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "广州商学院",
+          "min_score": 459,
+          "min_rank": null,
+          "major_code": "507",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "广州商学院",
+          "min_score": 478,
+          "min_rank": null,
+          "major_code": "106",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

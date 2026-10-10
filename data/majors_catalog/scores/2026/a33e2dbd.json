@@ -1,0 +1,63 @@
+{
+  "major_name": "测绘工程(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州大学",
+          "min_score": 564,
+          "min_rank": 24195,
+          "major_code": "5B9",
+          "batch": "本科批"
+        },
+        {
+          "school": "河海大学",
+          "min_score": 595,
+          "min_rank": 12682,
+          "major_code": "541",
+          "batch": "本科批"
+        },
+        {
+          "school": "辽宁工程技术大学",
+          "min_score": 461,
+          "min_rank": 93903,
+          "major_code": "537",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京林业大学",
+          "min_score": 549,
+          "min_rank": 31452,
+          "major_code": "542",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京师范大学",
+          "min_score": 567,
+          "min_rank": 23032,
+          "major_code": "521",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国地质大学(北京)",
+          "min_score": 576,
+          "min_rank": 19455,
+          "major_code": "536",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国石油大学(华东)",
+          "min_score": 590,
+          "min_rank": 14545,
+          "major_code": "531",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

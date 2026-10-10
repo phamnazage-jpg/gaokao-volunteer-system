@@ -1,0 +1,83 @@
+{
+  "major_name": "国际经济发展合作",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东财经大学",
+          "min_score": null,
+          "min_rank": 68508,
+          "major_code": "0C",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "江西财经大学",
+          "min_score": 571,
+          "min_rank": null,
+          "major_code": "24",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "山东财经大学",
+          "min_score": 593,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 638,
+          "min_rank": 19882,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "江西财经大学",
+          "min_score": 540,
+          "min_rank": 36081,
+          "major_code": "509",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 575,
+          "min_rank": 3329,
+          "major_code": "103",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 583,
+          "min_rank": null,
+          "major_code": "107",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "major_name": "航空智能制造技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 7,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "金华职业技术大学",
+          "min_score": 535,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京工业职业技术大学",
+          "min_score": 564,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "金华职业技术大学",
+          "min_score": 540,
+          "min_rank": 128464,
+          "major_code": "017",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "成都航空职业技术大学",
+          "min_score": 533,
+          "min_rank": 136611,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "湖南汽车工程职业大学",
+          "min_score": 479,
+          "min_rank": null,
+          "major_code": "50F",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆电子科技职业大学",
+          "min_score": 492,
+          "min_rank": null,
+          "major_code": "51W",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "成都航空职业技术大学",
+          "min_score": 517,
+          "min_rank": null,
+          "major_code": "501",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}
