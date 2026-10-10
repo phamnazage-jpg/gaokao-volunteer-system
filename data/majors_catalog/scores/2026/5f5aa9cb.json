@@ -1,0 +1,71 @@
+{
+  "major_name": "休闲体育(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京体育大学",
+          "min_score": null,
+          "min_rank": 132394,
+          "major_code": "H1",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东体育学院",
+          "min_score": null,
+          "min_rank": 279682,
+          "major_code": "0V",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京体育大学",
+          "min_score": 523,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "北京体育大学",
+          "min_score": 566,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京体育大学",
+          "min_score": 592,
+          "min_rank": 63910,
+          "major_code": "019",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京体育大学",
+          "min_score": 460,
+          "min_rank": 29793,
+          "major_code": "105",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

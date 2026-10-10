@@ -1,0 +1,69 @@
+{
+  "major_name": "经济学(与资勘专业双学士学位)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国地质大学(北京)",
+          "min_score": null,
+          "min_rank": 29386,
+          "major_code": "32",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "中国地质大学",
+          "min_score": 614,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中国地质大学(北京)",
+          "min_score": 632,
+          "min_rank": 23758,
+          "major_code": "023",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "中国地质大学(北京)",
+          "min_score": 596,
+          "min_rank": 12446,
+          "major_code": "506",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国地质大学(北京)",
+          "min_score": 597,
+          "min_rank": null,
+          "major_code": "532",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

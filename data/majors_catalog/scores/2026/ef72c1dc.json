@@ -1,0 +1,71 @@
+{
+  "major_name": "国家公园建设与管理",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "临沂大学",
+          "min_score": null,
+          "min_rank": 225975,
+          "major_code": "PD",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "华南农业大学",
+          "min_score": null,
+          "min_rank": 74122,
+          "major_code": "Q2",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "华南农业大学",
+          "min_score": 575,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中南林业科技大学",
+          "min_score": 522,
+          "min_rank": null,
+          "major_code": "62",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "华南农业大学",
+          "min_score": 588,
+          "min_rank": 67614,
+          "major_code": "040",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "西华师范大学",
+          "min_score": 456,
+          "min_rank": 98664,
+          "major_code": "505",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

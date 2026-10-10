@@ -1,0 +1,66 @@
+{
+  "major_name": "海洋机器人",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "福建理工大学",
+          "min_score": null,
+          "min_rank": 108814,
+          "major_code": "56",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "湖南科技大学",
+          "min_score": null,
+          "min_rank": 62721,
+          "major_code": "14",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东交通学院",
+          "min_score": null,
+          "min_rank": 192920,
+          "major_code": "80",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "湖南科技大学",
+          "min_score": 584,
+          "min_rank": null,
+          "major_code": "73",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "山东交通学院",
+          "min_score": 545,
+          "min_rank": 121227,
+          "major_code": "013",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖南科技大学",
+          "min_score": 593,
+          "min_rank": 61937,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

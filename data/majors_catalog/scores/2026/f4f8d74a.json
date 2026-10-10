@@ -1,0 +1,69 @@
+{
+  "major_name": "自动化类(智能系统与智能制造)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京交通大学",
+          "min_score": null,
+          "min_rank": 10925,
+          "major_code": "06",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京交通大学",
+          "min_score": 642,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京交通大学",
+          "min_score": 658,
+          "min_rank": 8640,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京交通大学",
+          "min_score": 629,
+          "min_rank": 4402,
+          "major_code": "510",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "北京交通大学",
+          "min_score": 633,
+          "min_rank": null,
+          "major_code": "506",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

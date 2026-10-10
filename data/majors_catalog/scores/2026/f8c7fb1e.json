@@ -1,0 +1,66 @@
+{
+  "major_name": "财务管理(英才班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "哈尔滨华德学院",
+          "min_score": 447,
+          "min_rank": null,
+          "major_code": "25",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "哈尔滨石油学院",
+          "min_score": 471,
+          "min_rank": null,
+          "major_code": "28",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "哈尔滨华德学院",
+          "min_score": 486,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "哈尔滨石油学院",
+          "min_score": 495,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "哈尔滨华德学院",
+          "min_score": 519,
+          "min_rank": 154689,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "哈尔滨石油学院",
+          "min_score": 439,
+          "min_rank": 37812,
+          "major_code": "103",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

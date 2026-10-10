@@ -1,0 +1,66 @@
+{
+  "major_name": "云计算技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东工程职业技术大学",
+          "min_score": null,
+          "min_rank": 333363,
+          "major_code": "3T",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "新疆天山职业技术大学",
+          "min_score": null,
+          "min_rank": 299523,
+          "major_code": "0C",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "唐山工业职业技术大学",
+          "min_score": 509,
+          "min_rank": null,
+          "major_code": "44",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西安信息职业大学",
+          "min_score": 470,
+          "min_rank": null,
+          "major_code": "42",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "新疆天山职业技术大学",
+          "min_score": 482,
+          "min_rank": null,
+          "major_code": "36",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "西安信息职业大学",
+          "min_score": 418,
+          "min_rank": 136564,
+          "major_code": "522",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

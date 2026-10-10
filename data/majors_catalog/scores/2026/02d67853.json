@@ -1,0 +1,71 @@
+{
+  "major_name": "英语(涉外法治)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北方工业大学",
+          "min_score": null,
+          "min_rank": 27373,
+          "major_code": "05",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "江汉大学",
+          "min_score": null,
+          "min_rank": 84737,
+          "major_code": "0E",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北方工业大学",
+          "min_score": 596,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南昌大学",
+          "min_score": 607,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "南昌大学",
+          "min_score": 639,
+          "min_rank": 19235,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北方工业大学",
+          "min_score": 550,
+          "min_rank": 6170,
+          "major_code": "105",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

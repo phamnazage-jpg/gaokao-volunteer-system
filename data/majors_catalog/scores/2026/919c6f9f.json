@@ -1,0 +1,66 @@
+{
+  "major_name": "外国语言文学类(英语)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "陕西师范大学",
+          "min_score": null,
+          "min_rank": 26880,
+          "major_code": "0G",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "燕山大学",
+          "min_score": 588,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "陕西师范大学",
+          "min_score": 622,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "燕山大学",
+          "min_score": 578,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "燕山大学",
+          "min_score": 581,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "燕山大学",
+          "min_score": 587,
+          "min_rank": 69610,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

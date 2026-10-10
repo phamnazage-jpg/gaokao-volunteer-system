@@ -1,0 +1,71 @@
+{
+  "major_name": "国际事务与国际关系(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "湖北大学",
+          "min_score": null,
+          "min_rank": 114355,
+          "major_code": "06",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "宁波诺丁汉大学",
+          "min_score": null,
+          "min_rank": 57674,
+          "major_code": "08",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "宁波诺丁汉大学",
+          "min_score": 585,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "宁波诺丁汉大学",
+          "min_score": 622,
+          "min_rank": 32252,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖北大学",
+          "min_score": 578,
+          "min_rank": 80776,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "宁波诺丁汉大学",
+          "min_score": 535,
+          "min_rank": 8382,
+          "major_code": "105",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

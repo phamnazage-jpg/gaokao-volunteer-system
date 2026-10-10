@@ -1,0 +1,69 @@
+{
+  "major_name": "工科试验班(未来精工技术)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京理工大学",
+          "min_score": null,
+          "min_rank": 883,
+          "major_code": "02",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京理工大学",
+          "min_score": 678,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京理工大学",
+          "min_score": 678,
+          "min_rank": 2461,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京理工大学",
+          "min_score": 671,
+          "min_rank": 381,
+          "major_code": "504",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "北京理工大学(珠海校区)",
+          "min_score": 671,
+          "min_rank": null,
+          "major_code": "502",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "major_name": "消防指挥",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国人民警察大学",
+          "min_score": null,
+          "min_rank": 77346,
+          "major_code": "4F",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "中国人民警察大学",
+          "min_score": 552,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中国人民警察大学",
+          "min_score": 602,
+          "min_rank": 52343,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "中国人民警察大学",
+          "min_score": 540,
+          "min_rank": 35861,
+          "major_code": "512",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国人民警察大学",
+          "min_score": 531,
+          "min_rank": null,
+          "major_code": "54F",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

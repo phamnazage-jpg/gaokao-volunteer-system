@@ -1,0 +1,64 @@
+{
+  "major_name": "自动化(实验班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京建筑大学",
+          "min_score": null,
+          "min_rank": 30000,
+          "major_code": "61",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "东北石油大学",
+          "min_score": null,
+          "min_rank": 54045,
+          "major_code": "J3",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "东北石油大学",
+          "min_score": 593,
+          "min_rank": null,
+          "major_code": "27",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "东北石油大学",
+          "min_score": 567,
+          "min_rank": 22899,
+          "major_code": "557",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "东北石油大学",
+          "min_score": 569,
+          "min_rank": null,
+          "major_code": "5J3",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

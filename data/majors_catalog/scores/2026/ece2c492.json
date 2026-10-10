@@ -1,0 +1,69 @@
+{
+  "major_name": "应用气象学(航空气象)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国民航大学",
+          "min_score": null,
+          "min_rank": 36963,
+          "major_code": "05",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "中国民航大学",
+          "min_score": 607,
+          "min_rank": null,
+          "major_code": "21",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中国民航大学",
+          "min_score": 609,
+          "min_rank": 44316,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "中国民航大学",
+          "min_score": 588,
+          "min_rank": 14971,
+          "major_code": "508",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国民航大学",
+          "min_score": 582,
+          "min_rank": null,
+          "major_code": "505",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

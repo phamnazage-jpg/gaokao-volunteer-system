@@ -1,0 +1,66 @@
+{
+  "major_name": "电气工程及其自动化(创新班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "华北电力大学(保定)",
+          "min_score": null,
+          "min_rank": 5352,
+          "major_code": "02",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "长沙理工大学",
+          "min_score": null,
+          "min_rank": 19770,
+          "major_code": "YE",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "长沙理工大学",
+          "min_score": 627,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "华北电力大学",
+          "min_score": 654,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "华北电力大学(保定)",
+          "min_score": 667,
+          "min_rank": 5313,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "长沙理工大学",
+          "min_score": 643,
+          "min_rank": 16259,
+          "major_code": "049",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

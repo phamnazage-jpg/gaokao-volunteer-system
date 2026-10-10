@@ -1,0 +1,69 @@
+{
+  "major_name": "工科试验班(未来技术拔尖班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": null,
+          "min_rank": 830,
+          "major_code": "09",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": 679,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": 678,
+          "min_rank": 2386,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": 671,
+          "min_rank": 382,
+          "major_code": "519",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": 672,
+          "min_rank": null,
+          "major_code": "509",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

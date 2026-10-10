@@ -1,0 +1,59 @@
+{
+  "major_name": "劳动教育",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国劳动关系学院",
+          "min_score": null,
+          "min_rank": 94804,
+          "major_code": "22",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "中国劳动关系学院",
+          "min_score": 546,
+          "min_rank": null,
+          "major_code": "23",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国劳动关系学院",
+          "min_score": 570,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国劳动关系学院",
+          "min_score": 525,
+          "min_rank": null,
+          "major_code": "520",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国劳动关系学院",
+          "min_score": 540,
+          "min_rank": null,
+          "major_code": "118",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

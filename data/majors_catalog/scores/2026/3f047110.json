@@ -1,0 +1,56 @@
+{
+  "major_name": "英语(高校专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "南京农业大学",
+          "min_score": null,
+          "min_rank": 34524,
+          "major_code": "65",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东大学",
+          "min_score": null,
+          "min_rank": 19340,
+          "major_code": "X7",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中国海洋大学",
+          "min_score": null,
+          "min_rank": 21440,
+          "major_code": "8D",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中南大学",
+          "min_score": null,
+          "min_rank": 24646,
+          "major_code": "03",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西南政法大学",
+          "min_score": null,
+          "min_rank": 35615,
+          "major_code": "37",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中国石油大学(北京)克拉玛依校区",
+          "min_score": null,
+          "min_rank": 44439,
+          "major_code": "ED",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    }
+  ]
+}

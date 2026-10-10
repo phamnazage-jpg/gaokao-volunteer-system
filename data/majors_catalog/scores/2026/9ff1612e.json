@@ -1,0 +1,61 @@
+{
+  "major_name": "日语(师范)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "天津师范大学",
+          "min_score": 581,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "山西师范大学",
+          "min_score": 578,
+          "min_rank": 80856,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "长春师范大学",
+          "min_score": 558,
+          "min_rank": 105942,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "山东师范大学",
+          "min_score": 590,
+          "min_rank": 65811,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "商丘师范学院",
+          "min_score": 560,
+          "min_rank": 102912,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "长江师范学院",
+          "min_score": 562,
+          "min_rank": 100824,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

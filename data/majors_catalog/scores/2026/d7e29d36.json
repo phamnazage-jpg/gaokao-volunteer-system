@@ -1,0 +1,66 @@
+{
+  "major_name": "大数据与审计",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东外国语职业技术大学",
+          "min_score": null,
+          "min_rank": 257807,
+          "major_code": "N6",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山西工程科技职业大学",
+          "min_score": null,
+          "min_rank": 171217,
+          "major_code": "29",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "山西工程科技职业大学",
+          "min_score": 545,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江工业职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "523",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "安徽审计职业学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "501",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "广东轻工职业技术大学",
+          "min_score": 517,
+          "min_rank": 157491,
+          "major_code": "505",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

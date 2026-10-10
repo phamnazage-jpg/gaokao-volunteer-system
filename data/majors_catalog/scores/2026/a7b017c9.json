@@ -1,0 +1,59 @@
+{
+  "major_name": "物流管理(数智供应链方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "黑龙江财经学院",
+          "min_score": 469,
+          "min_rank": null,
+          "major_code": "47",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "黑龙江财经学院",
+          "min_score": 491,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "黑龙江财经学院",
+          "min_score": 420,
+          "min_rank": 133916,
+          "major_code": "517",
+          "batch": "本科批"
+        },
+        {
+          "school": "黑龙江财经学院",
+          "min_score": 446,
+          "min_rank": 34979,
+          "major_code": "112",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "黑龙江财经学院",
+          "min_score": 419,
+          "min_rank": null,
+          "major_code": "502",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

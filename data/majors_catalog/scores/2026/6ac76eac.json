@@ -1,0 +1,56 @@
+{
+  "major_name": "园艺技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 6,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江经贸职业技术学院",
+          "min_score": 498,
+          "min_rank": 180294,
+          "major_code": "529",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "嘉兴职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "502",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "丽水职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "503",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "温州科技职业学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "508",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "宁波城市职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "531",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "浙江农业商贸职业学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "519",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

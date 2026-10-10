@@ -1,0 +1,69 @@
+{
+  "major_name": "兵器类",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "沈阳工学院",
+          "min_score": null,
+          "min_rank": 274635,
+          "major_code": "E2",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "沈阳工学院",
+          "min_score": 484,
+          "min_rank": null,
+          "major_code": "32",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "沈阳工学院",
+          "min_score": 503,
+          "min_rank": 173585,
+          "major_code": "021",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "沈阳工学院",
+          "min_score": 437,
+          "min_rank": 117381,
+          "major_code": "511",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "沈阳工学院",
+          "min_score": 479,
+          "min_rank": null,
+          "major_code": "5E2",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "major_name": "工科试验班(AI院士特色班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": null,
+          "min_rank": 431,
+          "major_code": "05",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": 685,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": 683,
+          "min_rank": 1434,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": 676,
+          "min_rank": 251,
+          "major_code": "513",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": 676,
+          "min_rank": null,
+          "major_code": "505",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

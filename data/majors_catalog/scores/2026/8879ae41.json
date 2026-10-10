@@ -1,0 +1,69 @@
+{
+  "major_name": "国际商务(涉外法商人才培养实验班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国政法大学",
+          "min_score": null,
+          "min_rank": 11637,
+          "major_code": "19",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "中国政法大学",
+          "min_score": 638,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中国政法大学",
+          "min_score": 654,
+          "min_rank": 10518,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "中国政法大学",
+          "min_score": 623,
+          "min_rank": 604,
+          "major_code": "102",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国政法大学",
+          "min_score": 617,
+          "min_rank": null,
+          "major_code": "519",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}
