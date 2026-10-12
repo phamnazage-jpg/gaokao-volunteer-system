@@ -1,0 +1,59 @@
+{
+  "major_name": "融合教育",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "青岛滨海学院",
+          "min_score": null,
+          "min_rank": 307496,
+          "major_code": "04",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "长春人文学院",
+          "min_score": 452,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "长春人文学院",
+          "min_score": 485,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "长春人文学院",
+          "min_score": 513,
+          "min_rank": 161608,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "青岛滨海学院",
+          "min_score": 525,
+          "min_rank": 146933,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

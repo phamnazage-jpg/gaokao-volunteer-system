@@ -1,0 +1,57 @@
+{
+  "major_name": "经济学(经济学、数量经济、双学士学位)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "上海财经大学",
+          "min_score": null,
+          "min_rank": 7861,
+          "major_code": "0A",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "上海财经大学",
+          "min_score": 636,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "上海财经大学",
+          "min_score": 662,
+          "min_rank": 7109,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "上海财经大学",
+          "min_score": 639,
+          "min_rank": null,
+          "major_code": "501",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

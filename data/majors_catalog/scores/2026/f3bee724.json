@@ -1,0 +1,57 @@
+{
+  "major_name": "数据资源与数据智能",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "南京农业大学",
+          "min_score": null,
+          "min_rank": 29734,
+          "major_code": "61",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "南京农业大学",
+          "min_score": 608,
+          "min_rank": null,
+          "major_code": "51",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "南京农业大学",
+          "min_score": 639,
+          "min_rank": 18798,
+          "major_code": "041",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "南京农业大学",
+          "min_score": 596,
+          "min_rank": null,
+          "major_code": "561",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

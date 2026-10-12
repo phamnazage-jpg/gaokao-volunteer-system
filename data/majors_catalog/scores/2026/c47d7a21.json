@@ -1,0 +1,59 @@
+{
+  "major_name": "法律",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "广东工商职业技术大学",
+          "min_score": null,
+          "min_rank": 310240,
+          "major_code": "0W",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东青年政治学院",
+          "min_score": null,
+          "min_rank": 169249,
+          "major_code": "38",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山西工程科技职业大学",
+          "min_score": null,
+          "min_rank": 162591,
+          "major_code": "41",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "广东工商职业技术大学",
+          "min_score": 508,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "景德镇艺术职业大学",
+          "min_score": 541,
+          "min_rank": 126672,
+          "major_code": "013",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

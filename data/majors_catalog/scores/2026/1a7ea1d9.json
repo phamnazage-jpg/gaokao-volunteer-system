@@ -1,0 +1,59 @@
+{
+  "major_name": "经济统计学(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "南京财经大学",
+          "min_score": null,
+          "min_rank": 71274,
+          "major_code": "50",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "暨南大学",
+          "min_score": null,
+          "min_rank": 44210,
+          "major_code": "6D",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "暨南大学",
+          "min_score": 593,
+          "min_rank": null,
+          "major_code": "44",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "南京财经大学",
+          "min_score": 596,
+          "min_rank": 58520,
+          "major_code": "023",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "暨南大学",
+          "min_score": 633,
+          "min_rank": 22840,
+          "major_code": "022",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "major_name": "包装工程技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "上海出版印刷高等专科学校",
+          "min_score": 511,
+          "min_rank": 164914,
+          "major_code": "503",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "兰州石化职业技术大学",
+          "min_score": 509,
+          "min_rank": 166740,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "天津职业大学",
+          "min_score": 447,
+          "min_rank": 107696,
+          "major_code": "501",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "天津职业大学",
+          "min_score": 483,
+          "min_rank": null,
+          "major_code": "551",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

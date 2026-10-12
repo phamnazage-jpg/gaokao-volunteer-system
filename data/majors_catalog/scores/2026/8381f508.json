@@ -1,0 +1,57 @@
+{
+  "major_name": "水产养殖学(数智渔业方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "河南师范大学",
+          "min_score": null,
+          "min_rank": 224401,
+          "major_code": "0K",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河南师范大学",
+          "min_score": 520,
+          "min_rank": null,
+          "major_code": "28",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "河南师范大学",
+          "min_score": 528,
+          "min_rank": 143147,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "河南师范大学",
+          "min_score": 495,
+          "min_rank": null,
+          "major_code": "50K",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

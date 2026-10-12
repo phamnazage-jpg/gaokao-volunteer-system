@@ -1,0 +1,57 @@
+{
+  "major_name": "软件工程(特色班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "东北大学",
+          "min_score": null,
+          "min_rank": 9248,
+          "major_code": "AS",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "东北大学",
+          "min_score": 647,
+          "min_rank": null,
+          "major_code": "24",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "东北大学",
+          "min_score": 657,
+          "min_rank": 8911,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "东北大学",
+          "min_score": 635,
+          "min_rank": null,
+          "major_code": "5AS",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

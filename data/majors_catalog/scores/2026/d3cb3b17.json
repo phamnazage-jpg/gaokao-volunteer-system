@@ -1,0 +1,49 @@
+{
+  "major_name": "供用电技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "保定电力职业技术学院",
+          "min_score": 510,
+          "min_rank": 166182,
+          "major_code": "502",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京机电职业技术学院",
+          "min_score": 496,
+          "min_rank": 182195,
+          "major_code": "503",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京铁道职业技术学院",
+          "min_score": 527,
+          "min_rank": 144147,
+          "major_code": "508",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "长沙电力职业技术学院",
+          "min_score": 527,
+          "min_rank": 144589,
+          "major_code": "504",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖南水利水电职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "507",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

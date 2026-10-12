@@ -1,0 +1,49 @@
+{
+  "major_name": "铁路物流管理",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "天津铁道职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "503",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京铁道职业技术学院",
+          "min_score": 543,
+          "min_rank": 124084,
+          "major_code": "521",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "武汉铁路职业技术学院",
+          "min_score": 538,
+          "min_rank": 131060,
+          "major_code": "503",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖南铁道职业技术学院",
+          "min_score": 505,
+          "min_rank": 171569,
+          "major_code": "513",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西安铁路职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "505",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

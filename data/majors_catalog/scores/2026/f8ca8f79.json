@@ -1,0 +1,57 @@
+{
+  "major_name": "数学与应用数学(非师范)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "赣南师范大学",
+          "min_score": null,
+          "min_rank": 195335,
+          "major_code": "38",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "赣南师范大学",
+          "min_score": 540,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "赣南师范大学",
+          "min_score": 539,
+          "min_rank": 36356,
+          "major_code": "509",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "赣南师范大学",
+          "min_score": 543,
+          "min_rank": null,
+          "major_code": "538",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "major_name": "林学(森林康养方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山西农业大学",
+          "min_score": null,
+          "min_rank": 220977,
+          "major_code": "18",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "山西农业大学",
+          "min_score": 524,
+          "min_rank": null,
+          "major_code": "68",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "山西农业大学",
+          "min_score": 528,
+          "min_rank": 142899,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "山西农业大学",
+          "min_score": 501,
+          "min_rank": null,
+          "major_code": "518",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

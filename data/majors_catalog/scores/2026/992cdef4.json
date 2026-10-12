@@ -1,0 +1,57 @@
+{
+  "major_name": "软件工程(移动设备应用开发方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "南阳理工学院",
+          "min_score": null,
+          "min_rank": 212527,
+          "major_code": "61",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "南阳理工学院",
+          "min_score": 526,
+          "min_rank": 145477,
+          "major_code": "021",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "南阳理工学院",
+          "min_score": 501,
+          "min_rank": 60785,
+          "major_code": "511",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "南阳理工学院",
+          "min_score": 508,
+          "min_rank": null,
+          "major_code": "561",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

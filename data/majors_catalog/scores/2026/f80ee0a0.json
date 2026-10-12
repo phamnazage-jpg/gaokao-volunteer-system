@@ -1,0 +1,57 @@
+{
+  "major_name": "车辆工程(城市轨道交通车辆)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "上海工程技术大学",
+          "min_score": null,
+          "min_rank": 48285,
+          "major_code": "45",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "上海工程技术大学",
+          "min_score": 596,
+          "min_rank": 58272,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "上海工程技术大学",
+          "min_score": 549,
+          "min_rank": 31306,
+          "major_code": "534",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "上海工程技术大学",
+          "min_score": 577,
+          "min_rank": null,
+          "major_code": "545",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

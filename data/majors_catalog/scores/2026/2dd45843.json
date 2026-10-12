@@ -1,0 +1,57 @@
+{
+  "major_name": "印刷工程(毕昇卓越班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京印刷学院",
+          "min_score": null,
+          "min_rank": 77231,
+          "major_code": "35",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京印刷学院",
+          "min_score": 581,
+          "min_rank": null,
+          "major_code": "27",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京印刷学院",
+          "min_score": 562,
+          "min_rank": 25330,
+          "major_code": "506",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "北京印刷学院",
+          "min_score": 562,
+          "min_rank": null,
+          "major_code": "535",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

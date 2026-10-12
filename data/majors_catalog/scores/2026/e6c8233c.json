@@ -1,0 +1,57 @@
+{
+  "major_name": "工科试验班(尖班、港大优学班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": null,
+          "min_rank": 331,
+          "major_code": "02",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": 689,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": 682,
+          "min_rank": 140,
+          "major_code": "514",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": 685,
+          "min_rank": null,
+          "major_code": "502",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "major_name": "法学(高校专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京大学",
+          "min_score": null,
+          "min_rank": 404,
+          "major_code": "08",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "北京外国语大学",
+          "min_score": null,
+          "min_rank": 12157,
+          "major_code": "69",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中国政法大学",
+          "min_score": null,
+          "min_rank": 6423,
+          "major_code": "06",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西南政法大学",
+          "min_score": null,
+          "min_rank": 14027,
+          "major_code": "T4",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "云南大学",
+          "min_score": null,
+          "min_rank": 26341,
+          "major_code": "31",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    }
+  ]
+}

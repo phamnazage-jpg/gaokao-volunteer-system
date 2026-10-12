@@ -1,0 +1,49 @@
+{
+  "major_name": "学前教育(中外合作办学)(师范)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "湖北第二师范学院",
+          "min_score": 548,
+          "min_rank": 117928,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖南人文科技学院",
+          "min_score": 549,
+          "min_rank": 117244,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "琼台师范学院",
+          "min_score": 528,
+          "min_rank": 142869,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "渭南师范学院",
+          "min_score": 534,
+          "min_rank": 135391,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "咸阳师范学院",
+          "min_score": 546,
+          "min_rank": 121139,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

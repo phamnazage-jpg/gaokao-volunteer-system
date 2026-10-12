@@ -1,0 +1,52 @@
+{
+  "major_name": "孤独症儿童教育(师范类)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "南京特殊教育师范学院",
+          "min_score": null,
+          "min_rank": 93209,
+          "major_code": "01",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "南京特殊教育师范学院",
+          "min_score": 525,
+          "min_rank": 10361,
+          "major_code": "101",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "南京特殊教育师范学院",
+          "min_score": 541,
+          "min_rank": null,
+          "major_code": "517",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南京特殊教育师范学院",
+          "min_score": 534,
+          "min_rank": null,
+          "major_code": "101",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

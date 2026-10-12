@@ -1,0 +1,57 @@
+{
+  "major_name": "药物制剂(含智能递送方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "武汉工程大学",
+          "min_score": null,
+          "min_rank": 77595,
+          "major_code": "05",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "武汉工程大学",
+          "min_score": 590,
+          "min_rank": 65451,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "武汉工程大学",
+          "min_score": 550,
+          "min_rank": 30628,
+          "major_code": "521",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "武汉工程大学",
+          "min_score": 564,
+          "min_rank": null,
+          "major_code": "505",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

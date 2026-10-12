@@ -1,0 +1,57 @@
+{
+  "major_name": "电子商务(数据要素管理与应用)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "商丘师范学院",
+          "min_score": null,
+          "min_rank": 252615,
+          "major_code": "45",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "商丘师范学院",
+          "min_score": 514,
+          "min_rank": null,
+          "major_code": "44",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "商丘师范学院",
+          "min_score": 525,
+          "min_rank": 146848,
+          "major_code": "026",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "商丘师范学院",
+          "min_score": 490,
+          "min_rank": null,
+          "major_code": "545",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

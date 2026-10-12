@@ -1,0 +1,57 @@
+{
+  "major_name": "中医学(针灸推拿5+3一体化)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "湖北中医药大学",
+          "min_score": null,
+          "min_rank": 30970,
+          "major_code": "02",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "湖北中医药大学",
+          "min_score": 596,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "湖北中医药大学",
+          "min_score": 633,
+          "min_rank": 23295,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "湖北中医药大学",
+          "min_score": 608,
+          "min_rank": null,
+          "major_code": "502",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

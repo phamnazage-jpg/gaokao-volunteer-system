@@ -1,0 +1,49 @@
+{
+  "major_name": "管理科学与工程类(高校专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中央财经大学",
+          "min_score": null,
+          "min_rank": 24941,
+          "major_code": "3A",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "东华大学",
+          "min_score": null,
+          "min_rank": 27110,
+          "major_code": "45",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东大学",
+          "min_score": null,
+          "min_rank": 19141,
+          "major_code": "Y1",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "华中农业大学",
+          "min_score": null,
+          "min_rank": 38554,
+          "major_code": "6G",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "四川大学",
+          "min_score": null,
+          "min_rank": 19184,
+          "major_code": "WB",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    }
+  ]
+}

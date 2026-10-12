@@ -1,0 +1,57 @@
+{
+  "major_name": "纺织工程(智能制造与智能穿戴)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "山东理工大学",
+          "min_score": 543,
+          "min_rank": null,
+          "major_code": "31",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "山东理工大学",
+          "min_score": 538,
+          "min_rank": 130663,
+          "major_code": "023",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "山东理工大学",
+          "min_score": 502,
+          "min_rank": 59828,
+          "major_code": "518",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "山东理工大学",
+          "min_score": 517,
+          "min_rank": null,
+          "major_code": "53S",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "major_name": "会计学(智能会计方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "江西农业大学",
+          "min_score": null,
+          "min_rank": 83302,
+          "major_code": "E5",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东师范大学",
+          "min_score": null,
+          "min_rank": 47700,
+          "major_code": "X5",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "山东师范大学",
+          "min_score": 584,
+          "min_rank": null,
+          "major_code": "43",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "天津工业大学",
+          "min_score": 621,
+          "min_rank": 33120,
+          "major_code": "034",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江西农业大学",
+          "min_score": 593,
+          "min_rank": 62595,
+          "major_code": "021",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

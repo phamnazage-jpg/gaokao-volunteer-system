@@ -1,0 +1,59 @@
+{
+  "major_name": "生态学(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "福建农林大学",
+          "min_score": null,
+          "min_rank": 231977,
+          "major_code": "SA",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "华中农业大学",
+          "min_score": null,
+          "min_rank": 80833,
+          "major_code": "59",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "华中农业大学",
+          "min_score": 561,
+          "min_rank": null,
+          "major_code": "53",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "福建农林大学",
+          "min_score": 498,
+          "min_rank": 180061,
+          "major_code": "024",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "华中农业大学",
+          "min_score": 585,
+          "min_rank": 71469,
+          "major_code": "027",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

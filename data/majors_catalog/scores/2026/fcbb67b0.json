@@ -1,0 +1,59 @@
+{
+  "major_name": "现代分析测试技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "河北石油职业技术大学",
+          "min_score": null,
+          "min_rank": 247447,
+          "major_code": "0Q",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "兰州石化职业技术大学",
+          "min_score": null,
+          "min_rank": 251121,
+          "major_code": "47",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河北石油职业技术大学",
+          "min_score": 499,
+          "min_rank": null,
+          "major_code": "26",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "兰州石化职业技术大学",
+          "min_score": 508,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "兰州石化职业技术大学",
+          "min_score": 514,
+          "min_rank": 160411,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

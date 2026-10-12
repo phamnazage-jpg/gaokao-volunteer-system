@@ -1,0 +1,52 @@
+{
+  "major_name": "法学(法务会计)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "江西财经大学",
+          "min_score": null,
+          "min_rank": 29231,
+          "major_code": "67",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "江西财经大学",
+          "min_score": 637,
+          "min_rank": 20461,
+          "major_code": "036",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "江西财经大学",
+          "min_score": 569,
+          "min_rank": null,
+          "major_code": "512",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "江西财经大学",
+          "min_score": 588,
+          "min_rank": null,
+          "major_code": "111",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

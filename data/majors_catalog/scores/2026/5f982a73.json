@@ -1,0 +1,57 @@
+{
+  "major_name": "能源与动力工程(卓越工程师班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京石油化工学院",
+          "min_score": null,
+          "min_rank": 94202,
+          "major_code": "50",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京石油化工学院",
+          "min_score": 582,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京石油化工学院",
+          "min_score": 575,
+          "min_rank": 83969,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "北京石油化工学院",
+          "min_score": 559,
+          "min_rank": null,
+          "major_code": "550",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

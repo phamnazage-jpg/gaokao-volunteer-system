@@ -1,0 +1,57 @@
+{
+  "major_name": "食品科学与工程(中美121双学位项目)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "东北农业大学",
+          "min_score": null,
+          "min_rank": 92893,
+          "major_code": "76",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "东北农业大学",
+          "min_score": 542,
+          "min_rank": null,
+          "major_code": "24",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "东北农业大学",
+          "min_score": 583,
+          "min_rank": 74296,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "东北农业大学",
+          "min_score": 504,
+          "min_rank": null,
+          "major_code": "576",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "major_name": "中医学(中西医结合5+3一体化)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "湖北中医药大学",
+          "min_score": null,
+          "min_rank": 29053,
+          "major_code": "03",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "湖北中医药大学",
+          "min_score": 593,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "湖北中医药大学",
+          "min_score": 633,
+          "min_rank": 22989,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "湖北中医药大学",
+          "min_score": 600,
+          "min_rank": null,
+          "major_code": "503",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

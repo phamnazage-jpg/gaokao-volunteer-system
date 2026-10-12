@@ -1,0 +1,47 @@
+{
+  "major_name": "飞行器维修工程技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "成都航空职业技术大学",
+          "min_score": 533,
+          "min_rank": 136908,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "南京工业职业技术大学",
+          "min_score": 530,
+          "min_rank": null,
+          "major_code": "517",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆电子科技职业大学",
+          "min_score": 490,
+          "min_rank": null,
+          "major_code": "51T",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "成都航空职业技术大学",
+          "min_score": 519,
+          "min_rank": null,
+          "major_code": "502",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}
