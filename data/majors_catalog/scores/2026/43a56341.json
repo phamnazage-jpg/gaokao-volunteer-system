@@ -1,0 +1,69 @@
+{
+  "major_name": "经济管理试验班(医药方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国药科大学",
+          "min_score": null,
+          "min_rank": 24769,
+          "major_code": "22",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "中国药科大学",
+          "min_score": 608,
+          "min_rank": null,
+          "major_code": "01",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中国药科大学",
+          "min_score": 642,
+          "min_rank": 16951,
+          "major_code": "016",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "中国药科大学",
+          "min_score": 580,
+          "min_rank": 2899,
+          "major_code": "101",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国药科大学",
+          "min_score": 582,
+          "min_rank": null,
+          "major_code": "124",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

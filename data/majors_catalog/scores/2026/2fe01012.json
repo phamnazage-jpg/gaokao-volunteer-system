@@ -1,0 +1,54 @@
+{
+  "major_name": "药学(地方专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东中医药大学",
+          "min_score": null,
+          "min_rank": 136194,
+          "major_code": "N6",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "聊城大学",
+          "min_score": null,
+          "min_rank": 198286,
+          "major_code": "3U",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州民族大学",
+          "min_score": 486,
+          "min_rank": 71938,
+          "major_code": "580",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州医科大学",
+          "min_score": 512,
+          "min_rank": 52875,
+          "major_code": "588",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州中医药大学",
+          "min_score": 497,
+          "min_rank": 63182,
+          "major_code": "571",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "major_name": "法学(含社会治理法、知产法、数字法方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "长江大学",
+          "min_score": null,
+          "min_rank": 41745,
+          "major_code": "67",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "长江大学",
+          "min_score": 570,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "长江大学",
+          "min_score": 597,
+          "min_rank": null,
+          "major_code": "01",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "长江大学",
+          "min_score": 613,
+          "min_rank": 40472,
+          "major_code": "025",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "长江大学",
+          "min_score": 562,
+          "min_rank": 4601,
+          "major_code": "108",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

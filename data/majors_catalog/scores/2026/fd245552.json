@@ -1,0 +1,59 @@
+{
+  "major_name": "小学教育(中外合作办学)(师范)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "浙江师范大学",
+          "min_score": 527,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙江师范大学",
+          "min_score": 524,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江师范大学",
+          "min_score": 589,
+          "min_rank": 67123,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "琼台师范学院",
+          "min_score": 534,
+          "min_rank": 135570,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "浙江师范大学(中外合作)",
+          "min_score": 508,
+          "min_rank": null,
+          "major_code": "119",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

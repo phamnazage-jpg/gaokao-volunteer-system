@@ -1,0 +1,64 @@
+{
+  "major_name": "交通运输",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.93,
+    "avg_salary": 9500,
+    "salary_p25": 6500,
+    "salary_p50": 8500,
+    "salary_p75": 12500,
+    "salary_p90": 18000,
+    "job_match_rate": 0.78,
+    "satisfaction": 3.7,
+    "unemployment_rate": 0.03,
+    "further_study_rate": 0.18
+  },
+  "top_industries": [
+    {
+      "industry": "铁路/地铁",
+      "ratio": 0.32
+    },
+    {
+      "industry": "物流",
+      "ratio": 0.2
+    },
+    {
+      "industry": "航空",
+      "ratio": 0.15
+    }
+  ],
+  "top_employers": [
+    "中国铁路",
+    "各地地铁公司",
+    "顺丰",
+    "东航",
+    "中车"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.15
+    },
+    {
+      "city": "广州",
+      "ratio": 0.12
+    },
+    {
+      "city": "上海",
+      "ratio": 0.12
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "交通规划师",
+      "avg_salary": 10000,
+      "growth": "规划员→工程师→总监"
+    },
+    {
+      "title": "物流管理",
+      "avg_salary": 9500,
+      "growth": "专员→经理→总监"
+    }
+  ]
+}

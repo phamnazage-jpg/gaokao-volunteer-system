@@ -1,0 +1,59 @@
+{
+  "major_name": "轻工类",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "齐鲁工业大学",
+          "min_score": null,
+          "min_rank": 98919,
+          "major_code": "17",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "广西大学",
+          "min_score": null,
+          "min_rank": 58688,
+          "major_code": "30",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "广西大学",
+          "min_score": 579,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "齐鲁工业大学",
+          "min_score": 558,
+          "min_rank": null,
+          "major_code": "18",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "广西大学",
+          "min_score": 564,
+          "min_rank": 24405,
+          "major_code": "511",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

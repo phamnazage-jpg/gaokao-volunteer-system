@@ -1,0 +1,64 @@
+{
+  "major_name": "制药工程(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "南京工业大学",
+          "min_score": null,
+          "min_rank": 83678,
+          "major_code": "22",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河北农业大学",
+          "min_score": 517,
+          "min_rank": null,
+          "major_code": "83",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "石家庄学院",
+          "min_score": 486,
+          "min_rank": null,
+          "major_code": "69",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "南京工业大学",
+          "min_score": 593,
+          "min_rank": 62076,
+          "major_code": "044",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "齐鲁师范学院",
+          "min_score": 410,
+          "min_rank": 143691,
+          "major_code": "508",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

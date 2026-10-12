@@ -1,0 +1,64 @@
+{
+  "major_name": "中国少数民族语言文学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "塔里木大学",
+          "min_score": null,
+          "min_rank": 191160,
+          "major_code": "72",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "新疆理工学院",
+          "min_score": null,
+          "min_rank": 203332,
+          "major_code": "JA",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "新疆理工学院",
+          "min_score": 521,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "新疆理工学院",
+          "min_score": 478,
+          "min_rank": 23242,
+          "major_code": "108",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "新疆理工学院",
+          "min_score": 500,
+          "min_rank": null,
+          "major_code": "1HA",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

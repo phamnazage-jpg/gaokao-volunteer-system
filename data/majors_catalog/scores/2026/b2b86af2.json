@@ -1,0 +1,49 @@
+{
+  "major_name": "汉语言文学(民族班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "安顺学院",
+          "min_score": 504,
+          "min_rank": 15264,
+          "major_code": "111",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 542,
+          "min_rank": 7285,
+          "major_code": "155",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南财经大学",
+          "min_score": 600,
+          "min_rank": 1528,
+          "major_code": "131",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南大学",
+          "min_score": 607,
+          "min_rank": 1197,
+          "major_code": "137",
+          "batch": "本科批"
+        },
+        {
+          "school": "浙江大学",
+          "min_score": 647,
+          "min_rank": 109,
+          "major_code": "104",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

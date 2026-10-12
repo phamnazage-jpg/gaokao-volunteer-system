@@ -1,0 +1,64 @@
+{
+  "major_name": "电子商务(数智运营方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "黑龙江财经学院",
+          "min_score": 487,
+          "min_rank": null,
+          "major_code": "21",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "黑龙江财经学院",
+          "min_score": 523,
+          "min_rank": 149284,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "黑龙江财经学院",
+          "min_score": 439,
+          "min_rank": 115715,
+          "major_code": "516",
+          "batch": "本科批"
+        },
+        {
+          "school": "黑龙江财经学院",
+          "min_score": 444,
+          "min_rank": 35896,
+          "major_code": "111",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "黑龙江财经学院",
+          "min_score": 432,
+          "min_rank": null,
+          "major_code": "111",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

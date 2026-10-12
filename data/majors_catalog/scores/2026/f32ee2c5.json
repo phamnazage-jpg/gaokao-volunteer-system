@@ -1,0 +1,49 @@
+{
+  "major_name": "水利水电工程(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州大学",
+          "min_score": 579,
+          "min_rank": 18256,
+          "major_code": "5C7",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州理工学院",
+          "min_score": 533,
+          "min_rank": 39588,
+          "major_code": "545",
+          "batch": "本科批"
+        },
+        {
+          "school": "合肥工业大学",
+          "min_score": 589,
+          "min_rank": 14809,
+          "major_code": "529",
+          "batch": "本科批"
+        },
+        {
+          "school": "华北电力大学(北京)",
+          "min_score": 622,
+          "min_rank": 5840,
+          "major_code": "546",
+          "batch": "本科批"
+        },
+        {
+          "school": "华中科技大学",
+          "min_score": 633,
+          "min_rank": 3739,
+          "major_code": "529",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

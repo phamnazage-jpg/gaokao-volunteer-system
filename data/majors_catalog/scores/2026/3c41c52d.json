@@ -1,0 +1,64 @@
+{
+  "major_name": "法律英语(涉外法治外语人才培养实验班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国政法大学",
+          "min_score": null,
+          "min_rank": 11721,
+          "major_code": "12",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "中国政法大学",
+          "min_score": 626,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中国政法大学",
+          "min_score": 636,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中国政法大学",
+          "min_score": 658,
+          "min_rank": 8872,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "中国政法大学",
+          "min_score": 644,
+          "min_rank": 144,
+          "major_code": "107",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

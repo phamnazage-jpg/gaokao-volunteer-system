@@ -1,0 +1,64 @@
+{
+  "major_name": "化学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.88,
+    "avg_salary": 8500,
+    "salary_p25": 5500,
+    "salary_p50": 7500,
+    "salary_p75": 11500,
+    "salary_p90": 17000,
+    "job_match_rate": 0.68,
+    "satisfaction": 3.6,
+    "unemployment_rate": 0.05,
+    "further_study_rate": 0.35
+  },
+  "top_industries": [
+    {
+      "industry": "化工/材料",
+      "ratio": 0.35
+    },
+    {
+      "industry": "制药",
+      "ratio": 0.2
+    },
+    {
+      "industry": "教育科研",
+      "ratio": 0.18
+    }
+  ],
+  "top_employers": [
+    "中石化",
+    "万华化学",
+    "药明康德",
+    "宁德时代",
+    "中科院"
+  ],
+  "top_cities": [
+    {
+      "city": "上海",
+      "ratio": 0.15
+    },
+    {
+      "city": "北京",
+      "ratio": 0.12
+    },
+    {
+      "city": "南京",
+      "ratio": 0.1
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "化学研发",
+      "avg_salary": 10000,
+      "growth": "研发助理→研究员→首席科学家"
+    },
+    {
+      "title": "质量检测",
+      "avg_salary": 8500,
+      "growth": "检测员→主管→经理"
+    }
+  ]
+}

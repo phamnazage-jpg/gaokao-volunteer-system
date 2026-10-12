@@ -1,0 +1,59 @@
+{
+  "major_name": "工商管理(数字化管理)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "宁波财经学院",
+          "min_score": 472,
+          "min_rank": null,
+          "major_code": "25",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "宁波财经学院",
+          "min_score": 506,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "宁波财经学院",
+          "min_score": 541,
+          "min_rank": 126907,
+          "major_code": "013",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "宁波财经学院",
+          "min_score": 395,
+          "min_rank": 157208,
+          "major_code": "510",
+          "batch": "本科批"
+        },
+        {
+          "school": "宁波财经学院",
+          "min_score": 441,
+          "min_rank": 36960,
+          "major_code": "107",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

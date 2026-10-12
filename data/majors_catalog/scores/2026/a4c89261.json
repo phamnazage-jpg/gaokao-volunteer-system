@@ -1,0 +1,64 @@
+{
+  "major_name": "会计学(中外合作办学)(亚澳商学院)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "辽宁大学",
+          "min_score": null,
+          "min_rank": 40268,
+          "major_code": "76",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "辽宁大学",
+          "min_score": 600,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "辽宁大学",
+          "min_score": 617,
+          "min_rank": 36115,
+          "major_code": "015",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "辽宁大学",
+          "min_score": 549,
+          "min_rank": 31059,
+          "major_code": "528",
+          "batch": "本科批"
+        },
+        {
+          "school": "辽宁大学",
+          "min_score": 542,
+          "min_rank": 7373,
+          "major_code": "113",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "major_name": "汽车服务工程(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "上海师范大学",
+          "min_score": null,
+          "min_rank": 143588,
+          "major_code": "9V",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南昌理工学院",
+          "min_score": null,
+          "min_rank": 351345,
+          "major_code": "19",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "南昌理工学院",
+          "min_score": 448,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "南昌理工学院",
+          "min_score": 494,
+          "min_rank": 184203,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "上海师范大学",
+          "min_score": 491,
+          "min_rank": 68284,
+          "major_code": "519",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

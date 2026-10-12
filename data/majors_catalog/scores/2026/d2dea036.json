@@ -1,0 +1,59 @@
+{
+  "major_name": "新闻学(双语班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "上海外国语大学贤达经济人文学院",
+          "min_score": 499,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海外国语大学贤达经济人文学院",
+          "min_score": 505,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "上海建桥学院",
+          "min_score": 526,
+          "min_rank": 146467,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海外国语大学贤达经济人文学院",
+          "min_score": 531,
+          "min_rank": 139955,
+          "major_code": "016",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "上海建桥学院",
+          "min_score": 427,
+          "min_rank": null,
+          "major_code": "157",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "major_name": "人文地理与城乡规划(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "海南大学",
+          "min_score": null,
+          "min_rank": 69948,
+          "major_code": "2K",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "海南大学",
+          "min_score": 555,
+          "min_rank": null,
+          "major_code": "65",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "海南大学",
+          "min_score": 582,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "海南大学",
+          "min_score": 598,
+          "min_rank": 56770,
+          "major_code": "069",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "海南大学(中外合作)",
+          "min_score": 555,
+          "min_rank": null,
+          "major_code": "12K",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

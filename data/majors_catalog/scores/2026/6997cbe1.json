@@ -1,0 +1,49 @@
+{
+  "major_name": "土地资源管理(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州财经大学",
+          "min_score": 490,
+          "min_rank": 68654,
+          "major_code": "581",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京财经大学",
+          "min_score": 525,
+          "min_rank": 44829,
+          "major_code": "525",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国地质大学(武汉)",
+          "min_score": 577,
+          "min_rank": 19012,
+          "major_code": "537",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州财经大学",
+          "min_score": 517,
+          "min_rank": 12053,
+          "major_code": "140",
+          "batch": "本科批"
+        },
+        {
+          "school": "海南大学",
+          "min_score": 566,
+          "min_rank": 4179,
+          "major_code": "122",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

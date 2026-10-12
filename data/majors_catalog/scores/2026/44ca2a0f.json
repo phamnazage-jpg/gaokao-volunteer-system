@@ -1,0 +1,64 @@
+{
+  "major_name": "医学影像技术(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "齐鲁医药学院",
+          "min_score": null,
+          "min_rank": 350925,
+          "major_code": "39",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "海南医科大学",
+          "min_score": null,
+          "min_rank": 308745,
+          "major_code": "26",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "海南医科大学",
+          "min_score": 498,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "海南医科大学",
+          "min_score": 512,
+          "min_rank": 162726,
+          "major_code": "016",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "海南医科大学(中外合作)",
+          "min_score": 503,
+          "min_rank": null,
+          "major_code": "526",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "major_name": "动物医学(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "东北林业大学",
+          "min_score": 559,
+          "min_rank": 26558,
+          "major_code": "546",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州大学",
+          "min_score": 556,
+          "min_rank": 27721,
+          "major_code": "5B7",
+          "batch": "本科批"
+        },
+        {
+          "school": "海南大学",
+          "min_score": 572,
+          "min_rank": 20910,
+          "major_code": "572",
+          "batch": "本科批"
+        },
+        {
+          "school": "华中农业大学",
+          "min_score": 595,
+          "min_rank": 12666,
+          "major_code": "532",
+          "batch": "本科批"
+        },
+        {
+          "school": "吉林大学",
+          "min_score": 610,
+          "min_rank": 8475,
+          "major_code": "526",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

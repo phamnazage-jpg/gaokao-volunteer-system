@@ -1,0 +1,49 @@
+{
+  "major_name": "园艺(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州大学",
+          "min_score": 516,
+          "min_rank": 50300,
+          "major_code": "5B0",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州师范大学",
+          "min_score": 467,
+          "min_rank": 88905,
+          "major_code": "565",
+          "batch": "本科批"
+        },
+        {
+          "school": "海南大学",
+          "min_score": 559,
+          "min_rank": 26504,
+          "major_code": "570",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京农业大学",
+          "min_score": 568,
+          "min_rank": 22501,
+          "major_code": "535",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国农业大学",
+          "min_score": 601,
+          "min_rank": 11008,
+          "major_code": "542",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "major_name": "工商管理类(含营销、智能双学士学位项目)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "浙江工商大学",
+          "min_score": null,
+          "min_rank": 35440,
+          "major_code": "40",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "浙江工商大学",
+          "min_score": 593,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "浙江工商大学",
+          "min_score": 605,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江工商大学",
+          "min_score": 608,
+          "min_rank": 45604,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "浙江工商大学",
+          "min_score": 569,
+          "min_rank": 3921,
+          "major_code": "103",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

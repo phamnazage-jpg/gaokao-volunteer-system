@@ -1,0 +1,49 @@
+{
+  "major_name": "新闻学(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京体育大学",
+          "min_score": 559,
+          "min_rank": 26527,
+          "major_code": "510",
+          "batch": "本科批"
+        },
+        {
+          "school": "北京体育大学",
+          "min_score": 574,
+          "min_rank": 3435,
+          "major_code": "111",
+          "batch": "本科批"
+        },
+        {
+          "school": "东北财经大学",
+          "min_score": 540,
+          "min_rank": 7620,
+          "major_code": "114",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州大学",
+          "min_score": 561,
+          "min_rank": 4790,
+          "major_code": "133",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南财经大学",
+          "min_score": 586,
+          "min_rank": 2433,
+          "major_code": "129",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

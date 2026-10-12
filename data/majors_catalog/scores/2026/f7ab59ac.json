@@ -1,0 +1,69 @@
+{
+  "major_name": "文科试验班类(不限选考科目类专业)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京大学",
+          "min_score": null,
+          "min_rank": 216,
+          "major_code": "17",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京大学",
+          "min_score": 673,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京大学",
+          "min_score": 700,
+          "min_rank": 94,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京大学",
+          "min_score": 662,
+          "min_rank": 28,
+          "major_code": "110",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "北京大学",
+          "min_score": 674,
+          "min_rank": null,
+          "major_code": "117",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

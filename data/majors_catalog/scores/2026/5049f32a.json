@@ -1,0 +1,54 @@
+{
+  "major_name": "护理学(地方专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东第一医科大学",
+          "min_score": null,
+          "min_rank": 187165,
+          "major_code": "9A",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东中医药大学",
+          "min_score": null,
+          "min_rank": 161974,
+          "major_code": "N9",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青岛大学",
+          "min_score": null,
+          "min_rank": 93316,
+          "major_code": "DS",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州医科大学",
+          "min_score": 478,
+          "min_rank": 79043,
+          "major_code": "587",
+          "batch": "本科批"
+        },
+        {
+          "school": "遵义医科大学",
+          "min_score": 476,
+          "min_rank": 80785,
+          "major_code": "580",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

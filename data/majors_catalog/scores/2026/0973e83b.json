@@ -1,0 +1,49 @@
+{
+  "major_name": "政治学与行政学(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州大学",
+          "min_score": 573,
+          "min_rank": 3461,
+          "major_code": "137",
+          "batch": "本科批"
+        },
+        {
+          "school": "吉林大学",
+          "min_score": 598,
+          "min_rank": 1635,
+          "major_code": "107",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海外国语大学",
+          "min_score": 587,
+          "min_rank": 2402,
+          "major_code": "110",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国劳动关系学院",
+          "min_score": 542,
+          "min_rank": 7354,
+          "major_code": "120",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国政法大学",
+          "min_score": 622,
+          "min_rank": 629,
+          "major_code": "114",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

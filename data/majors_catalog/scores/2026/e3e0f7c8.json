@@ -1,0 +1,54 @@
+{
+  "major_name": "材料科学与工程(地方专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "济南大学",
+          "min_score": null,
+          "min_rank": 107136,
+          "major_code": "56",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东建筑大学",
+          "min_score": null,
+          "min_rank": 164063,
+          "major_code": "D6",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "聊城大学",
+          "min_score": null,
+          "min_rank": 160527,
+          "major_code": "3F",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州大学",
+          "min_score": 569,
+          "min_rank": 22291,
+          "major_code": "5G9",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州师范大学",
+          "min_score": 529,
+          "min_rank": 41826,
+          "major_code": "583",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

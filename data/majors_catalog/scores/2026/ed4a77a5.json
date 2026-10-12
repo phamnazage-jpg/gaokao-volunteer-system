@@ -1,0 +1,59 @@
+{
+  "major_name": "英语(中外合作办学)(中英合作)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 569,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 592,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 614,
+          "min_rank": 39400,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 528,
+          "min_rank": 42524,
+          "major_code": "525",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 533,
+          "min_rank": 8779,
+          "major_code": "123",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

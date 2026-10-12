@@ -1,0 +1,49 @@
+{
+  "major_name": "工商管理(民族班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "安顺学院",
+          "min_score": 457,
+          "min_rank": 97824,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 501,
+          "min_rank": 60709,
+          "major_code": "585",
+          "batch": "本科批"
+        },
+        {
+          "school": "安顺学院",
+          "min_score": 487,
+          "min_rank": 20409,
+          "major_code": "113",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 529,
+          "min_rank": 9464,
+          "major_code": "141",
+          "batch": "本科批"
+        },
+        {
+          "school": "凯里学院",
+          "min_score": 484,
+          "min_rank": 21188,
+          "major_code": "114",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

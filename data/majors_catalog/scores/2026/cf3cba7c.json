@@ -1,0 +1,59 @@
+{
+  "major_name": "服装设计与工程(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "温州大学",
+          "min_score": null,
+          "min_rank": 115805,
+          "major_code": "P1",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "江西服装学院",
+          "min_score": null,
+          "min_rank": 320572,
+          "major_code": "W2",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "温州大学",
+          "min_score": 574,
+          "min_rank": 85294,
+          "major_code": "063",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江西服装学院",
+          "min_score": 520,
+          "min_rank": 153513,
+          "major_code": "015",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "江西服装学院(中外合作)",
+          "min_score": 428,
+          "min_rank": null,
+          "major_code": "1W2",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

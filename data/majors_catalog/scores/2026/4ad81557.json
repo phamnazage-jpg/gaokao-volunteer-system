@@ -1,0 +1,69 @@
+{
+  "major_name": "草业科学(卓越草业师)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "青海大学",
+          "min_score": null,
+          "min_rank": 95966,
+          "major_code": "49",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "青海大学",
+          "min_score": 573,
+          "min_rank": null,
+          "major_code": "53",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "青海大学",
+          "min_score": 573,
+          "min_rank": 85986,
+          "major_code": "035",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "青海大学",
+          "min_score": 553,
+          "min_rank": 29174,
+          "major_code": "535",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "青海大学",
+          "min_score": 560,
+          "min_rank": null,
+          "major_code": "549",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

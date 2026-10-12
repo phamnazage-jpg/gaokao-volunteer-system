@@ -1,0 +1,59 @@
+{
+  "major_name": "现代水产养殖技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": null,
+          "min_rank": 276087,
+          "major_code": "AN",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "日照职业技术大学",
+          "min_score": null,
+          "min_rank": 261814,
+          "major_code": "01",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "黑龙江农业工程职业技术大学",
+          "min_score": null,
+          "min_rank": 262646,
+          "major_code": "A4",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": 487,
+          "min_rank": null,
+          "major_code": "27",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "新疆农业职业技术大学",
+          "min_score": 473,
+          "min_rank": null,
+          "major_code": "5AN",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

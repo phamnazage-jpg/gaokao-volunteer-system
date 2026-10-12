@@ -1,0 +1,69 @@
+{
+  "major_name": "交通运输(茅以升班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "兰州交通大学",
+          "min_score": null,
+          "min_rank": 40507,
+          "major_code": "63",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "兰州交通大学",
+          "min_score": 600,
+          "min_rank": null,
+          "major_code": "57",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "兰州交通大学",
+          "min_score": 618,
+          "min_rank": 35311,
+          "major_code": "027",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "兰州交通大学",
+          "min_score": 596,
+          "min_rank": 12552,
+          "major_code": "528",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "兰州交通大学",
+          "min_score": 612,
+          "min_rank": null,
+          "major_code": "563",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

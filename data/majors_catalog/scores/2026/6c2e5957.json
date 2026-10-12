@@ -1,0 +1,59 @@
+{
+  "major_name": "会计学(新文科实验班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "大连民族大学",
+          "min_score": null,
+          "min_rank": 60135,
+          "major_code": "35",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "大连民族大学",
+          "min_score": 571,
+          "min_rank": null,
+          "major_code": "46",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "大连民族大学",
+          "min_score": 593,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "大连民族大学",
+          "min_score": 515,
+          "min_rank": 50658,
+          "major_code": "508",
+          "batch": "本科批"
+        },
+        {
+          "school": "大连民族大学",
+          "min_score": 536,
+          "min_rank": 8233,
+          "major_code": "110",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

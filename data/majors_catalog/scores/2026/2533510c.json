@@ -1,0 +1,49 @@
+{
+  "major_name": "临床医学(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州医科大学",
+          "min_score": 574,
+          "min_rank": 20076,
+          "major_code": "571",
+          "batch": "本科批"
+        },
+        {
+          "school": "哈尔滨医科大学",
+          "min_score": 587,
+          "min_rank": 15633,
+          "major_code": "537",
+          "batch": "本科批"
+        },
+        {
+          "school": "西北民族大学",
+          "min_score": 524,
+          "min_rank": 44875,
+          "major_code": "539",
+          "batch": "本科批"
+        },
+        {
+          "school": "厦门大学",
+          "min_score": 622,
+          "min_rank": 5812,
+          "major_code": "529",
+          "batch": "本科批"
+        },
+        {
+          "school": "遵义医科大学",
+          "min_score": 571,
+          "min_rank": 21322,
+          "major_code": "570",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "major_name": "物流管理(中外合作办学)(中澳合作)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "上海对外经贸大学",
+          "min_score": null,
+          "min_rank": 49720,
+          "major_code": "05",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 563,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 619,
+          "min_rank": 34902,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 533,
+          "min_rank": 39976,
+          "major_code": "523",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海对外经贸大学",
+          "min_score": 522,
+          "min_rank": 10911,
+          "major_code": "119",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

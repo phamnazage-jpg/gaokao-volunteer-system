@@ -1,0 +1,64 @@
+{
+  "major_name": "木结构建筑与材料",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "南京林业大学",
+          "min_score": null,
+          "min_rank": 56276,
+          "major_code": "31",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "内蒙古农业大学",
+          "min_score": 509,
+          "min_rank": null,
+          "major_code": "26",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "中南林业科技大学",
+          "min_score": 523,
+          "min_rank": null,
+          "major_code": "52",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中南林业科技大学",
+          "min_score": 540,
+          "min_rank": 128062,
+          "major_code": "029",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "南京林业大学",
+          "min_score": 529,
+          "min_rank": 42029,
+          "major_code": "516",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

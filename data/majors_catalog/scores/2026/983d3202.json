@@ -1,0 +1,54 @@
+{
+  "major_name": "英语(地方专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "青岛科技大学",
+          "min_score": null,
+          "min_rank": 100567,
+          "major_code": "D1",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "曲阜师范大学",
+          "min_score": null,
+          "min_rank": 93424,
+          "major_code": "V8",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州民族大学",
+          "min_score": 524,
+          "min_rank": 45097,
+          "major_code": "567",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州大学",
+          "min_score": 562,
+          "min_rank": 4677,
+          "major_code": "140",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 534,
+          "min_rank": 8590,
+          "major_code": "136",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

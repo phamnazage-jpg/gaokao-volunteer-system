@@ -1,0 +1,49 @@
+{
+  "major_name": "土木类(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京工业大学",
+          "min_score": 564,
+          "min_rank": 24198,
+          "major_code": "515",
+          "batch": "本科批"
+        },
+        {
+          "school": "华中科技大学",
+          "min_score": 614,
+          "min_rank": 7705,
+          "major_code": "530",
+          "batch": "本科批"
+        },
+        {
+          "school": "吉林大学",
+          "min_score": 591,
+          "min_rank": 13980,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "武汉理工大学",
+          "min_score": 573,
+          "min_rank": 20657,
+          "major_code": "528",
+          "batch": "本科批"
+        },
+        {
+          "school": "浙江理工大学",
+          "min_score": 509,
+          "min_rank": 54816,
+          "major_code": "525",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

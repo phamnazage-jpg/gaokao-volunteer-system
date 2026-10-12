@@ -1,0 +1,64 @@
+{
+  "major_name": "自动化(钱学森班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "西安交通大学",
+          "min_score": null,
+          "min_rank": 841,
+          "major_code": "1C",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "西安交通大学",
+          "min_score": 680,
+          "min_rank": null,
+          "major_code": "24",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "哈尔滨工程大学",
+          "min_score": 658,
+          "min_rank": 8649,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "西安交通大学",
+          "min_score": 678,
+          "min_rank": 2324,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "哈尔滨工程大学",
+          "min_score": 640,
+          "min_rank": 2796,
+          "major_code": "510",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

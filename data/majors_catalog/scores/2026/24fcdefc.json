@@ -1,0 +1,59 @@
+{
+  "major_name": "国际邮轮管理",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "上海海事大学",
+          "min_score": null,
+          "min_rank": 42288,
+          "major_code": "0F",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "辽宁对外经贸学院",
+          "min_score": null,
+          "min_rank": 310364,
+          "major_code": "0S",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "辽宁对外经贸学院",
+          "min_score": 518,
+          "min_rank": 156380,
+          "major_code": "026",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海海事大学",
+          "min_score": 621,
+          "min_rank": 32373,
+          "major_code": "013",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "辽宁对外经贸学院",
+          "min_score": 426,
+          "min_rank": null,
+          "major_code": "10S",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

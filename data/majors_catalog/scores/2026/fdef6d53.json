@@ -1,0 +1,49 @@
+{
+  "major_name": "地理信息科学(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州师范大学",
+          "min_score": 531,
+          "min_rank": 41102,
+          "major_code": "572",
+          "batch": "本科批"
+        },
+        {
+          "school": "山东科技大学",
+          "min_score": 542,
+          "min_rank": 34597,
+          "major_code": "511",
+          "batch": "本科批"
+        },
+        {
+          "school": "武汉理工大学",
+          "min_score": 591,
+          "min_rank": 14151,
+          "major_code": "531",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国地质大学(北京)",
+          "min_score": 586,
+          "min_rank": 15954,
+          "major_code": "532",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州师范大学",
+          "min_score": 541,
+          "min_rank": 7415,
+          "major_code": "137",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

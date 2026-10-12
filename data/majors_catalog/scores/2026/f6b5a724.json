@@ -1,0 +1,64 @@
+{
+  "major_name": "翻译(外交外事高级翻译)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京外国语大学",
+          "min_score": null,
+          "min_rank": 11252,
+          "major_code": "53",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京外国语大学",
+          "min_score": 635,
+          "min_rank": null,
+          "major_code": "39",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "北京外国语大学",
+          "min_score": 641,
+          "min_rank": null,
+          "major_code": "21",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京外国语大学",
+          "min_score": 658,
+          "min_rank": 8799,
+          "major_code": "041",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "北京外国语大学",
+          "min_score": 632,
+          "min_rank": null,
+          "major_code": "153",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

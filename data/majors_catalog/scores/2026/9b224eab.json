@@ -1,0 +1,54 @@
+{
+  "major_name": "旅游管理(地方专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "曲阜师范大学",
+          "min_score": null,
+          "min_rank": 134666,
+          "major_code": "U9",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "聊城大学",
+          "min_score": null,
+          "min_rank": 150000,
+          "major_code": "3X",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青岛大学",
+          "min_score": null,
+          "min_rank": 93484,
+          "major_code": "DW",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州师范大学",
+          "min_score": 473,
+          "min_rank": 83652,
+          "major_code": "579",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州师范大学",
+          "min_score": 512,
+          "min_rank": 13234,
+          "major_code": "145",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

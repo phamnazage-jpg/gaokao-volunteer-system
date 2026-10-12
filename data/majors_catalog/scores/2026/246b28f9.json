@@ -1,0 +1,64 @@
+{
+  "major_name": "艺术与科技",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "广西艺术学院",
+          "min_score": null,
+          "min_rank": 219045,
+          "major_code": "87",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "广西艺术学院",
+          "min_score": 497,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "广西艺术学院",
+          "min_score": 520,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "广西艺术学院",
+          "min_score": 556,
+          "min_rank": 107958,
+          "major_code": "034",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "广西民族大学",
+          "min_score": 453,
+          "min_rank": 102294,
+          "major_code": "505",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

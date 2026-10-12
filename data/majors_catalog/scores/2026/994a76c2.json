@@ -1,0 +1,64 @@
+{
+  "major_name": "安宁照护服务与管理",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "民政职业大学",
+          "min_score": null,
+          "min_rank": 153745,
+          "major_code": "0B",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "民政职业大学",
+          "min_score": 519,
+          "min_rank": null,
+          "major_code": "36",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "民政职业大学",
+          "min_score": 548,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "民政职业大学",
+          "min_score": 563,
+          "min_rank": 99290,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "民政职业大学",
+          "min_score": 521,
+          "min_rank": null,
+          "major_code": "10B",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

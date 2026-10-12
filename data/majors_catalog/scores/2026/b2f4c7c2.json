@@ -1,0 +1,69 @@
+{
+  "major_name": "印地语",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "塔里木大学",
+          "min_score": null,
+          "min_rank": 206769,
+          "major_code": "93",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "塔里木大学",
+          "min_score": 526,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京第二外国语学院",
+          "min_score": 603,
+          "min_rank": 51364,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京第二外国语学院",
+          "min_score": 546,
+          "min_rank": 6683,
+          "major_code": "105",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "云南民族大学",
+          "min_score": 503,
+          "min_rank": null,
+          "major_code": "124",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

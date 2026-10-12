@@ -1,0 +1,49 @@
+{
+  "major_name": "植物保护(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州大学",
+          "min_score": 554,
+          "min_rank": 28999,
+          "major_code": "5C0",
+          "batch": "本科批"
+        },
+        {
+          "school": "海南大学",
+          "min_score": 554,
+          "min_rank": 28646,
+          "major_code": "574",
+          "batch": "本科批"
+        },
+        {
+          "school": "沈阳农业大学",
+          "min_score": 462,
+          "min_rank": 93708,
+          "major_code": "536",
+          "batch": "本科批"
+        },
+        {
+          "school": "西北农林科技大学",
+          "min_score": 604,
+          "min_rank": 10129,
+          "major_code": "546",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国农业大学",
+          "min_score": 613,
+          "min_rank": 7734,
+          "major_code": "544",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

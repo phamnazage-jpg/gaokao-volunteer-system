@@ -1,0 +1,64 @@
+{
+  "major_name": "药品质量管理",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "贵阳康养职业大学",
+          "min_score": null,
+          "min_rank": 246928,
+          "major_code": "06",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "浙江药科职业大学",
+          "min_score": 518,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江药科职业大学",
+          "min_score": 527,
+          "min_rank": 144401,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "贵阳康养职业大学",
+          "min_score": 517,
+          "min_rank": 156756,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵阳康养职业大学",
+          "min_score": 448,
+          "min_rank": 106956,
+          "major_code": "513",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "major_name": "统计学(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北方民族大学",
+          "min_score": 508,
+          "min_rank": 55290,
+          "major_code": "558",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州财经大学",
+          "min_score": 535,
+          "min_rank": 38489,
+          "major_code": "593",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州大学",
+          "min_score": 579,
+          "min_rank": 18451,
+          "major_code": "5D1",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 511,
+          "min_rank": 53541,
+          "major_code": "557",
+          "batch": "本科批"
+        },
+        {
+          "school": "青岛理工大学",
+          "min_score": 563,
+          "min_rank": 24759,
+          "major_code": "560",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "major_name": "应用心理学(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京体育大学",
+          "min_score": 564,
+          "min_rank": 24332,
+          "major_code": "511",
+          "batch": "本科批"
+        },
+        {
+          "school": "应急管理大学",
+          "min_score": 470,
+          "min_rank": 85533,
+          "major_code": "524",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南交通大学",
+          "min_score": 593,
+          "min_rank": 13610,
+          "major_code": "576",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国政法大学",
+          "min_score": 572,
+          "min_rank": 21174,
+          "major_code": "509",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国人民大学",
+          "min_score": 641,
+          "min_rank": 181,
+          "major_code": "120",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

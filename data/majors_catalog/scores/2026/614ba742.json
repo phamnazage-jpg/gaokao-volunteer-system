@@ -1,0 +1,54 @@
+{
+  "major_name": "经济学(地方专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东师范大学",
+          "min_score": null,
+          "min_rank": 56446,
+          "major_code": "3B",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州财经大学",
+          "min_score": 524,
+          "min_rank": 44942,
+          "major_code": "5A4",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 519,
+          "min_rank": 48517,
+          "major_code": "566",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州大学",
+          "min_score": 558,
+          "min_rank": 5146,
+          "major_code": "147",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 536,
+          "min_rank": 8261,
+          "major_code": "135",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

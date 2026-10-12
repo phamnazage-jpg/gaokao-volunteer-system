@@ -1,0 +1,49 @@
+{
+  "major_name": "应用物理学(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "大连海事大学",
+          "min_score": 581,
+          "min_rank": 17538,
+          "major_code": "522",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 494,
+          "min_rank": 65951,
+          "major_code": "553",
+          "batch": "本科批"
+        },
+        {
+          "school": "哈尔滨工程大学",
+          "min_score": 610,
+          "min_rank": 8606,
+          "major_code": "525",
+          "batch": "本科批"
+        },
+        {
+          "school": "河海大学",
+          "min_score": 598,
+          "min_rank": 11980,
+          "major_code": "539",
+          "batch": "本科批"
+        },
+        {
+          "school": "青岛理工大学",
+          "min_score": 536,
+          "min_rank": 37933,
+          "major_code": "558",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

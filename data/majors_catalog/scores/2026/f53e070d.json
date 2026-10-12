@@ -1,0 +1,49 @@
+{
+  "major_name": "生态学(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州大学",
+          "min_score": 543,
+          "min_rank": 34476,
+          "major_code": "5D5",
+          "batch": "本科批"
+        },
+        {
+          "school": "海南大学",
+          "min_score": 567,
+          "min_rank": 23013,
+          "major_code": "559",
+          "batch": "本科批"
+        },
+        {
+          "school": "华东师范大学",
+          "min_score": 589,
+          "min_rank": 14868,
+          "major_code": "524",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京信息工程大学",
+          "min_score": 553,
+          "min_rank": 29236,
+          "major_code": "547",
+          "batch": "本科批"
+        },
+        {
+          "school": "中山大学",
+          "min_score": 628,
+          "min_rank": 4677,
+          "major_code": "529",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

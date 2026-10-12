@@ -1,0 +1,49 @@
+{
+  "major_name": "软件工程(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州财经大学",
+          "min_score": 531,
+          "min_rank": 41229,
+          "major_code": "588",
+          "batch": "本科批"
+        },
+        {
+          "school": "华北电力大学(北京)",
+          "min_score": 629,
+          "min_rank": 4452,
+          "major_code": "538",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南民族大学",
+          "min_score": 574,
+          "min_rank": 20228,
+          "major_code": "545",
+          "batch": "本科批"
+        },
+        {
+          "school": "浙江财经大学",
+          "min_score": 583,
+          "min_rank": 16743,
+          "major_code": "536",
+          "batch": "本科批"
+        },
+        {
+          "school": "中南民族大学",
+          "min_score": 568,
+          "min_rank": 22475,
+          "major_code": "543",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

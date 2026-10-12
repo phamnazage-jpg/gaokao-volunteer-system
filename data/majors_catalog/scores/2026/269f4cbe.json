@@ -1,0 +1,64 @@
+{
+  "major_name": "粉体材料科学与工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "景德镇陶瓷大学",
+          "min_score": null,
+          "min_rank": 161595,
+          "major_code": "55",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "景德镇陶瓷大学",
+          "min_score": 548,
+          "min_rank": null,
+          "major_code": "22",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "景德镇陶瓷大学",
+          "min_score": 552,
+          "min_rank": 112838,
+          "major_code": "022",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "景德镇陶瓷大学",
+          "min_score": 523,
+          "min_rank": 46024,
+          "major_code": "506",
+          "batch": "本科批"
+        },
+        {
+          "school": "辽宁科技学院",
+          "min_score": 450,
+          "min_rank": 105026,
+          "major_code": "514",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

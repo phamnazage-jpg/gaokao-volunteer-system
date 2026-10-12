@@ -1,0 +1,59 @@
+{
+  "major_name": "特殊教育(中外合作办学)(师范类)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "长春大学",
+          "min_score": null,
+          "min_rank": 226749,
+          "major_code": "64",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "长春大学",
+          "min_score": 401,
+          "min_rank": 151811,
+          "major_code": "530",
+          "batch": "本科批"
+        },
+        {
+          "school": "长春大学",
+          "min_score": 458,
+          "min_rank": 30382,
+          "major_code": "114",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "长春大学(中外合作)",
+          "min_score": 463,
+          "min_rank": null,
+          "major_code": "500",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "长春大学(中外合作)",
+          "min_score": 499,
+          "min_rank": null,
+          "major_code": "101",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

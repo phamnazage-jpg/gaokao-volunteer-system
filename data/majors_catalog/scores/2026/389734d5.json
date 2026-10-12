@@ -1,0 +1,59 @@
+{
+  "major_name": "翻译(俄语方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "黑河学院",
+          "min_score": null,
+          "min_rank": 204324,
+          "major_code": "50",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "黑河学院",
+          "min_score": 480,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "黑龙江外国语学院",
+          "min_score": 454,
+          "min_rank": null,
+          "major_code": "21",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "黑河学院",
+          "min_score": 521,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "长春工业大学",
+          "min_score": 477,
+          "min_rank": 23439,
+          "major_code": "112",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}
