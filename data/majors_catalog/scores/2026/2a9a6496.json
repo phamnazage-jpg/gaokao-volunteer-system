@@ -1,0 +1,69 @@
+{
+  "major_name": "地球物理学类(地球物理与空间信息类)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国地质大学(武汉)",
+          "min_score": null,
+          "min_rank": 30852,
+          "major_code": "66",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "中国地质大学",
+          "min_score": 605,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中国地质大学(武汉)",
+          "min_score": 635,
+          "min_rank": 21650,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "中国地质大学(武汉)",
+          "min_score": 591,
+          "min_rank": 13967,
+          "major_code": "509",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国地质大学(武汉)",
+          "min_score": 591,
+          "min_rank": null,
+          "major_code": "521",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

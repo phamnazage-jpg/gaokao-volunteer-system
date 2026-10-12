@@ -1,0 +1,69 @@
+{
+  "major_name": "包装设计",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "湖南工业大学",
+          "min_score": null,
+          "min_rank": 159376,
+          "major_code": "W2",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "湖南工业大学",
+          "min_score": 525,
+          "min_rank": null,
+          "major_code": "60",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "湖南工业大学",
+          "min_score": 568,
+          "min_rank": 93216,
+          "major_code": "029",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "湖南工业大学",
+          "min_score": 502,
+          "min_rank": 60096,
+          "major_code": "507",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "湖南工业大学",
+          "min_score": 509,
+          "min_rank": null,
+          "major_code": "5W2",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

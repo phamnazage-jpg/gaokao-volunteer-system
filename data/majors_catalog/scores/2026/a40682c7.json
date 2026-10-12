@@ -1,0 +1,69 @@
+{
+  "major_name": "航空航天类(航空)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "西北工业大学",
+          "min_score": null,
+          "min_rank": 2926,
+          "major_code": "03",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "西北工业大学",
+          "min_score": 664,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "西北工业大学",
+          "min_score": 664,
+          "min_rank": 6422,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "西北工业大学",
+          "min_score": 655,
+          "min_rank": 1202,
+          "major_code": "504",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西北工业大学",
+          "min_score": 654,
+          "min_rank": null,
+          "major_code": "503",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

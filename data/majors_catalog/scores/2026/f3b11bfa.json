@@ -1,0 +1,69 @@
+{
+  "major_name": "中药学(中药种质保护与创制方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "湖南中医药大学",
+          "min_score": null,
+          "min_rank": 131239,
+          "major_code": "25",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "湖南中医药大学",
+          "min_score": 540,
+          "min_rank": null,
+          "major_code": "43",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "湖南中医药大学",
+          "min_score": 554,
+          "min_rank": 110688,
+          "major_code": "023",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "湖南中医药大学",
+          "min_score": 521,
+          "min_rank": 46627,
+          "major_code": "526",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "湖南中医药大学",
+          "min_score": 538,
+          "min_rank": null,
+          "major_code": "525",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

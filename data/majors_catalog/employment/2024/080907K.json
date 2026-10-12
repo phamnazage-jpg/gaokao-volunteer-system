@@ -1,0 +1,64 @@
+{
+  "major_name": "智能科学与技术",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.96,
+    "avg_salary": 16000,
+    "salary_p25": 11000,
+    "salary_p50": 15000,
+    "salary_p75": 22000,
+    "salary_p90": 35000,
+    "job_match_rate": 0.8,
+    "satisfaction": 4.4,
+    "unemployment_rate": 0.02,
+    "further_study_rate": 0.35
+  },
+  "top_industries": [
+    {
+      "industry": "互联网/IT",
+      "ratio": 0.5
+    },
+    {
+      "industry": "AI/大模型",
+      "ratio": 0.22
+    },
+    {
+      "industry": "自动驾驶",
+      "ratio": 0.1
+    }
+  ],
+  "top_employers": [
+    "百度",
+    "字节跳动",
+    "腾讯",
+    "华为",
+    "商汤科技"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.3
+    },
+    {
+      "city": "深圳",
+      "ratio": 0.18
+    },
+    {
+      "city": "上海",
+      "ratio": 0.18
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "AI算法工程师",
+      "avg_salary": 22000,
+      "growth": "初级→高级→专家→首席科学家"
+    },
+    {
+      "title": "机器学习工程师",
+      "avg_salary": 20000,
+      "growth": "初级→高级→AI架构师"
+    }
+  ]
+}

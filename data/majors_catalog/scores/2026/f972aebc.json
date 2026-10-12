@@ -1,0 +1,69 @@
+{
+  "major_name": "自动化(厦门大学马来西亚分校招生专业)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "厦门大学",
+          "min_score": null,
+          "min_rank": 25193,
+          "major_code": "MP",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "厦门大学",
+          "min_score": 620,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "厦门大学(马来西亚分校招生专业)",
+          "min_score": 644,
+          "min_rank": 15669,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "厦门大学",
+          "min_score": 602,
+          "min_rank": 10604,
+          "major_code": "548",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "厦门大学(马来西亚分校)",
+          "min_score": 606,
+          "min_rank": null,
+          "major_code": "5MP",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "major_name": "植物保护(智慧植保)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "华南农业大学",
+          "min_score": null,
+          "min_rank": 49780,
+          "major_code": "R8",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "华南农业大学",
+          "min_score": 579,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "华南农业大学",
+          "min_score": 594,
+          "min_rank": 61245,
+          "major_code": "050",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "华南农业大学",
+          "min_score": 563,
+          "min_rank": 24570,
+          "major_code": "537",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "华南农业大学",
+          "min_score": 557,
+          "min_rank": null,
+          "major_code": "5R8",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

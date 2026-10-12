@@ -1,0 +1,69 @@
+{
+  "major_name": "计算机类(计算机)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "西北工业大学",
+          "min_score": null,
+          "min_rank": 3026,
+          "major_code": "18",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "西北工业大学",
+          "min_score": 664,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "西北工业大学",
+          "min_score": 664,
+          "min_rank": 6264,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "西北工业大学",
+          "min_score": 654,
+          "min_rank": 1289,
+          "major_code": "508",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西北工业大学",
+          "min_score": 655,
+          "min_rank": null,
+          "major_code": "518",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

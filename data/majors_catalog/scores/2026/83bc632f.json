@@ -1,0 +1,69 @@
+{
+  "major_name": "工科试验班(AI先进技术拔尖班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "华南理工大学",
+          "min_score": null,
+          "min_rank": 2640,
+          "major_code": "02",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "华南理工大学",
+          "min_score": 663,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "华南理工大学",
+          "min_score": 667,
+          "min_rank": 5231,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "华南理工大学",
+          "min_score": 659,
+          "min_rank": 910,
+          "major_code": "508",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "华南理工大学",
+          "min_score": 659,
+          "min_rank": null,
+          "major_code": "502",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

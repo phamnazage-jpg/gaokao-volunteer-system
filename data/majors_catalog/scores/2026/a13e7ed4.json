@@ -1,0 +1,69 @@
+{
+  "major_name": "电子商务(商务智能方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "江西农业大学",
+          "min_score": null,
+          "min_rank": 187755,
+          "major_code": "G1",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "江西农业大学",
+          "min_score": 529,
+          "min_rank": null,
+          "major_code": "37",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "江西农业大学",
+          "min_score": 538,
+          "min_rank": 130435,
+          "major_code": "029",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "江西农业大学",
+          "min_score": 491,
+          "min_rank": 68283,
+          "major_code": "518",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "江西农业大学",
+          "min_score": 499,
+          "min_rank": null,
+          "major_code": "5G1",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

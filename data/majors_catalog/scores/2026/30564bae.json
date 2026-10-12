@@ -1,0 +1,69 @@
+{
+  "major_name": "临床医学(广州)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中山大学",
+          "min_score": null,
+          "min_rank": 8380,
+          "major_code": "1H",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "中山大学",
+          "min_score": 652,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中山大学",
+          "min_score": 662,
+          "min_rank": 7051,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "中山大学",
+          "min_score": 637,
+          "min_rank": 3178,
+          "major_code": "519",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中山大学",
+          "min_score": 649,
+          "min_rank": null,
+          "major_code": "51H",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

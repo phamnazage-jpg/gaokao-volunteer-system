@@ -1,0 +1,69 @@
+{
+  "major_name": "材料物理(半导体芯片制造方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "武汉工程大学",
+          "min_score": null,
+          "min_rank": 50896,
+          "major_code": "0X",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "武汉工程大学",
+          "min_score": 590,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "武汉工程大学",
+          "min_score": 604,
+          "min_rank": 49814,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "武汉工程大学",
+          "min_score": 568,
+          "min_rank": 22683,
+          "major_code": "538",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "武汉工程大学",
+          "min_score": 573,
+          "min_rank": null,
+          "major_code": "50X",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

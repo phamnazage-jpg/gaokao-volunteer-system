@@ -1,0 +1,69 @@
+{
+  "major_name": "电子科学与技术(演艺工程与舞台技术)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "浙江传媒学院",
+          "min_score": null,
+          "min_rank": 101606,
+          "major_code": "46",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "浙江传媒学院",
+          "min_score": 567,
+          "min_rank": null,
+          "major_code": "21",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江传媒学院",
+          "min_score": 571,
+          "min_rank": 89007,
+          "major_code": "036",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "浙江传媒学院",
+          "min_score": 531,
+          "min_rank": 40780,
+          "major_code": "518",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "浙江传媒学院",
+          "min_score": 570,
+          "min_rank": null,
+          "major_code": "546",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

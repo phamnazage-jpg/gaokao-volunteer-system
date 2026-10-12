@@ -1,0 +1,69 @@
+{
+  "major_name": "化工与制药类(化学工程类)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "浙江工业大学",
+          "min_score": null,
+          "min_rank": 33112,
+          "major_code": "07",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "浙江工业大学",
+          "min_score": 605,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江工业大学",
+          "min_score": 619,
+          "min_rank": 34601,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "浙江工业大学",
+          "min_score": 586,
+          "min_rank": 15805,
+          "major_code": "506",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "浙江工业大学",
+          "min_score": 590,
+          "min_rank": null,
+          "major_code": "507",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

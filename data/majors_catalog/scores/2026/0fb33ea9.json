@@ -1,0 +1,69 @@
+{
+  "major_name": "软件工程(NIIT)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "海南大学",
+          "min_score": null,
+          "min_rank": 32153,
+          "major_code": "17",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "海南大学",
+          "min_score": 610,
+          "min_rank": null,
+          "major_code": "36",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "海南大学",
+          "min_score": 624,
+          "min_rank": 30268,
+          "major_code": "038",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "海南大学",
+          "min_score": 593,
+          "min_rank": 13301,
+          "major_code": "527",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "海南大学",
+          "min_score": 599,
+          "min_rank": null,
+          "major_code": "517",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

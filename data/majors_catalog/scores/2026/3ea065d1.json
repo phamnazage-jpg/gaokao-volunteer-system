@@ -1,0 +1,69 @@
+{
+  "major_name": "自动化类(自动化与电气类)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中南大学",
+          "min_score": null,
+          "min_rank": 7059,
+          "major_code": "B4",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "中南大学",
+          "min_score": 649,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中南大学",
+          "min_score": 661,
+          "min_rank": 7329,
+          "major_code": "021",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "中南大学",
+          "min_score": 640,
+          "min_rank": 2710,
+          "major_code": "516",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中南大学",
+          "min_score": 643,
+          "min_rank": null,
+          "major_code": "5B4",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

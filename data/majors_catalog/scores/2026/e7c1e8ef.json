@@ -1,0 +1,59 @@
+{
+  "major_name": "业财融合管理",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "重庆工业职业技术大学",
+          "min_score": null,
+          "min_rank": 191394,
+          "major_code": "11",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "重庆工业职业技术大学",
+          "min_score": 483,
+          "min_rank": 21637,
+          "major_code": "101",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "湖南汽车工程职业大学",
+          "min_score": 473,
+          "min_rank": null,
+          "major_code": "50P",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆工业职业技术大学",
+          "min_score": 483,
+          "min_rank": null,
+          "major_code": "551",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆工业职业技术大学",
+          "min_score": 496,
+          "min_rank": null,
+          "major_code": "139",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

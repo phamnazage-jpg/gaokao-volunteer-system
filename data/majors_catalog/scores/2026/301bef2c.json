@@ -1,0 +1,64 @@
+{
+  "major_name": "保密技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "齐鲁工业大学",
+          "min_score": null,
+          "min_rank": 67027,
+          "major_code": "15",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "塔里木大学",
+          "min_score": null,
+          "min_rank": 217502,
+          "major_code": "87",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "贵州大学",
+          "min_score": 608,
+          "min_rank": null,
+          "major_code": "33",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州大学",
+          "min_score": 592,
+          "min_rank": 13771,
+          "major_code": "559",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "贵州大学",
+          "min_score": 602,
+          "min_rank": null,
+          "major_code": "5S5",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

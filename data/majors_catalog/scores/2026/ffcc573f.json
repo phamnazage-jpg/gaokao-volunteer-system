@@ -1,0 +1,64 @@
+{
+  "major_name": "电气工程及其自动化(国际班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "南宁理工学院",
+          "min_score": null,
+          "min_rank": 326806,
+          "major_code": "X6",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "广东工业大学",
+          "min_score": 602,
+          "min_rank": null,
+          "major_code": "18",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "南宁理工学院",
+          "min_score": 447,
+          "min_rank": null,
+          "major_code": "26",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "广东工业大学",
+          "min_score": 626,
+          "min_rank": 28704,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "广东工业大学",
+          "min_score": 595,
+          "min_rank": null,
+          "major_code": "5G3",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

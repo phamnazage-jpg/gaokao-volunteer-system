@@ -1,0 +1,64 @@
+{
+  "major_name": "土地资源管理(智慧国土与空间规划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "广东财经大学",
+          "min_score": null,
+          "min_rank": 77774,
+          "major_code": "83",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "广东财经大学",
+          "min_score": 543,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "广东财经大学",
+          "min_score": 539,
+          "min_rank": 36515,
+          "major_code": "504",
+          "batch": "本科批"
+        },
+        {
+          "school": "广东财经大学",
+          "min_score": 531,
+          "min_rank": 9160,
+          "major_code": "104",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "广东财经大学",
+          "min_score": 534,
+          "min_rank": null,
+          "major_code": "583",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

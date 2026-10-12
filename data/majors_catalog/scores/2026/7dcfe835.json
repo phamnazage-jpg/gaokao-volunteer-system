@@ -1,0 +1,69 @@
+{
+  "major_name": "理科试验班(弘毅双学位试验班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "武汉大学",
+          "min_score": null,
+          "min_rank": 1706,
+          "major_code": "A1",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "武汉大学",
+          "min_score": 670,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "武汉大学",
+          "min_score": 673,
+          "min_rank": 3541,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "武汉大学",
+          "min_score": 664,
+          "min_rank": 690,
+          "major_code": "527",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "武汉大学",
+          "min_score": 667,
+          "min_rank": null,
+          "major_code": "5A1",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

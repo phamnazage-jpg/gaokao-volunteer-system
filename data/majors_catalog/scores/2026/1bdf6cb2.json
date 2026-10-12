@@ -1,0 +1,69 @@
+{
+  "major_name": "工科试验班(智能科学与创新)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "浙江大学",
+          "min_score": null,
+          "min_rank": 501,
+          "major_code": "QJ",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "浙江大学",
+          "min_score": 685,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江大学",
+          "min_score": 689,
+          "min_rank": 649,
+          "major_code": "022",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "浙江大学",
+          "min_score": 680,
+          "min_rank": 172,
+          "major_code": "522",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "浙江大学",
+          "min_score": 679,
+          "min_rank": null,
+          "major_code": "504",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

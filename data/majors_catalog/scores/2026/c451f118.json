@@ -1,0 +1,69 @@
+{
+  "major_name": "食品科学与工程(智慧储运)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "河南工业大学",
+          "min_score": null,
+          "min_rank": 84050,
+          "major_code": "70",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河南工业大学",
+          "min_score": 573,
+          "min_rank": null,
+          "major_code": "46",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "河南工业大学",
+          "min_score": 576,
+          "min_rank": 82957,
+          "major_code": "040",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "河南工业大学",
+          "min_score": 556,
+          "min_rank": 28090,
+          "major_code": "529",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "河南工业大学",
+          "min_score": 557,
+          "min_rank": null,
+          "major_code": "570",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

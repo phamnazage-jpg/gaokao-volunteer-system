@@ -1,0 +1,69 @@
+{
+  "major_name": "软件工程(VR与AI技术)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "江西财经大学",
+          "min_score": null,
+          "min_rank": 80299,
+          "major_code": "80",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "江西财经大学",
+          "min_score": 579,
+          "min_rank": null,
+          "major_code": "33",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "江西财经大学",
+          "min_score": 587,
+          "min_rank": 68826,
+          "major_code": "042",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "江西财经大学",
+          "min_score": 558,
+          "min_rank": 27187,
+          "major_code": "517",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "江西财经大学",
+          "min_score": 556,
+          "min_rank": null,
+          "major_code": "580",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

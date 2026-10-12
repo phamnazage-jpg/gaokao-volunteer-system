@@ -1,0 +1,69 @@
+{
+  "major_name": "药学(生物与医药方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "华侨大学",
+          "min_score": null,
+          "min_rank": 70744,
+          "major_code": "50",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "华侨大学",
+          "min_score": 567,
+          "min_rank": null,
+          "major_code": "59",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "华侨大学",
+          "min_score": 584,
+          "min_rank": 73451,
+          "major_code": "045",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "华侨大学",
+          "min_score": 550,
+          "min_rank": 30573,
+          "major_code": "530",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "华侨大学",
+          "min_score": 535,
+          "min_rank": null,
+          "major_code": "550",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

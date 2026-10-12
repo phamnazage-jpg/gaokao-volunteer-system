@@ -1,0 +1,69 @@
+{
+  "major_name": "工程管理(工管与英语双学士学位)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "江西师范大学",
+          "min_score": null,
+          "min_rank": 223131,
+          "major_code": "CP",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "江西师范大学",
+          "min_score": 538,
+          "min_rank": null,
+          "major_code": "60",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "江西师范大学",
+          "min_score": 565,
+          "min_rank": 96197,
+          "major_code": "048",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "江西师范大学",
+          "min_score": 510,
+          "min_rank": 54220,
+          "major_code": "516",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "江西师范大学",
+          "min_score": 503,
+          "min_rank": null,
+          "major_code": "5CP",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

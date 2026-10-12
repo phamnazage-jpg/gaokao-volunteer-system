@@ -1,0 +1,69 @@
+{
+  "major_name": "工科试验班(智慧能源与先进材料)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "重庆大学",
+          "min_score": null,
+          "min_rank": 12198,
+          "major_code": "D3",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "重庆大学",
+          "min_score": 642,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "重庆大学",
+          "min_score": 657,
+          "min_rank": 9234,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "重庆大学",
+          "min_score": 634,
+          "min_rank": 3614,
+          "major_code": "519",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "重庆大学",
+          "min_score": 619,
+          "min_rank": null,
+          "major_code": "5D3",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

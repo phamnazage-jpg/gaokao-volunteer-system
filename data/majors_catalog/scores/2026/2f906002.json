@@ -1,0 +1,69 @@
+{
+  "major_name": "农业水利工程(产教融合卓越班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 5,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "河海大学",
+          "min_score": null,
+          "min_rank": 28205,
+          "major_code": "K2",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河海大学",
+          "min_score": 614,
+          "min_rank": null,
+          "major_code": "46",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "河海大学",
+          "min_score": 642,
+          "min_rank": 16994,
+          "major_code": "020",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "河海大学",
+          "min_score": 601,
+          "min_rank": 11048,
+          "major_code": "521",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "河海大学",
+          "min_score": 601,
+          "min_rank": null,
+          "major_code": "5K2",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "major_name": "投资学(投资学与数据双学位)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 5,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "西南财经大学",
+          "min_score": null,
+          "min_rank": 15354,
+          "major_code": "24",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "西南财经大学",
+          "min_score": 622,
+          "min_rank": null,
+          "major_code": "26",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "西南财经大学",
+          "min_score": 652,
+          "min_rank": 11500,
+          "major_code": "024",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西南财经大学",
+          "min_score": 613,
+          "min_rank": null,
+          "major_code": "535",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南财经大学",
+          "min_score": 614,
+          "min_rank": null,
+          "major_code": "132",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}
