@@ -1,0 +1,52 @@
+{
+  "major_name": "英语(含师范、翻译、商务方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "长江大学",
+          "min_score": null,
+          "min_rank": 91680,
+          "major_code": "61",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "长江大学",
+          "min_score": 550,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "长江大学",
+          "min_score": 574,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "长江大学",
+          "min_score": 537,
+          "min_rank": null,
+          "major_code": "161",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

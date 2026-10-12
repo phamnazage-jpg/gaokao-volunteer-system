@@ -1,0 +1,52 @@
+{
+  "major_name": "智能运输工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "华北理工大学",
+          "min_score": null,
+          "min_rank": 108652,
+          "major_code": "72",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "华北理工大学",
+          "min_score": 559,
+          "min_rank": null,
+          "major_code": "54",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "内蒙古农业大学",
+          "min_score": 544,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "长春工程学院",
+          "min_score": 467,
+          "min_rank": 89075,
+          "major_code": "531",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

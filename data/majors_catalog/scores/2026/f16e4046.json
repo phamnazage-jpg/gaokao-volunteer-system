@@ -1,0 +1,42 @@
+{
+  "major_name": "机械电子工程(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "大连交通大学",
+          "min_score": 564,
+          "min_rank": 24233,
+          "major_code": "538",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 520,
+          "min_rank": 47485,
+          "major_code": "552",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海海事大学",
+          "min_score": 563,
+          "min_rank": 24869,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "天津理工大学",
+          "min_score": 592,
+          "min_rank": 13858,
+          "major_code": "548",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

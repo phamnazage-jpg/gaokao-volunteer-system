@@ -1,0 +1,42 @@
+{
+  "major_name": "公共事业管理(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京体育大学",
+          "min_score": 547,
+          "min_rank": 32163,
+          "major_code": "506",
+          "batch": "本科批"
+        },
+        {
+          "school": "北京体育大学",
+          "min_score": 570,
+          "min_rank": 3784,
+          "major_code": "108",
+          "batch": "本科批"
+        },
+        {
+          "school": "华东理工大学",
+          "min_score": 581,
+          "min_rank": 2825,
+          "major_code": "104",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国民用航空飞行学院",
+          "min_score": 507,
+          "min_rank": 14489,
+          "major_code": "107",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

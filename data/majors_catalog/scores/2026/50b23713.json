@@ -1,0 +1,57 @@
+{
+  "major_name": "运动康复(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "锦州医科大学",
+          "min_score": null,
+          "min_rank": 289564,
+          "major_code": "41",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "锦州医科大学",
+          "min_score": 473,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "锦州医科大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "锦州医科大学",
+          "min_score": 402,
+          "min_rank": 151161,
+          "major_code": "524",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

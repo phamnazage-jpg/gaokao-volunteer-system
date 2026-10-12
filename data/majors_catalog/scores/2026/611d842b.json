@@ -1,0 +1,42 @@
+{
+  "major_name": "学前教育(师范类)(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州师范大学",
+          "min_score": 505,
+          "min_rank": 57889,
+          "major_code": "564",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州师范学院",
+          "min_score": 473,
+          "min_rank": 82938,
+          "major_code": "537",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州师范大学",
+          "min_score": 529,
+          "min_rank": 9432,
+          "major_code": "135",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州师范学院",
+          "min_score": 505,
+          "min_rank": 14958,
+          "major_code": "120",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

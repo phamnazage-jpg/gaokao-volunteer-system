@@ -1,0 +1,42 @@
+{
+  "major_name": "水文与水资源工程(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州大学",
+          "min_score": 572,
+          "min_rank": 20807,
+          "major_code": "5A9",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京信息工程大学",
+          "min_score": 577,
+          "min_rank": 19249,
+          "major_code": "548",
+          "batch": "本科批"
+        },
+        {
+          "school": "山东科技大学",
+          "min_score": 521,
+          "min_rank": 46633,
+          "major_code": "503",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国矿业大学",
+          "min_score": 586,
+          "min_rank": 15956,
+          "major_code": "533",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

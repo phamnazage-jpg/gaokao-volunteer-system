@@ -1,0 +1,47 @@
+{
+  "major_name": "旅游管理(国际通识教育课程)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "贵州师范大学",
+          "min_score": 486,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "贵州师范大学",
+          "min_score": 519,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州师范大学",
+          "min_score": 424,
+          "min_rank": 130290,
+          "major_code": "525",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州师范大学",
+          "min_score": 462,
+          "min_rank": 28689,
+          "major_code": "120",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

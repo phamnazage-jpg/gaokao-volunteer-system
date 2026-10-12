@@ -1,0 +1,57 @@
+{
+  "major_name": "材料科学与工程(兴海领军班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "哈尔滨工程大学",
+          "min_score": null,
+          "min_rank": 12488,
+          "major_code": "38",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "哈尔滨工程大学",
+          "min_score": 639,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "哈尔滨工程大学",
+          "min_score": 651,
+          "min_rank": 11817,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "哈尔滨工程大学",
+          "min_score": 632,
+          "min_rank": 3980,
+          "major_code": "504",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

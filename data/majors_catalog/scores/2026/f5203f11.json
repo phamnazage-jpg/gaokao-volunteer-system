@@ -1,0 +1,42 @@
+{
+  "major_name": "生物医学工程(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "东华大学",
+          "min_score": 599,
+          "min_rank": 11453,
+          "major_code": "522",
+          "batch": "本科批"
+        },
+        {
+          "school": "福州大学",
+          "min_score": 601,
+          "min_rank": 11122,
+          "major_code": "553",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京邮电大学",
+          "min_score": 586,
+          "min_rank": 15767,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "沈阳药科大学",
+          "min_score": 516,
+          "min_rank": 50174,
+          "major_code": "529",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

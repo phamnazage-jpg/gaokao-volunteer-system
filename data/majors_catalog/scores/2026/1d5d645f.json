@@ -1,0 +1,47 @@
+{
+  "major_name": "乳品工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "内蒙古农业大学",
+          "min_score": 533,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "黑龙江东方学院",
+          "min_score": 445,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "黑龙江东方学院",
+          "min_score": 394,
+          "min_rank": 157714,
+          "major_code": "524",
+          "batch": "本科批"
+        },
+        {
+          "school": "内蒙古农业大学",
+          "min_score": 475,
+          "min_rank": 81428,
+          "major_code": "511",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

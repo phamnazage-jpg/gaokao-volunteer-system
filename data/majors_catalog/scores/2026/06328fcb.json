@@ -1,0 +1,57 @@
+{
+  "major_name": "德语(语言数据应用)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "青岛大学",
+          "min_score": null,
+          "min_rank": 86433,
+          "major_code": "Q8",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "青岛大学",
+          "min_score": 582,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "青岛大学",
+          "min_score": 588,
+          "min_rank": 68636,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "青岛大学",
+          "min_score": 550,
+          "min_rank": null,
+          "major_code": "115",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

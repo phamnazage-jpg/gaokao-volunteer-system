@@ -1,0 +1,57 @@
+{
+  "major_name": "中药制药(智能制药方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "江西中医药大学",
+          "min_score": null,
+          "min_rank": 187294,
+          "major_code": "0X",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "江西中医药大学",
+          "min_score": 544,
+          "min_rank": null,
+          "major_code": "21",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "江西中医药大学",
+          "min_score": 563,
+          "min_rank": 98411,
+          "major_code": "020",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "江西中医药大学",
+          "min_score": 506,
+          "min_rank": 56664,
+          "major_code": "509",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

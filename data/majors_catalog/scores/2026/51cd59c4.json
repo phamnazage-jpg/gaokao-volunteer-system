@@ -1,0 +1,47 @@
+{
+  "major_name": "建筑环境与能源应用工程(地方专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东科技大学",
+          "min_score": null,
+          "min_rank": 142326,
+          "major_code": "TT",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "青岛理工大学",
+          "min_score": null,
+          "min_rank": 169012,
+          "major_code": "YW",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东建筑大学",
+          "min_score": null,
+          "min_rank": 198660,
+          "major_code": "D3",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州大学",
+          "min_score": 526,
+          "min_rank": 43739,
+          "major_code": "5F5",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

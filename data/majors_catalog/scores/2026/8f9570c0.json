@@ -1,0 +1,57 @@
+{
+  "major_name": "希腊语(国贸双学士学位)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "广东外语外贸大学",
+          "min_score": null,
+          "min_rank": 48829,
+          "major_code": "83",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "广东外语外贸大学",
+          "min_score": 628,
+          "min_rank": 27269,
+          "major_code": "025",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "广东外语外贸大学",
+          "min_score": 555,
+          "min_rank": 28506,
+          "major_code": "511",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "广东外语外贸大学",
+          "min_score": 577,
+          "min_rank": null,
+          "major_code": "183",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

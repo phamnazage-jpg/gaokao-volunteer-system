@@ -1,0 +1,42 @@
+{
+  "major_name": "机械类(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "东北大学",
+          "min_score": 631,
+          "min_rank": 4129,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "华中农业大学",
+          "min_score": 604,
+          "min_rank": 10184,
+          "major_code": "537",
+          "batch": "本科批"
+        },
+        {
+          "school": "南京农业大学",
+          "min_score": 602,
+          "min_rank": 10617,
+          "major_code": "531",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国农业大学",
+          "min_score": 633,
+          "min_rank": 3796,
+          "major_code": "541",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

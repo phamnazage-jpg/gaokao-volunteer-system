@@ -1,0 +1,42 @@
+{
+  "major_name": "矿物加工工程(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州大学",
+          "min_score": 538,
+          "min_rank": 36790,
+          "major_code": "5A2",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国矿业大学",
+          "min_score": 581,
+          "min_rank": 17427,
+          "major_code": "536",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国矿业大学(北京)",
+          "min_score": 583,
+          "min_rank": 16833,
+          "major_code": "524",
+          "batch": "本科批"
+        },
+        {
+          "school": "中南大学",
+          "min_score": 609,
+          "min_rank": 8729,
+          "major_code": "541",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

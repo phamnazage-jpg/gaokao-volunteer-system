@@ -1,0 +1,57 @@
+{
+  "major_name": "广告学(厦门大学马来西亚分校招生专业)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "厦门大学",
+          "min_score": null,
+          "min_rank": 39187,
+          "major_code": "ME",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "厦门大学",
+          "min_score": 602,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "厦门大学(马来西亚分校招生专业)",
+          "min_score": 644,
+          "min_rank": 15977,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "厦门大学(马来西亚分校)",
+          "min_score": 599,
+          "min_rank": null,
+          "major_code": "1ME",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

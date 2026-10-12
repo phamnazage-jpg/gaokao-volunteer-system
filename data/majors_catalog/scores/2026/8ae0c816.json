@@ -1,0 +1,57 @@
+{
+  "major_name": "工商管理(数智管理与商业分析方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "华侨大学",
+          "min_score": 589,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "华侨大学",
+          "min_score": 599,
+          "min_rank": 55673,
+          "major_code": "047",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "华侨大学",
+          "min_score": 564,
+          "min_rank": 4440,
+          "major_code": "107",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "华侨大学",
+          "min_score": 559,
+          "min_rank": null,
+          "major_code": "152",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

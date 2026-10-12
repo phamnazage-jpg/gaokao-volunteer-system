@@ -1,0 +1,42 @@
+{
+  "major_name": "数据科学与大数据技术(民族班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "安顺学院",
+          "min_score": 456,
+          "min_rank": 98679,
+          "major_code": "536",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 523,
+          "min_rank": 46005,
+          "major_code": "5A7",
+          "batch": "本科批"
+        },
+        {
+          "school": "西北师范大学",
+          "min_score": 530,
+          "min_rank": 41600,
+          "major_code": "513",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南大学",
+          "min_score": 609,
+          "min_rank": 8826,
+          "major_code": "572",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "major_name": "劳动与社会保障(社保与金融学双学位)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "西南财经大学",
+          "min_score": null,
+          "min_rank": 18801,
+          "major_code": "36",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "西南财经大学",
+          "min_score": 623,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "西南财经大学",
+          "min_score": 646,
+          "min_rank": 14401,
+          "major_code": "031",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西南财经大学",
+          "min_score": 605,
+          "min_rank": null,
+          "major_code": "136",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

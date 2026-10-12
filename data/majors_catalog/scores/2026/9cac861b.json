@@ -1,0 +1,57 @@
+{
+  "major_name": "具身智能(大湾区班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": null,
+          "min_rank": 535,
+          "major_code": "06",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": 684,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": 681,
+          "min_rank": 1822,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "哈尔滨工业大学",
+          "min_score": 677,
+          "min_rank": 228,
+          "major_code": "517",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

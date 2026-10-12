@@ -1,0 +1,57 @@
+{
+  "major_name": "应用心理学(师范兼非师范类)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "济南大学",
+          "min_score": null,
+          "min_rank": 115543,
+          "major_code": "1Q",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "济南大学",
+          "min_score": 543,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "济南大学",
+          "min_score": 596,
+          "min_rank": 58946,
+          "major_code": "021",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "济南大学",
+          "min_score": 549,
+          "min_rank": null,
+          "major_code": "11Q",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

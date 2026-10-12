@@ -1,0 +1,52 @@
+{
+  "major_name": "翻译(中澳3+2学分互认联合培养项目)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "广西民族大学",
+          "min_score": null,
+          "min_rank": 237994,
+          "major_code": "86",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "广西民族大学",
+          "min_score": 470,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "广西民族大学",
+          "min_score": 506,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "广西民族大学",
+          "min_score": 488,
+          "min_rank": null,
+          "major_code": "186",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

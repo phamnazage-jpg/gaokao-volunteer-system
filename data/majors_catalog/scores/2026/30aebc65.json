@@ -1,0 +1,57 @@
+{
+  "major_name": "社会科学试验班(经济学拔尖班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "浙江大学",
+          "min_score": null,
+          "min_rank": 1501,
+          "major_code": "2D",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "浙江大学",
+          "min_score": 655,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江大学",
+          "min_score": 682,
+          "min_rank": 1638,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "浙江大学",
+          "min_score": 656,
+          "min_rank": null,
+          "major_code": "12D",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

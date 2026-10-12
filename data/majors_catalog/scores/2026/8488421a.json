@@ -1,0 +1,57 @@
+{
+  "major_name": "空间信息与数字技术(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "河南工业大学",
+          "min_score": null,
+          "min_rank": 185358,
+          "major_code": "89",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河南工业大学",
+          "min_score": 542,
+          "min_rank": null,
+          "major_code": "60",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "河南工业大学",
+          "min_score": 544,
+          "min_rank": 123216,
+          "major_code": "051",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "河南工业大学",
+          "min_score": 477,
+          "min_rank": 79475,
+          "major_code": "539",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

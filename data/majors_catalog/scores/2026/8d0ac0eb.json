@@ -1,0 +1,57 @@
+{
+  "major_name": "中国少数民族语言文学(零基础III)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "西北民族大学",
+          "min_score": null,
+          "min_rank": 172964,
+          "major_code": "PS",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "西北民族大学",
+          "min_score": 541,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "西北民族大学",
+          "min_score": 576,
+          "min_rank": 83080,
+          "major_code": "022",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西北民族大学",
+          "min_score": 514,
+          "min_rank": null,
+          "major_code": "1PS",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

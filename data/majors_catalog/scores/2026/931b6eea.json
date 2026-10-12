@@ -1,0 +1,47 @@
+{
+  "major_name": "行政管理(地方专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "青岛大学",
+          "min_score": null,
+          "min_rank": 73204,
+          "major_code": "DU",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州财经大学",
+          "min_score": 504,
+          "min_rank": 58230,
+          "major_code": "5A0",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州财经大学",
+          "min_score": 525,
+          "min_rank": 10298,
+          "major_code": "143",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州大学",
+          "min_score": 552,
+          "min_rank": 5853,
+          "major_code": "146",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "major_name": "旅游管理(民族班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "安顺学院",
+          "min_score": 448,
+          "min_rank": 106962,
+          "major_code": "531",
+          "batch": "本科批"
+        },
+        {
+          "school": "安顺学院",
+          "min_score": 478,
+          "min_rank": 23057,
+          "major_code": "116",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州师范学院",
+          "min_score": 483,
+          "min_rank": 21742,
+          "major_code": "125",
+          "batch": "本科批"
+        },
+        {
+          "school": "凯里学院",
+          "min_score": 477,
+          "min_rank": 23607,
+          "major_code": "115",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

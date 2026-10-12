@@ -1,0 +1,42 @@
+{
+  "major_name": "财务管理(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州财经大学",
+          "min_score": 536,
+          "min_rank": 38155,
+          "major_code": "554",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国劳动关系学院",
+          "min_score": 531,
+          "min_rank": 41004,
+          "major_code": "513",
+          "batch": "本科批"
+        },
+        {
+          "school": "北京信息科技大学",
+          "min_score": 541,
+          "min_rank": 7495,
+          "major_code": "104",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国劳动关系学院",
+          "min_score": 533,
+          "min_rank": 8705,
+          "major_code": "116",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

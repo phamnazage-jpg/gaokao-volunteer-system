@@ -1,0 +1,64 @@
+{
+  "major_name": "土木工程",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.93,
+    "avg_salary": 9000,
+    "salary_p25": 6000,
+    "salary_p50": 8000,
+    "salary_p75": 12000,
+    "salary_p90": 17000,
+    "job_match_rate": 0.8,
+    "satisfaction": 3.5,
+    "unemployment_rate": 0.035,
+    "further_study_rate": 0.22
+  },
+  "top_industries": [
+    {
+      "industry": "建筑",
+      "ratio": 0.48
+    },
+    {
+      "industry": "房地产",
+      "ratio": 0.18
+    },
+    {
+      "industry": "市政工程",
+      "ratio": 0.12
+    }
+  ],
+  "top_employers": [
+    "中建集团",
+    "中铁集团",
+    "万科",
+    "保利",
+    "同济设计院"
+  ],
+  "top_cities": [
+    {
+      "city": "上海",
+      "ratio": 0.15
+    },
+    {
+      "city": "北京",
+      "ratio": 0.12
+    },
+    {
+      "city": "深圳",
+      "ratio": 0.1
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "结构工程师",
+      "avg_salary": 10000,
+      "growth": "助理→工程师→高级→总工"
+    },
+    {
+      "title": "项目经理",
+      "avg_salary": 13000,
+      "growth": "施工员→技术负责→项目经理"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "major_name": "市场营销(数字营销方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "新余学院",
+          "min_score": null,
+          "min_rank": 173606,
+          "major_code": "3L",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "新余学院",
+          "min_score": 541,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "黑龙江外国语学院",
+          "min_score": 398,
+          "min_rank": 153970,
+          "major_code": "502",
+          "batch": "本科批"
+        },
+        {
+          "school": "新余学院",
+          "min_score": 493,
+          "min_rank": 18465,
+          "major_code": "104",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

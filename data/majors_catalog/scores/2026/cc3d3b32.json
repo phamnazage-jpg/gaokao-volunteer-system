@@ -1,0 +1,57 @@
+{
+  "major_name": "理科试验班(绿色化学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京化工大学",
+          "min_score": null,
+          "min_rank": 23451,
+          "major_code": "38",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京化工大学",
+          "min_score": 623,
+          "min_rank": null,
+          "major_code": "15",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京化工大学",
+          "min_score": 639,
+          "min_rank": 18673,
+          "major_code": "016",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京化工大学",
+          "min_score": 607,
+          "min_rank": 9211,
+          "major_code": "511",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

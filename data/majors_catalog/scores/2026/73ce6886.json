@@ -1,0 +1,57 @@
+{
+  "major_name": "计算机科学与技术(脑机智能方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "兰州大学",
+          "min_score": null,
+          "min_rank": 12715,
+          "major_code": "59",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "兰州大学",
+          "min_score": 642,
+          "min_rank": null,
+          "major_code": "49",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "兰州大学",
+          "min_score": 653,
+          "min_rank": 10730,
+          "major_code": "031",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "兰州大学",
+          "min_score": 634,
+          "min_rank": 3671,
+          "major_code": "515",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

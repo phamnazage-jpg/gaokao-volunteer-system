@@ -1,0 +1,57 @@
+{
+  "major_name": "生物科学(未来尖班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "东北林业大学",
+          "min_score": null,
+          "min_rank": 32946,
+          "major_code": "52",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "东北林业大学",
+          "min_score": 610,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "东北林业大学",
+          "min_score": 624,
+          "min_rank": 29861,
+          "major_code": "020",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "东北林业大学",
+          "min_score": 598,
+          "min_rank": 11816,
+          "major_code": "527",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

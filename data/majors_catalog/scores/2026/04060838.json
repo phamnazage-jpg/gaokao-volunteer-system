@@ -1,0 +1,47 @@
+{
+  "major_name": "会展",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京石油化工学院",
+          "min_score": null,
+          "min_rank": 122132,
+          "major_code": "16",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "福建商学院",
+          "min_score": 474,
+          "min_rank": 82528,
+          "major_code": "513",
+          "batch": "本科批"
+        },
+        {
+          "school": "北京石油化工学院",
+          "min_score": 494,
+          "min_rank": 18230,
+          "major_code": "105",
+          "batch": "本科批"
+        },
+        {
+          "school": "福建商学院",
+          "min_score": 488,
+          "min_rank": 20064,
+          "major_code": "110",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

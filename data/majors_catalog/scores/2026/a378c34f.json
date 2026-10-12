@@ -1,0 +1,57 @@
+{
+  "major_name": "计算机科学与技术(拔尖创新人才实验班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "湖北工业大学",
+          "min_score": null,
+          "min_rank": 37323,
+          "major_code": "42",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "湖北工业大学",
+          "min_score": 604,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "湖北工业大学",
+          "min_score": 611,
+          "min_rank": 41991,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "湖北工业大学",
+          "min_score": 581,
+          "min_rank": 17549,
+          "major_code": "523",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

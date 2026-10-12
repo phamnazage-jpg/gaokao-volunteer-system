@@ -1,0 +1,47 @@
+{
+  "major_name": "计算机科学与技术(地方专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东师范大学",
+          "min_score": null,
+          "min_rank": 51080,
+          "major_code": "5V",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州财经大学",
+          "min_score": 543,
+          "min_rank": 34265,
+          "major_code": "5A9",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州大学",
+          "min_score": 605,
+          "min_rank": 9847,
+          "major_code": "5F9",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 546,
+          "min_rank": 32901,
+          "major_code": "577",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

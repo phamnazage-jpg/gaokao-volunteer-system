@@ -1,0 +1,42 @@
+{
+  "major_name": "大数据管理与应用(民族班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "大连理工大学",
+          "min_score": 633,
+          "min_rank": 3715,
+          "major_code": "512",
+          "batch": "本科批"
+        },
+        {
+          "school": "哈尔滨工程大学",
+          "min_score": 614,
+          "min_rank": 7558,
+          "major_code": "528",
+          "batch": "本科批"
+        },
+        {
+          "school": "华中师范大学",
+          "min_score": 619,
+          "min_rank": 6495,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "中山大学",
+          "min_score": 646,
+          "min_rank": 2024,
+          "major_code": "541",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

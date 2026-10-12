@@ -1,0 +1,52 @@
+{
+  "major_name": "国际经济与贸易(跨境电商方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "湖北大学知行学院",
+          "min_score": null,
+          "min_rank": 211844,
+          "major_code": "03",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "湖北大学知行学院",
+          "min_score": 521,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "湖北大学知行学院",
+          "min_score": 441,
+          "min_rank": 114036,
+          "major_code": "504",
+          "batch": "本科批"
+        },
+        {
+          "school": "湖北大学知行学院",
+          "min_score": 472,
+          "min_rank": 25170,
+          "major_code": "102",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

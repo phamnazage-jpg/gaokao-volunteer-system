@@ -1,0 +1,47 @@
+{
+  "major_name": "工程管理(地方专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "青岛理工大学",
+          "min_score": null,
+          "min_rank": 141113,
+          "major_code": "Z0",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东财经大学",
+          "min_score": null,
+          "min_rank": 136838,
+          "major_code": "N5",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州财经大学",
+          "min_score": 493,
+          "min_rank": 66688,
+          "major_code": "599",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州理工学院",
+          "min_score": 471,
+          "min_rank": 85070,
+          "major_code": "548",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}
