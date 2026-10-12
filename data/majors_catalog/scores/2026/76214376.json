@@ -1,0 +1,57 @@
+{
+  "major_name": "工科试验班(智能制造领军班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "西安交通大学",
+          "min_score": null,
+          "min_rank": 2414,
+          "major_code": "2M",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "西安交通大学",
+          "min_score": 668,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "西安交通大学",
+          "min_score": 667,
+          "min_rank": 5205,
+          "major_code": "021",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西安交通大学",
+          "min_score": 658,
+          "min_rank": null,
+          "major_code": "52M",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "major_name": "汉语国际教育",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.84,
+    "avg_salary": 8000,
+    "salary_p25": 5200,
+    "salary_p50": 7000,
+    "salary_p75": 10500,
+    "salary_p90": 16000,
+    "job_match_rate": 0.58,
+    "satisfaction": 3.5,
+    "unemployment_rate": 0.06,
+    "further_study_rate": 0.2
+  },
+  "top_industries": [
+    {
+      "industry": "教育",
+      "ratio": 0.38
+    },
+    {
+      "industry": "文化",
+      "ratio": 0.18
+    },
+    {
+      "industry": "翻译",
+      "ratio": 0.12
+    }
+  ],
+  "top_employers": [
+    "孔子学院",
+    "语言培训机构",
+    "学校",
+    "翻译公司",
+    "文化机构"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.22
+    },
+    {
+      "city": "上海",
+      "ratio": 0.12
+    },
+    {
+      "city": "广州",
+      "ratio": 0.08
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "对外汉语教师",
+      "avg_salary": 8500,
+      "growth": "教师→高级→教学主管"
+    },
+    {
+      "title": "语言教育",
+      "avg_salary": 8000,
+      "growth": "教师→经理→总监"
+    }
+  ]
+}

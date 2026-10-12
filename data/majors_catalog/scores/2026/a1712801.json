@@ -1,0 +1,52 @@
+{
+  "major_name": "大气科学(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "南京大学",
+          "min_score": null,
+          "min_rank": 8232,
+          "major_code": "S2",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "南京大学",
+          "min_score": 660,
+          "min_rank": 7961,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京信息工程大学",
+          "min_score": 623,
+          "min_rank": 30819,
+          "major_code": "044",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "南京大学(中外合作)",
+          "min_score": 641,
+          "min_rank": null,
+          "major_code": "5S6",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

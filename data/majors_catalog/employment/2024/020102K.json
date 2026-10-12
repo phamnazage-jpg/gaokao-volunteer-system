@@ -1,0 +1,64 @@
+{
+  "major_name": "经济统计学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.9,
+    "avg_salary": 9500,
+    "salary_p25": 6500,
+    "salary_p50": 8500,
+    "salary_p75": 12500,
+    "salary_p90": 18500,
+    "job_match_rate": 0.68,
+    "satisfaction": 3.7,
+    "unemployment_rate": 0.04,
+    "further_study_rate": 0.22
+  },
+  "top_industries": [
+    {
+      "industry": "金融",
+      "ratio": 0.25
+    },
+    {
+      "industry": "互联网",
+      "ratio": 0.22
+    },
+    {
+      "industry": "咨询",
+      "ratio": 0.15
+    }
+  ],
+  "top_employers": [
+    "银行",
+    "阿里",
+    "腾讯",
+    "咨询公司",
+    "统计局"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.22
+    },
+    {
+      "city": "上海",
+      "ratio": 0.18
+    },
+    {
+      "city": "深圳",
+      "ratio": 0.12
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "数据分析师",
+      "avg_salary": 11500,
+      "growth": "分析→高级→数据总监"
+    },
+    {
+      "title": "统计师",
+      "avg_salary": 10000,
+      "growth": "统计师→高级→首席"
+    }
+  ]
+}

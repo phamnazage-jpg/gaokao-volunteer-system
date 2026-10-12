@@ -1,0 +1,57 @@
+{
+  "major_name": "理论与应用力学(基地班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "兰州大学",
+          "min_score": null,
+          "min_rank": 16639,
+          "major_code": "52",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "兰州大学",
+          "min_score": 632,
+          "min_rank": null,
+          "major_code": "37",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "兰州大学",
+          "min_score": 650,
+          "min_rank": 12227,
+          "major_code": "027",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "兰州大学",
+          "min_score": 615,
+          "min_rank": null,
+          "major_code": "552",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

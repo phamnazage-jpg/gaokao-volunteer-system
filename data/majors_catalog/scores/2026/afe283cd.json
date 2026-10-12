@@ -1,0 +1,57 @@
+{
+  "major_name": "园艺(现代园艺，含卓越农林人才计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "长江大学",
+          "min_score": null,
+          "min_rank": 163960,
+          "major_code": "21",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "长江大学",
+          "min_score": 527,
+          "min_rank": null,
+          "major_code": "58",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "长江大学",
+          "min_score": 482,
+          "min_rank": 75194,
+          "major_code": "522",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "长江大学",
+          "min_score": 507,
+          "min_rank": null,
+          "major_code": "521",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "major_name": "低空技术与工程(低空域规划与管理)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国民用航空飞行学院",
+          "min_score": null,
+          "min_rank": 67861,
+          "major_code": "1N",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "中国民用航空飞行学院",
+          "min_score": 581,
+          "min_rank": null,
+          "major_code": "45",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中国民用航空飞行学院",
+          "min_score": 582,
+          "min_rank": 75006,
+          "major_code": "036",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国民用航空飞行学院",
+          "min_score": 564,
+          "min_rank": null,
+          "major_code": "51N",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "major_name": "新闻学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.86,
+    "avg_salary": 8500,
+    "salary_p25": 5500,
+    "salary_p50": 7500,
+    "salary_p75": 11500,
+    "salary_p90": 17500,
+    "job_match_rate": 0.62,
+    "satisfaction": 3.5,
+    "unemployment_rate": 0.06,
+    "further_study_rate": 0.15
+  },
+  "top_industries": [
+    {
+      "industry": "媒体/新闻",
+      "ratio": 0.35
+    },
+    {
+      "industry": "新媒体",
+      "ratio": 0.25
+    },
+    {
+      "industry": "公关",
+      "ratio": 0.12
+    }
+  ],
+  "top_employers": [
+    "新华社",
+    "人民日报",
+    "字节跳动",
+    "腾讯",
+    "央视"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.28
+    },
+    {
+      "city": "上海",
+      "ratio": 0.15
+    },
+    {
+      "city": "广州",
+      "ratio": 0.1
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "记者/编辑",
+      "avg_salary": 9000,
+      "growth": "实习→编辑→主编"
+    },
+    {
+      "title": "新媒体运营",
+      "avg_salary": 8500,
+      "growth": "运营→经理→总监"
+    }
+  ]
+}

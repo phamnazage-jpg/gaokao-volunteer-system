@@ -1,0 +1,57 @@
+{
+  "major_name": "金融学(智能金融与区块链金融)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "西南财经大学",
+          "min_score": null,
+          "min_rank": 16043,
+          "major_code": "04",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "西南财经大学",
+          "min_score": 638,
+          "min_rank": null,
+          "major_code": "23",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "西南财经大学",
+          "min_score": 653,
+          "min_rank": 10984,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西南财经大学",
+          "min_score": 627,
+          "min_rank": null,
+          "major_code": "504",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

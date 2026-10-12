@@ -1,0 +1,47 @@
+{
+  "major_name": "财务管理(宜宾校区)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "成都理工大学",
+          "min_score": 587,
+          "min_rank": null,
+          "major_code": "71",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "成都理工大学",
+          "min_score": 603,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "成都理工大学",
+          "min_score": 566,
+          "min_rank": null,
+          "major_code": "514",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "成都理工大学",
+          "min_score": 577,
+          "min_rank": null,
+          "major_code": "104",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

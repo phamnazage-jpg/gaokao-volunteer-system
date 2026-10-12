@@ -1,0 +1,47 @@
+{
+  "major_name": "艺术教育(师范类)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "宁德师范学院",
+          "min_score": null,
+          "min_rank": 204010,
+          "major_code": "1H",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "拉萨师范学院",
+          "min_score": null,
+          "min_rank": 206272,
+          "major_code": "08",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "重庆第二师范学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "532",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆第二师范学院",
+          "min_score": 504,
+          "min_rank": null,
+          "major_code": "179",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

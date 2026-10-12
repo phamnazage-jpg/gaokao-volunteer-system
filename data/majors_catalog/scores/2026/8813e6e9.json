@@ -1,0 +1,57 @@
+{
+  "major_name": "人力资源管理(数智人力创新班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "西南民族大学",
+          "min_score": null,
+          "min_rank": 84641,
+          "major_code": "13",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "西南民族大学",
+          "min_score": 582,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "西南民族大学",
+          "min_score": 539,
+          "min_rank": 7799,
+          "major_code": "114",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西南民族大学",
+          "min_score": 535,
+          "min_rank": null,
+          "major_code": "513",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "major_name": "智慧水利(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "菏泽学院",
+          "min_score": null,
+          "min_rank": 354351,
+          "major_code": "7Z",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "武汉大学",
+          "min_score": null,
+          "min_rank": 16823,
+          "major_code": "R4",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "武汉大学",
+          "min_score": 649,
+          "min_rank": 12944,
+          "major_code": "044",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "武汉大学(中外合作)",
+          "min_score": 616,
+          "min_rank": null,
+          "major_code": "5R4",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

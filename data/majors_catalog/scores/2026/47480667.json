@@ -1,0 +1,52 @@
+{
+  "major_name": "孟加拉语(国贸双学士学位)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "广东外语外贸大学",
+          "min_score": 613,
+          "min_rank": 40598,
+          "major_code": "028",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "广东外语外贸大学",
+          "min_score": 581,
+          "min_rank": 2843,
+          "major_code": "112",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "广东外语外贸大学",
+          "min_score": 559,
+          "min_rank": null,
+          "major_code": "522",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "广东外语外贸大学",
+          "min_score": 562,
+          "min_rank": null,
+          "major_code": "123",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

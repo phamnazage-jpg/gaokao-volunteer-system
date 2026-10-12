@@ -1,0 +1,57 @@
+{
+  "major_name": "会计学(拔尖创新班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "石河子大学",
+          "min_score": null,
+          "min_rank": 35423,
+          "major_code": "23",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "石河子大学",
+          "min_score": 589,
+          "min_rank": null,
+          "major_code": "84",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "石河子大学",
+          "min_score": 615,
+          "min_rank": 38389,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "石河子大学",
+          "min_score": 555,
+          "min_rank": null,
+          "major_code": "523",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

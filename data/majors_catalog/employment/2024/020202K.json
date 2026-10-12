@@ -1,0 +1,64 @@
+{
+  "major_name": "税收学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.89,
+    "avg_salary": 9500,
+    "salary_p25": 6200,
+    "salary_p50": 8500,
+    "salary_p75": 12500,
+    "salary_p90": 18500,
+    "job_match_rate": 0.72,
+    "satisfaction": 3.6,
+    "unemployment_rate": 0.04,
+    "further_study_rate": 0.15
+  },
+  "top_industries": [
+    {
+      "industry": "税务/会计",
+      "ratio": 0.35
+    },
+    {
+      "industry": "金融",
+      "ratio": 0.22
+    },
+    {
+      "industry": "企业财税",
+      "ratio": 0.15
+    }
+  ],
+  "top_employers": [
+    "四大会计师事务所",
+    "税务局",
+    "企业税务",
+    "立信",
+    "中汇"
+  ],
+  "top_cities": [
+    {
+      "city": "上海",
+      "ratio": 0.18
+    },
+    {
+      "city": "北京",
+      "ratio": 0.16
+    },
+    {
+      "city": "广州",
+      "ratio": 0.1
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "税务师",
+      "avg_salary": 10500,
+      "growth": "助理→经理→高级→合伙人"
+    },
+    {
+      "title": "企业税务",
+      "avg_salary": 10000,
+      "growth": "税务员→经理→总监"
+    }
+  ]
+}

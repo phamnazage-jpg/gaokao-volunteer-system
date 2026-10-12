@@ -1,0 +1,57 @@
+{
+  "major_name": "工科试验班(未来交通)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "长安大学",
+          "min_score": null,
+          "min_rank": 21615,
+          "major_code": "47",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "长安大学",
+          "min_score": 627,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "长安大学",
+          "min_score": 641,
+          "min_rank": 17233,
+          "major_code": "035",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "长安大学",
+          "min_score": 616,
+          "min_rank": null,
+          "major_code": "547",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

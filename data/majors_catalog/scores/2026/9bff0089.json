@@ -1,0 +1,57 @@
+{
+  "major_name": "能源与动力工程(新能源动力)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "武汉理工大学",
+          "min_score": 631,
+          "min_rank": null,
+          "major_code": "22",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "武汉理工大学",
+          "min_score": 650,
+          "min_rank": 12331,
+          "major_code": "015",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "武汉理工大学",
+          "min_score": 623,
+          "min_rank": 5558,
+          "major_code": "510",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "武汉理工大学",
+          "min_score": 618,
+          "min_rank": null,
+          "major_code": "516",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

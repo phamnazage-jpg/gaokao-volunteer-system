@@ -1,0 +1,47 @@
+{
+  "major_name": "自动化(民族班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州理工学院",
+          "min_score": 534,
+          "min_rank": 39304,
+          "major_code": "563",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 533,
+          "min_rank": 39937,
+          "major_code": "5A1",
+          "batch": "本科批"
+        },
+        {
+          "school": "西南大学",
+          "min_score": 619,
+          "min_rank": 6469,
+          "major_code": "573",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西南大学",
+          "min_score": 608,
+          "min_rank": null,
+          "major_code": "535",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "major_name": "中医学(卓越中西医班5+3一体化)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "湖南中医药大学",
+          "min_score": null,
+          "min_rank": 24087,
+          "major_code": "03",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "湖南中医药大学",
+          "min_score": 612,
+          "min_rank": null,
+          "major_code": "28",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "湖南中医药大学",
+          "min_score": 623,
+          "min_rank": 5711,
+          "major_code": "502",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "湖南中医药大学",
+          "min_score": 603,
+          "min_rank": null,
+          "major_code": "503",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

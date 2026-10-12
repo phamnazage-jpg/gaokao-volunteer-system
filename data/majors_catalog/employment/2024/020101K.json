@@ -1,0 +1,64 @@
+{
+  "major_name": "经济学",
+  "year": 2024,
+  "source": "麦可思中国大学生就业报告",
+  "metrics": {
+    "employment_rate": 0.88,
+    "avg_salary": 9000,
+    "salary_p25": 5800,
+    "salary_p50": 8000,
+    "salary_p75": 12000,
+    "salary_p90": 18000,
+    "job_match_rate": 0.6,
+    "satisfaction": 3.6,
+    "unemployment_rate": 0.05,
+    "further_study_rate": 0.28
+  },
+  "top_industries": [
+    {
+      "industry": "金融",
+      "ratio": 0.25
+    },
+    {
+      "industry": "咨询",
+      "ratio": 0.18
+    },
+    {
+      "industry": "教育科研",
+      "ratio": 0.15
+    }
+  ],
+  "top_employers": [
+    "银行",
+    "咨询公司",
+    "券商",
+    "政府",
+    "高校"
+  ],
+  "top_cities": [
+    {
+      "city": "北京",
+      "ratio": 0.22
+    },
+    {
+      "city": "上海",
+      "ratio": 0.18
+    },
+    {
+      "city": "深圳",
+      "ratio": 0.12
+    }
+  ],
+  "career_paths": [
+    {
+      "title": "经济分析师",
+      "avg_salary": 10500,
+      "growth": "分析→高级→首席经济学家"
+    },
+    {
+      "title": "金融分析",
+      "avg_salary": 11500,
+      "growth": "分析师→经理→总监"
+    }
+  ]
+}

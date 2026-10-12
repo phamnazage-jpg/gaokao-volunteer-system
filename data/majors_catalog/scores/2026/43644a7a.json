@@ -1,0 +1,57 @@
+{
+  "major_name": "英语(医学方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京中医药大学",
+          "min_score": 613,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京中医药大学",
+          "min_score": 635,
+          "min_rank": 21903,
+          "major_code": "018",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "北京中医药大学",
+          "min_score": 586,
+          "min_rank": 2412,
+          "major_code": "103",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "北京中医药大学",
+          "min_score": 593,
+          "min_rank": null,
+          "major_code": "121",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

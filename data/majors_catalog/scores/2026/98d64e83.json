@@ -1,0 +1,52 @@
+{
+  "major_name": "计算机科学与技术(国际班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "广东工业大学",
+          "min_score": 589,
+          "min_rank": null,
+          "major_code": "21",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "华南农业大学珠江学院",
+          "min_score": 445,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "广东工业大学",
+          "min_score": 627,
+          "min_rank": 27764,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "广东工业大学",
+          "min_score": 571,
+          "min_rank": null,
+          "major_code": "5G5",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

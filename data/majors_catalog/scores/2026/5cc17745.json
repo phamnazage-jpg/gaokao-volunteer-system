@@ -1,0 +1,57 @@
+{
+  "major_name": "护理学(东莞校区)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "广东医科大学",
+          "min_score": 547,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "广东医科大学",
+          "min_score": 540,
+          "min_rank": 127900,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "广东医科大学",
+          "min_score": 513,
+          "min_rank": 51888,
+          "major_code": "504",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "广东医科大学",
+          "min_score": 526,
+          "min_rank": null,
+          "major_code": "516",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

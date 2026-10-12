@@ -1,0 +1,57 @@
+{
+  "major_name": "工商管理类(航空运输管理与航空金融)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国民航大学",
+          "min_score": null,
+          "min_rank": 42296,
+          "major_code": "0R",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "中国民航大学",
+          "min_score": 600,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中国民航大学",
+          "min_score": 606,
+          "min_rank": 47590,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国民航大学",
+          "min_score": 558,
+          "min_rank": null,
+          "major_code": "10R",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

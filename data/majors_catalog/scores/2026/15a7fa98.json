@@ -1,0 +1,57 @@
+{
+  "major_name": "农学(农学类)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "西北农林科技大学",
+          "min_score": null,
+          "min_rank": 25888,
+          "major_code": "10",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "西北农林科技大学",
+          "min_score": 618,
+          "min_rank": null,
+          "major_code": "41",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "西北农林科技大学",
+          "min_score": 615,
+          "min_rank": 7286,
+          "major_code": "515",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西北农林科技大学",
+          "min_score": 604,
+          "min_rank": null,
+          "major_code": "510",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "major_name": "天文学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "齐鲁师范学院",
+          "min_score": null,
+          "min_rank": 251539,
+          "major_code": "27",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "云南大学",
+          "min_score": 616,
+          "min_rank": 37342,
+          "major_code": "020",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "黔南民族师范学院",
+          "min_score": 454,
+          "min_rank": 101076,
+          "major_code": "519",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "黔南民族师范学院",
+          "min_score": 491,
+          "min_rank": null,
+          "major_code": "54R",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

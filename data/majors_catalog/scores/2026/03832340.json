@@ -1,0 +1,57 @@
+{
+  "major_name": "基础医学(院士创新班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "南方医科大学",
+          "min_score": null,
+          "min_rank": 37707,
+          "major_code": "D6",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "南方医科大学",
+          "min_score": 620,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "南方医科大学",
+          "min_score": 639,
+          "min_rank": 19176,
+          "major_code": "024",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "南方医科大学",
+          "min_score": 611,
+          "min_rank": null,
+          "major_code": "5D6",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

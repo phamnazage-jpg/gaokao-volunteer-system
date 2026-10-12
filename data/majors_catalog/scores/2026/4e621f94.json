@@ -1,0 +1,57 @@
+{
+  "major_name": "交通管理(机场运行管理)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国民用航空飞行学院",
+          "min_score": null,
+          "min_rank": 57401,
+          "major_code": "0V",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "中国民用航空飞行学院",
+          "min_score": 583,
+          "min_rank": null,
+          "major_code": "43",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中国民用航空飞行学院",
+          "min_score": 589,
+          "min_rank": 66641,
+          "major_code": "027",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国民用航空飞行学院",
+          "min_score": 568,
+          "min_rank": null,
+          "major_code": "50V",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

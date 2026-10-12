@@ -1,0 +1,57 @@
+{
+  "major_name": "物理学(基地班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "兰州大学",
+          "min_score": null,
+          "min_rank": 13321,
+          "major_code": "47",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "兰州大学",
+          "min_score": 638,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "兰州大学",
+          "min_score": 654,
+          "min_rank": 10312,
+          "major_code": "022",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "兰州大学",
+          "min_score": 623,
+          "min_rank": null,
+          "major_code": "547",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}
