@@ -1,0 +1,57 @@
+{
+  "major_name": "工商管理(智能商务)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "江西财经大学",
+          "min_score": null,
+          "min_rank": 48739,
+          "major_code": "11",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "江西财经大学",
+          "min_score": 600,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "江西财经大学",
+          "min_score": 623,
+          "min_rank": 31207,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "江西财经大学",
+          "min_score": 562,
+          "min_rank": 4586,
+          "major_code": "102",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

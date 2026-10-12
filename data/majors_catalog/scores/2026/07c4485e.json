@@ -1,0 +1,57 @@
+{
+  "major_name": "计算机科学与技术(宇树创新班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "青岛城市学院",
+          "min_score": null,
+          "min_rank": 290636,
+          "major_code": "11",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "青岛城市学院",
+          "min_score": 498,
+          "min_rank": null,
+          "major_code": "18",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "青岛城市学院",
+          "min_score": 516,
+          "min_rank": 157703,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "青岛城市学院",
+          "min_score": 446,
+          "min_rank": 108850,
+          "major_code": "508",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

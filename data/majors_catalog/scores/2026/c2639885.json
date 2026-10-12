@@ -1,0 +1,57 @@
+{
+  "major_name": "交通运输(民航机务工程方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东航空学院",
+          "min_score": null,
+          "min_rank": 189699,
+          "major_code": "04",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "山东航空学院",
+          "min_score": 555,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "山东航空学院",
+          "min_score": 541,
+          "min_rank": 126615,
+          "major_code": "001",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "山东航空学院",
+          "min_score": 509,
+          "min_rank": 54814,
+          "major_code": "502",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

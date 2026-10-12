@@ -1,0 +1,57 @@
+{
+  "major_name": "数据科学与大数据技术(华为精英班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "武昌理工学院",
+          "min_score": null,
+          "min_rank": 314383,
+          "major_code": "17",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "武昌理工学院",
+          "min_score": 487,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "武汉华夏理工学院",
+          "min_score": 502,
+          "min_rank": 175333,
+          "major_code": "007",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "武昌理工学院",
+          "min_score": 436,
+          "min_rank": 118171,
+          "major_code": "508",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

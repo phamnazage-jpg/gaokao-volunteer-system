@@ -1,0 +1,57 @@
+{
+  "major_name": "电子与计算机工程(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "深圳北理莫斯科大学",
+          "min_score": null,
+          "min_rank": 73531,
+          "major_code": "0S",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "深圳北理莫斯科大学",
+          "min_score": 575,
+          "min_rank": null,
+          "major_code": "18",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "深圳北理莫斯科大学",
+          "min_score": 600,
+          "min_rank": 53940,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "深圳北理莫斯科大学",
+          "min_score": 556,
+          "min_rank": 27886,
+          "major_code": "501",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

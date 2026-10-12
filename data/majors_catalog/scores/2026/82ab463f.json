@@ -1,0 +1,42 @@
+{
+  "major_name": "地球物理学(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "同济大学",
+          "min_score": 627,
+          "min_rank": 4894,
+          "major_code": "527",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国矿业大学",
+          "min_score": 580,
+          "min_rank": 17937,
+          "major_code": "534",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国石油大学(华东)",
+          "min_score": 581,
+          "min_rank": 17710,
+          "major_code": "520",
+          "batch": "本科批"
+        },
+        {
+          "school": "中南大学",
+          "min_score": 617,
+          "min_rank": 6845,
+          "major_code": "536",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

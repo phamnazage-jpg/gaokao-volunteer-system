@@ -1,0 +1,57 @@
+{
+  "major_name": "自动化类(智能制造及智能测控)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "西安电子科技大学",
+          "min_score": null,
+          "min_rank": 10691,
+          "major_code": "2B",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "西安电子科技大学",
+          "min_score": 645,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "西安电子科技大学",
+          "min_score": 656,
+          "min_rank": 9698,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "西安电子科技大学",
+          "min_score": 636,
+          "min_rank": 3340,
+          "major_code": "510",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

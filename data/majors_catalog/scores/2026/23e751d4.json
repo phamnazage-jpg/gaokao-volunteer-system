@@ -1,0 +1,57 @@
+{
+  "major_name": "临床医学(侯宗濂班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "西安交通大学",
+          "min_score": null,
+          "min_rank": 2060,
+          "major_code": "8A",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "西安交通大学",
+          "min_score": 663,
+          "min_rank": null,
+          "major_code": "27",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "西安交通大学",
+          "min_score": 666,
+          "min_rank": 5606,
+          "major_code": "026",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "西安交通大学",
+          "min_score": 664,
+          "min_rank": 675,
+          "major_code": "514",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

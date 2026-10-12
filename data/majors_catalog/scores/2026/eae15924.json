@@ -1,0 +1,52 @@
+{
+  "major_name": "国际商务(数字商务管理)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "武汉工商学院",
+          "min_score": null,
+          "min_rank": 232051,
+          "major_code": "02",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "武汉工商学院",
+          "min_score": 539,
+          "min_rank": 129921,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "武汉工商学院",
+          "min_score": 416,
+          "min_rank": 138564,
+          "major_code": "506",
+          "batch": "本科批"
+        },
+        {
+          "school": "武汉工商学院",
+          "min_score": 439,
+          "min_rank": 37797,
+          "major_code": "104",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

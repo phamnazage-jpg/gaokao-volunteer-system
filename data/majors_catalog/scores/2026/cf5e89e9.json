@@ -1,0 +1,52 @@
+{
+  "major_name": "核电技术与控制工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "上海电力大学",
+          "min_score": null,
+          "min_rank": 25859,
+          "major_code": "43",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "沈阳工程学院",
+          "min_score": 579,
+          "min_rank": 78649,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海电力大学",
+          "min_score": 625,
+          "min_rank": 29350,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "上海电力大学",
+          "min_score": 593,
+          "min_rank": 13558,
+          "major_code": "517",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

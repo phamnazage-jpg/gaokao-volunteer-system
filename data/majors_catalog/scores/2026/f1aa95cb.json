@@ -1,0 +1,57 @@
+{
+  "major_name": "计算机科学与技术(华为云特色班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "武昌首义学院",
+          "min_score": null,
+          "min_rank": 254050,
+          "major_code": "02",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "武昌首义学院",
+          "min_score": 512,
+          "min_rank": null,
+          "major_code": "36",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "武昌首义学院",
+          "min_score": 522,
+          "min_rank": 150868,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "武昌首义学院",
+          "min_score": 454,
+          "min_rank": 100984,
+          "major_code": "504",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

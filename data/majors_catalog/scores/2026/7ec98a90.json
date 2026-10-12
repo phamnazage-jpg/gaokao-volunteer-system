@@ -1,0 +1,52 @@
+{
+  "major_name": "认知科学与技术(语言学习科学实验班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "北京语言大学",
+          "min_score": null,
+          "min_rank": 41957,
+          "major_code": "55",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "北京语言大学",
+          "min_score": 585,
+          "min_rank": null,
+          "major_code": "27",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "北京语言大学",
+          "min_score": 605,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "北京语言大学",
+          "min_score": 636,
+          "min_rank": 21267,
+          "major_code": "024",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

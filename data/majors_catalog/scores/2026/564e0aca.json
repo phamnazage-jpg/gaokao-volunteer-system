@@ -1,0 +1,42 @@
+{
+  "major_name": "思想政治教育(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "对外经济贸易大学",
+          "min_score": 590,
+          "min_rank": 2155,
+          "major_code": "113",
+          "batch": "本科批"
+        },
+        {
+          "school": "贵州民族大学",
+          "min_score": 535,
+          "min_rank": 8413,
+          "major_code": "128",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国劳动关系学院",
+          "min_score": 526,
+          "min_rank": 10071,
+          "major_code": "119",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国政法大学",
+          "min_score": 625,
+          "min_rank": 527,
+          "major_code": "115",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

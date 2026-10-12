@@ -1,0 +1,47 @@
+{
+  "major_name": "金融学(量化投资与大数据分析)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "武汉文理学院",
+          "min_score": 491,
+          "min_rank": null,
+          "major_code": "18",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "武汉文理学院",
+          "min_score": 518,
+          "min_rank": null,
+          "major_code": "01",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "武汉文理学院",
+          "min_score": 420,
+          "min_rank": 133808,
+          "major_code": "512",
+          "batch": "本科批"
+        },
+        {
+          "school": "武汉文理学院",
+          "min_score": 465,
+          "min_rank": 27669,
+          "major_code": "109",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

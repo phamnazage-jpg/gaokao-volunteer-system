@@ -1,0 +1,47 @@
+{
+  "major_name": "电气工程及其自动化(卓越计划班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "大连交通大学",
+          "min_score": null,
+          "min_rank": 30061,
+          "major_code": "36",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "兰州交通大学",
+          "min_score": null,
+          "min_rank": 32391,
+          "major_code": "71",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "大连交通大学",
+          "min_score": 609,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "兰州交通大学",
+          "min_score": 613,
+          "min_rank": null,
+          "major_code": "28",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

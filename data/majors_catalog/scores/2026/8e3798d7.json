@@ -1,0 +1,52 @@
+{
+  "major_name": "英语(英西班牙双语)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "吉林外国语大学",
+          "min_score": null,
+          "min_rank": 213994,
+          "major_code": "11",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "吉林外国语大学",
+          "min_score": 484,
+          "min_rank": null,
+          "major_code": "31",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "吉林外国语大学",
+          "min_score": 506,
+          "min_rank": null,
+          "major_code": "08",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "吉林外国语大学",
+          "min_score": 534,
+          "min_rank": 135894,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

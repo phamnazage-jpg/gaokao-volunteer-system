@@ -1,0 +1,52 @@
+{
+  "major_name": "法学(东北财经大学会计学联培项目)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "大连海事大学",
+          "min_score": null,
+          "min_rank": 15578,
+          "major_code": "27",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "大连海事大学",
+          "min_score": 615,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "大连海事大学",
+          "min_score": 624,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "大连海事大学",
+          "min_score": 650,
+          "min_rank": 12514,
+          "major_code": "011",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

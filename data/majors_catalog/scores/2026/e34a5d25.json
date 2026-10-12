@@ -1,0 +1,57 @@
+{
+  "major_name": "文科试验班类(郭秉文班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "东南大学",
+          "min_score": null,
+          "min_rank": 6816,
+          "major_code": "J7",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "东南大学",
+          "min_score": 636,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "东南大学",
+          "min_score": 661,
+          "min_rank": 7534,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "东南大学",
+          "min_score": 629,
+          "min_rank": 433,
+          "major_code": "102",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

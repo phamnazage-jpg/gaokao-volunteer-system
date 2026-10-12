@@ -1,0 +1,42 @@
+{
+  "major_name": "药学类(国家专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "山东大学",
+          "min_score": 611,
+          "min_rank": 8379,
+          "major_code": "521",
+          "batch": "本科批"
+        },
+        {
+          "school": "中国药科大学",
+          "min_score": 610,
+          "min_rank": 8662,
+          "major_code": "514",
+          "batch": "本科批"
+        },
+        {
+          "school": "中南民族大学",
+          "min_score": 535,
+          "min_rank": 38779,
+          "major_code": "550",
+          "batch": "本科批"
+        },
+        {
+          "school": "遵义医科大学",
+          "min_score": 512,
+          "min_rank": 52764,
+          "major_code": "574",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

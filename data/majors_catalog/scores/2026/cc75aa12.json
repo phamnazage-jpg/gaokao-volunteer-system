@@ -1,0 +1,42 @@
+{
+  "major_name": "应用化学(高校专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "华北电力大学(北京)",
+          "min_score": null,
+          "min_rank": 23956,
+          "major_code": "1L",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南京理工大学",
+          "min_score": null,
+          "min_rank": 16505,
+          "major_code": "47",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "中国石油大学(华东)",
+          "min_score": null,
+          "min_rank": 28126,
+          "major_code": "5Q",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "西安交通大学",
+          "min_score": null,
+          "min_rank": 5647,
+          "major_code": "4P",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    }
+  ]
+}

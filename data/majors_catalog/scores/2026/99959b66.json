@@ -1,0 +1,52 @@
+{
+  "major_name": "英语(中外高水平大学学生交流计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东中医药大学",
+          "min_score": null,
+          "min_rank": 265117,
+          "major_code": "P1",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "烟台大学",
+          "min_score": null,
+          "min_rank": 219350,
+          "major_code": "G1",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "烟台大学",
+          "min_score": 570,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "烟台大学",
+          "min_score": 577,
+          "min_rank": 81263,
+          "major_code": "020",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

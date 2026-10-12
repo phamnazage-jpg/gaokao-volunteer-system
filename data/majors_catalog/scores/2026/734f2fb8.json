@@ -1,0 +1,57 @@
+{
+  "major_name": "材料科学与工程(试验班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "太原理工大学",
+          "min_score": null,
+          "min_rank": 25953,
+          "major_code": "3S",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "太原理工大学",
+          "min_score": 622,
+          "min_rank": null,
+          "major_code": "29",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "太原理工大学",
+          "min_score": 630,
+          "min_rank": 25054,
+          "major_code": "040",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "太原理工大学",
+          "min_score": 600,
+          "min_rank": 11256,
+          "major_code": "504",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

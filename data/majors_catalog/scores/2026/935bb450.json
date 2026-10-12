@@ -1,0 +1,57 @@
+{
+  "major_name": "机器人工程(试验班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "太原理工大学",
+          "min_score": null,
+          "min_rank": 21370,
+          "major_code": "3J",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "太原理工大学",
+          "min_score": 627,
+          "min_rank": null,
+          "major_code": "50",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "太原理工大学",
+          "min_score": 639,
+          "min_rank": 18865,
+          "major_code": "037",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "上海电机学院",
+          "min_score": 526,
+          "min_rank": 43876,
+          "major_code": "515",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

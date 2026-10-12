@@ -1,0 +1,52 @@
+{
+  "major_name": "行政管理(数字政府治理、社会福利、公共危机管理)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "华侨大学",
+          "min_score": null,
+          "min_rank": 65532,
+          "major_code": "57",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "华侨大学",
+          "min_score": 552,
+          "min_rank": null,
+          "major_code": "66",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "华侨大学",
+          "min_score": 587,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "华侨大学",
+          "min_score": 594,
+          "min_rank": 61337,
+          "major_code": "050",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

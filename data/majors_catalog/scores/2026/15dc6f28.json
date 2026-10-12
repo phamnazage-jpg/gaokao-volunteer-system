@@ -1,0 +1,52 @@
+{
+  "major_name": "医疗器械与装备工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "上海健康医学院",
+          "min_score": null,
+          "min_rank": 140695,
+          "major_code": "11",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东第一医科大学",
+          "min_score": null,
+          "min_rank": 97139,
+          "major_code": "E1",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "上海健康医学院",
+          "min_score": 540,
+          "min_rank": null,
+          "major_code": "06",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "上海健康医学院",
+          "min_score": 492,
+          "min_rank": 66987,
+          "major_code": "502",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

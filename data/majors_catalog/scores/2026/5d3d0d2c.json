@@ -1,0 +1,57 @@
+{
+  "major_name": "工科试验班(竺可桢学院卓越工程师班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "浙江大学",
+          "min_score": null,
+          "min_rank": 336,
+          "major_code": "3C",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "浙江大学",
+          "min_score": 688,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江大学",
+          "min_score": 695,
+          "min_rank": 273,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "浙江大学",
+          "min_score": 685,
+          "min_rank": 91,
+          "major_code": "519",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "major_name": "法学(法学专业卓越人才培养计划实验班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中南大学",
+          "min_score": null,
+          "min_rank": 8428,
+          "major_code": "E1",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "中南大学",
+          "min_score": 640,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中南大学",
+          "min_score": 659,
+          "min_rank": 8406,
+          "major_code": "027",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "中南大学",
+          "min_score": 632,
+          "min_rank": 353,
+          "major_code": "103",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "major_name": "国际经济与贸易(全球供应链)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "武汉文理学院",
+          "min_score": 486,
+          "min_rank": null,
+          "major_code": "20",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "武汉文理学院",
+          "min_score": 518,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "武汉文理学院",
+          "min_score": 442,
+          "min_rank": 113073,
+          "major_code": "513",
+          "batch": "本科批"
+        },
+        {
+          "school": "武汉文理学院",
+          "min_score": 462,
+          "min_rank": 28788,
+          "major_code": "107",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

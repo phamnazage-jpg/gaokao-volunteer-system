@@ -1,0 +1,57 @@
+{
+  "major_name": "电气类(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "宁波诺丁汉大学",
+          "min_score": null,
+          "min_rank": 58388,
+          "major_code": "13",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "宁波诺丁汉大学",
+          "min_score": 564,
+          "min_rank": null,
+          "major_code": "13",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "宁波诺丁汉大学",
+          "min_score": 628,
+          "min_rank": 26668,
+          "major_code": "013",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "宁波诺丁汉大学",
+          "min_score": 544,
+          "min_rank": 33557,
+          "major_code": "507",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

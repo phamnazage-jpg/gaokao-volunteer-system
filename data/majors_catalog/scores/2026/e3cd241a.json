@@ -1,0 +1,52 @@
+{
+  "major_name": "管理科学(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "宁波诺丁汉大学",
+          "min_score": null,
+          "min_rank": 49483,
+          "major_code": "04",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "温州肯恩大学",
+          "min_score": null,
+          "min_rank": 105853,
+          "major_code": "30",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "温州肯恩大学",
+          "min_score": 525,
+          "min_rank": null,
+          "major_code": "17",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "宁波诺丁汉大学",
+          "min_score": 623,
+          "min_rank": 31295,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

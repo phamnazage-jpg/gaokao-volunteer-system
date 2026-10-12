@@ -1,0 +1,57 @@
+{
+  "major_name": "中药学(日语强化班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "沈阳药科大学",
+          "min_score": null,
+          "min_rank": 119897,
+          "major_code": "0E",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "沈阳药科大学",
+          "min_score": 565,
+          "min_rank": null,
+          "major_code": "18",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "沈阳药科大学",
+          "min_score": 570,
+          "min_rank": 90473,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "沈阳药科大学",
+          "min_score": 514,
+          "min_rank": 51668,
+          "major_code": "511",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

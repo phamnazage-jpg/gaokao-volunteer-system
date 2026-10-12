@@ -1,0 +1,52 @@
+{
+  "major_name": "广告学(数智传播)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "武汉工商学院",
+          "min_score": null,
+          "min_rank": 226840,
+          "major_code": "14",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "武汉工商学院",
+          "min_score": 545,
+          "min_rank": 122296,
+          "major_code": "006",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "武汉工商学院",
+          "min_score": 420,
+          "min_rank": 134376,
+          "major_code": "509",
+          "batch": "本科批"
+        },
+        {
+          "school": "武汉工商学院",
+          "min_score": 451,
+          "min_rank": 33142,
+          "major_code": "106",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

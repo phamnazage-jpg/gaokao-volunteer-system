@@ -1,0 +1,52 @@
+{
+  "major_name": "英语(数智人文创新班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "无锡太湖学院",
+          "min_score": null,
+          "min_rank": 232503,
+          "major_code": "12",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "无锡太湖学院",
+          "min_score": 543,
+          "min_rank": 124295,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "无锡太湖学院",
+          "min_score": 412,
+          "min_rank": 141594,
+          "major_code": "512",
+          "batch": "本科批"
+        },
+        {
+          "school": "无锡太湖学院",
+          "min_score": 439,
+          "min_rank": 37754,
+          "major_code": "112",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

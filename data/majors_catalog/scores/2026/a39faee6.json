@@ -1,0 +1,52 @@
+{
+  "major_name": "英语(翻译与国际传播实验班、语言与大数据实验班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "华中师范大学",
+          "min_score": null,
+          "min_rank": 26123,
+          "major_code": "58",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "华中师范大学",
+          "min_score": 613,
+          "min_rank": null,
+          "major_code": "21",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "华中师范大学",
+          "min_score": 620,
+          "min_rank": null,
+          "major_code": "11",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "华中师范大学",
+          "min_score": 647,
+          "min_rank": 14252,
+          "major_code": "039",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

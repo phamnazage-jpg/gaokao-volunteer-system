@@ -1,0 +1,47 @@
+{
+  "major_name": "法学(调解方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "上海政法学院",
+          "min_score": 591,
+          "min_rank": null,
+          "major_code": "23",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "上海政法学院",
+          "min_score": 610,
+          "min_rank": null,
+          "major_code": "05",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "上海政法学院",
+          "min_score": 592,
+          "min_rank": 13884,
+          "major_code": "514",
+          "batch": "本科批"
+        },
+        {
+          "school": "上海政法学院",
+          "min_score": 583,
+          "min_rank": 2702,
+          "major_code": "114",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}

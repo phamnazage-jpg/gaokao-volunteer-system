@@ -1,0 +1,57 @@
+{
+  "major_name": "人力资源管理(经管交叉)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 4,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国人民大学",
+          "min_score": null,
+          "min_rank": 1743,
+          "major_code": "L5",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "中国人民大学",
+          "min_score": 658,
+          "min_rank": null,
+          "major_code": "16",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中国人民大学",
+          "min_score": 683,
+          "min_rank": 1415,
+          "major_code": "019",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "中国人民大学",
+          "min_score": 656,
+          "min_rank": 56,
+          "major_code": "113",
+          "batch": "本科批"
+        }
+      ]
+    }
+  ]
+}
