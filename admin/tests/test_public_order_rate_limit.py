@@ -45,10 +45,13 @@ def test_prune_removes_stale_buckets_when_over_cap(monkeypatch):
     import time
     from collections import deque
 
+    from admin.routes.web_public import orders as wp_orders
+
     wp._PUBLIC_ORDER_RATE_LIMIT_BUCKETS.clear()
     wp._PUBLIC_ORDER_RATE_LIMIT_BUCKETS["old"] = deque([0.0])  # 远古时间戳
     wp._PUBLIC_ORDER_RATE_LIMIT_BUCKETS["new"] = deque([time.time()])
-    monkeypatch.setattr(wp, "_MAX_RATE_LIMIT_BUCKETS", 1)
+    # T2-2 拆分后，标量归属 orders 子模块，monkeypatch 需打到符号真正所在处。
+    monkeypatch.setattr(wp_orders, "_MAX_RATE_LIMIT_BUCKETS", 1)
 
     wp._prune_rate_limit_buckets(
         time.time() - wp._PUBLIC_ORDER_RATE_LIMIT_WINDOW_SECONDS
