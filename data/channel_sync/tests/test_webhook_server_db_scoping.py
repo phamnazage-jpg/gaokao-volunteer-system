@@ -46,7 +46,15 @@ def test_get_db_returns_distinct_connections_per_path(two_dbs):
         conn_a.execute(
             "INSERT INTO orders(id, source, service_version, amount_cents, status, created_at, status_updated_at) "
             "VALUES(?, ?, ?, ?, ?, ?, ?)",
-            ("ORD-A-1", "web", "standard", 9900, "pending", "2026-01-01T00:00:00Z", "2026-01-01T00:00:00Z"),
+            (
+                "ORD-A-1",
+                "web",
+                "standard",
+                9900,
+                "pending",
+                "2026-01-01T00:00:00Z",
+                "2026-01-01T00:00:00Z",
+            ),
         )
         conn_a.commit()
         cur_b = conn_b.execute("SELECT COUNT(*) FROM orders").fetchone()
@@ -81,8 +89,6 @@ def test_get_db_is_thread_safe_under_concurrent_access(two_dbs):
                 time.sleep(0.001)
         except BaseException as exc:  # pragma: no cover - test
             errors.append(exc)
-        finally:
-            webhook_server.close_db_for_path(path)
 
     threads = [
         threading.Thread(target=worker, args=(str(db_a),)),
@@ -93,6 +99,12 @@ def test_get_db_is_thread_safe_under_concurrent_access(two_dbs):
         t.start()
     for t in threads:
         t.join()
+
+    # Close only after every worker has stopped: closing a shared connection
+    # while another thread is mid-query frees the handle underneath it and
+    # segfaults the interpreter (use-after-free).
+    webhook_server.close_db_for_path(str(db_a))
+    webhook_server.close_db_for_path(str(db_b))
 
     assert not errors, f"thread-safety regression: {errors!r}"
 
