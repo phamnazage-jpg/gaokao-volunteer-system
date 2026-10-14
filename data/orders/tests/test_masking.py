@@ -49,11 +49,11 @@ def test_mask_phone_non_string_returns_none():
 
 
 def test_mask_phone_short_falls_back_to_partial_mask():
-    """7 位临界值:走遮罩(至少 1 个 *),8-10 位类似。"""
+    """L-1: 7/8/9 位短号也必须至少遮 3 位、不泄露全部数字。"""
     out7: str = mask_phone("1234567") or ""  # type: ignore[assignment]
     assert out7.startswith("123")
-    assert out7.endswith("4567")
-    assert "*" in out7
+    assert out7.count("*") >= 3
+    assert len(out7.replace("*", "")) < len("1234567")
     # 6 位及以下 — 长度不足,原样返回
     assert mask_phone("123456") == "123456"
 

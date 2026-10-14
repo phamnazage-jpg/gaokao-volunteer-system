@@ -51,11 +51,14 @@ def mask_phone(value: Optional[str]) -> Optional[str]:
     stripped = re.sub(r"[\s\-]", "", s)
     if _PHONE_11.match(stripped):
         return f"{stripped[:3]}****{stripped[-4:]}"
-    # 非标准形态:长度 >= 7 时遮中段(至少遮 1 个 *),否则原样
+    # 非标准形态:长度 >= 7 时遮中段，保证至少 3 位被替换且不泄露全部数字。
     if len(stripped) >= 7:
-        # 至少遮 3 个 *，短号(7-8位)遮更多中段
-        mask_len = max(3, len(stripped) - 7)
-        return stripped[:3] + "*" * mask_len + stripped[-4:]
+        # L-1: 后缀封顶，避免短号(7/8/9位)前缀+后缀长度超过原串导致全部泄露。
+        suffix_len = min(4, max(1, len(stripped) - 6))
+        prefix = stripped[:3]
+        suffix = stripped[len(stripped) - suffix_len :]
+        mask_len = max(3, len(stripped) - len(prefix) - suffix_len)
+        return prefix + "*" * mask_len + suffix
     return s
 
 
@@ -170,9 +173,17 @@ def mask_sensitive_dict(data: dict[str, Any]) -> dict[str, Any]:
     if "candidate_name" in masked and masked["candidate_name"] is not None:
         masked["candidate_name"] = mask_name(masked["candidate_name"])
     # M-1/L-10: 扩展脱敏字段（自由文本常含 PII）
-    for _field in ("notes", "guardian_notes", "family_background", "extra_notes",
-                   "existing_plan_summary", "candidate_family", "candidate_interests",
-                   "candidate_strong_subjects", "candidate_weak_subjects"):
+    for _field in (
+        "notes",
+        "guardian_notes",
+        "family_background",
+        "extra_notes",
+        "existing_plan_summary",
+        "candidate_family",
+        "candidate_interests",
+        "candidate_strong_subjects",
+        "candidate_weak_subjects",
+    ):
         if _field in masked and masked[_field] is not None:
             val = masked[_field]
             if isinstance(val, str) and len(val) > 2:

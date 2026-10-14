@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import logging
 import secrets
+import threading
 from pathlib import Path
 from collections import deque
 from datetime import datetime, timedelta, timezone
@@ -69,6 +70,27 @@ _PUBLIC_ORDER_RATE_LIMIT = 5
 _PUBLIC_ORDER_RATE_LIMIT_WINDOW_SECONDS = 60.0
 _MAX_RATE_LIMIT_BUCKETS = 10000
 _PUBLIC_ORDER_RATE_LIMIT_BUCKETS: dict[str, deque[float]] = {}
+_PUBLIC_ORDER_RATE_LIMIT_LOCK = threading.Lock()
+
+
+def _same_order_identity(existing: object, payload: PublicOrderCreate) -> bool:
+    """H-1: 校验幂等回放请求与既有订单是否同一身份。
+
+    规则：请求提供的每个联系方式（phone/wechat）都必须与既有订单一致；
+    若请求未提供任何联系方式则拒绝（不应发生，PublicOrderCreate 已强制至少一个）。
+    existing 为 Order 实例，其 customer_phone 已解密为明文。
+    """
+    req_phone = (payload.customer_phone or "").strip().lower()
+    req_wechat = (payload.customer_wechat or "").strip().lower()
+    if not req_phone and not req_wechat:
+        return False
+    existing_phone = (getattr(existing, "customer_phone", None) or "").strip().lower()
+    existing_wechat = (getattr(existing, "customer_wechat", None) or "").strip().lower()
+    if req_phone and req_phone != existing_phone:
+        return False
+    if req_wechat and req_wechat != existing_wechat:
+        return False
+    return True
 
 
 def _public_order_rate_limit_key(
@@ -98,19 +120,21 @@ def _assert_public_order_rate_limit(
     now = time.time()
     key = _public_order_rate_limit_key(request, payload, settings)
     cutoff = now - _PUBLIC_ORDER_RATE_LIMIT_WINDOW_SECONDS
-    _prune_rate_limit_buckets(cutoff)
-    bucket = _PUBLIC_ORDER_RATE_LIMIT_BUCKETS.setdefault(key, deque())
-    while bucket and bucket[0] < cutoff:
-        bucket.popleft()
-    if len(bucket) >= _PUBLIC_ORDER_RATE_LIMIT:
-        raise BusinessError(
-            BIZ_RATE_LIMITED,
-            detail={
-                "retry_after_seconds": int(_PUBLIC_ORDER_RATE_LIMIT_WINDOW_SECONDS)
-            },
-            http_status=429,
-        )
-    bucket.append(now)
+    # M-2: 全路径加锁，避免并发下计数失真/竞态（对齐 auth.py 登录限流）。
+    with _PUBLIC_ORDER_RATE_LIMIT_LOCK:
+        _prune_rate_limit_buckets(cutoff)
+        bucket = _PUBLIC_ORDER_RATE_LIMIT_BUCKETS.setdefault(key, deque())
+        while bucket and bucket[0] < cutoff:
+            bucket.popleft()
+        if len(bucket) >= _PUBLIC_ORDER_RATE_LIMIT:
+            raise BusinessError(
+                BIZ_RATE_LIMITED,
+                detail={
+                    "retry_after_seconds": int(_PUBLIC_ORDER_RATE_LIMIT_WINDOW_SECONDS)
+                },
+                http_status=429,
+            )
+        bucket.append(now)
 
 
 def reset_public_order_rate_limit_for_tests() -> None:
@@ -243,6 +267,7 @@ def _log_deletion_request(
     path = Path(settings.deletion_request_log_path)
     path.parent.mkdir(parents=True, exist_ok=True)
     from data.orders.masking import mask_name, mask_phone
+
     item = {
         "created_at": datetime.utcnow().isoformat() + "Z",
         "order_id": order_id,
@@ -266,6 +291,7 @@ def _assert_simulated_payment_routes_allowed(settings: Settings) -> None:
 # Legacy backend-rendered page route removed: GET /pricing
 
 # Legacy backend-rendered page route removed: GET /checkout/{service_version}
+
 
 # Legacy backend-rendered page route removed: GET /portal/{token}/payment-success
 @router.post("/api/public/orders", response_model=PublicOrderCreated, status_code=201)
@@ -299,6 +325,18 @@ def create_public_order_endpoint(
                 )
                 if existing is None:
                     raise
+                # H-1: 幂等回放必须校验请求者身份，禁止匿名用他人 key 回放并获取
+                # 受害者 order_id / checkout_url / portal token（30 天全权凭证）。
+                if not _same_order_identity(existing, payload):
+                    logger.warning(
+                        "public order idempotency replay rejected: identity mismatch "
+                        "for key=%s",
+                        payload.idempotency_key,
+                    )
+                    raise HTTPException(
+                        status_code=409,
+                        detail="该请求与已有订单信息不一致，请勿重复提交或用他人信息回放。",
+                    )
                 order = existing
     except MissingEncryptionKey as exc:
         crypto.get_fernet.cache_clear()
@@ -410,6 +448,7 @@ def complete_alipay_sim_payment(
 # Legacy backend-rendered page route removed: GET /portal/{token}/cwb
 
 # Legacy backend-rendered page route removed: GET /portal/{token}/full-plan
+
 
 # Legacy backend-rendered page route removed: GET /portal/{token}/info
 def _assert_portal_info_mutable(stage: str) -> None:
@@ -885,6 +924,7 @@ def portal_revoke_share_link(
 
 # Legacy backend-rendered page route removed: GET /portal/{token}/report
 
+
 # Legacy backend-rendered page route removed: GET /portal/{token}/report.pdf
 def _payment_service(settings: Settings) -> PaymentService:
     return PaymentService.for_db(
@@ -1074,6 +1114,7 @@ def _build_portal_context(order: Order, settings: Settings) -> dict[str, Any]:
 
 
 # Legacy backend-rendered page route removed: GET /privacy
+
 
 # Legacy backend-rendered page route removed: GET /service-terms
 def _normalized_profile_snapshot(payload: dict[str, Any]) -> dict[str, Any]:
@@ -1464,8 +1505,6 @@ def _start_review_result(
         finally:
             intake_store.close()
     return contract
-
-
 
 
 def _llm_review_contract(
