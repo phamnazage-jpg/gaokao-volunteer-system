@@ -86,4 +86,40 @@ describe('PlanDetailPage i18n', () => {
     expect(screen.getByRole('alert')).toHaveTextContent('方案详情加载失败，请返回列表后重试。');
     expect(screen.queryByText('raw backend stack trace')).not.toBeInTheDocument();
   });
+
+  it('renders the志愿 items (university/major/score/probability/reason), not just group counts', () => {
+    mockedUsePlanQuery.mockReturnValue({
+      data: {
+        id: 'plan-1',
+        name: '方案 A',
+        rush: [
+          {
+            university: '华中科技大学',
+            major: '计算机科学与技术',
+            estScore: 620,
+            probability: 42,
+            risk: '高',
+            riskType: 'rush',
+            reason: '近年位次波动较大',
+          },
+        ],
+        stable: [],
+        safe: [],
+        createdAt: '2026-07-04T00:00:00.000Z',
+      },
+      isLoading: false,
+      error: null,
+    } as unknown as ReturnType<typeof usePlanQuery>);
+
+    renderPage();
+
+    expect(screen.getByRole('heading', { name: '🚀 冲刺 (1)' })).toBeInTheDocument();
+    expect(screen.getByText('华中科技大学')).toBeInTheDocument();
+    expect(screen.getByText('计算机科学与技术')).toBeInTheDocument();
+    expect(screen.getByText('预估分 620')).toBeInTheDocument();
+    expect(screen.getByText('录取概率 42%')).toBeInTheDocument();
+    expect(screen.getByText('说明：近年位次波动较大')).toBeInTheDocument();
+    // The other two tiers remain clearly marked as empty.
+    expect(screen.getAllByText('该档位暂无可选志愿')).toHaveLength(2);
+  });
 });

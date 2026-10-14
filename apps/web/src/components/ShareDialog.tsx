@@ -1,5 +1,7 @@
 import { X, Share2 } from 'lucide-react';
+import { useRef } from 'react';
 import { FormattedMessage, useIntl } from 'react-intl';
+import { useFocusTrap } from '@/hooks/useFocusTrap';
 import { SharePanel } from './SharePanel';
 
 interface Props {
@@ -11,10 +13,14 @@ interface Props {
 
 export function ShareDialog({ planId, planTitle, open, onClose }: Props) {
   const intl = useIntl();
+  const dialogRef = useRef<HTMLDivElement>(null);
+  // T2-1: focus trap (the hook must run before any early return).
+  useFocusTrap(dialogRef, open);
   if (!open) return null;
 
   return (
     <div
+      ref={dialogRef}
       className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm p-4"
       role="dialog"
       aria-modal="true"

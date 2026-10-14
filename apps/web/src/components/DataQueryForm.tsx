@@ -14,6 +14,31 @@ export interface DataQueryFormValues {
   keyword: string;
 }
 
+export interface DataQueryFormErrors {
+  province?: string;
+  year?: string;
+  rank?: string;
+  keyword?: string;
+}
+
+/** T2-1 business validation: returns a message-id per invalid field; empty means valid. */
+export function validateDataQueryValues(values: DataQueryFormValues): DataQueryFormErrors {
+  const errors: DataQueryFormErrors = {};
+  if (!values.province.trim()) {
+    errors.province = 'dataQuery.form.error.provinceRequired';
+  }
+  if (!Number.isInteger(values.year) || values.year < 2000 || values.year > 2100) {
+    errors.year = 'dataQuery.form.error.yearRange';
+  }
+  if (!Number.isFinite(values.rank) || values.rank <= 0 || !Number.isInteger(values.rank)) {
+    errors.rank = 'dataQuery.form.error.rankPositive';
+  }
+  if (values.keyword.length > 60) {
+    errors.keyword = 'dataQuery.form.error.keywordTooLong';
+  }
+  return errors;
+}
+
 interface DataQueryFormProps {
   variant: DataQueryFormVariant;
   values: DataQueryFormValues;
@@ -64,6 +89,7 @@ export function DataQueryForm({ variant, values, onChange, onScoreTypeChange }: 
   const showScoreType = variant === 'scoreLine' || variant === 'rankEstimator';
   const showRank = variant === 'rankEstimator';
   const showKeyword = variant === 'majors' || variant === 'schools';
+  const errors = validateDataQueryValues(values);
 
   const handleScoreTypeChange = (scoreType: ScoreType): void => {
     onChange({ scoreType });
@@ -91,10 +117,16 @@ export function DataQueryForm({ variant, values, onChange, onScoreTypeChange }: 
             <input
               type="text"
               aria-label={intl.formatMessage({ id: 'dataQuery.form.fieldAria' }, { title, field: provinceLabel })}
+              aria-invalid={errors.province ? true : undefined}
               value={values.province}
               onChange={(event) => onChange({ province: event.target.value })}
               className="min-h-[48px] rounded-lg border border-gray-200 px-3 py-2 text-sm dark:border-gray-700 dark:bg-gray-800 dark:text-gray-100"
             />
+            {errors.province && (
+              <span className="text-xs text-red-600 dark:text-red-400" role="alert">
+                {intl.formatMessage({ id: errors.province })}
+              </span>
+            )}
           </label>
         )}
 
@@ -111,10 +143,16 @@ export function DataQueryForm({ variant, values, onChange, onScoreTypeChange }: 
             <input
               type="number"
               aria-label={intl.formatMessage({ id: 'dataQuery.form.fieldAria' }, { title, field: yearLabel })}
+              aria-invalid={errors.year ? true : undefined}
               value={values.year}
               onChange={(event) => onChange({ year: Number(event.target.value) })}
               className="min-h-[48px] rounded-lg border border-gray-200 px-3 py-2 text-sm dark:border-gray-700 dark:bg-gray-800 dark:text-gray-100"
             />
+            {errors.year && (
+              <span className="text-xs text-red-600 dark:text-red-400" role="alert">
+                {intl.formatMessage({ id: errors.year })}
+              </span>
+            )}
           </label>
         )}
 
@@ -151,10 +189,16 @@ export function DataQueryForm({ variant, values, onChange, onScoreTypeChange }: 
             <input
               type="number"
               aria-label={intl.formatMessage({ id: 'dataQuery.form.rank.label' })}
+              aria-invalid={errors.rank ? true : undefined}
               value={values.rank}
               onChange={(event) => onChange({ rank: Number(event.target.value) })}
               className="min-h-[48px] rounded-lg border border-gray-200 px-3 py-2 text-sm dark:border-gray-700 dark:bg-gray-800 dark:text-gray-100"
             />
+            {errors.rank && (
+              <span className="text-xs text-red-600 dark:text-red-400" role="alert">
+                {intl.formatMessage({ id: errors.rank })}
+              </span>
+            )}
           </label>
         )}
 
@@ -173,12 +217,18 @@ export function DataQueryForm({ variant, values, onChange, onScoreTypeChange }: 
               <input
                 type="text"
                 aria-label={intl.formatMessage({ id: 'dataQuery.form.fieldAria' }, { title, field: keywordLabel })}
+                aria-invalid={errors.keyword ? true : undefined}
                 value={values.keyword}
                 onChange={(event) => onChange({ keyword: event.target.value })}
                 placeholder={meta.keywordPlaceholderKey ? intl.formatMessage({ id: meta.keywordPlaceholderKey }) : undefined}
                 className="min-h-[48px] w-full rounded-lg border border-gray-200 py-2 pl-9 pr-3 text-sm dark:border-gray-700 dark:bg-gray-800 dark:text-gray-100"
               />
             </div>
+            {errors.keyword && (
+              <span className="text-xs text-red-600 dark:text-red-400" role="alert">
+                {intl.formatMessage({ id: errors.keyword })}
+              </span>
+            )}
           </label>
         )}
       </div>

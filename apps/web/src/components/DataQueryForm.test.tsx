@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import { screen, within } from '@testing-library/react';
 import { renderWithProviders } from '@/test/renderWithProviders';
-import { DataQueryForm, type DataQueryFormValues } from './DataQueryForm';
+import { DataQueryForm, validateDataQueryValues, type DataQueryFormValues } from './DataQueryForm';
 
 const BASE_VALUES: DataQueryFormValues = {
   province: '广东',
@@ -77,5 +77,43 @@ describe('DataQueryForm', () => {
     const schoolsForm = screen.getByRole('region', { name: 'School database' });
     expect(within(schoolsForm).getByPlaceholderText('Search school, province, or 985/211…')).toBeInTheDocument();
     expect(within(schoolsForm).getByLabelText('Keyword help')).toBeInTheDocument();
+  });
+
+  describe('validateDataQueryValues (T2-1 business validation)', () => {
+    it('accepts a well-formed set of values', () => {
+      expect(validateDataQueryValues(BASE_VALUES)).toEqual({});
+    });
+
+    it('flags an empty or whitespace-only province', () => {
+      expect(validateDataQueryValues({ ...BASE_VALUES, province: '   ' }).province).toBe(
+        'dataQuery.form.error.provinceRequired',
+      );
+    });
+
+    it('flags out-of-range years', () => {
+      expect(validateDataQueryValues({ ...BASE_VALUES, year: 1999 }).year).toBe('dataQuery.form.error.yearRange');
+      expect(validateDataQueryValues({ ...BASE_VALUES, year: 2101 }).year).toBe('dataQuery.form.error.yearRange');
+    });
+
+    it('flags non-positive or fractional ranks', () => {
+      expect(validateDataQueryValues({ ...BASE_VALUES, rank: 0 }).rank).toBe('dataQuery.form.error.rankPositive');
+      expect(validateDataQueryValues({ ...BASE_VALUES, rank: -5 }).rank).toBe('dataQuery.form.error.rankPositive');
+      expect(validateDataQueryValues({ ...BASE_VALUES, rank: 1.5 }).rank).toBe('dataQuery.form.error.rankPositive');
+    });
+
+    it('flags an over-long keyword', () => {
+      expect(validateDataQueryValues({ ...BASE_VALUES, keyword: 'x'.repeat(61) }).keyword).toBe(
+        'dataQuery.form.error.keywordTooLong',
+      );
+      expect(validateDataQueryValues({ ...BASE_VALUES, keyword: 'x'.repeat(60) }).keyword).toBeUndefined();
+    });
+  });
+
+  it('surfaces an inline error when the province is emptied', () => {
+    renderWithProviders(<DataQueryForm variant="scoreLine" values={{ ...BASE_VALUES, province: '' }} onChange={vi.fn()} />);
+
+    const provinceInput = screen.getByLabelText('分数线查询省份');
+    expect(provinceInput).toHaveAttribute('aria-invalid', 'true');
+    expect(screen.getByRole('alert')).toHaveTextContent('请填写省份');
   });
 });

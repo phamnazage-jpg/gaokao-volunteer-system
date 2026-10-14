@@ -173,6 +173,55 @@ async function request<TResponse, TBody = unknown>(
   }
 }
 
+async function requestStream(
+  path: string,
+  body: unknown,
+  options: { signal?: AbortSignal; accept?: string; headers?: Record<string, string> } = {},
+): Promise<Response> {
+  const { signal, accept = 'text/event-stream, application/x-ndjson, application/json', headers = {} } = options;
+
+  const authHeader = getActiveAuthorizationHeader();
+  const init: RequestInit = {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Accept: accept,
+      ...(authHeader ? { Authorization: authHeader } : {}),
+      ...headers,
+    },
+    signal,
+  };
+  if (body !== undefined) {
+    init.body = JSON.stringify(body);
+  }
+
+  await waitUntilOnline(signal);
+
+  const res = await fetch(`${BASE_URL}${path}`, init);
+
+  if (!res.ok) {
+    if (res.status === 401) {
+      useUserStore.getState().logout();
+    }
+    let errorBody: { code?: string; message?: string; details?: unknown } = {};
+    try {
+      errorBody = (await res.json()) as { code?: string; message?: string; details?: unknown };
+    } catch {
+      // Response body is not JSON.
+    }
+    const localizedError = getLocalizedApiErrorMessage(errorBody.code);
+    throw new HttpError(
+      localizedError?.message ?? errorBody.message ?? `HTTP ${res.status}`,
+      res.status,
+      errorBody.code,
+      errorBody.details,
+      localizedError,
+    );
+  }
+
+  return res;
+}
+
 export const apiClient = {
   get: <T>(path: string, schema: ZodType<T, ZodTypeDef, unknown>, signal?: AbortSignal): Promise<T> =>
     request(path, schema, { method: 'GET', signal }),
@@ -184,4 +233,10 @@ export const apiClient = {
     request(path, schema, { method: 'PATCH', body, signal }),
   delete: <T>(path: string, schema: ZodType<T, ZodTypeDef, unknown>, signal?: AbortSignal): Promise<T> =>
     request(path, schema, { method: 'DELETE', signal }),
+  /**
+   * T2-1: 流式 POST — 复用 auth/base-URL/离线等待，返回原始 Response 供 SSE 读取。
+   * 避免裸 fetch 绕过 apiClient 造成的鉴权与 base URL 不一致。
+   */
+  streamPost: (path: string, body: unknown, signal?: AbortSignal): Promise<Response> =>
+    requestStream(path, body, { signal }),
 };

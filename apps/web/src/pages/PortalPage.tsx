@@ -1,5 +1,5 @@
 import { useParams } from 'react-router-dom';
-import { ExternalLink, TrendingUp } from 'lucide-react';
+import { TrendingUp } from 'lucide-react';
 import { FormattedMessage, useIntl } from 'react-intl';
 import { usePortalCWBQuery, usePortalFullPlanQuery } from '@/hooks/usePortal';
 
@@ -119,12 +119,6 @@ export function PortalPage() {
               );
             })}
           </ul>
-          <a
-            href="/portal/full"
-            className="mt-4 inline-flex items-center gap-1 text-sm text-blue-600 hover:text-blue-700 dark:text-blue-300 dark:hover:text-blue-200"
-          >
-            <FormattedMessage id="portal.plan.openFull" /> <ExternalLink className="w-3 h-3" />
-          </a>
         </div>
       )}
     </div>

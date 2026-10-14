@@ -1,5 +1,6 @@
 import { useEffect, useId, useRef, type ReactNode } from 'react';
 import { useIntl } from 'react-intl';
+import { useFocusTrap } from '@/hooks/useFocusTrap';
 
 interface ModalProps {
   open: boolean;
@@ -17,10 +18,12 @@ export function Modal({ open, title, children, onClose, description, closeLabel 
   const dialogRef = useRef<HTMLDivElement>(null);
   const resolvedCloseLabel = closeLabel ?? intl.formatMessage({ id: 'modal.close' });
 
+  // T2-1: focus trap (move focus in on open, cycle Tab, restore focus on close).
+  useFocusTrap(dialogRef, open);
+
   useEffect(() => {
     if (!open) return;
 
-    const previousActiveElement = document.activeElement instanceof HTMLElement ? document.activeElement : null;
     const handleKeyDown = (event: KeyboardEvent): void => {
       if (event.key === 'Escape') {
         event.preventDefault();
@@ -29,11 +32,8 @@ export function Modal({ open, title, children, onClose, description, closeLabel 
     };
 
     document.addEventListener('keydown', handleKeyDown);
-    dialogRef.current?.focus();
-
     return () => {
       document.removeEventListener('keydown', handleKeyDown);
-      previousActiveElement?.focus();
     };
   }, [onClose, open]);
 

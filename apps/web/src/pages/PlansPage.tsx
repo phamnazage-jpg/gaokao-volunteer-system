@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { FormattedMessage, useIntl } from 'react-intl';
 import { usePlansQuery } from '@/hooks/usePlanQueries';
 import { CardListSkeleton } from '@/components/shared/Skeleton';
@@ -29,7 +30,7 @@ export function PlansPage() {
 
       <div className="space-y-3" aria-label={intl.formatMessage({ id: 'plans.listAriaLabel' })}>
         {visiblePlans.map((plan) => (
-          <a key={plan.id} href={`/plans/${plan.id}`} className="block bg-white border border-gray-200 rounded-2xl p-4 hover:shadow-md transition-shadow dark:border-gray-800 dark:bg-gray-900">
+          <Link key={plan.id} to={`/plans/${plan.id}`} className="block bg-white border border-gray-200 rounded-2xl p-4 hover:shadow-md transition-shadow dark:border-gray-800 dark:bg-gray-900">
             <h2 className="text-sm font-medium text-gray-800 dark:text-gray-100">{plan.name}</h2>
             <p className="text-xs text-gray-500 mt-1 dark:text-gray-400">
               <FormattedMessage
@@ -42,7 +43,7 @@ export function PlansPage() {
                 }}
               />
             </p>
-          </a>
+          </Link>
         ))}
 
         {data?.plans.length === 0 && (

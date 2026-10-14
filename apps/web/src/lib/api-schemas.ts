@@ -45,22 +45,23 @@ export const ChatHistoryResponseSchema = z.object({
 export type ChatHistoryResponse = z.infer<typeof ChatHistoryResponseSchema>;
 
 // ====== Plan ======
+export const PlanChoiceSchema = z.object({
+  university: z.string(),
+  major: z.string(),
+  estScore: z.number(),
+  probability: z.number(),
+  risk: z.string(),
+  riskType: z.string(),
+  reason: z.string(),
+});
+export type PlanChoice = z.infer<typeof PlanChoiceSchema>;
+
 export const PlanSchema = z.object({
   id: z.string(),
   name: z.string(),
-  rush: z.array(
-    z.object({
-      university: z.string(),
-      major: z.string(),
-      estScore: z.number(),
-      probability: z.number(),
-      risk: z.string(),
-      riskType: z.string(),
-      reason: z.string(),
-    }),
-  ),
-  stable: z.array(z.unknown()),
-  safe: z.array(z.unknown()),
+  rush: z.array(PlanChoiceSchema),
+  stable: z.array(PlanChoiceSchema),
+  safe: z.array(PlanChoiceSchema),
   createdAt: z.string(),
 });
 export type Plan = z.infer<typeof PlanSchema>;

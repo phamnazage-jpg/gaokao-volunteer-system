@@ -101,7 +101,6 @@ describe('PortalPage', () => {
     expect(screen.getByText('等效分数：618')).toBeInTheDocument();
     expect(screen.getByText('冲')).toBeInTheDocument();
     expect(screen.getByText('专业：计算机类、软件工程')).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: /前往完整方案/ })).toHaveAttribute('href', '/portal/full');
   });
 
   it('renders shared portal data with English chrome labels', () => {
@@ -114,7 +113,6 @@ describe('PortalPage', () => {
     expect(screen.getByText('Equivalent score: 618')).toBeInTheDocument();
     expect(screen.getByText('Reach')).toBeInTheDocument();
     expect(screen.getByText('Majors: 计算机类, 软件工程')).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: /Open full plan/ })).toHaveAttribute('href', '/portal/full');
   });
   it('includes dark mode variants for portal cards and probability badges', () => {
     mockPortalData();

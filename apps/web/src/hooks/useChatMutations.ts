@@ -71,11 +71,7 @@ export function useChatStreamMutation() {
 
   return useMutation<Message, Error, ChatSendInput>({
     mutationFn: async (input) => {
-      const res = await fetch('/api/chat/stream', {
-        method: 'POST',
-        headers: { Accept: 'text/event-stream, application/x-ndjson, application/json', 'Content-Type': 'application/json' },
-        body: JSON.stringify(input),
-      });
+      const res = await apiClient.streamPost('/chat/stream', input);
       let streamedContent = '';
       const content = await readChatStream(res, {
         onDelta: (delta) => {
