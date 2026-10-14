@@ -147,7 +147,9 @@ async def security_headers_middleware(request: Request, call_next):
     response.headers["Referrer-Policy"] = "strict-origin-when-cross-origin"
     response.headers["Permissions-Policy"] = "camera=(), microphone=(), geolocation=()"
     if request.url.scheme == "https":
-        response.headers["Strict-Transport-Security"] = "max-age=31536000; includeSubDomains"
+        response.headers["Strict-Transport-Security"] = (
+            "max-age=31536000; includeSubDomains"
+        )
     # CSP: 允许同源资源 + inline 样式（FastAPI Swagger 需要），禁止外部脚本
     response.headers["Content-Security-Policy"] = (
         "default-src 'self'; "
@@ -228,20 +230,36 @@ def create_app(settings: Optional[Settings] = None) -> FastAPI:
     # M12: 前端 SPA 静态托管（apps/web/dist）
     web_dist = Path(__file__).resolve().parents[1] / "apps" / "web" / "dist"
     if web_dist.is_dir():
-        app.mount("/assets", StaticFiles(directory=web_dist / "assets"), name="web-assets")
+        app.mount(
+            "/assets", StaticFiles(directory=web_dist / "assets"), name="web-assets"
+        )
 
         @app.get("/{full_path:path}", include_in_schema=False)
         async def spa_catchall(full_path: str):
             """SPA 回退：非 API/静态路径返回 index.html。"""
             # 不拦截 API/健康检查/admin 等
-            if full_path.startswith(("api/", "static/", "docs", "redoc", "openapi", "health")):
+            if full_path.startswith(
+                (
+                    "api/",
+                    "static/",
+                    "docs",
+                    "redoc",
+                    "openapi",
+                    "health",
+                    "livez",
+                    "readyz",
+                )
+            ):
                 from fastapi import HTTPException
+
                 raise HTTPException(status_code=404)
             file_path = web_dist / full_path
             if file_path.is_file():
                 from fastapi.responses import FileResponse
+
                 return FileResponse(file_path)
             from fastapi.responses import FileResponse
+
             return FileResponse(web_dist / "index.html")
 
     # 注册全局错误处理 (T9.2) — 业务异常 → 标准响应体 + 中文文案

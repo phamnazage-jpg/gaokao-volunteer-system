@@ -119,12 +119,34 @@ stage_live_sources() {
 
 stage_existing_backup() {
   if [[ ! -d "$SOURCE_BACKUP_DIR" ]]; then
+    if [[ -f "$SOURCE_BACKUP_DIR" ]]; then
+      stage_encrypted_backup "$SOURCE_BACKUP_DIR"
+      return
+    fi
     printf 'backup dir not found: %s\n' "$SOURCE_BACKUP_DIR" >&2
     exit 1
   fi
   log "staging backup dir: $SOURCE_BACKUP_DIR -> $VERIFY_DIR"
   mkdir -p "$VERIFY_DIR"
   cp -R "$SOURCE_BACKUP_DIR/." "$VERIFY_DIR/"
+}
+
+stage_encrypted_backup() {
+  # 支持 *.tar.gz.gpg 整包加密快照：需 GAOKAO_BACKUP_GPG_PASSPHRASE 解密。
+  local artifact="$1"
+  if [[ -z "${GAOKAO_BACKUP_GPG_PASSPHRASE:-}" ]]; then
+    printf 'encrypted snapshot requires GAOKAO_BACKUP_GPG_PASSPHRASE: %s\n' "$artifact" >&2
+    exit 1
+  fi
+  if ! command -v gpg &>/dev/null; then
+    printf 'gpg not found; cannot decrypt snapshot: %s\n' "$artifact" >&2
+    exit 1
+  fi
+  log "decrypting snapshot: $artifact -> $VERIFY_DIR"
+  mkdir -p "$VERIFY_DIR"
+  gpg --batch --yes --decrypt \
+      --passphrase "$GAOKAO_BACKUP_GPG_PASSPHRASE" \
+      "$artifact" | tar xzf - -C "$VERIFY_DIR" --strip-components=1
 }
 
 verify_manifest_if_present() {

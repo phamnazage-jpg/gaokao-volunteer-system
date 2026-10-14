@@ -15,6 +15,11 @@ PORTAL_UPLOAD_DIR="${GAOKAO_PORTAL_UPLOAD_DIR:-${ROOT_DIR}/data/portal_uploads}"
 ENV_FILE="${GAOKAO_BACKUP_ENV_FILE:-}"
 CONFIG_DIR="${GAOKAO_BACKUP_CONFIG_DIR:-}"
 SECRETS_DIR="${GAOKAO_BACKUP_SECRETS_DIR:-}"
+# 敏感文件（.env / secrets）默认不落明文快照；提供口令时打入独立加密包。
+GPG_PASSPHRASE="${GAOKAO_BACKUP_GPG_PASSPHRASE:-}"
+# 异地目标（可选）：支持 rclone 远端 或 ssh/scp 主机。变量化，未配置即跳过。
+OFFSITE_RCLONE_REMOTE="${GAOKAO_BACKUP_OFFSITE_RCLONE_REMOTE:-}"
+OFFSITE_SCP_TARGET="${GAOKAO_BACKUP_OFFSITE_SCP_TARGET:-}"
 ORDER_ARTIFACT_HELPER="${ROOT_DIR}/scripts/backup_collect_order_artifacts.py"
 
 log() {
@@ -173,6 +178,28 @@ prune_old_snapshots() {
   done
 }
 
+sync_offsite() {
+  # 异地同步（可选）：优先 rclone 远端，其次 ssh/scp 主机；均未配置则跳过。
+  local artifact="$1"
+  if [[ -n "$OFFSITE_RCLONE_REMOTE" ]]; then
+    if ! command -v rclone &>/dev/null; then
+      log "WARN: GAOKAO_BACKUP_OFFSITE_RCLONE_REMOTE set but rclone not found; skip offsite"
+      return
+    fi
+    log "offsite (rclone): $artifact -> $OFFSITE_RCLONE_REMOTE"
+    rclone copy "$artifact" "$OFFSITE_RCLONE_REMOTE" && log "offsite rclone ok" \
+      || log "WARN: offsite rclone failed"
+    return
+  fi
+  if [[ -n "$OFFSITE_SCP_TARGET" ]]; then
+    log "offsite (scp): $artifact -> $OFFSITE_SCP_TARGET"
+    scp -q "$artifact" "$OFFSITE_SCP_TARGET" && log "offsite scp ok" \
+      || log "WARN: offsite scp failed"
+    return
+  fi
+  log "offsite: no target configured, skip"
+}
+
 main() {
   mkdir -p "$SNAPSHOT_DIR"
   log "snapshot dir: $SNAPSHOT_DIR"
@@ -184,6 +211,7 @@ main() {
   copy_dir_to "$EXAMPLE_REPORT_DIR" "$SNAPSHOT_DIR/files/examples"
   copy_dir_to "$PORTAL_UPLOAD_DIR" "$SNAPSHOT_DIR/files/portal_uploads"
   copy_order_artifacts_to "$ORDERS_DB" "$SNAPSHOT_DIR/files/order_artifacts"
+  # 部署配置/密钥先入快照（恢复需要），随后由整包加密保证不落明文（T1-9）
   copy_file_to "$ENV_FILE" "$SNAPSHOT_DIR/config/.env"
   copy_dir_to "$CONFIG_DIR" "$SNAPSHOT_DIR/config/deploy"
   copy_dir_to "$SECRETS_DIR" "$SNAPSHOT_DIR/secrets"
@@ -192,29 +220,34 @@ main() {
   manifest_path="$(write_manifest)"
   log "manifest written: $manifest_path"
 
-  # M2: GPG 对称加密整个快照目录（可选，需 GAOKAO_BACKUP_GPG_PASSPHRASE）
-  if [[ -n "${GAOKAO_BACKUP_GPG_PASSPHRASE:-}" ]] && command -v gpg &>/dev/null; then
+  # M2/T1-9: 整包对称加密（需 GAOKAO_BACKUP_GPG_PASSPHRASE）。
+  # .env/secrets 只以密文形态留在备份介质上；恢复侧解包后再喂给 backup_restore_smoke。
+  if [[ -n "${GPG_PASSPHRASE}" ]] && command -v gpg &>/dev/null; then
     local enc_path="${SNAPSHOT_DIR}.tar.gz.gpg"
     tar czf - -C "$(dirname "$SNAPSHOT_DIR")" "$(basename "$SNAPSHOT_DIR")" \
       | gpg --batch --yes --cipher-algo AES256 \
-          --passphrase "$GAOKAO_BACKUP_GPG_PASSPHRASE" \
+          --passphrase "$GPG_PASSPHRASE" \
           --symmetric --output "$enc_path"
     if [[ -f "$enc_path" ]]; then
       rm -rf "$SNAPSHOT_DIR"
       log "snapshot encrypted: $enc_path"
+      sync_offsite "$enc_path"
+      prune_old_snapshots "$BACKUP_ROOT" "$KEEP_COUNT"
       printf '%s\n' "$enc_path"
-    else
-      log "WARN: gpg encryption failed, keeping plaintext snapshot"
-      printf '%s\n' "$SNAPSHOT_DIR"
+      return
     fi
-  else
-    if [[ -n "${GAOKAO_BACKUP_GPG_PASSPHRASE:-}" ]]; then
-      log "WARN: GAOKAO_BACKUP_GPG_PASSPHRASE set but gpg not found, keeping plaintext"
-    fi
-    prune_old_snapshots "$BACKUP_ROOT" "$KEEP_COUNT"
-    log "backup snapshot finished"
-    printf '%s\n' "$SNAPSHOT_DIR"
+    log "WARN: gpg encryption failed"
   fi
+
+  if [[ -n "${GPG_PASSPHRASE}" ]]; then
+    # 声明了加密但 gpg 缺失/失败：fail-safe，绝不落明文密钥。
+    log "FATAL-safe: GAOKAO_BACKUP_GPG_PASSPHRASE set but encryption unavailable; removing plaintext secrets"
+    rm -rf "$SNAPSHOT_DIR/secrets" "$SNAPSHOT_DIR/config/.env"
+  fi
+  prune_old_snapshots "$BACKUP_ROOT" "$KEEP_COUNT"
+  log "backup snapshot finished"
+  sync_offsite "$SNAPSHOT_DIR"
+  printf '%s\n' "$SNAPSHOT_DIR"
 }
 
 main "$@"

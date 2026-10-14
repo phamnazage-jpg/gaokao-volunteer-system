@@ -74,24 +74,29 @@ def _check_settings_valid(settings: Settings) -> bool:
     return secure
 
 
-@router.get("/health", summary="健康检查")
-def health(settings: Settings = Depends(get_settings_dep)) -> JSONResponse:
-    """公开端点。只返回 readiness, 不暴露环境/路径/版本细节。
-
-    返回结构:
-    - status: "ok" 或 "degraded"（任一 readiness 检查失败时降级）
-    - checks: {db_writable, disk_writable, settings_valid} 子对象
-
-    readiness 语义（2026-06-27 P1-4 修复）:
-    - 所有 checks 通过 → status="ok", HTTP 200
-    - 任一 check 失败 → status="degraded", HTTP 503
-    - K8s/systemd readiness probe 应判 HTTP status，不只判 status 字段
-    """
-    checks = {
+def _readiness_checks(settings: Settings) -> dict[str, bool]:
+    """readiness 三项指标：DB 可写 + 磁盘可写 + 配置就绪。"""
+    return {
         "db_writable": _check_db_writable(settings),
         "disk_writable": _check_disk_writable(settings),
         "settings_valid": _check_settings_valid(settings),
     }
+
+
+def _liveness_payload() -> JSONResponse:
+    """liveness：仅证明进程存活，不触达任何外部依赖。"""
+    return JSONResponse(
+        status_code=200,
+        content={"status": "alive"},
+    )
+
+
+def _readiness_payload(settings: Settings) -> JSONResponse:
+    """readiness：全部依赖就绪才 200，否则 503。
+
+    只返回 readiness, 不暴露环境/路径/版本细节。
+    """
+    checks = _readiness_checks(settings)
     all_ok = all(checks.values())
     return JSONResponse(
         status_code=200 if all_ok else 503,
@@ -100,3 +105,28 @@ def health(settings: Settings = Depends(get_settings_dep)) -> JSONResponse:
             "checks": checks,
         },
     )
+
+
+@router.get("/livez", summary="存活探针")
+def livez() -> JSONResponse:
+    """liveness probe：进程存活即 200，不做依赖检查。
+
+    供 K8s livenessProbe / systemd 使用：进程卡死或被回收时由编排层重启，
+    不因下游 DB/磁盘短期波动而误杀进程。
+    """
+    return _liveness_payload()
+
+
+@router.get("/readyz", summary="就绪探针")
+def readyz(settings: Settings = Depends(get_settings_dep)) -> JSONResponse:
+    """readiness probe：依赖（DB/磁盘/配置）就绪才 200，否则 503。
+
+    与 /health 语义一致，但语义更明确（就绪=可接流量）。
+    """
+    return _readiness_payload(settings)
+
+
+@router.get("/health", summary="健康检查")
+def health(settings: Settings = Depends(get_settings_dep)) -> JSONResponse:
+    """公开端点（兼容保留），语义等同 /readyz。"""
+    return _readiness_payload(settings)

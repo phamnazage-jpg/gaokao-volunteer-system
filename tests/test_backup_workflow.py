@@ -296,6 +296,72 @@ def test_backup_verify_stages_live_portal_uploads_and_order_artifacts(
     assert "copied order artifacts:" in proc.stdout
 
 
+def test_backup_snapshot_encrypted_secrets_not_plaintext(settings, tmp_path):
+    """T1-9: 提供口令时整包加密，.env/secrets 不以明文留在备份介质上。"""
+    passphrase = "drill-pass-123"
+    env = {
+        **os.environ,
+        **_prepare_backup_sources(settings, tmp_path),
+        "GAOKAO_BACKUP_GPG_PASSPHRASE": passphrase,
+    }
+    backup_root = tmp_path / "backups"
+    artifact = _run_snapshot(env, backup_root)
+
+    # 产出为整包密文，明文快照目录已被清除
+    assert artifact.suffix == ".gpg"
+    assert artifact.is_file()
+    # 备份根下不存在任何明文快照目录 / .env / secrets
+    assert [p for p in backup_root.iterdir() if p.is_dir()] == []
+    plaintext = list(backup_root.rglob(".env")) + list(backup_root.rglob("jwt_secret"))
+    assert plaintext == []
+
+    # 恢复侧：提供口令可解密并跑通服务级 restore smoke
+    proc = subprocess.run(
+        ["bash", "scripts/backup_verify.sh", "--from-backup", str(artifact)],
+        cwd=PROJECT_ROOT,
+        text=True,
+        capture_output=True,
+        env={**env, "GAOKAO_PAYMENT_PROVIDER": "alipay"},
+        check=False,
+    )
+    assert proc.returncode == 0, proc.stderr
+    assert "manifest_ok files=" in proc.stdout
+    assert '"restored_order_status": "delivered"' in proc.stdout
+
+    # 无口令时恢复必须 fail（不得静默以明文形式回退）
+    proc_no_pass = subprocess.run(
+        ["bash", "scripts/backup_verify.sh", "--from-backup", str(artifact)],
+        cwd=PROJECT_ROOT,
+        text=True,
+        capture_output=True,
+        env={k: v for k, v in env.items() if k != "GAOKAO_BACKUP_GPG_PASSPHRASE"},
+        check=False,
+    )
+    assert proc_no_pass.returncode != 0
+    assert "GAOKAO_BACKUP_GPG_PASSPHRASE" in proc_no_pass.stderr
+
+
+def test_backup_snapshot_offsite_skipped_when_unconfigured(settings, tmp_path):
+    """T1-9: 未配置异地目标时明确跳过（不报错）。"""
+    env = {
+        **os.environ,
+        **_prepare_backup_sources(settings, tmp_path),
+    }
+    env.pop("GAOKAO_BACKUP_OFFSITE_RCLONE_REMOTE", None)
+    env.pop("GAOKAO_BACKUP_OFFSITE_SCP_TARGET", None)
+
+    proc = subprocess.run(
+        ["bash", "scripts/backup_snapshot.sh", str(tmp_path / "backups")],
+        cwd=PROJECT_ROOT,
+        text=True,
+        capture_output=True,
+        env=env,
+        check=False,
+    )
+    assert proc.returncode == 0, proc.stderr
+    assert "offsite: no target configured, skip" in proc.stdout
+
+
 def test_dr_drill_template_exists_and_references_target_machine_acceptance():
     report = PROJECT_ROOT / "reports" / "DR_DRILL_TEMPLATE.md"
     assert report.is_file()

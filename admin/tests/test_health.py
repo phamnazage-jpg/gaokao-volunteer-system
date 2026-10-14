@@ -1,6 +1,27 @@
 from __future__ import annotations
 
 
+def test_livez_is_dependency_free_liveness(client):
+    """/livez 只证明进程存活，不触达 DB/磁盘/配置。"""
+    resp = client.get("/livez")
+    assert resp.status_code == 200
+    body = resp.json()
+    assert body.get("status") == "alive"
+    # liveness 不返回 readiness 子对象，避免编排层误判依赖
+    assert "checks" not in body
+
+
+def test_readyz_matches_health_readiness(client):
+    """/readyz 与 /health 语义一致（就绪=可接流量）。"""
+    resp = client.get("/readyz")
+    assert resp.status_code == 200
+    body = resp.json()
+    assert body.get("status") == "ok"
+    assert body["checks"].get("db_writable") is True
+    assert body["checks"].get("disk_writable") is True
+    assert body["checks"].get("settings_valid") is True
+
+
 def test_health_endpoint_returns_minimal_readiness_only(client):
     """公开健康检查：保持 `status: ok` 主键 + 详细 checks 字段。"""
     resp = client.get("/health")
