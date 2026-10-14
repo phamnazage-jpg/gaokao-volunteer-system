@@ -153,10 +153,10 @@ Flags:
 Post-checks:
   100-case smoke      Runs `python scripts/score_range_fullchain_100_e2e.py --batch smoke`
                       to validate the real public flow + contract boundary sample set.
-  --skip-pre-existing Skip the 8 tests flagged in 2026-06-14 review as
-                      pre-existing failures driven by environment drift
-                      (subprocess 解释器 / locust 不可用); they are not
-                      part of any current P1/P2 remediation target.
+  --skip-pre-existing Skip the ${#PRE_EXISTING_IGNORES[@]} known pre-existing failure(s)
+                      currently listed in PRE_EXISTING_IGNORES (env drift:
+                      subprocess 解释器 / locust 不可用); they are not part of
+                      any current P1/P2 remediation target.
 EOF
         exit 0
         ;;

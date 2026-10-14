@@ -40,6 +40,10 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
+      - name: Dependency audit (G1 gate - pnpm audit high)
+        # M3/B7: web 侧依赖漏洞门禁
+        run: pnpm audit --audit-level=high
+
       - name: TypeScript typecheck (G1 gate - 0 any)
         run: pnpm typecheck
 

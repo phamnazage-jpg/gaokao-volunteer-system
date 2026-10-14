@@ -16,6 +16,7 @@ import os
 import shutil
 import sqlite3
 import subprocess
+import sys
 from pathlib import Path
 
 
@@ -62,9 +63,7 @@ def _prepare_backup_dir(staging: Path) -> None:
     (secrets_dir / "orders_fernet_key").write_text(
         "backup-restore-fernet-secret", encoding="utf-8"
     )
-    (secrets_dir / "admin_pass").write_text(
-        "backup-restore-pass-123", encoding="utf-8"
-    )
+    (secrets_dir / "admin_pass").write_text("backup-restore-pass-123", encoding="utf-8")
 
     src_reports = REPO_ROOT / "data" / "share" / "reports"
     if src_reports.exists():
@@ -72,8 +71,12 @@ def _prepare_backup_dir(staging: Path) -> None:
 
     examples_dir = files_dir / "examples"
     examples_dir.mkdir(parents=True, exist_ok=True)
-    sample_html = REPO_ROOT / "data" / "examples" / "gaokao_report_李明_20260611_122443.html"
-    sample_pdf = REPO_ROOT / "data" / "examples" / "gaokao_report_李明_20260611_122443.pdf"
+    sample_html = (
+        REPO_ROOT / "data" / "examples" / "gaokao_report_李明_20260611_122443.html"
+    )
+    sample_pdf = (
+        REPO_ROOT / "data" / "examples" / "gaokao_report_李明_20260611_122443.pdf"
+    )
     if sample_html.exists():
         shutil.copy(sample_html, examples_dir / sample_html.name)
     if sample_pdf.exists():
@@ -119,13 +122,16 @@ def test_backup_verify_live_mode_uses_sqlite_backup_for_db_files(tmp_path):
         live_conn.execute(
             "CREATE TABLE restore_checks (id INTEGER PRIMARY KEY, value TEXT NOT NULL)"
         )
-        live_conn.execute(
-            "INSERT INTO restore_checks(value) VALUES (?)", ("present",)
-        )
+        live_conn.execute("INSERT INTO restore_checks(value) VALUES (?)", ("present",))
         live_conn.commit()
 
         proc = subprocess.run(
-            ["bash", str(SCRIPTS_DIR / "backup_verify.sh"), str(verify_dir), "--skip-smoke"],
+            [
+                "bash",
+                str(SCRIPTS_DIR / "backup_verify.sh"),
+                str(verify_dir),
+                "--skip-smoke",
+            ],
             cwd=REPO_ROOT,
             env={
                 **os.environ,
@@ -164,7 +170,7 @@ def test_backup_restore_smoke_fails_fast_when_admin_db_missing(tmp_path):
 
     proc = subprocess.run(
         [
-            str(REPO_ROOT / ".venv" / "bin" / "python"),
+            sys.executable,
             str(SCRIPTS_DIR / "backup_restore_smoke.py"),
             "--backup-dir",
             str(staging),
@@ -188,7 +194,7 @@ def test_backup_restore_smoke_fails_fast_when_config_env_missing(tmp_path):
 
     proc = subprocess.run(
         [
-            str(REPO_ROOT / ".venv" / "bin" / "python"),
+            sys.executable,
             str(SCRIPTS_DIR / "backup_restore_smoke.py"),
             "--backup-dir",
             str(staging),

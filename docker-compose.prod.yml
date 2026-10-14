@@ -1,5 +1,9 @@
 services:
   gaokao-admin:
+    image: localhost/gaokao-volunteer-system-admin:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
     security_opt:
       - no-new-privileges:true
     cap_drop:
@@ -7,5 +11,12 @@ services:
     read_only: true
     tmpfs:
       - /tmp
+    # M1: prod 覆盖层强制 GAOKAO_ENV=prod（不用 ${...:-dev} 回落），
+    # 否则漏设即回落 dev 弱密钥，prod fail-closed 校验全部跳过。
+    # M7b: 限制容器资源，避免资源耗尽拖垮宿主。
     environment:
+      GAOKAO_ENV: "prod"
       GAOKAO_PAYMENT_PROVIDER: ${GAOKAO_PAYMENT_PROVIDER:?GAOKAO_PAYMENT_PROVIDER must be set in prod}
+    mem_limit: 2g
+    cpus: 2.0
+    pids_limit: 512

@@ -62,6 +62,7 @@ def test_cli_help_lists_unified_command_surface() -> None:
     assert share_help.returncode == 0, share_help.stderr
     assert "create" in share_help.stdout
 
+
 def test_cli_share_help_lists_poster_subcommand() -> None:
     result = _run_cli("share", "--help")
     assert result.returncode == 0, result.stderr
@@ -78,15 +79,23 @@ def test_cli_order_delegates_list_subcommand() -> None:
     assert "--limit" in result.stdout
 
 
-def test_cli_doctor_returns_ok_json(tmp_path: Path) -> None:
+def test_cli_doctor_reports_overdue_evidence_debt(tmp_path: Path) -> None:
+    """doctor --json 必须如实反映仓库真实状态。
+
+    仓库内 298 份证据的"下次复核时间"均已过期（2026-07 起），
+    GOV-2 硬失败下 doctor 必须返回 ok=False，且给出 overdue 明细，
+    不得静默放行。
+    """
     result = _run_cli("doctor", "--json")
-    assert result.returncode == 0
     payload = json.loads(result.stdout)
-    assert payload["ok"] is True
+    assert result.returncode == 1
+    assert payload["ok"] is False
     assert payload["rules"]["province_count"] >= 27
     assert payload["rules"]["national_rule_count"] >= 0
     assert payload["rules"]["stale_rule_count"] == 0
-    assert payload["rules_verify"]["ok"] is True
+    # GOV-2: 过期证据必须被如实计入，doctor 因此判定失败
+    assert payload["rules_verify"]["ok"] is False
+    assert payload["rules_verify"]["overdue_evidence_rule_count"] > 0
     assert payload["majors"]["ok"] is True
     assert payload["majors_verify"]["ok"] is True
 
@@ -118,6 +127,8 @@ def test_cli_doctor_fails_on_empty_truth_root(tmp_path: Path) -> None:
     payload = json.loads(result.stdout)
     assert payload["ok"] is False
     assert payload["rules"].get("province_count", 0) == 0
+
+
 def test_cli_doctor_fails_when_rules_are_stale(tmp_path: Path) -> None:
     import shutil
 

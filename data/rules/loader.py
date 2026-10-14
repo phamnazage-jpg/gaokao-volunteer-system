@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Any
@@ -130,7 +131,9 @@ class RuleLoader:
             stale_rule_max_age_days=max_rule_age_days,
             stale_rule_count=len(stale_rules),
             stale_rule_ids=[rule.rule_id for rule in stale_rules],
-            evidenced_rule_count=sum(1 for rule in active_rules if rule.evidence_exists),
+            evidenced_rule_count=sum(
+                1 for rule in active_rules if rule.evidence_exists
+            ),
             missing_evidence_rule_count=sum(
                 1 for rule in active_rules if not rule.evidence_exists
             ),
@@ -138,7 +141,11 @@ class RuleLoader:
 
     def build_evidence_matrix(self) -> list[dict[str, Any]]:
         rows: list[dict[str, Any]] = []
-        rows.append(self._build_scope_row(scope="national", province=None, doc=self._national_doc))
+        rows.append(
+            self._build_scope_row(
+                scope="national", province=None, doc=self._national_doc
+            )
+        )
         for province in self.active_provinces():
             rows.append(
                 self._build_scope_row(
@@ -158,7 +165,9 @@ class RuleLoader:
     ) -> list[LoadedRule]:
         baseline = today or date.today()
         stale_before = baseline - timedelta(days=max_age_days)
-        candidates = rules if rules is not None else self.list_all_rules(include_inactive=False)
+        candidates = (
+            rules if rules is not None else self.list_all_rules(include_inactive=False)
+        )
         stale: list[LoadedRule] = []
         for rule in candidates:
             verified = _parse_rule_date(rule.last_verified_at)
@@ -203,7 +212,9 @@ class RuleLoader:
 
             for scoped_rule in group:
                 if scoped_rule.evidence_exists:
-                    existing_files.append(scoped_rule.evidence_path or scoped_rule.rule_id)
+                    existing_files.append(
+                        scoped_rule.evidence_path or scoped_rule.rule_id
+                    )
                     continue
                 evidence_path = self._evidence_dir_for_rule(scoped_rule) / (
                     f"{scoped_rule.source_evidence_id}.md"
@@ -233,6 +244,7 @@ class RuleLoader:
         *,
         strict_evidence: bool = False,
         max_rule_age_days: int = 90,
+        today: date | None = None,
     ) -> dict[str, Any]:
         status = self.build_status(max_rule_age_days=max_rule_age_days)
         missing_required_files: list[str] = []
@@ -242,9 +254,27 @@ class RuleLoader:
             missing_required_files.append("province/")
 
         active_rules = self.list_all_rules(include_inactive=False)
-        stale_rules = self.find_stale_rules(active_rules, max_age_days=max_rule_age_days)
-        missing_evidence_rules = [rule for rule in active_rules if not rule.evidence_exists]
-        ok = not missing_required_files and not stale_rules
+        stale_rules = self.find_stale_rules(
+            active_rules, max_age_days=max_rule_age_days
+        )
+        missing_evidence_rules = [
+            rule for rule in active_rules if not rule.evidence_exists
+        ]
+
+        # GOV-2: 证据文件的"下次复核时间"过期即失败（防止过期证据被静默接受）
+        baseline = today or date.today()
+        overdue_evidence_rules = [
+            rule
+            for rule in active_rules
+            if rule.evidence_path
+            and _evidence_review_overdue(Path(rule.evidence_path), today=baseline)
+        ]
+
+        ok = (
+            not missing_required_files
+            and not stale_rules
+            and not overdue_evidence_rules
+        )
         if strict_evidence and missing_evidence_rules:
             ok = False
 
@@ -259,6 +289,10 @@ class RuleLoader:
             "max_rule_age_days": max_rule_age_days,
             "stale_rule_count": len(stale_rules),
             "stale_rule_ids": [rule.rule_id for rule in stale_rules],
+            "overdue_evidence_rule_count": len(overdue_evidence_rules),
+            "overdue_evidence_rule_ids": [
+                rule.rule_id for rule in overdue_evidence_rules
+            ],
             "missing_evidence_rule_count": len(missing_evidence_rules),
             "missing_evidence_rule_ids": [
                 rule.rule_id for rule in missing_evidence_rules
@@ -501,3 +535,25 @@ def _evidence_file_is_complete(path: Path) -> bool:
         if sentinel in text:
             return False
     return True
+
+
+_REVIEW_DATE_RE = re.compile(r"下次复核时间\s*[:：]\s*([0-9]{4}-[0-9]{2}-[0-9]{2})")
+
+
+def _parse_evidence_review_date(path: Path) -> date | None:
+    """提取证据文件的"下次复核时间"日期；无则返回 None。"""
+    if not path.is_file():
+        return None
+    text = path.read_text(encoding="utf-8")
+    match = _REVIEW_DATE_RE.search(text)
+    if not match:
+        return None
+    return _parse_rule_date(match.group(1))
+
+
+def _evidence_review_overdue(path: Path, *, today: date) -> bool:
+    """证据已到/过复核时间视为过期（GOV-2）。"""
+    review = _parse_evidence_review_date(path)
+    if review is None:
+        return False  # 无声明日期不参与过期判定（由完整性检查负责）
+    return review < today

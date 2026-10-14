@@ -68,7 +68,21 @@ jobs:
 
       - name: Repo artifact governance
         # 防测试/运行副产物（test-results/、.db-shm/.db-wal、.turbo/cache）混入交付
+        # GOV-1: 同时扫描 --ignored，覆盖被 .gitignore 掩盖的残留物
         run: python scripts/check_repo_artifacts.py
+
+      - name: Supply chain scan (pip-audit)
+        # M3/B7: 依赖带病上线无门禁 → 阻断已知漏洞
+        if: matrix.python-version == '3.11'
+        run: |
+          python -m pip install --quiet pip-audit
+          pip-audit -r requirements-admin.txt
+
+      - name: Build admin Docker image
+        # M3/B7: 主 Dockerfile 也要入 CI（此前仅 poster 镜像）
+        if: matrix.python-version == '3.11'
+        run: |
+          docker build -f Dockerfile -t gaokao-admin:test .
 
       - name: Run PDF runtime smoke
         run: |

@@ -15,7 +15,7 @@
     "test:coverage": "vitest run --coverage",
     "test:e2e": "playwright test",
     "test:storybook": "echo 'storybook is a Sprint 5 task'",
-    "chromatic": "chromatic --project-token=__CHROMATIC_TOKEN__ --exit-zero-on-changes",
+    "chromatic": "chromatic --project-token=__CHROMATIC_TOKEN__",
     "lhci": "lhci autorun --config=./lighthouserc.cjs",
     "codegen": "tsx scripts/codegen.ts",
     "codegen:check": "tsx scripts/codegen-check.ts",
