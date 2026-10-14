@@ -1,6 +1,6 @@
 # LEGAL_PRIVACY_BASELINE
 
-状态: 正式版（已审核/已生效，T12 上线基线）  
+状态: 正式版文本（已审核；前台入口待随 B11 恢复，/privacy 当前未挂载）  
 适用范围: `/pricing` → `/checkout` → `/api/public/orders` → `/portal/{token}` 全链路，以及后台订单处理、报告交付、渠道补录场景。  
 最后更新: 2026-06-27
 

@@ -285,7 +285,7 @@ PY
 - [x] Docker poster build 可复现
 - [x] compose healthcheck 端口一致
 - [x] 100-case smoke PASS
-- [x] 浏览器视觉/用户流验收 PASS（T5-02）
+- [ ] 浏览器视觉/用户流验收（T5-02）— BLOCKED：vision provider key 过期，未执行（见 reports/REVIEW_REPORT_2026-07-07_SYSTEMIC_REVIEW.md）
 - [x] systemd/cron/backup 脚本语法/编译通过
 
 #### 待外部凭证（部署后执行）

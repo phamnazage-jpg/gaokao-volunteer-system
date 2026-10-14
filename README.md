@@ -264,7 +264,7 @@ pnpm build
 ### crowd_db 质量汇总
 
 - `python3 -m data.crowd_db.quality_summary --human`
-- 输出 27 省 province-level `quality_level / quality_label / confidence` 汇总
+- 输出 31 省 province-level `quality_level / quality_label / confidence` 汇总
 
 ### T6.7 Docker Compose 一键启动
 

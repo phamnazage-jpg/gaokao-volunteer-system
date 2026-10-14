@@ -119,6 +119,9 @@ run_checks() {
   log "crowd_db official evidence gate (D0)"
   python scripts/check_crowd_db_official_evidence.py
 
+  log "docs consistency gate (T2-3 / DOC-1)"
+  python scripts/check_docs_consistency.py
+
   # P1-7/P1-8: 100-case smoke 作为独立验证步骤，失败不阻断核心门禁
   # 但必须明确输出 PASS/FAIL 状态，不能只 warning
   log "running 100-case smoke e2e (business main chain)"

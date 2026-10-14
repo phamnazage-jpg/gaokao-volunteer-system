@@ -1,11 +1,18 @@
 # CURRENT_STATE
 
-最后更新: 2026-09-21
-当前 HEAD: 以 `git rev-parse HEAD` 为准（本次复核基线 `52c3acd`）
+最后更新: 2026-10-14
+当前 HEAD: 以 `git rev-parse HEAD` 为准（本次复核基线 `d125352`）
 
-状态词: `后端本地门禁通过 / 前端门禁全绿（E2E 4 项目 120 passed）/ 线上真实 acceptance 待执行`
+状态词: `后端本地门禁通过 / 前端门禁全绿（342 passed）/ 浏览器视觉验收阻塞（vision provider key 过期）/ 线上真实 acceptance 待执行`
 
-2026-09-20 复核（当前真相）:
+2026-10-14 Review 收口（当前真相）:
+
+- 本轮按 `docs/plans/2026-10-13-review-closure-plan.md` 收口 review 遗留项：Wave 0（T0-1/T0-3/T0-4/T0-6）、Wave 1（T1-* 门禁）、Wave 2（T2-1 前端 6 项、T2-6 残留清理、webhook 并发用例段错误修复）已提交。
+- 后端：`GAOKAO_SKIP_INSTALL=1 bash scripts/dev-verify.sh` exit=0（pytest + coverage + ruff + mypy 全绿）；business main chain smoke 为门禁显式 non-blocking（`dev-verify.sh:122`），因公开页删除而 `review_start_pass=0/12`，待按新前端路由重写。
+- 前端：`tsc --noEmit` / `eslint` / `vite build` 全绿；`vitest` **342 passed（86 files）**，coverage Stmt 84.63% / Branch 80.58%。
+- 文档一致性门禁新增 `scripts/check_docs_consistency.py`（视觉验收证据、legal 页路由、crowd_db 省数、CURRENT_STATE/CHANGELOG 新鲜度），并修正 DOC-1 五处矛盾至 current truth。
+
+2026-09-20 复核（历史）:
 
 - 关键架构变更（2026-07-08, `3c6d17a`）：后端渲染的公开 HTML 前端已整体删除；`/`、`/pricing`、`/checkout/*`、`/privacy`、`/service-terms`、`/portal/*`、`/pay/*` 等 GET 页面现返回 404。FastAPI 仍保留：`/health`、`/docs`、`/openapi.json`、`/api/*`、后台 `/admin/login`、`/admin/*`、`/dashboard`，以及公开分享页 `GET /s/{code}`（无效 code 才 404）。
 - 用户端前端真相：`apps/web`（React/Vite）。本地 Gitea 占用 3000 时建议跑 `127.0.0.1:3001`。详见 `docs/LEGACY_BACKEND_FRONTEND_REMOVAL_2026-07-08.md`。

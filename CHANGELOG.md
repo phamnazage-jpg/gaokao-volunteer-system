@@ -4,6 +4,18 @@
 
 ---
 
+## v2.1.10 (2026-10-14) — Review 收口（Wave 0/1/2）
+
+### 🧹 治理与门禁
+- 新增 `scripts/check_docs_consistency.py`：断言视觉验收证据、`/privacy` 等 legal 页路由、crowd_db 省数、CURRENT_STATE/CHANGELOG 新鲜度，防止文档与仓库真相漂移
+- 修正 DOC-1 五处文档矛盾（部署清单视觉验收 PASS→BLOCKED；隐私政策「已挂载」→前台入口待恢复；README crowd_db 27→31 省；CURRENT_STATE/CHANGELOG 头部新鲜度）
+
+### 🐛 修复
+- 前端 6 项遗留整改（T2-1）：焦点陷阱 `useFocusTrap`、PlanDetailPage 志愿项渲染、移除 `/portal/full` 死链、chat stream 走 `apiClient.streamPost`、DataQueryForm 业务校验、PlansPage 改用 `<Link>`
+- 修复 `test_webhook_server_db_scoping` worker 内 close 共享 sqlite 连接造成的 use-after-free 段错误
+
+---
+
 ## v2.1.9 (2026-09-20) — 规则真相源新鲜度续期 + 门禁去时间炸弹
 
 ### 🧭 规则真相源
