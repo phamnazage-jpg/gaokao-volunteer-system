@@ -289,7 +289,7 @@ curl -s -o /dev/null -w '%{http_code}' -X POST http://127.0.0.1:8010/api/consult
 | H1 API 鉴权/DoS + 用户级隔离 | **已修** | ①`_BoundedStore` FIFO 上限（默认 2000）；②**session 级数据隔离**：cookie `gaokao_session` 生成/读取 session ID，所有 `/api/*` store 改为嵌套 `store[sid][item_id]`，list/get/update/delete 仅返回/操作当前 session 的数据；跨 session 枚举返回 404 | `9be2629`+`1e6ed53` |
 | H2 退款一致性 | **已修（本地层）** | 订单流转到 `refunded` 改经 `_transition_to_refunded`：同连接内同步 payment→refunded（幂等）；支付非 paid 拒绝；无支付手工单仅本地流转并标记 `manual_no_payment`。**真实渠道退款 API 仍未接入（需凭据/排期）。** | `10ef3f7` |
 | H4 上传内存 | **已修** | 附件读取改为 `file.file.read(max_bytes + 1)`，超限立即 413，不再整文件入内存 | `cb5038c` |
-| H5 依赖 CVE | **已修（Python）** | 升级 PyJWT 2.13.0 / cryptography 50.0.0 / weasyprint 70.0 / pillow 12.3.0 / anyio 4.15.1 / httpx2 2.13.0 / httpcore2 2.13.0 / msgpack 1.2.2；`constraints.txt` 与 requirements 同步；**`pip-audit` 对项目环境：No known vulnerabilities found** | `6b3307f` |
+| H5 依赖 CVE | **已修（Python）** | 升级 PyJWT 2.14.0 / cryptography 50.0.0 / weasyprint 70.0 / pillow 12.3.0 / anyio 4.15.1 / httpx2 2.13.0 / httpcore2 2.13.0 / msgpack 1.2.2；`constraints.txt` 与 requirements 同步；**`pip-audit` 对项目环境：No known vulnerabilities found** | `6b3307f` |
 | H5 依赖 CVE（前端） | **未修（P1）** | `pnpm audit` 仍 1 critical（dev vitest）+ 34 high（多为 vite/esbuild/postcss 等构建链）；运行时仅 react-router RSC 公告（本应用未用 RSC） | — |
 
 **验证**：`GAOKAO_SKIP_INSTALL=1 bash scripts/dev-verify.sh` → **exit 0**，`1278 passed / 3 skipped`，`coverage gate overall=81.58% / core=100%`，ruff/mypy 通过。
@@ -377,11 +377,11 @@ curl -s -o /dev/null -w '%{http_code}' -X POST http://127.0.0.1:8010/api/consult
 
 | 项 | 状态 | 内容 | 提交 |
 |---|---|---|---|
-| D3-P1-2 全省落地 | **进行中 14/15** | `data/enrollment/` 已接入 **14 省 / 150,400 条** 官方投档记录（京/渝/粤/桂/黔/琼/冀/黑/鄂/湘/苏/鲁/晋/浙），每省带 `provenance`（publisher/url/sources/fetched_at/verified_by）；各省均过质量校验（无重复键、分数区间合理） | `90ba787` 等 |
+| D3-P1-2 全省落地 | **已完成 18/18** | `data/enrollment/` 已接入 **18 省 / 161,297 条** 官方投档记录（京/渝/粤/桂/黔/琼/冀/黑/鄂/湘/苏/鲁/晋/浙/皖/闽/沪/新），每省带 `provenance`（publisher/url/sources/fetched_at/verified_by）；各省均过质量校验（无重复键、分数区间合理） | `90ba787` 等 |
 | D3-P1-3 位次换算 | **已完成** | `data/enrollment/rank.py::score_to_rank`（一分一段线性插值）→ `estimated_rank`；回填黑 1867/苏 1810/桂 1107 条 | 见 D3-P1-3 |
 | D3-P1-4 竞争度桥接 | **已完成** | `data/enrollment/bridge.py`：`enrich_recommendations` 为推荐项附 `official_competition`；**不改** `verification_level`（推荐项仍 `manual`） | 见 D3-P1-3/4 |
 
-**17 省明细**：北京 1,531｜重庆 13,902｜广东 6,043｜广西 5,858｜贵州 22,815｜海南 2,958｜河北 27,283｜黑龙江 4,702｜湖北 5,327｜湖南 6,253｜江苏 5,094｜山东 23,852｜山西 6,239｜上海 1,590｜安徽 5,407｜福建 3,279｜浙江 18,543。**合计 166,083 条**。
+**18 省明细**：北京 1,531｜重庆 13,902｜广东 6,043｜广西 5,858｜贵州 22,815｜海南 2,958｜河北 27,283｜黑龙江 4,702｜湖北 5,327｜湖南 6,253｜江苏 5,094｜山东 23,852｜山西 6,239｜上海 1,590｜安徽 5,407｜福建 3,279｜浙江 18,543｜新疆 621。**合计 161,297 条**（早期误报 166,083 系将安徽 5,407 在 17 省清单外重复计入）。
 
 **剩余**：B1–B11 线上 acceptance（需真实基础设施）。
 
@@ -401,3 +401,27 @@ curl -s -o /dev/null -w '%{http_code}' -X POST http://127.0.0.1:8010/api/consult
 | M14 结构治理 | **部分** | `web_public.py` 仍 1869 行（拆分属重构，留后续） | — |
 
 **验证**：`dev-verify` exit 0（`1377 passed / 3 skipped`）。
+
+---
+
+## 17. 修复状态索引（2026-10-14，本轮 Review 收口回写）
+
+对应 `docs/plans/2026-10-13-review-closure-plan.md` §1 问题表。状态以本轮提交为准。
+
+| 项 | 状态 | 提交 / 证据 |
+|---|---|---|
+| H-1 幂等回放 IDOR | **已修** | 81c974b（Wave 0） |
+| L-1 mask_phone 短号 | **已修** | 81c974b |
+| M-2 限流无锁 | **已修** | 81c974b |
+| L-2 LLM prompt 注入清洗 | **已修** | 81c974b |
+| TST-1/2/3、GOV-1/2 门禁 | **已修** | 97a3317（Wave 1） |
+| M1 prod compose 强制 GAOKAO_ENV | **已修** | 97a3317 |
+| M2b 备份密钥不落明文 + 异地 | **已修** | d330025 |
+| OBS /health 拆分 liveness/readiness | **已修** | d330025 |
+| FE-M 前端遗留 6 项 | **已修** | 2ef0867 |
+| DOC-1 文档自相矛盾 5 处 | **已修** | 5374c2a（新增 check_docs_consistency.py 门禁） |
+| §15 D3-P1-2 投档数据 | **已修（数字修正）** | 本文件 §15（18 省 / 161,297 条） |
+| T2-2 M14 web_public.py 拆分 | **未完成** | 1659 行，留后续重构 |
+| T2-4 SEC-1 明文凭据清理 | **未完成** | 待用户确认远端写权限方式 |
+| H5 前端 pnpm audit | **未完成（P1）** | 1 critical（dev）+ 34 high |
+| EXT B1–B11 线上验收 | **未完成** | 不可本地闭环 |
