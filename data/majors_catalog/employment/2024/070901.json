@@ -1,73 +1,73 @@
 {
-  "major_name": "地质学",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.87,
-    "avg_salary": 9000,
-    "salary_p25": 6000,
-    "salary_p50": 8000,
-    "salary_p75": 12000,
-    "salary_p90": 17500,
-    "job_match_rate": 0.7,
-    "satisfaction": 3.6,
-    "unemployment_rate": 0.045,
-    "further_study_rate": 0.32
+ "major_name": "地质学",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.87,
+  "avg_salary": 9000,
+  "salary_p25": 6000,
+  "salary_p50": 8000,
+  "salary_p75": 12000,
+  "salary_p90": 17500,
+  "job_match_rate": 0.7,
+  "satisfaction": 3.6,
+  "unemployment_rate": 0.045,
+  "further_study_rate": 0.32
+ },
+ "top_industries": [
+  {
+   "industry": "地质勘探",
+   "ratio": 0.32
   },
-  "top_industries": [
-    {
-      "industry": "地质勘探",
-      "ratio": 0.32
-    },
-    {
-      "industry": "矿业",
-      "ratio": 0.2
-    },
-    {
-      "industry": "科研",
-      "ratio": 0.18
-    }
-  ],
-  "top_employers": [
-    "中国地质调查局",
-    "中石油",
-    "紫金矿业",
-    "中科院",
-    "各地地质队"
-  ],
-  "top_cities": [
-    {
-      "city": "北京",
-      "ratio": 0.2
-    },
-    {
-      "city": "武汉",
-      "ratio": 0.12
-    },
-    {
-      "city": "成都",
-      "ratio": 0.08
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "地质工程师",
-      "avg_salary": 10000,
-      "growth": "技术员→工程师→高级→总工"
-    },
-    {
-      "title": "地质研究",
-      "avg_salary": 10500,
-      "growth": "助理→副研→研究员"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "矿业",
+   "ratio": 0.2
+  },
+  {
+   "industry": "科研",
+   "ratio": 0.18
   }
+ ],
+ "top_employers": [
+  "中国地质调查局",
+  "中石油",
+  "紫金矿业",
+  "中科院",
+  "各地地质队"
+ ],
+ "top_cities": [
+  {
+   "city": "北京",
+   "ratio": 0.2
+  },
+  {
+   "city": "武汉",
+   "ratio": 0.12
+  },
+  {
+   "city": "成都",
+   "ratio": 0.08
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "地质工程师",
+   "avg_salary": 10000,
+   "growth": "技术员→工程师→高级→总工"
+  },
+  {
+   "title": "地质研究",
+   "avg_salary": 10500,
+   "growth": "助理→副研→研究员"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

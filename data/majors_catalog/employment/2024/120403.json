@@ -1,73 +1,73 @@
 {
-  "major_name": "劳动与社会保障",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.88,
-    "avg_salary": 8000,
-    "salary_p25": 5200,
-    "salary_p50": 7000,
-    "salary_p75": 10500,
-    "salary_p90": 15500,
-    "job_match_rate": 0.65,
-    "satisfaction": 3.5,
-    "unemployment_rate": 0.05,
-    "further_study_rate": 0.18
+ "major_name": "劳动与社会保障",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.88,
+  "avg_salary": 8000,
+  "salary_p25": 5200,
+  "salary_p50": 7000,
+  "salary_p75": 10500,
+  "salary_p90": 15500,
+  "job_match_rate": 0.65,
+  "satisfaction": 3.5,
+  "unemployment_rate": 0.05,
+  "further_study_rate": 0.18
+ },
+ "top_industries": [
+  {
+   "industry": "政府/社保",
+   "ratio": 0.32
   },
-  "top_industries": [
-    {
-      "industry": "政府/社保",
-      "ratio": 0.32
-    },
-    {
-      "industry": "人力资源",
-      "ratio": 0.25
-    },
-    {
-      "industry": "企业HR",
-      "ratio": 0.15
-    }
-  ],
-  "top_employers": [
-    "各地人社局",
-    "华为",
-    "腾讯",
-    "各企业HR部门",
-    "社保中心"
-  ],
-  "top_cities": [
-    {
-      "city": "北京",
-      "ratio": 0.18
-    },
-    {
-      "city": "上海",
-      "ratio": 0.14
-    },
-    {
-      "city": "广州",
-      "ratio": 0.1
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "社保专员",
-      "avg_salary": 8000,
-      "growth": "专员→主管→经理"
-    },
-    {
-      "title": "HRBP",
-      "avg_salary": 10000,
-      "growth": "HR→经理→总监"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "人力资源",
+   "ratio": 0.25
+  },
+  {
+   "industry": "企业HR",
+   "ratio": 0.15
   }
+ ],
+ "top_employers": [
+  "各地人社局",
+  "华为",
+  "腾讯",
+  "各企业HR部门",
+  "社保中心"
+ ],
+ "top_cities": [
+  {
+   "city": "北京",
+   "ratio": 0.18
+  },
+  {
+   "city": "上海",
+   "ratio": 0.14
+  },
+  {
+   "city": "广州",
+   "ratio": 0.1
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "社保专员",
+   "avg_salary": 8000,
+   "growth": "专员→主管→经理"
+  },
+  {
+   "title": "HRBP",
+   "avg_salary": 10000,
+   "growth": "HR→经理→总监"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

@@ -1,73 +1,73 @@
 {
-  "major_name": "法医学",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.88,
-    "avg_salary": 9500,
-    "salary_p25": 6500,
-    "salary_p50": 8500,
-    "salary_p75": 12500,
-    "salary_p90": 18000,
-    "job_match_rate": 0.78,
-    "satisfaction": 3.5,
-    "unemployment_rate": 0.04,
-    "further_study_rate": 0.28
+ "major_name": "法医学",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.88,
+  "avg_salary": 9500,
+  "salary_p25": 6500,
+  "salary_p50": 8500,
+  "salary_p75": 12500,
+  "salary_p90": 18000,
+  "job_match_rate": 0.78,
+  "satisfaction": 3.5,
+  "unemployment_rate": 0.04,
+  "further_study_rate": 0.28
+ },
+ "top_industries": [
+  {
+   "industry": "公安/司法",
+   "ratio": 0.45
   },
-  "top_industries": [
-    {
-      "industry": "公安/司法",
-      "ratio": 0.45
-    },
-    {
-      "industry": "鉴定机构",
-      "ratio": 0.22
-    },
-    {
-      "industry": "保险",
-      "ratio": 0.08
-    }
-  ],
-  "top_employers": [
-    "各地公安局",
-    "司法鉴定所",
-    "法院",
-    "保险公司",
-    "高校"
-  ],
-  "top_cities": [
-    {
-      "city": "北京",
-      "ratio": 0.18
-    },
-    {
-      "city": "上海",
-      "ratio": 0.12
-    },
-    {
-      "city": "广州",
-      "ratio": 0.08
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "法医师",
-      "avg_salary": 10000,
-      "growth": "法医→高级→主任法医"
-    },
-    {
-      "title": "司法鉴定人",
-      "avg_salary": 11000,
-      "growth": "鉴定人→高级→专家"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "鉴定机构",
+   "ratio": 0.22
+  },
+  {
+   "industry": "保险",
+   "ratio": 0.08
   }
+ ],
+ "top_employers": [
+  "各地公安局",
+  "司法鉴定所",
+  "法院",
+  "保险公司",
+  "高校"
+ ],
+ "top_cities": [
+  {
+   "city": "北京",
+   "ratio": 0.18
+  },
+  {
+   "city": "上海",
+   "ratio": 0.12
+  },
+  {
+   "city": "广州",
+   "ratio": 0.08
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "法医师",
+   "avg_salary": 10000,
+   "growth": "法医→高级→主任法医"
+  },
+  {
+   "title": "司法鉴定人",
+   "avg_salary": 11000,
+   "growth": "鉴定人→高级→专家"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

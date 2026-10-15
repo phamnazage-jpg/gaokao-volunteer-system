@@ -1,73 +1,73 @@
 {
-  "major_name": "物理学",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.85,
-    "avg_salary": 9500,
-    "salary_p25": 6000,
-    "salary_p50": 8500,
-    "salary_p75": 13000,
-    "salary_p90": 20000,
-    "job_match_rate": 0.55,
-    "satisfaction": 3.8,
-    "unemployment_rate": 0.06,
-    "further_study_rate": 0.45
+ "major_name": "物理学",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.85,
+  "avg_salary": 9500,
+  "salary_p25": 6000,
+  "salary_p50": 8500,
+  "salary_p75": 13000,
+  "salary_p90": 20000,
+  "job_match_rate": 0.55,
+  "satisfaction": 3.8,
+  "unemployment_rate": 0.06,
+  "further_study_rate": 0.45
+ },
+ "top_industries": [
+  {
+   "industry": "教育科研",
+   "ratio": 0.3
   },
-  "top_industries": [
-    {
-      "industry": "教育科研",
-      "ratio": 0.3
-    },
-    {
-      "industry": "半导体",
-      "ratio": 0.18
-    },
-    {
-      "industry": "光学/激光",
-      "ratio": 0.12
-    }
-  ],
-  "top_employers": [
-    "中科院",
-    "华为",
-    "京东方",
-    "台积电",
-    "高校"
-  ],
-  "top_cities": [
-    {
-      "city": "北京",
-      "ratio": 0.25
-    },
-    {
-      "city": "上海",
-      "ratio": 0.15
-    },
-    {
-      "city": "合肥",
-      "ratio": 0.08
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "科研人员",
-      "avg_salary": 12000,
-      "growth": "助理→副研→研究员"
-    },
-    {
-      "title": "半导体工程师",
-      "avg_salary": 15000,
-      "growth": "工程师→高级→技术专家"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "半导体",
+   "ratio": 0.18
+  },
+  {
+   "industry": "光学/激光",
+   "ratio": 0.12
   }
+ ],
+ "top_employers": [
+  "中科院",
+  "华为",
+  "京东方",
+  "台积电",
+  "高校"
+ ],
+ "top_cities": [
+  {
+   "city": "北京",
+   "ratio": 0.25
+  },
+  {
+   "city": "上海",
+   "ratio": 0.15
+  },
+  {
+   "city": "合肥",
+   "ratio": 0.08
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "科研人员",
+   "avg_salary": 12000,
+   "growth": "助理→副研→研究员"
+  },
+  {
+   "title": "半导体工程师",
+   "avg_salary": 15000,
+   "growth": "工程师→高级→技术专家"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

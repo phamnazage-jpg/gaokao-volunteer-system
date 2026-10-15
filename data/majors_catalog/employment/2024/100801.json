@@ -1,73 +1,73 @@
 {
-  "major_name": "中药学",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.89,
-    "avg_salary": 8500,
-    "salary_p25": 5500,
-    "salary_p50": 7500,
-    "salary_p75": 11500,
-    "salary_p90": 17500,
-    "job_match_rate": 0.8,
-    "satisfaction": 3.6,
-    "unemployment_rate": 0.04,
-    "further_study_rate": 0.22
+ "major_name": "中药学",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.89,
+  "avg_salary": 8500,
+  "salary_p25": 5500,
+  "salary_p50": 7500,
+  "salary_p75": 11500,
+  "salary_p90": 17500,
+  "job_match_rate": 0.8,
+  "satisfaction": 3.6,
+  "unemployment_rate": 0.04,
+  "further_study_rate": 0.22
+ },
+ "top_industries": [
+  {
+   "industry": "中药企业",
+   "ratio": 0.42
   },
-  "top_industries": [
-    {
-      "industry": "中药企业",
-      "ratio": 0.42
-    },
-    {
-      "industry": "医院药房",
-      "ratio": 0.18
-    },
-    {
-      "industry": "中药研发",
-      "ratio": 0.15
-    }
-  ],
-  "top_employers": [
-    "同仁堂",
-    "云南白药",
-    "白云山",
-    "以岭药业",
-    "中药研究所"
-  ],
-  "top_cities": [
-    {
-      "city": "北京",
-      "ratio": 0.15
-    },
-    {
-      "city": "上海",
-      "ratio": 0.12
-    },
-    {
-      "city": "广州",
-      "ratio": 0.1
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "中药师",
-      "avg_salary": 9000,
-      "growth": "药师→主管→主任药师"
-    },
-    {
-      "title": "中药研发",
-      "avg_salary": 10000,
-      "growth": "研发→高级→研发总监"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "医院药房",
+   "ratio": 0.18
+  },
+  {
+   "industry": "中药研发",
+   "ratio": 0.15
   }
+ ],
+ "top_employers": [
+  "同仁堂",
+  "云南白药",
+  "白云山",
+  "以岭药业",
+  "中药研究所"
+ ],
+ "top_cities": [
+  {
+   "city": "北京",
+   "ratio": 0.15
+  },
+  {
+   "city": "上海",
+   "ratio": 0.12
+  },
+  {
+   "city": "广州",
+   "ratio": 0.1
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "中药师",
+   "avg_salary": 9000,
+   "growth": "药师→主管→主任药师"
+  },
+  {
+   "title": "中药研发",
+   "avg_salary": 10000,
+   "growth": "研发→高级→研发总监"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

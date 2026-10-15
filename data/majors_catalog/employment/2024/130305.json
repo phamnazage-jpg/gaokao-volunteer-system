@@ -1,73 +1,73 @@
 {
-  "major_name": "广播电视编导",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.86,
-    "avg_salary": 9000,
-    "salary_p25": 6000,
-    "salary_p50": 8000,
-    "salary_p75": 12000,
-    "salary_p90": 18000,
-    "job_match_rate": 0.65,
-    "satisfaction": 3.6,
-    "unemployment_rate": 0.06,
-    "further_study_rate": 0.12
+ "major_name": "广播电视编导",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.86,
+  "avg_salary": 9000,
+  "salary_p25": 6000,
+  "salary_p50": 8000,
+  "salary_p75": 12000,
+  "salary_p90": 18000,
+  "job_match_rate": 0.65,
+  "satisfaction": 3.6,
+  "unemployment_rate": 0.06,
+  "further_study_rate": 0.12
+ },
+ "top_industries": [
+  {
+   "industry": "媒体/视频",
+   "ratio": 0.38
   },
-  "top_industries": [
-    {
-      "industry": "媒体/视频",
-      "ratio": 0.38
-    },
-    {
-      "industry": "新媒体",
-      "ratio": 0.25
-    },
-    {
-      "industry": "广告",
-      "ratio": 0.12
-    }
-  ],
-  "top_employers": [
-    "央视",
-    "芒果TV",
-    "B站",
-    "字节跳动",
-    "各大卫视"
-  ],
-  "top_cities": [
-    {
-      "city": "北京",
-      "ratio": 0.25
-    },
-    {
-      "city": "上海",
-      "ratio": 0.15
-    },
-    {
-      "city": "长沙",
-      "ratio": 0.08
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "编导",
-      "avg_salary": 10000,
-      "growth": "助理→编导→导演→总导演"
-    },
-    {
-      "title": "新媒体编导",
-      "avg_salary": 9500,
-      "growth": "编导→内容总监"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "新媒体",
+   "ratio": 0.25
+  },
+  {
+   "industry": "广告",
+   "ratio": 0.12
   }
+ ],
+ "top_employers": [
+  "央视",
+  "芒果TV",
+  "B站",
+  "字节跳动",
+  "各大卫视"
+ ],
+ "top_cities": [
+  {
+   "city": "北京",
+   "ratio": 0.25
+  },
+  {
+   "city": "上海",
+   "ratio": 0.15
+  },
+  {
+   "city": "长沙",
+   "ratio": 0.08
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "编导",
+   "avg_salary": 10000,
+   "growth": "助理→编导→导演→总导演"
+  },
+  {
+   "title": "新媒体编导",
+   "avg_salary": 9500,
+   "growth": "编导→内容总监"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

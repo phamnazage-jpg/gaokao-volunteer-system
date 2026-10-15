@@ -1,73 +1,73 @@
 {
-  "major_name": "视觉传达设计",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.9,
-    "avg_salary": 9500,
-    "salary_p25": 6500,
-    "salary_p50": 8500,
-    "salary_p75": 12500,
-    "salary_p90": 18500,
-    "job_match_rate": 0.72,
-    "satisfaction": 3.7,
-    "unemployment_rate": 0.045,
-    "further_study_rate": 0.1
+ "major_name": "视觉传达设计",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.9,
+  "avg_salary": 9500,
+  "salary_p25": 6500,
+  "salary_p50": 8500,
+  "salary_p75": 12500,
+  "salary_p90": 18500,
+  "job_match_rate": 0.72,
+  "satisfaction": 3.7,
+  "unemployment_rate": 0.045,
+  "further_study_rate": 0.1
+ },
+ "top_industries": [
+  {
+   "industry": "设计",
+   "ratio": 0.38
   },
-  "top_industries": [
-    {
-      "industry": "设计",
-      "ratio": 0.38
-    },
-    {
-      "industry": "互联网",
-      "ratio": 0.25
-    },
-    {
-      "industry": "广告",
-      "ratio": 0.15
-    }
-  ],
-  "top_employers": [
-    "字节跳动",
-    "腾讯",
-    "奥美",
-    "蓝标",
-    "阿里"
-  ],
-  "top_cities": [
-    {
-      "city": "北京",
-      "ratio": 0.22
-    },
-    {
-      "city": "上海",
-      "ratio": 0.18
-    },
-    {
-      "city": "深圳",
-      "ratio": 0.12
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "视觉设计师",
-      "avg_salary": 10500,
-      "growth": "初级→高级→设计总监"
-    },
-    {
-      "title": "UI设计师",
-      "avg_salary": 12000,
-      "growth": "初级→高级→产品设计负责人"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "互联网",
+   "ratio": 0.25
+  },
+  {
+   "industry": "广告",
+   "ratio": 0.15
   }
+ ],
+ "top_employers": [
+  "字节跳动",
+  "腾讯",
+  "奥美",
+  "蓝标",
+  "阿里"
+ ],
+ "top_cities": [
+  {
+   "city": "北京",
+   "ratio": 0.22
+  },
+  {
+   "city": "上海",
+   "ratio": 0.18
+  },
+  {
+   "city": "深圳",
+   "ratio": 0.12
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "视觉设计师",
+   "avg_salary": 10500,
+   "growth": "初级→高级→设计总监"
+  },
+  {
+   "title": "UI设计师",
+   "avg_salary": 12000,
+   "growth": "初级→高级→产品设计负责人"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

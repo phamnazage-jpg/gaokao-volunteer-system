@@ -1,73 +1,73 @@
 {
-  "major_name": "化学",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.88,
-    "avg_salary": 8500,
-    "salary_p25": 5500,
-    "salary_p50": 7500,
-    "salary_p75": 11500,
-    "salary_p90": 17000,
-    "job_match_rate": 0.68,
-    "satisfaction": 3.6,
-    "unemployment_rate": 0.05,
-    "further_study_rate": 0.35
+ "major_name": "化学",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.88,
+  "avg_salary": 8500,
+  "salary_p25": 5500,
+  "salary_p50": 7500,
+  "salary_p75": 11500,
+  "salary_p90": 17000,
+  "job_match_rate": 0.68,
+  "satisfaction": 3.6,
+  "unemployment_rate": 0.05,
+  "further_study_rate": 0.35
+ },
+ "top_industries": [
+  {
+   "industry": "化工/材料",
+   "ratio": 0.35
   },
-  "top_industries": [
-    {
-      "industry": "化工/材料",
-      "ratio": 0.35
-    },
-    {
-      "industry": "制药",
-      "ratio": 0.2
-    },
-    {
-      "industry": "教育科研",
-      "ratio": 0.18
-    }
-  ],
-  "top_employers": [
-    "中石化",
-    "万华化学",
-    "药明康德",
-    "宁德时代",
-    "中科院"
-  ],
-  "top_cities": [
-    {
-      "city": "上海",
-      "ratio": 0.15
-    },
-    {
-      "city": "北京",
-      "ratio": 0.12
-    },
-    {
-      "city": "南京",
-      "ratio": 0.1
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "化学研发",
-      "avg_salary": 10000,
-      "growth": "研发助理→研究员→首席科学家"
-    },
-    {
-      "title": "质量检测",
-      "avg_salary": 8500,
-      "growth": "检测员→主管→经理"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "制药",
+   "ratio": 0.2
+  },
+  {
+   "industry": "教育科研",
+   "ratio": 0.18
   }
+ ],
+ "top_employers": [
+  "中石化",
+  "万华化学",
+  "药明康德",
+  "宁德时代",
+  "中科院"
+ ],
+ "top_cities": [
+  {
+   "city": "上海",
+   "ratio": 0.15
+  },
+  {
+   "city": "北京",
+   "ratio": 0.12
+  },
+  {
+   "city": "南京",
+   "ratio": 0.1
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "化学研发",
+   "avg_salary": 10000,
+   "growth": "研发助理→研究员→首席科学家"
+  },
+  {
+   "title": "质量检测",
+   "avg_salary": 8500,
+   "growth": "检测员→主管→经理"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

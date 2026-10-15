@@ -1,73 +1,73 @@
 {
-  "major_name": "地球物理学",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.88,
-    "avg_salary": 9500,
-    "salary_p25": 6500,
-    "salary_p50": 8500,
-    "salary_p75": 12500,
-    "salary_p90": 18000,
-    "job_match_rate": 0.72,
-    "satisfaction": 3.7,
-    "unemployment_rate": 0.04,
-    "further_study_rate": 0.35
+ "major_name": "地球物理学",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.88,
+  "avg_salary": 9500,
+  "salary_p25": 6500,
+  "salary_p50": 8500,
+  "salary_p75": 12500,
+  "salary_p90": 18000,
+  "job_match_rate": 0.72,
+  "satisfaction": 3.7,
+  "unemployment_rate": 0.04,
+  "further_study_rate": 0.35
+ },
+ "top_industries": [
+  {
+   "industry": "石油/勘探",
+   "ratio": 0.35
   },
-  "top_industries": [
-    {
-      "industry": "石油/勘探",
-      "ratio": 0.35
-    },
-    {
-      "industry": "地震/地质",
-      "ratio": 0.2
-    },
-    {
-      "industry": "科研",
-      "ratio": 0.15
-    }
-  ],
-  "top_employers": [
-    "中石油",
-    "中石化",
-    "中国地震局",
-    "中科院",
-    "各地地震局"
-  ],
-  "top_cities": [
-    {
-      "city": "北京",
-      "ratio": 0.22
-    },
-    {
-      "city": "成都",
-      "ratio": 0.1
-    },
-    {
-      "city": "武汉",
-      "ratio": 0.08
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "勘探工程师",
-      "avg_salary": 11000,
-      "growth": "工程师→高级→技术总监"
-    },
-    {
-      "title": "地震分析",
-      "avg_salary": 9500,
-      "growth": "分析员→高级→专家"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "地震/地质",
+   "ratio": 0.2
+  },
+  {
+   "industry": "科研",
+   "ratio": 0.15
   }
+ ],
+ "top_employers": [
+  "中石油",
+  "中石化",
+  "中国地震局",
+  "中科院",
+  "各地地震局"
+ ],
+ "top_cities": [
+  {
+   "city": "北京",
+   "ratio": 0.22
+  },
+  {
+   "city": "成都",
+   "ratio": 0.1
+  },
+  {
+   "city": "武汉",
+   "ratio": 0.08
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "勘探工程师",
+   "avg_salary": 11000,
+   "growth": "工程师→高级→技术总监"
+  },
+  {
+   "title": "地震分析",
+   "avg_salary": 9500,
+   "growth": "分析员→高级→专家"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

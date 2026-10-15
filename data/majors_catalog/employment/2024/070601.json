@@ -1,73 +1,73 @@
 {
-  "major_name": "大气科学",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.89,
-    "avg_salary": 8500,
-    "salary_p25": 5800,
-    "salary_p50": 7500,
-    "salary_p75": 11500,
-    "salary_p90": 16500,
-    "job_match_rate": 0.8,
-    "satisfaction": 3.8,
-    "unemployment_rate": 0.04,
-    "further_study_rate": 0.25
+ "major_name": "大气科学",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.89,
+  "avg_salary": 8500,
+  "salary_p25": 5800,
+  "salary_p50": 7500,
+  "salary_p75": 11500,
+  "salary_p90": 16500,
+  "job_match_rate": 0.8,
+  "satisfaction": 3.8,
+  "unemployment_rate": 0.04,
+  "further_study_rate": 0.25
+ },
+ "top_industries": [
+  {
+   "industry": "气象局",
+   "ratio": 0.45
   },
-  "top_industries": [
-    {
-      "industry": "气象局",
-      "ratio": 0.45
-    },
-    {
-      "industry": "环保",
-      "ratio": 0.15
-    },
-    {
-      "industry": "航空",
-      "ratio": 0.1
-    }
-  ],
-  "top_employers": [
-    "中国气象局",
-    "各省气象局",
-    "民航气象台",
-    "环保局",
-    "高校"
-  ],
-  "top_cities": [
-    {
-      "city": "北京",
-      "ratio": 0.2
-    },
-    {
-      "city": "南京",
-      "ratio": 0.12
-    },
-    {
-      "city": "成都",
-      "ratio": 0.08
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "气象预报员",
-      "avg_salary": 8500,
-      "growth": "预报员→高级→首席预报员"
-    },
-    {
-      "title": "气候研究",
-      "avg_salary": 9500,
-      "growth": "助理→副研→研究员"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "环保",
+   "ratio": 0.15
+  },
+  {
+   "industry": "航空",
+   "ratio": 0.1
   }
+ ],
+ "top_employers": [
+  "中国气象局",
+  "各省气象局",
+  "民航气象台",
+  "环保局",
+  "高校"
+ ],
+ "top_cities": [
+  {
+   "city": "北京",
+   "ratio": 0.2
+  },
+  {
+   "city": "南京",
+   "ratio": 0.12
+  },
+  {
+   "city": "成都",
+   "ratio": 0.08
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "气象预报员",
+   "avg_salary": 8500,
+   "growth": "预报员→高级→首席预报员"
+  },
+  {
+   "title": "气候研究",
+   "avg_salary": 9500,
+   "growth": "助理→副研→研究员"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

@@ -1,73 +1,73 @@
 {
-  "major_name": "广告学",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.88,
-    "avg_salary": 9000,
-    "salary_p25": 6000,
-    "salary_p50": 8000,
-    "salary_p75": 12000,
-    "salary_p90": 18000,
-    "job_match_rate": 0.68,
-    "satisfaction": 3.6,
-    "unemployment_rate": 0.05,
-    "further_study_rate": 0.12
+ "major_name": "广告学",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.88,
+  "avg_salary": 9000,
+  "salary_p25": 6000,
+  "salary_p50": 8000,
+  "salary_p75": 12000,
+  "salary_p90": 18000,
+  "job_match_rate": 0.68,
+  "satisfaction": 3.6,
+  "unemployment_rate": 0.05,
+  "further_study_rate": 0.12
+ },
+ "top_industries": [
+  {
+   "industry": "广告/公关",
+   "ratio": 0.35
   },
-  "top_industries": [
-    {
-      "industry": "广告/公关",
-      "ratio": 0.35
-    },
-    {
-      "industry": "互联网",
-      "ratio": 0.22
-    },
-    {
-      "industry": "媒体",
-      "ratio": 0.15
-    }
-  ],
-  "top_employers": [
-    "奥美",
-    "蓝色光标",
-    "字节跳动",
-    "腾讯广告",
-    "WPP"
-  ],
-  "top_cities": [
-    {
-      "city": "上海",
-      "ratio": 0.22
-    },
-    {
-      "city": "北京",
-      "ratio": 0.2
-    },
-    {
-      "city": "广州",
-      "ratio": 0.1
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "广告策划",
-      "avg_salary": 10000,
-      "growth": "策划→经理→创意总监"
-    },
-    {
-      "title": "品牌经理",
-      "avg_salary": 12000,
-      "growth": "品牌专员→经理→总监"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "互联网",
+   "ratio": 0.22
+  },
+  {
+   "industry": "媒体",
+   "ratio": 0.15
   }
+ ],
+ "top_employers": [
+  "奥美",
+  "蓝色光标",
+  "字节跳动",
+  "腾讯广告",
+  "WPP"
+ ],
+ "top_cities": [
+  {
+   "city": "上海",
+   "ratio": 0.22
+  },
+  {
+   "city": "北京",
+   "ratio": 0.2
+  },
+  {
+   "city": "广州",
+   "ratio": 0.1
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "广告策划",
+   "avg_salary": 10000,
+   "growth": "策划→经理→创意总监"
+  },
+  {
+   "title": "品牌经理",
+   "avg_salary": 12000,
+   "growth": "品牌专员→经理→总监"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

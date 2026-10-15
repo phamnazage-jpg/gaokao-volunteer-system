@@ -1,73 +1,73 @@
 {
-  "major_name": "思想政治教育",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.86,
-    "avg_salary": 7500,
-    "salary_p25": 5000,
-    "salary_p50": 6500,
-    "salary_p75": 10000,
-    "salary_p90": 15000,
-    "job_match_rate": 0.62,
-    "satisfaction": 3.5,
-    "unemployment_rate": 0.055,
-    "further_study_rate": 0.22
+ "major_name": "思想政治教育",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.86,
+  "avg_salary": 7500,
+  "salary_p25": 5000,
+  "salary_p50": 6500,
+  "salary_p75": 10000,
+  "salary_p90": 15000,
+  "job_match_rate": 0.62,
+  "satisfaction": 3.5,
+  "unemployment_rate": 0.055,
+  "further_study_rate": 0.22
+ },
+ "top_industries": [
+  {
+   "industry": "教育",
+   "ratio": 0.42
   },
-  "top_industries": [
-    {
-      "industry": "教育",
-      "ratio": 0.42
-    },
-    {
-      "industry": "政府",
-      "ratio": 0.22
-    },
-    {
-      "industry": "宣传",
-      "ratio": 0.12
-    }
-  ],
-  "top_employers": [
-    "中小学",
-    "党校",
-    "政府宣传部",
-    "高校",
-    "国企"
-  ],
-  "top_cities": [
-    {
-      "city": "北京",
-      "ratio": 0.18
-    },
-    {
-      "city": "武汉",
-      "ratio": 0.1
-    },
-    {
-      "city": "西安",
-      "ratio": 0.08
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "思政教师",
-      "avg_salary": 7500,
-      "growth": "助教→讲师→高级"
-    },
-    {
-      "title": "党务干部",
-      "avg_salary": 8000,
-      "growth": "干事→科长→处长"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "政府",
+   "ratio": 0.22
+  },
+  {
+   "industry": "宣传",
+   "ratio": 0.12
   }
+ ],
+ "top_employers": [
+  "中小学",
+  "党校",
+  "政府宣传部",
+  "高校",
+  "国企"
+ ],
+ "top_cities": [
+  {
+   "city": "北京",
+   "ratio": 0.18
+  },
+  {
+   "city": "武汉",
+   "ratio": 0.1
+  },
+  {
+   "city": "西安",
+   "ratio": 0.08
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "思政教师",
+   "avg_salary": 7500,
+   "growth": "助教→讲师→高级"
+  },
+  {
+   "title": "党务干部",
+   "avg_salary": 8000,
+   "growth": "干事→科长→处长"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

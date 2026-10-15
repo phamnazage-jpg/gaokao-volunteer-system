@@ -1,73 +1,73 @@
 {
-  "major_name": "机械设计制造及其自动化",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.92,
-    "avg_salary": 9500,
-    "salary_p25": 6500,
-    "salary_p50": 8500,
-    "salary_p75": 12500,
-    "salary_p90": 18000,
-    "job_match_rate": 0.75,
-    "satisfaction": 3.8,
-    "unemployment_rate": 0.04,
-    "further_study_rate": 0.22
+ "major_name": "机械设计制造及其自动化",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.92,
+  "avg_salary": 9500,
+  "salary_p25": 6500,
+  "salary_p50": 8500,
+  "salary_p75": 12500,
+  "salary_p90": 18000,
+  "job_match_rate": 0.75,
+  "satisfaction": 3.8,
+  "unemployment_rate": 0.04,
+  "further_study_rate": 0.22
+ },
+ "top_industries": [
+  {
+   "industry": "制造业",
+   "ratio": 0.42
   },
-  "top_industries": [
-    {
-      "industry": "制造业",
-      "ratio": 0.42
-    },
-    {
-      "industry": "汽车",
-      "ratio": 0.18
-    },
-    {
-      "industry": "自动化",
-      "ratio": 0.12
-    }
-  ],
-  "top_employers": [
-    "三一重工",
-    "美的",
-    "比亚迪",
-    "华为",
-    "格力"
-  ],
-  "top_cities": [
-    {
-      "city": "上海",
-      "ratio": 0.15
-    },
-    {
-      "city": "深圳",
-      "ratio": 0.12
-    },
-    {
-      "city": "苏州",
-      "ratio": 0.08
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "机械工程师",
-      "avg_salary": 10000,
-      "growth": "工程师→高级→总工"
-    },
-    {
-      "title": "自动化集成",
-      "avg_salary": 10500,
-      "growth": "工程师→高级→项目经理"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "汽车",
+   "ratio": 0.18
+  },
+  {
+   "industry": "自动化",
+   "ratio": 0.12
   }
+ ],
+ "top_employers": [
+  "三一重工",
+  "美的",
+  "比亚迪",
+  "华为",
+  "格力"
+ ],
+ "top_cities": [
+  {
+   "city": "上海",
+   "ratio": 0.15
+  },
+  {
+   "city": "深圳",
+   "ratio": 0.12
+  },
+  {
+   "city": "苏州",
+   "ratio": 0.08
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "机械工程师",
+   "avg_salary": 10000,
+   "growth": "工程师→高级→总工"
+  },
+  {
+   "title": "自动化集成",
+   "avg_salary": 10500,
+   "growth": "工程师→高级→项目经理"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

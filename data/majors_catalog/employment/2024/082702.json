@@ -1,73 +1,73 @@
 {
-  "major_name": "食品质量与安全",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.9,
-    "avg_salary": 8500,
-    "salary_p25": 5800,
-    "salary_p50": 7500,
-    "salary_p75": 11500,
-    "salary_p90": 17000,
-    "job_match_rate": 0.72,
-    "satisfaction": 3.6,
-    "unemployment_rate": 0.04,
-    "further_study_rate": 0.18
+ "major_name": "食品质量与安全",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.9,
+  "avg_salary": 8500,
+  "salary_p25": 5800,
+  "salary_p50": 7500,
+  "salary_p75": 11500,
+  "salary_p90": 17000,
+  "job_match_rate": 0.72,
+  "satisfaction": 3.6,
+  "unemployment_rate": 0.04,
+  "further_study_rate": 0.18
+ },
+ "top_industries": [
+  {
+   "industry": "食品/饮料",
+   "ratio": 0.38
   },
-  "top_industries": [
-    {
-      "industry": "食品/饮料",
-      "ratio": 0.38
-    },
-    {
-      "industry": "检测/质检",
-      "ratio": 0.22
-    },
-    {
-      "industry": "餐饮",
-      "ratio": 0.12
-    }
-  ],
-  "top_employers": [
-    "伊利",
-    "蒙牛",
-    "雀巢",
-    "中粮",
-    "SGS"
-  ],
-  "top_cities": [
-    {
-      "city": "上海",
-      "ratio": 0.15
-    },
-    {
-      "city": "北京",
-      "ratio": 0.12
-    },
-    {
-      "city": "杭州",
-      "ratio": 0.08
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "食品检测",
-      "avg_salary": 9000,
-      "growth": "检测员→主管→经理"
-    },
-    {
-      "title": "质量工程师",
-      "avg_salary": 9500,
-      "growth": "工程师→高级→质量总监"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "检测/质检",
+   "ratio": 0.22
+  },
+  {
+   "industry": "餐饮",
+   "ratio": 0.12
   }
+ ],
+ "top_employers": [
+  "伊利",
+  "蒙牛",
+  "雀巢",
+  "中粮",
+  "SGS"
+ ],
+ "top_cities": [
+  {
+   "city": "上海",
+   "ratio": 0.15
+  },
+  {
+   "city": "北京",
+   "ratio": 0.12
+  },
+  {
+   "city": "杭州",
+   "ratio": 0.08
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "食品检测",
+   "avg_salary": 9000,
+   "growth": "检测员→主管→经理"
+  },
+  {
+   "title": "质量工程师",
+   "avg_salary": 9500,
+   "growth": "工程师→高级→质量总监"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

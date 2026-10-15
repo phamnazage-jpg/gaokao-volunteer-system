@@ -1,73 +1,73 @@
 {
-  "major_name": "建筑学",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.88,
-    "avg_salary": 10500,
-    "salary_p25": 7000,
-    "salary_p50": 9500,
-    "salary_p75": 14000,
-    "salary_p90": 20000,
-    "job_match_rate": 0.8,
-    "satisfaction": 3.6,
-    "unemployment_rate": 0.05,
-    "further_study_rate": 0.18
+ "major_name": "建筑学",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.88,
+  "avg_salary": 10500,
+  "salary_p25": 7000,
+  "salary_p50": 9500,
+  "salary_p75": 14000,
+  "salary_p90": 20000,
+  "job_match_rate": 0.8,
+  "satisfaction": 3.6,
+  "unemployment_rate": 0.05,
+  "further_study_rate": 0.18
+ },
+ "top_industries": [
+  {
+   "industry": "建筑设计",
+   "ratio": 0.48
   },
-  "top_industries": [
-    {
-      "industry": "建筑设计",
-      "ratio": 0.48
-    },
-    {
-      "industry": "房地产",
-      "ratio": 0.15
-    },
-    {
-      "industry": "城市规划",
-      "ratio": 0.1
-    }
-  ],
-  "top_employers": [
-    "中建院",
-    "同济设计院",
-    "华东院",
-    "万科",
-    "华润置地"
-  ],
-  "top_cities": [
-    {
-      "city": "上海",
-      "ratio": 0.18
-    },
-    {
-      "city": "北京",
-      "ratio": 0.15
-    },
-    {
-      "city": "深圳",
-      "ratio": 0.12
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "建筑师",
-      "avg_salary": 12000,
-      "growth": "助理→建筑师→主创→设计总监"
-    },
-    {
-      "title": "城市规划师",
-      "avg_salary": 10000,
-      "growth": "规划师→高级→项目总监"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "房地产",
+   "ratio": 0.15
+  },
+  {
+   "industry": "城市规划",
+   "ratio": 0.1
   }
+ ],
+ "top_employers": [
+  "中建院",
+  "同济设计院",
+  "华东院",
+  "万科",
+  "华润置地"
+ ],
+ "top_cities": [
+  {
+   "city": "上海",
+   "ratio": 0.18
+  },
+  {
+   "city": "北京",
+   "ratio": 0.15
+  },
+  {
+   "city": "深圳",
+   "ratio": 0.12
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "建筑师",
+   "avg_salary": 12000,
+   "growth": "助理→建筑师→主创→设计总监"
+  },
+  {
+   "title": "城市规划师",
+   "avg_salary": 10000,
+   "growth": "规划师→高级→项目总监"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

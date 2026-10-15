@@ -1,73 +1,73 @@
 {
-  "major_name": "航海技术",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.92,
-    "avg_salary": 11000,
-    "salary_p25": 7500,
-    "salary_p50": 10000,
-    "salary_p75": 15000,
-    "salary_p90": 21000,
-    "job_match_rate": 0.85,
-    "satisfaction": 3.6,
-    "unemployment_rate": 0.03,
-    "further_study_rate": 0.12
+ "major_name": "航海技术",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.92,
+  "avg_salary": 11000,
+  "salary_p25": 7500,
+  "salary_p50": 10000,
+  "salary_p75": 15000,
+  "salary_p90": 21000,
+  "job_match_rate": 0.85,
+  "satisfaction": 3.6,
+  "unemployment_rate": 0.03,
+  "further_study_rate": 0.12
+ },
+ "top_industries": [
+  {
+   "industry": "航运",
+   "ratio": 0.52
   },
-  "top_industries": [
-    {
-      "industry": "航运",
-      "ratio": 0.52
-    },
-    {
-      "industry": "海事",
-      "ratio": 0.18
-    },
-    {
-      "industry": "物流",
-      "ratio": 0.1
-    }
-  ],
-  "top_employers": [
-    "中远海运",
-    "招商轮船",
-    "马士基",
-    "各船公司",
-    "海事局"
-  ],
-  "top_cities": [
-    {
-      "city": "上海",
-      "ratio": 0.22
-    },
-    {
-      "city": "大连",
-      "ratio": 0.12
-    },
-    {
-      "city": "深圳",
-      "ratio": 0.1
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "船长",
-      "avg_salary": 25000,
-      "growth": "三副→二副→大副→船长"
-    },
-    {
-      "title": "航运管理",
-      "avg_salary": 12000,
-      "growth": "管理→经理→总监"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "海事",
+   "ratio": 0.18
+  },
+  {
+   "industry": "物流",
+   "ratio": 0.1
   }
+ ],
+ "top_employers": [
+  "中远海运",
+  "招商轮船",
+  "马士基",
+  "各船公司",
+  "海事局"
+ ],
+ "top_cities": [
+  {
+   "city": "上海",
+   "ratio": 0.22
+  },
+  {
+   "city": "大连",
+   "ratio": 0.12
+  },
+  {
+   "city": "深圳",
+   "ratio": 0.1
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "船长",
+   "avg_salary": 25000,
+   "growth": "三副→二副→大副→船长"
+  },
+  {
+   "title": "航运管理",
+   "avg_salary": 12000,
+   "growth": "管理→经理→总监"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

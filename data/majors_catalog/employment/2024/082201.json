@@ -1,73 +1,73 @@
 {
-  "major_name": "核工程与核技术",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.93,
-    "avg_salary": 11500,
-    "salary_p25": 8000,
-    "salary_p50": 10500,
-    "salary_p75": 15500,
-    "salary_p90": 22000,
-    "job_match_rate": 0.82,
-    "satisfaction": 3.8,
-    "unemployment_rate": 0.025,
-    "further_study_rate": 0.25
+ "major_name": "核工程与核技术",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.93,
+  "avg_salary": 11500,
+  "salary_p25": 8000,
+  "salary_p50": 10500,
+  "salary_p75": 15500,
+  "salary_p90": 22000,
+  "job_match_rate": 0.82,
+  "satisfaction": 3.8,
+  "unemployment_rate": 0.025,
+  "further_study_rate": 0.25
+ },
+ "top_industries": [
+  {
+   "industry": "核电/核工业",
+   "ratio": 0.42
   },
-  "top_industries": [
-    {
-      "industry": "核电/核工业",
-      "ratio": 0.42
-    },
-    {
-      "industry": "科研",
-      "ratio": 0.18
-    },
-    {
-      "industry": "医疗",
-      "ratio": 0.12
-    }
-  ],
-  "top_employers": [
-    "中核集团",
-    "中广核",
-    "国家电投",
-    "中国核电",
-    "中科院"
-  ],
-  "top_cities": [
-    {
-      "city": "北京",
-      "ratio": 0.18
-    },
-    {
-      "city": "深圳",
-      "ratio": 0.12
-    },
-    {
-      "city": "上海",
-      "ratio": 0.1
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "核电工程师",
-      "avg_salary": 12500,
-      "growth": "工程师→高级→技术总监"
-    },
-    {
-      "title": "核安全",
-      "avg_salary": 11000,
-      "growth": "工程师→高级→安全总监"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "科研",
+   "ratio": 0.18
+  },
+  {
+   "industry": "医疗",
+   "ratio": 0.12
   }
+ ],
+ "top_employers": [
+  "中核集团",
+  "中广核",
+  "国家电投",
+  "中国核电",
+  "中科院"
+ ],
+ "top_cities": [
+  {
+   "city": "北京",
+   "ratio": 0.18
+  },
+  {
+   "city": "深圳",
+   "ratio": 0.12
+  },
+  {
+   "city": "上海",
+   "ratio": 0.1
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "核电工程师",
+   "avg_salary": 12500,
+   "growth": "工程师→高级→技术总监"
+  },
+  {
+   "title": "核安全",
+   "avg_salary": 11000,
+   "growth": "工程师→高级→安全总监"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

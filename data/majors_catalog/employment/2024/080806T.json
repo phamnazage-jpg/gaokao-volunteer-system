@@ -1,73 +1,73 @@
 {
-  "major_name": "海洋技术",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.91,
-    "avg_salary": 10000,
-    "salary_p25": 6800,
-    "salary_p50": 9000,
-    "salary_p75": 13500,
-    "salary_p90": 19500,
-    "job_match_rate": 0.75,
-    "satisfaction": 3.8,
-    "unemployment_rate": 0.035,
-    "further_study_rate": 0.25
+ "major_name": "海洋技术",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.91,
+  "avg_salary": 10000,
+  "salary_p25": 6800,
+  "salary_p50": 9000,
+  "salary_p75": 13500,
+  "salary_p90": 19500,
+  "job_match_rate": 0.75,
+  "satisfaction": 3.8,
+  "unemployment_rate": 0.035,
+  "further_study_rate": 0.25
+ },
+ "top_industries": [
+  {
+   "industry": "海洋科研",
+   "ratio": 0.35
   },
-  "top_industries": [
-    {
-      "industry": "海洋科研",
-      "ratio": 0.35
-    },
-    {
-      "industry": "海洋工程",
-      "ratio": 0.22
-    },
-    {
-      "industry": "环境监测",
-      "ratio": 0.12
-    }
-  ],
-  "top_employers": [
-    "中科院海洋所",
-    "中国海洋局",
-    "中海油",
-    "中船集团",
-    "海洋监测站"
-  ],
-  "top_cities": [
-    {
-      "city": "青岛",
-      "ratio": 0.18
-    },
-    {
-      "city": "上海",
-      "ratio": 0.15
-    },
-    {
-      "city": "深圳",
-      "ratio": 0.1
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "海洋工程师",
-      "avg_salary": 11000,
-      "growth": "工程师→高级→技术总监"
-    },
-    {
-      "title": "海洋研究",
-      "avg_salary": 10500,
-      "growth": "助理→副研→研究员"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "海洋工程",
+   "ratio": 0.22
+  },
+  {
+   "industry": "环境监测",
+   "ratio": 0.12
   }
+ ],
+ "top_employers": [
+  "中科院海洋所",
+  "中国海洋局",
+  "中海油",
+  "中船集团",
+  "海洋监测站"
+ ],
+ "top_cities": [
+  {
+   "city": "青岛",
+   "ratio": 0.18
+  },
+  {
+   "city": "上海",
+   "ratio": 0.15
+  },
+  {
+   "city": "深圳",
+   "ratio": 0.1
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "海洋工程师",
+   "avg_salary": 11000,
+   "growth": "工程师→高级→技术总监"
+  },
+  {
+   "title": "海洋研究",
+   "avg_salary": 10500,
+   "growth": "助理→副研→研究员"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

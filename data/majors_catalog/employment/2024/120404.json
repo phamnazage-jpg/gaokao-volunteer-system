@@ -1,73 +1,73 @@
 {
-  "major_name": "土地资源管理",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.89,
-    "avg_salary": 8500,
-    "salary_p25": 5800,
-    "salary_p50": 7500,
-    "salary_p75": 11500,
-    "salary_p90": 16500,
-    "job_match_rate": 0.72,
-    "satisfaction": 3.5,
-    "unemployment_rate": 0.045,
-    "further_study_rate": 0.2
+ "major_name": "土地资源管理",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.89,
+  "avg_salary": 8500,
+  "salary_p25": 5800,
+  "salary_p50": 7500,
+  "salary_p75": 11500,
+  "salary_p90": 16500,
+  "job_match_rate": 0.72,
+  "satisfaction": 3.5,
+  "unemployment_rate": 0.045,
+  "further_study_rate": 0.2
+ },
+ "top_industries": [
+  {
+   "industry": "国土/自然资源",
+   "ratio": 0.35
   },
-  "top_industries": [
-    {
-      "industry": "国土/自然资源",
-      "ratio": 0.35
-    },
-    {
-      "industry": "房地产",
-      "ratio": 0.2
-    },
-    {
-      "industry": "规划",
-      "ratio": 0.15
-    }
-  ],
-  "top_employers": [
-    "各地自然资源局",
-    "万科",
-    "保利",
-    "中规院",
-    "测绘院"
-  ],
-  "top_cities": [
-    {
-      "city": "北京",
-      "ratio": 0.15
-    },
-    {
-      "city": "上海",
-      "ratio": 0.12
-    },
-    {
-      "city": "南京",
-      "ratio": 0.08
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "国土规划师",
-      "avg_salary": 9000,
-      "growth": "规划员→工程师→高级"
-    },
-    {
-      "title": "土地评估",
-      "avg_salary": 9500,
-      "growth": "评估员→经理→总监"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "房地产",
+   "ratio": 0.2
+  },
+  {
+   "industry": "规划",
+   "ratio": 0.15
   }
+ ],
+ "top_employers": [
+  "各地自然资源局",
+  "万科",
+  "保利",
+  "中规院",
+  "测绘院"
+ ],
+ "top_cities": [
+  {
+   "city": "北京",
+   "ratio": 0.15
+  },
+  {
+   "city": "上海",
+   "ratio": 0.12
+  },
+  {
+   "city": "南京",
+   "ratio": 0.08
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "国土规划师",
+   "avg_salary": 9000,
+   "growth": "规划员→工程师→高级"
+  },
+  {
+   "title": "土地评估",
+   "avg_salary": 9500,
+   "growth": "评估员→经理→总监"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

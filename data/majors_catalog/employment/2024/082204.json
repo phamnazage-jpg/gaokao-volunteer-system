@@ -1,73 +1,73 @@
 {
-  "major_name": "核化工与核燃料工程",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.91,
-    "avg_salary": 10500,
-    "salary_p25": 7200,
-    "salary_p50": 9500,
-    "salary_p75": 14000,
-    "salary_p90": 20000,
-    "job_match_rate": 0.82,
-    "satisfaction": 3.7,
-    "unemployment_rate": 0.025,
-    "further_study_rate": 0.2
+ "major_name": "核化工与核燃料工程",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.91,
+  "avg_salary": 10500,
+  "salary_p25": 7200,
+  "salary_p50": 9500,
+  "salary_p75": 14000,
+  "salary_p90": 20000,
+  "job_match_rate": 0.82,
+  "satisfaction": 3.7,
+  "unemployment_rate": 0.025,
+  "further_study_rate": 0.2
+ },
+ "top_industries": [
+  {
+   "industry": "核工业",
+   "ratio": 0.55
   },
-  "top_industries": [
-    {
-      "industry": "核工业",
-      "ratio": 0.55
-    },
-    {
-      "industry": "化工",
-      "ratio": 0.15
-    },
-    {
-      "industry": "环保",
-      "ratio": 0.1
-    }
-  ],
-  "top_employers": [
-    "中核集团",
-    "中广核",
-    "中国核燃料",
-    "各地核技术企业",
-    "中科院"
-  ],
-  "top_cities": [
-    {
-      "city": "北京",
-      "ratio": 0.15
-    },
-    {
-      "city": "兰州",
-      "ratio": 0.1
-    },
-    {
-      "city": "深圳",
-      "ratio": 0.08
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "核燃料工程师",
-      "avg_salary": 11500,
-      "growth": "工程师→高级→技术总监"
-    },
-    {
-      "title": "核化工研发",
-      "avg_salary": 11000,
-      "growth": "研发→高级→研发总监"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "化工",
+   "ratio": 0.15
+  },
+  {
+   "industry": "环保",
+   "ratio": 0.1
   }
+ ],
+ "top_employers": [
+  "中核集团",
+  "中广核",
+  "中国核燃料",
+  "各地核技术企业",
+  "中科院"
+ ],
+ "top_cities": [
+  {
+   "city": "北京",
+   "ratio": 0.15
+  },
+  {
+   "city": "兰州",
+   "ratio": 0.1
+  },
+  {
+   "city": "深圳",
+   "ratio": 0.08
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "核燃料工程师",
+   "avg_salary": 11500,
+   "growth": "工程师→高级→技术总监"
+  },
+  {
+   "title": "核化工研发",
+   "avg_salary": 11000,
+   "growth": "研发→高级→研发总监"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

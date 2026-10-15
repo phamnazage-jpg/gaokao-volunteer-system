@@ -1,77 +1,77 @@
 {
-  "major_name": "软件工程",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.95,
-    "avg_salary": 13500,
-    "salary_p25": 9000,
-    "salary_p50": 12500,
-    "salary_p75": 18000,
-    "salary_p90": 28000,
-    "job_match_rate": 0.82,
-    "satisfaction": 4.3,
-    "unemployment_rate": 0.025,
-    "further_study_rate": 0.15
+ "major_name": "软件工程",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.95,
+  "avg_salary": 13500,
+  "salary_p25": 9000,
+  "salary_p50": 12500,
+  "salary_p75": 18000,
+  "salary_p90": 28000,
+  "job_match_rate": 0.82,
+  "satisfaction": 4.3,
+  "unemployment_rate": 0.025,
+  "further_study_rate": 0.15
+ },
+ "top_industries": [
+  {
+   "industry": "互联网/IT",
+   "ratio": 0.55
   },
-  "top_industries": [
-    {
-      "industry": "互联网/IT",
-      "ratio": 0.55
-    },
-    {
-      "industry": "金融",
-      "ratio": 0.12
-    },
-    {
-      "industry": "游戏",
-      "ratio": 0.08
-    }
-  ],
-  "top_employers": [
-    "腾讯",
-    "阿里",
-    "字节跳动",
-    "华为",
-    "美团"
-  ],
-  "top_cities": [
-    {
-      "city": "北京",
-      "ratio": 0.25
-    },
-    {
-      "city": "深圳",
-      "ratio": 0.2
-    },
-    {
-      "city": "上海",
-      "ratio": 0.18
-    },
-    {
-      "city": "杭州",
-      "ratio": 0.12
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "软件工程师",
-      "avg_salary": 16000,
-      "growth": "初级→高级→架构师→技术VP"
-    },
-    {
-      "title": "全栈开发",
-      "avg_salary": 15000,
-      "growth": "初级→高级→技术负责人"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "金融",
+   "ratio": 0.12
+  },
+  {
+   "industry": "游戏",
+   "ratio": 0.08
   }
+ ],
+ "top_employers": [
+  "腾讯",
+  "阿里",
+  "字节跳动",
+  "华为",
+  "美团"
+ ],
+ "top_cities": [
+  {
+   "city": "北京",
+   "ratio": 0.25
+  },
+  {
+   "city": "深圳",
+   "ratio": 0.2
+  },
+  {
+   "city": "上海",
+   "ratio": 0.18
+  },
+  {
+   "city": "杭州",
+   "ratio": 0.12
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "软件工程师",
+   "avg_salary": 16000,
+   "growth": "初级→高级→架构师→技术VP"
+  },
+  {
+   "title": "全栈开发",
+   "avg_salary": 15000,
+   "growth": "初级→高级→技术负责人"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

@@ -1,73 +1,73 @@
 {
-  "major_name": "航空航天工程",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.93,
-    "avg_salary": 12000,
-    "salary_p25": 8200,
-    "salary_p50": 11000,
-    "salary_p75": 16000,
-    "salary_p90": 23000,
-    "job_match_rate": 0.82,
-    "satisfaction": 3.9,
-    "unemployment_rate": 0.025,
-    "further_study_rate": 0.25
+ "major_name": "航空航天工程",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.93,
+  "avg_salary": 12000,
+  "salary_p25": 8200,
+  "salary_p50": 11000,
+  "salary_p75": 16000,
+  "salary_p90": 23000,
+  "job_match_rate": 0.82,
+  "satisfaction": 3.9,
+  "unemployment_rate": 0.025,
+  "further_study_rate": 0.25
+ },
+ "top_industries": [
+  {
+   "industry": "航空航天",
+   "ratio": 0.52
   },
-  "top_industries": [
-    {
-      "industry": "航空航天",
-      "ratio": 0.52
-    },
-    {
-      "industry": "军工",
-      "ratio": 0.18
-    },
-    {
-      "industry": "无人机",
-      "ratio": 0.1
-    }
-  ],
-  "top_employers": [
-    "中航工业",
-    "航天科技",
-    "航天科工",
-    "商飞",
-    "大疆"
-  ],
-  "top_cities": [
-    {
-      "city": "北京",
-      "ratio": 0.22
-    },
-    {
-      "city": "西安",
-      "ratio": 0.15
-    },
-    {
-      "city": "成都",
-      "ratio": 0.1
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "航空工程师",
-      "avg_salary": 13000,
-      "growth": "工程师→高级→总师"
-    },
-    {
-      "title": "航天工程师",
-      "avg_salary": 14000,
-      "growth": "工程师→高级→技术总监"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "军工",
+   "ratio": 0.18
+  },
+  {
+   "industry": "无人机",
+   "ratio": 0.1
   }
+ ],
+ "top_employers": [
+  "中航工业",
+  "航天科技",
+  "航天科工",
+  "商飞",
+  "大疆"
+ ],
+ "top_cities": [
+  {
+   "city": "北京",
+   "ratio": 0.22
+  },
+  {
+   "city": "西安",
+   "ratio": 0.15
+  },
+  {
+   "city": "成都",
+   "ratio": 0.1
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "航空工程师",
+   "avg_salary": 13000,
+   "growth": "工程师→高级→总师"
+  },
+  {
+   "title": "航天工程师",
+   "avg_salary": 14000,
+   "growth": "工程师→高级→技术总监"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

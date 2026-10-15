@@ -1,73 +1,73 @@
 {
-  "major_name": "农业工程",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.89,
-    "avg_salary": 8500,
-    "salary_p25": 5800,
-    "salary_p50": 7500,
-    "salary_p75": 11500,
-    "salary_p90": 17000,
-    "job_match_rate": 0.72,
-    "satisfaction": 3.5,
-    "unemployment_rate": 0.04,
-    "further_study_rate": 0.18
+ "major_name": "农业工程",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.89,
+  "avg_salary": 8500,
+  "salary_p25": 5800,
+  "salary_p50": 7500,
+  "salary_p75": 11500,
+  "salary_p90": 17000,
+  "job_match_rate": 0.72,
+  "satisfaction": 3.5,
+  "unemployment_rate": 0.04,
+  "further_study_rate": 0.18
+ },
+ "top_industries": [
+  {
+   "industry": "农业机械",
+   "ratio": 0.32
   },
-  "top_industries": [
-    {
-      "industry": "农业机械",
-      "ratio": 0.32
-    },
-    {
-      "industry": "农业管理",
-      "ratio": 0.2
-    },
-    {
-      "industry": "食品",
-      "ratio": 0.12
-    }
-  ],
-  "top_employers": [
-    "中国农业大学",
-    "一拖集团",
-    "中联重科",
-    "各地农业局",
-    "大疆农业"
-  ],
-  "top_cities": [
-    {
-      "city": "北京",
-      "ratio": 0.15
-    },
-    {
-      "city": "上海",
-      "ratio": 0.1
-    },
-    {
-      "city": "郑州",
-      "ratio": 0.08
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "农业工程师",
-      "avg_salary": 9500,
-      "growth": "工程师→高级→技术总监"
-    },
-    {
-      "title": "农机研发",
-      "avg_salary": 10000,
-      "growth": "研发→高级→技术总监"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "农业管理",
+   "ratio": 0.2
+  },
+  {
+   "industry": "食品",
+   "ratio": 0.12
   }
+ ],
+ "top_employers": [
+  "中国农业大学",
+  "一拖集团",
+  "中联重科",
+  "各地农业局",
+  "大疆农业"
+ ],
+ "top_cities": [
+  {
+   "city": "北京",
+   "ratio": 0.15
+  },
+  {
+   "city": "上海",
+   "ratio": 0.1
+  },
+  {
+   "city": "郑州",
+   "ratio": 0.08
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "农业工程师",
+   "avg_salary": 9500,
+   "growth": "工程师→高级→技术总监"
+  },
+  {
+   "title": "农机研发",
+   "avg_salary": 10000,
+   "growth": "研发→高级→技术总监"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

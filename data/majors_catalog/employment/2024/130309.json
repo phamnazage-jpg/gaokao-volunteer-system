@@ -1,73 +1,73 @@
 {
-  "major_name": "播音与主持艺术",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.85,
-    "avg_salary": 9000,
-    "salary_p25": 5800,
-    "salary_p50": 8000,
-    "salary_p75": 12500,
-    "salary_p90": 19000,
-    "job_match_rate": 0.62,
-    "satisfaction": 3.6,
-    "unemployment_rate": 0.07,
-    "further_study_rate": 0.1
+ "major_name": "播音与主持艺术",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.85,
+  "avg_salary": 9000,
+  "salary_p25": 5800,
+  "salary_p50": 8000,
+  "salary_p75": 12500,
+  "salary_p90": 19000,
+  "job_match_rate": 0.62,
+  "satisfaction": 3.6,
+  "unemployment_rate": 0.07,
+  "further_study_rate": 0.1
+ },
+ "top_industries": [
+  {
+   "industry": "媒体/主持",
+   "ratio": 0.38
   },
-  "top_industries": [
-    {
-      "industry": "媒体/主持",
-      "ratio": 0.38
-    },
-    {
-      "industry": "新媒体",
-      "ratio": 0.25
-    },
-    {
-      "industry": "教育",
-      "ratio": 0.12
-    }
-  ],
-  "top_employers": [
-    "央视",
-    "各卫视",
-    "字节跳动",
-    "MCN机构",
-    "培训机构"
-  ],
-  "top_cities": [
-    {
-      "city": "北京",
-      "ratio": 0.28
-    },
-    {
-      "city": "上海",
-      "ratio": 0.15
-    },
-    {
-      "city": "长沙",
-      "ratio": 0.08
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "主持人",
-      "avg_salary": 10000,
-      "growth": "助理→主持→知名主持"
-    },
-    {
-      "title": "新媒体主播",
-      "avg_salary": 9500,
-      "growth": "主播→达人→MCN合伙人"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "新媒体",
+   "ratio": 0.25
+  },
+  {
+   "industry": "教育",
+   "ratio": 0.12
   }
+ ],
+ "top_employers": [
+  "央视",
+  "各卫视",
+  "字节跳动",
+  "MCN机构",
+  "培训机构"
+ ],
+ "top_cities": [
+  {
+   "city": "北京",
+   "ratio": 0.28
+  },
+  {
+   "city": "上海",
+   "ratio": 0.15
+  },
+  {
+   "city": "长沙",
+   "ratio": 0.08
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "主持人",
+   "avg_salary": 10000,
+   "growth": "助理→主持→知名主持"
+  },
+  {
+   "title": "新媒体主播",
+   "avg_salary": 9500,
+   "growth": "主播→达人→MCN合伙人"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

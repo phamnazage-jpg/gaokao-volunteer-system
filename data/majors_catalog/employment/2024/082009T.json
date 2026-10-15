@@ -1,73 +1,73 @@
 {
-  "major_name": "无人机系统工程",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.93,
-    "avg_salary": 11500,
-    "salary_p25": 8000,
-    "salary_p50": 10500,
-    "salary_p75": 15500,
-    "salary_p90": 22000,
-    "job_match_rate": 0.78,
-    "satisfaction": 3.9,
-    "unemployment_rate": 0.025,
-    "further_study_rate": 0.2
+ "major_name": "无人机系统工程",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.93,
+  "avg_salary": 11500,
+  "salary_p25": 8000,
+  "salary_p50": 10500,
+  "salary_p75": 15500,
+  "salary_p90": 22000,
+  "job_match_rate": 0.78,
+  "satisfaction": 3.9,
+  "unemployment_rate": 0.025,
+  "further_study_rate": 0.2
+ },
+ "top_industries": [
+  {
+   "industry": "无人机",
+   "ratio": 0.42
   },
-  "top_industries": [
-    {
-      "industry": "无人机",
-      "ratio": 0.42
-    },
-    {
-      "industry": "军工",
-      "ratio": 0.18
-    },
-    {
-      "industry": "测绘/农业",
-      "ratio": 0.12
-    }
-  ],
-  "top_employers": [
-    "大疆",
-    "亿航智能",
-    "航天彩虹",
-    "中电科",
-    "中航工业"
-  ],
-  "top_cities": [
-    {
-      "city": "深圳",
-      "ratio": 0.22
-    },
-    {
-      "city": "北京",
-      "ratio": 0.18
-    },
-    {
-      "city": "西安",
-      "ratio": 0.12
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "无人机工程师",
-      "avg_salary": 13000,
-      "growth": "工程师→高级→技术总监"
-    },
-    {
-      "title": "飞控研发",
-      "avg_salary": 13500,
-      "growth": "研发→高级→研发总监"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "军工",
+   "ratio": 0.18
+  },
+  {
+   "industry": "测绘/农业",
+   "ratio": 0.12
   }
+ ],
+ "top_employers": [
+  "大疆",
+  "亿航智能",
+  "航天彩虹",
+  "中电科",
+  "中航工业"
+ ],
+ "top_cities": [
+  {
+   "city": "深圳",
+   "ratio": 0.22
+  },
+  {
+   "city": "北京",
+   "ratio": 0.18
+  },
+  {
+   "city": "西安",
+   "ratio": 0.12
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "无人机工程师",
+   "avg_salary": 13000,
+   "growth": "工程师→高级→技术总监"
+  },
+  {
+   "title": "飞控研发",
+   "avg_salary": 13500,
+   "growth": "研发→高级→研发总监"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

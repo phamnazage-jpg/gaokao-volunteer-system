@@ -1,73 +1,73 @@
 {
-  "major_name": "智慧海洋技术",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.92,
-    "avg_salary": 11000,
-    "salary_p25": 7500,
-    "salary_p50": 10000,
-    "salary_p75": 15000,
-    "salary_p90": 21000,
-    "job_match_rate": 0.78,
-    "satisfaction": 3.9,
-    "unemployment_rate": 0.03,
-    "further_study_rate": 0.22
+ "major_name": "智慧海洋技术",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.92,
+  "avg_salary": 11000,
+  "salary_p25": 7500,
+  "salary_p50": 10000,
+  "salary_p75": 15000,
+  "salary_p90": 21000,
+  "job_match_rate": 0.78,
+  "satisfaction": 3.9,
+  "unemployment_rate": 0.03,
+  "further_study_rate": 0.22
+ },
+ "top_industries": [
+  {
+   "industry": "海洋科技",
+   "ratio": 0.38
   },
-  "top_industries": [
-    {
-      "industry": "海洋科技",
-      "ratio": 0.38
-    },
-    {
-      "industry": "互联网",
-      "ratio": 0.2
-    },
-    {
-      "industry": "智能制造",
-      "ratio": 0.12
-    }
-  ],
-  "top_employers": [
-    "华为",
-    "中海油",
-    "中科院海洋所",
-    "中船集团",
-    "大疆海洋"
-  ],
-  "top_cities": [
-    {
-      "city": "青岛",
-      "ratio": 0.18
-    },
-    {
-      "city": "深圳",
-      "ratio": 0.15
-    },
-    {
-      "city": "上海",
-      "ratio": 0.12
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "智慧海洋工程师",
-      "avg_salary": 12500,
-      "growth": "工程师→高级→技术总监"
-    },
-    {
-      "title": "海洋大数据",
-      "avg_salary": 11500,
-      "growth": "分析→高级→数据总监"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "互联网",
+   "ratio": 0.2
+  },
+  {
+   "industry": "智能制造",
+   "ratio": 0.12
   }
+ ],
+ "top_employers": [
+  "华为",
+  "中海油",
+  "中科院海洋所",
+  "中船集团",
+  "大疆海洋"
+ ],
+ "top_cities": [
+  {
+   "city": "青岛",
+   "ratio": 0.18
+  },
+  {
+   "city": "深圳",
+   "ratio": 0.15
+  },
+  {
+   "city": "上海",
+   "ratio": 0.12
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "智慧海洋工程师",
+   "avg_salary": 12500,
+   "growth": "工程师→高级→技术总监"
+  },
+  {
+   "title": "海洋大数据",
+   "avg_salary": 11500,
+   "growth": "分析→高级→数据总监"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

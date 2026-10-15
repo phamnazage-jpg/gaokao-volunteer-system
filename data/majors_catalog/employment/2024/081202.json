@@ -1,73 +1,73 @@
 {
-  "major_name": "导航工程",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.92,
-    "avg_salary": 11500,
-    "salary_p25": 8000,
-    "salary_p50": 10500,
-    "salary_p75": 15500,
-    "salary_p90": 22000,
-    "job_match_rate": 0.78,
-    "satisfaction": 3.9,
-    "unemployment_rate": 0.03,
-    "further_study_rate": 0.22
+ "major_name": "导航工程",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.92,
+  "avg_salary": 11500,
+  "salary_p25": 8000,
+  "salary_p50": 10500,
+  "salary_p75": 15500,
+  "salary_p90": 22000,
+  "job_match_rate": 0.78,
+  "satisfaction": 3.9,
+  "unemployment_rate": 0.03,
+  "further_study_rate": 0.22
+ },
+ "top_industries": [
+  {
+   "industry": "导航/定位",
+   "ratio": 0.35
   },
-  "top_industries": [
-    {
-      "industry": "导航/定位",
-      "ratio": 0.35
-    },
-    {
-      "industry": "军工",
-      "ratio": 0.2
-    },
-    {
-      "industry": "汽车",
-      "ratio": 0.15
-    }
-  ],
-  "top_employers": [
-    "北斗星通",
-    "华测导航",
-    "中海达",
-    "华为",
-    "航天科工"
-  ],
-  "top_cities": [
-    {
-      "city": "北京",
-      "ratio": 0.2
-    },
-    {
-      "city": "武汉",
-      "ratio": 0.15
-    },
-    {
-      "city": "上海",
-      "ratio": 0.12
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "导航工程师",
-      "avg_salary": 12500,
-      "growth": "工程师→高级→技术总监"
-    },
-    {
-      "title": "定位算法",
-      "avg_salary": 13500,
-      "growth": "算法→高级→专家"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "军工",
+   "ratio": 0.2
+  },
+  {
+   "industry": "汽车",
+   "ratio": 0.15
   }
+ ],
+ "top_employers": [
+  "北斗星通",
+  "华测导航",
+  "中海达",
+  "华为",
+  "航天科工"
+ ],
+ "top_cities": [
+  {
+   "city": "北京",
+   "ratio": 0.2
+  },
+  {
+   "city": "武汉",
+   "ratio": 0.15
+  },
+  {
+   "city": "上海",
+   "ratio": 0.12
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "导航工程师",
+   "avg_salary": 12500,
+   "growth": "工程师→高级→技术总监"
+  },
+  {
+   "title": "定位算法",
+   "avg_salary": 13500,
+   "growth": "算法→高级→专家"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

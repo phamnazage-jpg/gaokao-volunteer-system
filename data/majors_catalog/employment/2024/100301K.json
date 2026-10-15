@@ -1,73 +1,73 @@
 {
-  "major_name": "口腔医学",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.94,
-    "avg_salary": 12000,
-    "salary_p25": 8000,
-    "salary_p50": 11000,
-    "salary_p75": 17000,
-    "salary_p90": 25000,
-    "job_match_rate": 0.88,
-    "satisfaction": 4.1,
-    "unemployment_rate": 0.02,
-    "further_study_rate": 0.35
+ "major_name": "口腔医学",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.94,
+  "avg_salary": 12000,
+  "salary_p25": 8000,
+  "salary_p50": 11000,
+  "salary_p75": 17000,
+  "salary_p90": 25000,
+  "job_match_rate": 0.88,
+  "satisfaction": 4.1,
+  "unemployment_rate": 0.02,
+  "further_study_rate": 0.35
+ },
+ "top_industries": [
+  {
+   "industry": "口腔诊所",
+   "ratio": 0.45
   },
-  "top_industries": [
-    {
-      "industry": "口腔诊所",
-      "ratio": 0.45
-    },
-    {
-      "industry": "医院",
-      "ratio": 0.25
-    },
-    {
-      "industry": "口腔器械",
-      "ratio": 0.1
-    }
-  ],
-  "top_employers": [
-    "通策医疗",
-    "瑞尔齿科",
-    "拜博口腔",
-    "三甲医院口腔科",
-    "美维口腔"
-  ],
-  "top_cities": [
-    {
-      "city": "上海",
-      "ratio": 0.18
-    },
-    {
-      "city": "北京",
-      "ratio": 0.16
-    },
-    {
-      "city": "深圳",
-      "ratio": 0.12
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "口腔医师",
-      "avg_salary": 15000,
-      "growth": "住院医→主治→副主任→主任"
-    },
-    {
-      "title": "正畸医生",
-      "avg_salary": 18000,
-      "growth": "医师→专家→诊所合伙人"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "医院",
+   "ratio": 0.25
+  },
+  {
+   "industry": "口腔器械",
+   "ratio": 0.1
   }
+ ],
+ "top_employers": [
+  "通策医疗",
+  "瑞尔齿科",
+  "拜博口腔",
+  "三甲医院口腔科",
+  "美维口腔"
+ ],
+ "top_cities": [
+  {
+   "city": "上海",
+   "ratio": 0.18
+  },
+  {
+   "city": "北京",
+   "ratio": 0.16
+  },
+  {
+   "city": "深圳",
+   "ratio": 0.12
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "口腔医师",
+   "avg_salary": 15000,
+   "growth": "住院医→主治→副主任→主任"
+  },
+  {
+   "title": "正畸医生",
+   "avg_salary": 18000,
+   "growth": "医师→专家→诊所合伙人"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

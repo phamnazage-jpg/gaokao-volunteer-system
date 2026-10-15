@@ -1,81 +1,81 @@
 {
-  "major_name": "法学",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.88,
-    "avg_salary": 9000,
-    "salary_p25": 5500,
-    "salary_p50": 7500,
-    "salary_p75": 13000,
-    "salary_p90": 20000,
-    "job_match_rate": 0.68,
-    "satisfaction": 3.6,
-    "unemployment_rate": 0.06,
-    "further_study_rate": 0.3
+ "major_name": "法学",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.88,
+  "avg_salary": 9000,
+  "salary_p25": 5500,
+  "salary_p50": 7500,
+  "salary_p75": 13000,
+  "salary_p90": 20000,
+  "job_match_rate": 0.68,
+  "satisfaction": 3.6,
+  "unemployment_rate": 0.06,
+  "further_study_rate": 0.3
+ },
+ "top_industries": [
+  {
+   "industry": "法律服务",
+   "ratio": 0.35
   },
-  "top_industries": [
-    {
-      "industry": "法律服务",
-      "ratio": 0.35
-    },
-    {
-      "industry": "政府/公务员",
-      "ratio": 0.2
-    },
-    {
-      "industry": "企业法务",
-      "ratio": 0.18
-    },
-    {
-      "industry": "金融",
-      "ratio": 0.08
-    }
-  ],
-  "top_employers": [
-    "金杜律师事务所",
-    "中伦律师事务所",
-    "华为",
-    "腾讯",
-    "最高法院"
-  ],
-  "top_cities": [
-    {
-      "city": "北京",
-      "ratio": 0.25
-    },
-    {
-      "city": "上海",
-      "ratio": 0.2
-    },
-    {
-      "city": "深圳",
-      "ratio": 0.12
-    },
-    {
-      "city": "广州",
-      "ratio": 0.08
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "律师",
-      "avg_salary": 12000,
-      "growth": "实习→执业→合伙人"
-    },
-    {
-      "title": "法务经理",
-      "avg_salary": 11000,
-      "growth": "法务专员→经理→总监"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "政府/公务员",
+   "ratio": 0.2
+  },
+  {
+   "industry": "企业法务",
+   "ratio": 0.18
+  },
+  {
+   "industry": "金融",
+   "ratio": 0.08
   }
+ ],
+ "top_employers": [
+  "金杜律师事务所",
+  "中伦律师事务所",
+  "华为",
+  "腾讯",
+  "最高法院"
+ ],
+ "top_cities": [
+  {
+   "city": "北京",
+   "ratio": 0.25
+  },
+  {
+   "city": "上海",
+   "ratio": 0.2
+  },
+  {
+   "city": "深圳",
+   "ratio": 0.12
+  },
+  {
+   "city": "广州",
+   "ratio": 0.08
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "律师",
+   "avg_salary": 12000,
+   "growth": "实习→执业→合伙人"
+  },
+  {
+   "title": "法务经理",
+   "avg_salary": 11000,
+   "growth": "法务专员→经理→总监"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

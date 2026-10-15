@@ -1,73 +1,73 @@
 {
-  "major_name": "工艺美术",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.85,
-    "avg_salary": 8000,
-    "salary_p25": 5200,
-    "salary_p50": 7000,
-    "salary_p75": 10500,
-    "salary_p90": 15500,
-    "job_match_rate": 0.68,
-    "satisfaction": 3.5,
-    "unemployment_rate": 0.06,
-    "further_study_rate": 0.1
+ "major_name": "工艺美术",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.85,
+  "avg_salary": 8000,
+  "salary_p25": 5200,
+  "salary_p50": 7000,
+  "salary_p75": 10500,
+  "salary_p90": 15500,
+  "job_match_rate": 0.68,
+  "satisfaction": 3.5,
+  "unemployment_rate": 0.06,
+  "further_study_rate": 0.1
+ },
+ "top_industries": [
+  {
+   "industry": "文创",
+   "ratio": 0.35
   },
-  "top_industries": [
-    {
-      "industry": "文创",
-      "ratio": 0.35
-    },
-    {
-      "industry": "设计",
-      "ratio": 0.22
-    },
-    {
-      "industry": "非遗",
-      "ratio": 0.15
-    }
-  ],
-  "top_employers": [
-    "文创企业",
-    "非遗工坊",
-    "设计公司",
-    "博物馆",
-    "手工艺坊"
-  ],
-  "top_cities": [
-    {
-      "city": "北京",
-      "ratio": 0.18
-    },
-    {
-      "city": "上海",
-      "ratio": 0.15
-    },
-    {
-      "city": "杭州",
-      "ratio": 0.1
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "工艺美术师",
-      "avg_salary": 8500,
-      "growth": "学徒→工匠→大师"
-    },
-    {
-      "title": "文创设计",
-      "avg_salary": 9500,
-      "growth": "设计→经理→总监"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "设计",
+   "ratio": 0.22
+  },
+  {
+   "industry": "非遗",
+   "ratio": 0.15
   }
+ ],
+ "top_employers": [
+  "文创企业",
+  "非遗工坊",
+  "设计公司",
+  "博物馆",
+  "手工艺坊"
+ ],
+ "top_cities": [
+  {
+   "city": "北京",
+   "ratio": 0.18
+  },
+  {
+   "city": "上海",
+   "ratio": 0.15
+  },
+  {
+   "city": "杭州",
+   "ratio": 0.1
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "工艺美术师",
+   "avg_salary": 8500,
+   "growth": "学徒→工匠→大师"
+  },
+  {
+   "title": "文创设计",
+   "avg_salary": 9500,
+   "growth": "设计→经理→总监"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

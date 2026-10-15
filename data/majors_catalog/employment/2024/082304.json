@@ -1,73 +1,73 @@
 {
-  "major_name": "农业建筑环境与能源工程",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.89,
-    "avg_salary": 8800,
-    "salary_p25": 6000,
-    "salary_p50": 7800,
-    "salary_p75": 11800,
-    "salary_p90": 17200,
-    "job_match_rate": 0.72,
-    "satisfaction": 3.5,
-    "unemployment_rate": 0.04,
-    "further_study_rate": 0.18
+ "major_name": "农业建筑环境与能源工程",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.89,
+  "avg_salary": 8800,
+  "salary_p25": 6000,
+  "salary_p50": 7800,
+  "salary_p75": 11800,
+  "salary_p90": 17200,
+  "job_match_rate": 0.72,
+  "satisfaction": 3.5,
+  "unemployment_rate": 0.04,
+  "further_study_rate": 0.18
+ },
+ "top_industries": [
+  {
+   "industry": "农业建筑",
+   "ratio": 0.35
   },
-  "top_industries": [
-    {
-      "industry": "农业建筑",
-      "ratio": 0.35
-    },
-    {
-      "industry": "能源",
-      "ratio": 0.2
-    },
-    {
-      "industry": "环保",
-      "ratio": 0.12
-    }
-  ],
-  "top_employers": [
-    "中国农业大学",
-    "各地建筑设计院",
-    "温室工程企业",
-    "农业园区",
-    "新能源企业"
-  ],
-  "top_cities": [
-    {
-      "city": "北京",
-      "ratio": 0.15
-    },
-    {
-      "city": "上海",
-      "ratio": 0.1
-    },
-    {
-      "city": "杭州",
-      "ratio": 0.08
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "农业建筑工程师",
-      "avg_salary": 9500,
-      "growth": "工程师→高级→总工"
-    },
-    {
-      "title": "能源工程师",
-      "avg_salary": 10000,
-      "growth": "工程师→高级→技术总监"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "能源",
+   "ratio": 0.2
+  },
+  {
+   "industry": "环保",
+   "ratio": 0.12
   }
+ ],
+ "top_employers": [
+  "中国农业大学",
+  "各地建筑设计院",
+  "温室工程企业",
+  "农业园区",
+  "新能源企业"
+ ],
+ "top_cities": [
+  {
+   "city": "北京",
+   "ratio": 0.15
+  },
+  {
+   "city": "上海",
+   "ratio": 0.1
+  },
+  {
+   "city": "杭州",
+   "ratio": 0.08
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "农业建筑工程师",
+   "avg_salary": 9500,
+   "growth": "工程师→高级→总工"
+  },
+  {
+   "title": "能源工程师",
+   "avg_salary": 10000,
+   "growth": "工程师→高级→技术总监"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

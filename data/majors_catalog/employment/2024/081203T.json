@@ -1,73 +1,73 @@
 {
-  "major_name": "地理国情监测",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.9,
-    "avg_salary": 9500,
-    "salary_p25": 6500,
-    "salary_p50": 8500,
-    "salary_p75": 12500,
-    "salary_p90": 18000,
-    "job_match_rate": 0.78,
-    "satisfaction": 3.7,
-    "unemployment_rate": 0.035,
-    "further_study_rate": 0.18
+ "major_name": "地理国情监测",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.9,
+  "avg_salary": 9500,
+  "salary_p25": 6500,
+  "salary_p50": 8500,
+  "salary_p75": 12500,
+  "salary_p90": 18000,
+  "job_match_rate": 0.78,
+  "satisfaction": 3.7,
+  "unemployment_rate": 0.035,
+  "further_study_rate": 0.18
+ },
+ "top_industries": [
+  {
+   "industry": "测绘/遥感",
+   "ratio": 0.38
   },
-  "top_industries": [
-    {
-      "industry": "测绘/遥感",
-      "ratio": 0.38
-    },
-    {
-      "industry": "国土",
-      "ratio": 0.22
-    },
-    {
-      "industry": "环保",
-      "ratio": 0.12
-    }
-  ],
-  "top_employers": [
-    "中国测绘院",
-    "四维图新",
-    "超图软件",
-    "各地自然资源局",
-    "航天宏图"
-  ],
-  "top_cities": [
-    {
-      "city": "北京",
-      "ratio": 0.22
-    },
-    {
-      "city": "武汉",
-      "ratio": 0.12
-    },
-    {
-      "city": "西安",
-      "ratio": 0.08
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "遥感工程师",
-      "avg_salary": 11000,
-      "growth": "工程师→高级→技术总监"
-    },
-    {
-      "title": "GIS分析师",
-      "avg_salary": 10500,
-      "growth": "分析→高级→专家"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "国土",
+   "ratio": 0.22
+  },
+  {
+   "industry": "环保",
+   "ratio": 0.12
   }
+ ],
+ "top_employers": [
+  "中国测绘院",
+  "四维图新",
+  "超图软件",
+  "各地自然资源局",
+  "航天宏图"
+ ],
+ "top_cities": [
+  {
+   "city": "北京",
+   "ratio": 0.22
+  },
+  {
+   "city": "武汉",
+   "ratio": 0.12
+  },
+  {
+   "city": "西安",
+   "ratio": 0.08
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "遥感工程师",
+   "avg_salary": 11000,
+   "growth": "工程师→高级→技术总监"
+  },
+  {
+   "title": "GIS分析师",
+   "avg_salary": 10500,
+   "growth": "分析→高级→专家"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

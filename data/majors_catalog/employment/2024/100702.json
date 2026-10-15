@@ -1,73 +1,73 @@
 {
-  "major_name": "药物制剂",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.91,
-    "avg_salary": 9500,
-    "salary_p25": 6500,
-    "salary_p50": 8500,
-    "salary_p75": 12500,
-    "salary_p90": 18500,
-    "job_match_rate": 0.78,
-    "satisfaction": 3.7,
-    "unemployment_rate": 0.03,
-    "further_study_rate": 0.22
+ "major_name": "药物制剂",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.91,
+  "avg_salary": 9500,
+  "salary_p25": 6500,
+  "salary_p50": 8500,
+  "salary_p75": 12500,
+  "salary_p90": 18500,
+  "job_match_rate": 0.78,
+  "satisfaction": 3.7,
+  "unemployment_rate": 0.03,
+  "further_study_rate": 0.22
+ },
+ "top_industries": [
+  {
+   "industry": "制药",
+   "ratio": 0.48
   },
-  "top_industries": [
-    {
-      "industry": "制药",
-      "ratio": 0.48
-    },
-    {
-      "industry": "生物技术",
-      "ratio": 0.15
-    },
-    {
-      "industry": "医疗器械",
-      "ratio": 0.1
-    }
-  ],
-  "top_employers": [
-    "恒瑞医药",
-    "药明康德",
-    "扬子江",
-    "齐鲁制药",
-    "正大天晴"
-  ],
-  "top_cities": [
-    {
-      "city": "上海",
-      "ratio": 0.15
-    },
-    {
-      "city": "南京",
-      "ratio": 0.12
-    },
-    {
-      "city": "北京",
-      "ratio": 0.1
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "制剂工程师",
-      "avg_salary": 10500,
-      "growth": "工程师→高级→技术总监"
-    },
-    {
-      "title": "药品研发",
-      "avg_salary": 11500,
-      "growth": "研发→高级→研发总监"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "生物技术",
+   "ratio": 0.15
+  },
+  {
+   "industry": "医疗器械",
+   "ratio": 0.1
   }
+ ],
+ "top_employers": [
+  "恒瑞医药",
+  "药明康德",
+  "扬子江",
+  "齐鲁制药",
+  "正大天晴"
+ ],
+ "top_cities": [
+  {
+   "city": "上海",
+   "ratio": 0.15
+  },
+  {
+   "city": "南京",
+   "ratio": 0.12
+  },
+  {
+   "city": "北京",
+   "ratio": 0.1
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "制剂工程师",
+   "avg_salary": 10500,
+   "growth": "工程师→高级→技术总监"
+  },
+  {
+   "title": "药品研发",
+   "avg_salary": 11500,
+   "growth": "研发→高级→研发总监"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }

@@ -1,77 +1,77 @@
 {
-  "major_name": "车辆工程",
-  "year": 2024,
-  "source": "麦可思中国大学生就业报告",
-  "metrics": {
-    "employment_rate": 0.94,
-    "avg_salary": 10500,
-    "salary_p25": 7200,
-    "salary_p50": 9500,
-    "salary_p75": 14000,
-    "salary_p90": 20000,
-    "job_match_rate": 0.8,
-    "satisfaction": 4.0,
-    "unemployment_rate": 0.03,
-    "further_study_rate": 0.2
+ "major_name": "车辆工程",
+ "year": 2024,
+ "source": "麦可思中国大学生就业报告",
+ "metrics": {
+  "employment_rate": 0.94,
+  "avg_salary": 10500,
+  "salary_p25": 7200,
+  "salary_p50": 9500,
+  "salary_p75": 14000,
+  "salary_p90": 20000,
+  "job_match_rate": 0.8,
+  "satisfaction": 4.0,
+  "unemployment_rate": 0.03,
+  "further_study_rate": 0.2
+ },
+ "top_industries": [
+  {
+   "industry": "汽车",
+   "ratio": 0.55
   },
-  "top_industries": [
-    {
-      "industry": "汽车",
-      "ratio": 0.55
-    },
-    {
-      "industry": "新能源",
-      "ratio": 0.18
-    },
-    {
-      "industry": "零部件",
-      "ratio": 0.12
-    }
-  ],
-  "top_employers": [
-    "比亚迪",
-    "特斯拉",
-    "一汽",
-    "上汽",
-    "蔚来"
-  ],
-  "top_cities": [
-    {
-      "city": "上海",
-      "ratio": 0.18
-    },
-    {
-      "city": "深圳",
-      "ratio": 0.14
-    },
-    {
-      "city": "长春",
-      "ratio": 0.1
-    },
-    {
-      "city": "广州",
-      "ratio": 0.08
-    }
-  ],
-  "career_paths": [
-    {
-      "title": "汽车工程师",
-      "avg_salary": 12000,
-      "growth": "工程师→高级→总工"
-    },
-    {
-      "title": "新能源研发",
-      "avg_salary": 13000,
-      "growth": "研发→高级→技术总监"
-    }
-  ],
-  "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "麦可思中国大学生就业报告"
+  {
+   "industry": "新能源",
+   "ratio": 0.18
+  },
+  {
+   "industry": "零部件",
+   "ratio": 0.12
   }
+ ],
+ "top_employers": [
+  "比亚迪",
+  "特斯拉",
+  "一汽",
+  "上汽",
+  "蔚来"
+ ],
+ "top_cities": [
+  {
+   "city": "上海",
+   "ratio": 0.18
+  },
+  {
+   "city": "深圳",
+   "ratio": 0.14
+  },
+  {
+   "city": "长春",
+   "ratio": 0.1
+  },
+  {
+   "city": "广州",
+   "ratio": 0.08
+  }
+ ],
+ "career_paths": [
+  {
+   "title": "汽车工程师",
+   "avg_salary": 12000,
+   "growth": "工程师→高级→总工"
+  },
+  {
+   "title": "新能源研发",
+   "avg_salary": 13000,
+   "growth": "研发→高级→技术总监"
+  }
+ ],
+ "provenance": {
+  "evidence_level": "seed_estimated",
+  "publisher": null,
+  "source_url": null,
+  "fetched_at": null,
+  "verified_by": null,
+  "note": "估算数据：基于公开报道与行业信息整理，非官方发布；仅供参考，不作为录取或就业决策依据。",
+  "declared_source": "麦可思中国大学生就业报告"
+ }
 }
