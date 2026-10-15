@@ -1,0 +1,45 @@
+{
+  "major_name": "广播电视编导(摄影摄像方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "上海政法学院",
+          "min_score": null,
+          "min_rank": 73309,
+          "major_code": "15",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "上海政法学院",
+          "min_score": 599,
+          "min_rank": 55617,
+          "major_code": "019",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "上海政法学院",
+          "min_score": 529,
+          "min_rank": null,
+          "major_code": "515",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "major_name": "环境工程(环工学院培养)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "昆明理工大学",
+          "min_score": null,
+          "min_rank": 126087,
+          "major_code": "41",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "昆明理工大学",
+          "min_score": 572,
+          "min_rank": 87153,
+          "major_code": "016",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "昆明理工大学",
+          "min_score": 538,
+          "min_rank": null,
+          "major_code": "541",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

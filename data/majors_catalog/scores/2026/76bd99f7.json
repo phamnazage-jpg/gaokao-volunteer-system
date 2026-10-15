@@ -1,0 +1,40 @@
+{
+  "major_name": "外国语言文学类(师范类)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "内江师范学院",
+          "min_score": 509,
+          "min_rank": 54703,
+          "major_code": "501",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "内江师范学院",
+          "min_score": 505,
+          "min_rank": null,
+          "major_code": "510",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "内江师范学院",
+          "min_score": 518,
+          "min_rank": null,
+          "major_code": "108",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

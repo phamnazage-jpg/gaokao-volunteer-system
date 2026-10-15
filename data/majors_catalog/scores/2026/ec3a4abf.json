@@ -1,0 +1,45 @@
+{
+  "major_name": "水产养殖学(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "四川农业大学",
+          "min_score": null,
+          "min_rank": 84902,
+          "major_code": "W1",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "四川农业大学",
+          "min_score": 581,
+          "min_rank": 76786,
+          "major_code": "045",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "四川农业大学(中外合作)",
+          "min_score": 484,
+          "min_rank": null,
+          "major_code": "5W1",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

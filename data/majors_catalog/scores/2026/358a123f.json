@@ -1,0 +1,45 @@
+{
+  "major_name": "实验动物学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "山东第一医科大学",
+          "min_score": 542,
+          "min_rank": 126127,
+          "major_code": "004",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "扬州大学",
+          "min_score": 533,
+          "min_rank": 40042,
+          "major_code": "545",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "扬州大学",
+          "min_score": 574,
+          "min_rank": null,
+          "major_code": "528",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

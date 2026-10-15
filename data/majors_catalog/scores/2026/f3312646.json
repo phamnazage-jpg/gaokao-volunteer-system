@@ -1,0 +1,45 @@
+{
+  "major_name": "化学(智能测量学与技术创新班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "西南民族大学",
+          "min_score": 550,
+          "min_rank": null,
+          "major_code": "28",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "西南民族大学",
+          "min_score": 532,
+          "min_rank": 40341,
+          "major_code": "526",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西南民族大学",
+          "min_score": 524,
+          "min_rank": null,
+          "major_code": "546",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

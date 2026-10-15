@@ -1,0 +1,45 @@
+{
+  "major_name": "投资学(智能投资卓越人才实验班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中南财经政法大学",
+          "min_score": null,
+          "min_rank": 20509,
+          "major_code": "14",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中南财经政法大学",
+          "min_score": 649,
+          "min_rank": 13072,
+          "major_code": "005",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中南财经政法大学",
+          "min_score": 602,
+          "min_rank": null,
+          "major_code": "514",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

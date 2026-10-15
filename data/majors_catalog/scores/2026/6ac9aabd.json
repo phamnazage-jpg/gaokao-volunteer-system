@@ -1,0 +1,42 @@
+{
+  "major_name": "中医骨伤",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "安徽中医药高等专科学校",
+          "min_score": 503,
+          "min_rank": 174333,
+          "major_code": "502",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖北中医药高等专科学校",
+          "min_score": 505,
+          "min_rank": 171299,
+          "major_code": "510",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖南中医药高等专科学校",
+          "min_score": 505,
+          "min_rank": 171368,
+          "major_code": "502",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "重庆三峡医药高等专科学校",
+          "min_score": 535,
+          "min_rank": 135074,
+          "major_code": "505",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

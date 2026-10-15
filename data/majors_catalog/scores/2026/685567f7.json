@@ -1,0 +1,45 @@
+{
+  "major_name": "翻译(法律翻译实验班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中国政法大学",
+          "min_score": null,
+          "min_rank": 13866,
+          "major_code": "13",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "中国政法大学",
+          "min_score": 631,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国政法大学",
+          "min_score": 625,
+          "min_rank": null,
+          "major_code": "113",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

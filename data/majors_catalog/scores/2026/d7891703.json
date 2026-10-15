@@ -1,0 +1,45 @@
+{
+  "major_name": "航空复合材料智造工程技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "浙江机电职业技术大学",
+          "min_score": 538,
+          "min_rank": null,
+          "major_code": "12",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江机电职业技术大学",
+          "min_score": 543,
+          "min_rank": 124344,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "成都航空职业技术大学",
+          "min_score": 504,
+          "min_rank": null,
+          "major_code": "507",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

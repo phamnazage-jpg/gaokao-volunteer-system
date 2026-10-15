@@ -1,0 +1,45 @@
+{
+  "major_name": "法学(法学与数据双学位)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "西南财经大学",
+          "min_score": 632,
+          "min_rank": null,
+          "major_code": "07",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "西南财经大学",
+          "min_score": 612,
+          "min_rank": 988,
+          "major_code": "120",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西南财经大学",
+          "min_score": 617,
+          "min_rank": null,
+          "major_code": "133",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

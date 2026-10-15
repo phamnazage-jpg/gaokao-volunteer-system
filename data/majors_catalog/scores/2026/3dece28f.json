@@ -1,0 +1,45 @@
+{
+  "major_name": "通信工程(实验班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "天津师范大学",
+          "min_score": 595,
+          "min_rank": null,
+          "major_code": "53",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "天津师范大学",
+          "min_score": 549,
+          "min_rank": 31348,
+          "major_code": "539",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "天津师范大学",
+          "min_score": 572,
+          "min_rank": null,
+          "major_code": "558",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

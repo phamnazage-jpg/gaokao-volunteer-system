@@ -1,0 +1,45 @@
+{
+  "major_name": "理科试验班(匡亚明学院励行班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "南京大学",
+          "min_score": 694,
+          "min_rank": 310,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "南京大学",
+          "min_score": 680,
+          "min_rank": 175,
+          "major_code": "523",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "南京大学",
+          "min_score": 681,
+          "min_rank": null,
+          "major_code": "505",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

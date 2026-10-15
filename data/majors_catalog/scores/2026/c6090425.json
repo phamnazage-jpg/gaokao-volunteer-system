@@ -1,0 +1,42 @@
+{
+  "major_name": "统计与大数据分析",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江工业职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "524",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "浙江旅游职业学院",
+          "min_score": 494,
+          "min_rank": 184813,
+          "major_code": "517",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "扬州职业技术大学",
+          "min_score": 506,
+          "min_rank": 171054,
+          "major_code": "513",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江西财经职业学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "503",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

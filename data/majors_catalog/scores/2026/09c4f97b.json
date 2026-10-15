@@ -1,0 +1,35 @@
+{
+  "major_name": "法学(地方专项)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "西南政法大学(地方专项)",
+          "min_score": 582,
+          "min_rank": null,
+          "major_code": "50K",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆邮电大学(地方专项)",
+          "min_score": 572,
+          "min_rank": null,
+          "major_code": "114",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "西南政法大学(地方专项)",
+          "min_score": 598,
+          "min_rank": null,
+          "major_code": "10J",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

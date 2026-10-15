@@ -1,0 +1,45 @@
+{
+  "major_name": "轮机工程(陆上专业)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "大连海事大学",
+          "min_score": null,
+          "min_rank": 26305,
+          "major_code": "WK",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "大连海事大学",
+          "min_score": 616,
+          "min_rank": null,
+          "major_code": "19",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "大连海事大学",
+          "min_score": 599,
+          "min_rank": null,
+          "major_code": "517",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "major_name": "土木工程(智慧建工方向班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "东北石油大学",
+          "min_score": null,
+          "min_rank": 156720,
+          "major_code": "J5",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "东北石油大学",
+          "min_score": 467,
+          "min_rank": 89045,
+          "major_code": "544",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "东北石油大学",
+          "min_score": 530,
+          "min_rank": null,
+          "major_code": "5J5",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

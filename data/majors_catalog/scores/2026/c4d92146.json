@@ -1,0 +1,42 @@
+{
+  "major_name": "烹饪工艺与营养",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "上海旅游高等专科学校",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "508",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京旅游职业学院",
+          "min_score": 518,
+          "min_rank": 155820,
+          "major_code": "509",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江苏旅游职业学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "513",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "桂林旅游学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "503",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

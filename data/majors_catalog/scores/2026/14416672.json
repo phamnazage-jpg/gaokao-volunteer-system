@@ -1,0 +1,45 @@
+{
+  "major_name": "英语(涉外法务英语特色班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "吉林大学",
+          "min_score": null,
+          "min_rank": 17162,
+          "major_code": "14",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "吉林大学",
+          "min_score": 651,
+          "min_rank": 12069,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "吉林大学",
+          "min_score": 609,
+          "min_rank": null,
+          "major_code": "114",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

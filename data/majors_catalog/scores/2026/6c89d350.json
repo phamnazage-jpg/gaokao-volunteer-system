@@ -1,0 +1,45 @@
+{
+  "major_name": "生物医学工程(国家工程中心创新班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "四川大学",
+          "min_score": 660,
+          "min_rank": 7780,
+          "major_code": "021",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "四川大学",
+          "min_score": 638,
+          "min_rank": 3042,
+          "major_code": "524",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "四川大学",
+          "min_score": 637,
+          "min_rank": null,
+          "major_code": "5C3",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

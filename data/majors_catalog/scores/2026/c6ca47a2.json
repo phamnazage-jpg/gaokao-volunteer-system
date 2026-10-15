@@ -1,0 +1,45 @@
+{
+  "major_name": "英语(医药方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "中国药科大学",
+          "min_score": 610,
+          "min_rank": null,
+          "major_code": "02",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "中国药科大学",
+          "min_score": 582,
+          "min_rank": 2768,
+          "major_code": "102",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中国药科大学",
+          "min_score": 585,
+          "min_rank": null,
+          "major_code": "125",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

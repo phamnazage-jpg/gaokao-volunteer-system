@@ -1,0 +1,40 @@
+{
+  "major_name": "光电信息科学与工程(民族班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "重庆大学",
+          "min_score": 638,
+          "min_rank": 2959,
+          "major_code": "536",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "哈尔滨工程大学",
+          "min_score": 611,
+          "min_rank": null,
+          "major_code": "52X",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆大学",
+          "min_score": 631,
+          "min_rank": null,
+          "major_code": "531",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

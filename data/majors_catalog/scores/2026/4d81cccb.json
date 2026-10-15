@@ -1,0 +1,45 @@
+{
+  "major_name": "中药学(凌一揆班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "成都中医药大学",
+          "min_score": null,
+          "min_rank": 49708,
+          "major_code": "0E",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "成都中医药大学",
+          "min_score": 595,
+          "min_rank": 59953,
+          "major_code": "008",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "成都中医药大学",
+          "min_score": 590,
+          "min_rank": null,
+          "major_code": "50E",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "major_name": "软件工程(数智空间)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "河南大学",
+          "min_score": 589,
+          "min_rank": 66812,
+          "major_code": "019",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "河南大学",
+          "min_score": 562,
+          "min_rank": 25028,
+          "major_code": "509",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "河南大学",
+          "min_score": 571,
+          "min_rank": null,
+          "major_code": "530",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

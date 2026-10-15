@@ -1,0 +1,45 @@
+{
+  "major_name": "工科试验班(清洁能源与智慧建造)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "四川大学",
+          "min_score": 638,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "四川大学",
+          "min_score": 628,
+          "min_rank": 4635,
+          "major_code": "512",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "四川大学",
+          "min_score": 625,
+          "min_rank": null,
+          "major_code": "537",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

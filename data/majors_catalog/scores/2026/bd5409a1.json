@@ -1,0 +1,45 @@
+{
+  "major_name": "土木工程(拔尖创新人才实验班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "湖北工业大学",
+          "min_score": null,
+          "min_rank": 122666,
+          "major_code": "36",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "湖北工业大学",
+          "min_score": 569,
+          "min_rank": 91060,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "湖北工业大学",
+          "min_score": 518,
+          "min_rank": null,
+          "major_code": "536",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

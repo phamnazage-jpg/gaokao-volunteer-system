@@ -1,0 +1,45 @@
+{
+  "major_name": "工程力学(科教融汇菁英班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "河海大学",
+          "min_score": null,
+          "min_rank": 22256,
+          "major_code": "H2",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "河海大学",
+          "min_score": 606,
+          "min_rank": 9649,
+          "major_code": "519",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "河海大学",
+          "min_score": 608,
+          "min_rank": null,
+          "major_code": "5H2",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

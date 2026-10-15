@@ -1,0 +1,45 @@
+{
+  "major_name": "软件工程(中卫校区)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "宁夏大学",
+          "min_score": 591,
+          "min_rank": 64330,
+          "major_code": "009",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "宁夏大学",
+          "min_score": 577,
+          "min_rank": 19118,
+          "major_code": "509",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "宁夏大学",
+          "min_score": 589,
+          "min_rank": null,
+          "major_code": "589",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

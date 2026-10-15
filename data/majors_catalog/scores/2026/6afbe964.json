@@ -1,0 +1,45 @@
+{
+  "major_name": "理论与应用力学",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "河北建筑工程学院",
+          "min_score": null,
+          "min_rank": 246729,
+          "major_code": "32",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "河北建筑工程学院",
+          "min_score": 493,
+          "min_rank": null,
+          "major_code": "10",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "重庆科技大学",
+          "min_score": 517,
+          "min_rank": null,
+          "major_code": "511",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

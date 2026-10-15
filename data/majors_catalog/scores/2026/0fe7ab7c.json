@@ -1,0 +1,45 @@
+{
+  "major_name": "旅游管理(智慧国际旅游卓越班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "重庆工商大学",
+          "min_score": 533,
+          "min_rank": null,
+          "major_code": "52",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "重庆工商大学",
+          "min_score": 514,
+          "min_rank": 51729,
+          "major_code": "521",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "重庆工商大学",
+          "min_score": 511,
+          "min_rank": null,
+          "major_code": "538",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

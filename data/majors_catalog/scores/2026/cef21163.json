@@ -1,0 +1,45 @@
+{
+  "major_name": "智慧能源工程(创新班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "武汉大学",
+          "min_score": null,
+          "min_rank": 2677,
+          "major_code": "J5",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "武汉大学",
+          "min_score": 667,
+          "min_rank": 5193,
+          "major_code": "024",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "武汉大学",
+          "min_score": 654,
+          "min_rank": null,
+          "major_code": "5J5",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

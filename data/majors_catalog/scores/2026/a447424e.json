@@ -1,0 +1,42 @@
+{
+  "major_name": "关务与外贸服务",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "上海交通职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "519",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江苏海事职业技术学院",
+          "min_score": 496,
+          "min_rank": 181599,
+          "major_code": "516",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江苏航运职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "501",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "福建船政交通职业学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "510",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "major_name": "工科试验班(EE类)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "浙江大学",
+          "min_score": 686,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江大学",
+          "min_score": 692,
+          "min_rank": 419,
+          "major_code": "024",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "浙江大学",
+          "min_score": 684,
+          "min_rank": null,
+          "major_code": "55H",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

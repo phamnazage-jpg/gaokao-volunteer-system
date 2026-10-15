@@ -1,0 +1,45 @@
+{
+  "major_name": "生物技术(基地班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "兰州大学",
+          "min_score": null,
+          "min_rank": 16051,
+          "major_code": "56",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "兰州大学",
+          "min_score": 627,
+          "min_rank": null,
+          "major_code": "34",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "兰州大学",
+          "min_score": 619,
+          "min_rank": null,
+          "major_code": "556",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

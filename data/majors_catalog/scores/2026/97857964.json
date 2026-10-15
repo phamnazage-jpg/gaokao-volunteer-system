@@ -1,0 +1,40 @@
+{
+  "major_name": "心理学(民族班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "浙江大学",
+          "min_score": 665,
+          "min_rank": 652,
+          "major_code": "533",
+          "batch": "本科批"
+        },
+        {
+          "school": "中山大学",
+          "min_score": 634,
+          "min_rank": 3601,
+          "major_code": "542",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中山大学",
+          "min_score": 626,
+          "min_rank": null,
+          "major_code": "50R",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

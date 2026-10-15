@@ -1,0 +1,45 @@
+{
+  "major_name": "微电子科学与工程(功能芯片融创班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "湘潭大学",
+          "min_score": 615,
+          "min_rank": null,
+          "major_code": "55",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "湘潭大学",
+          "min_score": 627,
+          "min_rank": 27732,
+          "major_code": "025",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "湘潭大学",
+          "min_score": 600,
+          "min_rank": null,
+          "major_code": "548",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

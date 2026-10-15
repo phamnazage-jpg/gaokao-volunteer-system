@@ -1,0 +1,42 @@
+{
+  "major_name": "司法鉴定技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江警官职业学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "514",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江西司法警官职业学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "502",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "武汉警官职业学院",
+          "min_score": 511,
+          "min_rank": 164481,
+          "major_code": "510",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖南司法警官职业学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "503",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

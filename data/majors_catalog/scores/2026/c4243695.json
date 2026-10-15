@@ -1,0 +1,45 @@
+{
+  "major_name": "地球物理学(中外合作办学)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "武汉大学",
+          "min_score": 623,
+          "min_rank": null,
+          "major_code": "38",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "武汉大学",
+          "min_score": 649,
+          "min_rank": 12947,
+          "major_code": "045",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "武汉大学(中外合作)",
+          "min_score": 612,
+          "min_rank": null,
+          "major_code": "5R5",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "major_name": "人力资源管理(地方专项)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "重庆工商大学(地方专项)",
+          "min_score": 516,
+          "min_rank": null,
+          "major_code": "52U",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆理工大学(地方专项)",
+          "min_score": 529,
+          "min_rank": null,
+          "major_code": "10V",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆工商大学(地方专项)",
+          "min_score": 535,
+          "min_rank": null,
+          "major_code": "12T",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

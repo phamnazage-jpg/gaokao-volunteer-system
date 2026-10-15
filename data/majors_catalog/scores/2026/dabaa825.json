@@ -1,0 +1,45 @@
+{
+  "major_name": "法语(法英复语)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "江西科技师范大学",
+          "min_score": 576,
+          "min_rank": 83169,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "江西科技师范大学",
+          "min_score": 514,
+          "min_rank": 12817,
+          "major_code": "106",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "江汉大学",
+          "min_score": 527,
+          "min_rank": null,
+          "major_code": "10F",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

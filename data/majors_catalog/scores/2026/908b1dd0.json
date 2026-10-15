@@ -1,0 +1,45 @@
+{
+  "major_name": "经济学类(含数字方向，广州)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "中山大学",
+          "min_score": null,
+          "min_rank": 6233,
+          "major_code": "0A",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "中山大学",
+          "min_score": 663,
+          "min_rank": 6762,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中山大学",
+          "min_score": 641,
+          "min_rank": null,
+          "major_code": "10A",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

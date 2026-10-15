@@ -1,0 +1,45 @@
+{
+  "major_name": "英语(英语教育方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "武汉华夏理工学院",
+          "min_score": 541,
+          "min_rank": 127322,
+          "major_code": "012",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "武汉华夏理工学院",
+          "min_score": 446,
+          "min_rank": 35150,
+          "major_code": "104",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "武汉华夏理工学院",
+          "min_score": 451,
+          "min_rank": null,
+          "major_code": "118",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

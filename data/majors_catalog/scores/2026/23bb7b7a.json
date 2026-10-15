@@ -1,0 +1,47 @@
+{
+  "major_name": "工商管理(双学士学位复合型人才培养项目)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "江苏大学",
+          "min_score": null,
+          "min_rank": 46399,
+          "major_code": "06",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "南京审计大学",
+          "min_score": null,
+          "min_rank": 34052,
+          "major_code": "1J",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "江苏大学",
+          "min_score": 620,
+          "min_rank": 33807,
+          "major_code": "003",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京审计大学",
+          "min_score": 638,
+          "min_rank": 19783,
+          "major_code": "017",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

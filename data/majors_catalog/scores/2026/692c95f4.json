@@ -1,0 +1,40 @@
+{
+  "major_name": "工商管理(数智化运营管理)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "重庆城市科技学院",
+          "min_score": 543,
+          "min_rank": 124798,
+          "major_code": "010",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "重庆城市科技学院",
+          "min_score": 446,
+          "min_rank": null,
+          "major_code": "539",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆城市科技学院",
+          "min_score": 442,
+          "min_rank": null,
+          "major_code": "160",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "major_name": "园林工程",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "甘肃林业职业技术大学",
+          "min_score": 491,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "甘肃林业职业技术大学",
+          "min_score": 500,
+          "min_rank": 177163,
+          "major_code": "002",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "陕西农林职业技术大学",
+          "min_score": 473,
+          "min_rank": null,
+          "major_code": "571",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

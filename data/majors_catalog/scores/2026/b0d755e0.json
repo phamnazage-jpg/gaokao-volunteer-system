@@ -1,0 +1,40 @@
+{
+  "major_name": "人力资源管理(数智人力与法商融合方向)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "华侨大学",
+          "min_score": 543,
+          "min_rank": 7113,
+          "major_code": "104",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "华侨大学",
+          "min_score": 538,
+          "min_rank": null,
+          "major_code": "505",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "华侨大学",
+          "min_score": 554,
+          "min_rank": null,
+          "major_code": "104",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

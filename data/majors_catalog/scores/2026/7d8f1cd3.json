@@ -1,0 +1,45 @@
+{
+  "major_name": "无机非金属材料工程(产业人才计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "湖北理工学院",
+          "min_score": 533,
+          "min_rank": null,
+          "major_code": "09",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "湖北理工学院",
+          "min_score": 492,
+          "min_rank": 67216,
+          "major_code": "532",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "湖北理工学院",
+          "min_score": 519,
+          "min_rank": null,
+          "major_code": "518",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

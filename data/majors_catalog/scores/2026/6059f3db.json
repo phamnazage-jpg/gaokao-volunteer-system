@@ -1,0 +1,45 @@
+{
+  "major_name": "物理学(师范兼非师范类)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "济南大学",
+          "min_score": null,
+          "min_rank": 135258,
+          "major_code": "06",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "济南大学",
+          "min_score": 573,
+          "min_rank": null,
+          "major_code": "14",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "济南大学",
+          "min_score": 546,
+          "min_rank": null,
+          "major_code": "506",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

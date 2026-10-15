@@ -1,0 +1,45 @@
+{
+  "major_name": "车辆工程(饶斌班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "吉林大学",
+          "min_score": null,
+          "min_rank": 5649,
+          "major_code": "93",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "吉林大学",
+          "min_score": 654,
+          "min_rank": null,
+          "major_code": "40",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "吉林大学",
+          "min_score": 644,
+          "min_rank": null,
+          "major_code": "593",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

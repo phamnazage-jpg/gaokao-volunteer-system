@@ -1,0 +1,45 @@
+{
+  "major_name": "经济管理试验班(数智经济与管理)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "南京大学",
+          "min_score": 653,
+          "min_rank": null,
+          "major_code": "04",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "南京大学",
+          "min_score": 647,
+          "min_rank": 117,
+          "major_code": "109",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "南京大学",
+          "min_score": 656,
+          "min_rank": null,
+          "major_code": "120",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

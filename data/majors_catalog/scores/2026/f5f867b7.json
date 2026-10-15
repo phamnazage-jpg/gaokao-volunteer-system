@@ -1,0 +1,42 @@
+{
+  "major_name": "空中乘务",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "天津职业大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "524",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "上海民航职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "501",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江苏航空职业技术学院",
+          "min_score": 516,
+          "min_rank": 158495,
+          "major_code": "515",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "武汉城市职业学院",
+          "min_score": 511,
+          "min_rank": 164867,
+          "major_code": "501",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

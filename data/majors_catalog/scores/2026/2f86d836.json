@@ -1,0 +1,45 @@
+{
+  "major_name": "语言学(语言科技)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "三亚学院",
+          "min_score": 522,
+          "min_rank": 151499,
+          "major_code": "014",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "三亚学院",
+          "min_score": 442,
+          "min_rank": 36512,
+          "major_code": "108",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "三亚学院",
+          "min_score": 419,
+          "min_rank": null,
+          "major_code": "114",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

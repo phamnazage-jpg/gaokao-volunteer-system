@@ -1,0 +1,40 @@
+{
+  "major_name": "中文国际教育",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东外事职业大学",
+          "min_score": null,
+          "min_rank": 299614,
+          "major_code": "4Y",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "广西农业职业技术大学",
+          "min_score": null,
+          "min_rank": 205511,
+          "major_code": "36",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "南昌职业大学",
+          "min_score": 440,
+          "min_rank": null,
+          "major_code": "125",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

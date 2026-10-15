@@ -1,0 +1,45 @@
+{
+  "major_name": "轨道交通车辆工程技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "吉林铁道职业技术大学",
+          "min_score": null,
+          "min_rank": 197184,
+          "major_code": "03",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "河北",
+      "schools": [
+        {
+          "school": "吉林铁道职业技术大学",
+          "min_score": 540,
+          "min_rank": null,
+          "major_code": "03",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "四川交通职业技术大学",
+          "min_score": 483,
+          "min_rank": null,
+          "major_code": "543",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

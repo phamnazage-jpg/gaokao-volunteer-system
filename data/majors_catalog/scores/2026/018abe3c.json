@@ -1,0 +1,42 @@
+{
+  "major_name": "婴幼儿托育服务与管理",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "宁波卫生职业技术学院",
+          "min_score": 499,
+          "min_rank": 179005,
+          "major_code": "517",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "浙江特殊教育职业学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "507",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "连云港师范学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "505",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "汉江师范学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "504",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

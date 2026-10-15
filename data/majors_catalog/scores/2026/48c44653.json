@@ -1,0 +1,42 @@
+{
+  "major_name": "生物工程(地方专项计划)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "齐鲁工业大学",
+          "min_score": null,
+          "min_rank": 120007,
+          "major_code": "2N",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "山东农业大学",
+          "min_score": null,
+          "min_rank": 136076,
+          "major_code": "DD",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "曲阜师范大学",
+          "min_score": null,
+          "min_rank": 145411,
+          "major_code": "U7",
+          "batch": "普通类常规批第1次志愿"
+        },
+        {
+          "school": "聊城大学",
+          "min_score": null,
+          "min_rank": 198639,
+          "major_code": "3P",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    }
+  ]
+}

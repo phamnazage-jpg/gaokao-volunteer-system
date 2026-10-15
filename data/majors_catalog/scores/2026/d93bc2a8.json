@@ -1,0 +1,40 @@
+{
+  "major_name": "财务会计教育(师范类)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "天津职业技术师范大学",
+          "min_score": 508,
+          "min_rank": 14169,
+          "major_code": "101",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "天津职业技术师范大学",
+          "min_score": 539,
+          "min_rank": null,
+          "major_code": "196",
+          "batch": "本科批平行志愿"
+        },
+        {
+          "school": "重庆第二师范学院",
+          "min_score": 517,
+          "min_rank": null,
+          "major_code": "184",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

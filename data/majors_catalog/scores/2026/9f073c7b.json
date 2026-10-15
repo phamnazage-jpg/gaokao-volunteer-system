@@ -1,0 +1,45 @@
+{
+  "major_name": "经济学(数字产业与金融投资)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "吉首大学",
+          "min_score": null,
+          "min_rank": 128516,
+          "major_code": "6L",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "吉首大学",
+          "min_score": 567,
+          "min_rank": 94039,
+          "major_code": "012",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "吉首大学",
+          "min_score": 530,
+          "min_rank": null,
+          "major_code": "16L",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

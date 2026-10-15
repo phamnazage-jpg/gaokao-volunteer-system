@@ -1,0 +1,42 @@
+{
+  "major_name": "城市轨道交通工程技术",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 1,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "上海交通职业技术学院",
+          "min_score": 510,
+          "min_rank": 165289,
+          "major_code": "502",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京交通职业技术学院",
+          "min_score": 514,
+          "min_rank": 160735,
+          "major_code": "503",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "南京铁道职业技术学院",
+          "min_score": 545,
+          "min_rank": 122184,
+          "major_code": "509",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "湖南高速铁路职业技术学院",
+          "min_score": 497,
+          "min_rank": 181325,
+          "major_code": "510",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

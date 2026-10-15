@@ -1,0 +1,45 @@
+{
+  "major_name": "集成电路设计与集成系统(至诚班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 3,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "南京大学",
+          "min_score": null,
+          "min_rank": 505,
+          "major_code": "S4",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "南京大学",
+          "min_score": 686,
+          "min_rank": 975,
+          "major_code": "019",
+          "batch": "普通类第一段"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "南京大学",
+          "min_score": 677,
+          "min_rank": null,
+          "major_code": "5S4",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}

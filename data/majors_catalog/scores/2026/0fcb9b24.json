@@ -1,0 +1,47 @@
+{
+  "major_name": "应用法语",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 4,
+  "provinces": [
+    {
+      "province": "山东",
+      "schools": [
+        {
+          "school": "山东外事职业大学",
+          "min_score": null,
+          "min_rank": 315406,
+          "major_code": "4Z",
+          "batch": "普通类常规批第1次志愿"
+        }
+      ]
+    },
+    {
+      "province": "浙江",
+      "schools": [
+        {
+          "school": "浙江越秀外国语学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "505",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "宁波城市职业技术学院",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "526",
+          "batch": "普通类第一段"
+        },
+        {
+          "school": "江西外语外贸职业大学",
+          "min_score": 494,
+          "min_rank": null,
+          "major_code": "504",
+          "batch": "普通类第一段"
+        }
+      ]
+    }
+  ]
+}

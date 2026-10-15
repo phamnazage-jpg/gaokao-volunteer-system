@@ -1,0 +1,40 @@
+{
+  "major_name": "应用化学(民族班)",
+  "year": 2026,
+  "source": "data/enrollment/ (official投档数据)",
+  "province_count": 2,
+  "total_entries": 3,
+  "provinces": [
+    {
+      "province": "贵州",
+      "schools": [
+        {
+          "school": "贵州民族大学",
+          "min_score": 510,
+          "min_rank": 54432,
+          "major_code": "596",
+          "batch": "本科批"
+        },
+        {
+          "school": "兴义民族师范学院",
+          "min_score": 459,
+          "min_rank": 96223,
+          "major_code": "529",
+          "batch": "本科批"
+        }
+      ]
+    },
+    {
+      "province": "重庆",
+      "schools": [
+        {
+          "school": "中南大学",
+          "min_score": 595,
+          "min_rank": null,
+          "major_code": "533",
+          "batch": "本科批平行志愿"
+        }
+      ]
+    }
+  ]
+}
