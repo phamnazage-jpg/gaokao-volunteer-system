@@ -132,6 +132,16 @@ class MajorItem(BaseModel):
     employment: list[str] = []
 
 
+class DataProvenance(BaseModel):
+    """数据来源证据（D3-P1 证据化）。"""
+    evidence_level: str = ""       # official_release / official_derived / seed_estimated
+    publisher: str | None = None
+    source_url: str | None = None
+    fetched_at: str | None = None
+    verified_by: str | None = None
+    note: str = ""
+
+
 class MajorScoreItem(BaseModel):
     school: str
     province: str
@@ -145,6 +155,7 @@ class MajorScoreResponse(BaseModel):
     year: int
     province_count: int
     scores: list[MajorScoreItem]
+    provenance: DataProvenance | None = None
 
 
 class MajorRankingItem(BaseModel):
@@ -161,6 +172,7 @@ class MajorRankingResponse(BaseModel):
     year: int
     source: str
     rankings: list[MajorRankingItem]
+    provenance: DataProvenance | None = None
 
 
 class MajorEmploymentMetrics(BaseModel):
@@ -182,6 +194,7 @@ class MajorEmploymentResponse(BaseModel):
     top_industries: list[dict] = []
     top_employers: list[str] = []
     career_paths: list[dict] = []
+    provenance: DataProvenance | None = None
 
 
 class MajorsResponse(BaseModel):
@@ -909,6 +922,7 @@ def get_major_scores(major_code: str, year: int = 2026) -> MajorScoreResponse:
         year=data.get("year",year),
         province_count=data.get("province_count",0),
         scores=scores,
+        provenance=DataProvenance(**(data.get("provenance") or {})) or None,
     )
 
 
@@ -925,6 +939,7 @@ def get_major_rankings(major_code: str, year: int = 2024) -> MajorRankingRespons
         year=data.get("year",year),
         source=data.get("source",""),
         rankings=rankings,
+        provenance=DataProvenance(**(data.get("provenance") or {})) or None,
     )
 
 
@@ -944,6 +959,7 @@ def get_major_employment(major_code: str, year: int = 2024) -> MajorEmploymentRe
         top_industries=data.get("top_industries", []),
         top_employers=data.get("top_employers", []),
         career_paths=data.get("career_paths", []),
+        provenance=DataProvenance(**(data.get("provenance") or {})) or None,
     )
 
 

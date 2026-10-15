@@ -1,9 +1,16 @@
 # CURRENT_STATE
 
-最后更新: 2026-10-14
-当前 HEAD: 以 `git rev-parse HEAD` 为准（本次复核基线 `d125352`）
+最后更新: 2026-10-15
+当前 HEAD: 以 `git rev-parse HEAD` 为准（本次复核基线 `cc0f121`）
 
 状态词: `后端本地门禁通过 / 前端门禁全绿（342 passed）/ 浏览器视觉验收阻塞（vision provider key 过期）/ 线上真实 acceptance 待执行`
+
+2026-10-15 数据现状（当前真相）:
+
+- 全国专业目录 692/692（增强信息全覆盖）；院校专业映射 3,440 所；官方投档数据 18 省 / 166,704 条；专业分数 2,450；专业排行 260；专业就业 247。
+- **证据化分层（已可量化）**：`scores` 2,450 份全部 `official_derived`（源自 `data/enrollment/` 官方投档）；`rankings` 260 / `employment` 247 仍全部 `seed_estimated`（样例数据，未核验）。下一步：rankings/employment 升级为证据化数据 + API 加 `provenance` 字段 + 测试门禁。
+- Review 收口剩余未闭环（不得计入完成）：T0-2 业务 `/api/*` 鉴权口径（待产品拍板 A/B）、T0-5 Node 24 兼容（`.nvmrc` 未建）、H5 前端 `pnpm audit`（实测 6 critical / 51 high，web-ci 该步上线即红）、GOV-1 残留（`short_links.db-shm/-wal`）、EXT B1–B11 线上验收。
+- 规则证据数据债（GOV-2 硬失败下的真实状态）：`gaokao-cli rules verify` → `ok=False`，`overdue_evidence_rule_count=297`。续期必须逐份真实核验官方来源后更新，不得批量改日期凑绿。
 
 2026-10-14 Review 收口（当前真相）:
 

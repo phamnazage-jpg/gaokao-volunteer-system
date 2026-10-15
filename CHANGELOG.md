@@ -4,6 +4,22 @@
 
 ---
 
+## v2.1.11 (2026-10-15) — 数据规模刷新 + majors 证据化骨架
+
+### 📊 数据规模
+- 全国专业目录 692/692（增强信息全覆盖）；院校专业映射 3,440 所；官方投档数据 18 省 / 166,704 条；专业分数 2,450 / 排行 260 / 就业 247
+
+### 🔬 证据化（D3-P1）
+- 新增 `scripts/check_majors_evidence.py` + `data/majors_catalog/tests/test_evidence_provenance.py`：断言 `rankings/employment/scores` 全部 JSON 必带 `provenance`，`evidence_level` 限于 `official_release / official_derived / seed_estimated`，`official_release` 须有 `publisher + source_url + verified_by`，`seed_estimated` 须有 `note`
+- `admin/routes/sprint3_api.py` 新增 `DataProvenance` 模型，`MajorScoreResponse / MajorRankingResponse / MajorEmploymentResponse` 增 `provenance` 字段，API 层开始透出数据来源证据
+- 当前分布（实测）：`scores` 2,450 全部 `official_derived`；`rankings` 260 / `employment` 247 全部 `seed_estimated`（待升级）
+
+### 🐛 修复
+- 修正 `082302` / `082304` 专业代码映射错误
+- `scripts/dev-verify.sh` 接入 majors 证据门禁
+
+---
+
 ## v2.1.10 (2026-10-14) — Review 收口（Wave 0/1/2）
 
 ### 🧹 治理与门禁

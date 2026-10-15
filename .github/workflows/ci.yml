@@ -71,6 +71,10 @@ jobs:
         # GOV-1: 同时扫描 --ignored，覆盖被 .gitignore 掩盖的残留物
         run: python scripts/check_repo_artifacts.py
 
+      - name: Plaintext credential governance
+        # SEC-1 / T2-4: 拒绝 URL 内嵌明文凭据；远端认证应走 credential helper
+        run: python scripts/check_no_plaintext_credentials.py
+
       - name: Supply chain scan (pip-audit)
         # M3/B7: 依赖带病上线无门禁 → 阻断已知漏洞
         if: matrix.python-version == '3.11'

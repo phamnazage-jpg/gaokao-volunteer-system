@@ -122,6 +122,12 @@ run_checks() {
   log "docs consistency gate (T2-3 / DOC-1)"
   python scripts/check_docs_consistency.py
 
+  log "repo artifact gate (GOV-1 / T1-3)"
+  python scripts/check_repo_artifacts.py
+
+  log "plaintext credential gate (T2-4 / SEC-1)"
+  python scripts/check_no_plaintext_credentials.py
+
   # P1-7/P1-8: 100-case smoke 作为独立验证步骤，失败不阻断核心门禁
   # 但必须明确输出 PASS/FAIL 状态，不能只 warning
   log "running 100-case smoke e2e (business main chain)"
