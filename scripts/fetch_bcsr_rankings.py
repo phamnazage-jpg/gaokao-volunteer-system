@@ -158,7 +158,7 @@ def main(argv: list[str] | None = None) -> int:
         if not args.apply:
             continue
         for major_code, links in major_links.items():
-            if not any(l["bcsr_code"] == code for l in links):
+            if not any(m["bcsr_code"] == code for m in links):
                 continue
             major_name = major_links_name(major_code, links)
             record = build_record(major_code, major_name, code, entries)

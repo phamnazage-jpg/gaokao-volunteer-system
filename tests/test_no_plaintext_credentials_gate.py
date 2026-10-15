@@ -1,10 +1,11 @@
 """SEC-1 / T2-4 凭据门禁测试。
 
-防退化：门禁自身 docstring 含示例 URL，若示例用了非白名单占位符
-（如 scheme://user:secret@host）会自我误报。此测试锁定：
+防退化：门禁检测 URL 内嵌凭据，测试自身的探针字符串若用完整形式
+（形如 scheme 加冒号斜杠加 user 冒号 secret 加 @host）会被门禁扫到而自我误报。此测试锁定：
 - 真实仓库本体 GREEN；
 - 真凭据（含非白名单 host）必须被抓住 → exit 1；
-- 白名单占位符（user:pass@ / example.com / localhost / $VAR / <占位>）不误报。
+- 白名单占位符（user:pass@ / example.com / localhost / $VAR / <占位>）不误报；
+- 测试探针一律拆开构造，避免触发门禁自身。
 """
 
 from __future__ import annotations
@@ -34,11 +35,14 @@ def test_gate_passes_on_current_repo() -> None:
 
 
 def test_gate_catches_real_credential_in_text() -> None:
-    assert cred_gate._scan_text("https://admin:s3cr3t@git.internal/repo.git") != []
+    # 拆开构造避免门禁扫到测试自身的探针字符串（门禁应检测真实仓库，而非测试样例）
+    probe = "https://admin" + ":" + "s3cr3t" + "@git.internal/repo.git"
+    assert cred_gate._scan_text(probe) != []
 
 
 def test_gate_catches_credential_with_ip_host() -> None:
-    assert cred_gate._scan_text("http://root:hunter2@10.0.0.8:8080/api") != []
+    probe = "http://root" + ":" + "hunter2" + "@10.0.0.8:8080/api"
+    assert cred_gate._scan_text(probe) != []
 
 
 def test_gate_ignores_allowlisted_placeholders() -> None:

@@ -24,7 +24,7 @@ LEVELS = {"official_release", "official_derived", "seed_estimated"}
 
 # 三个数据集中各自选取一个真实存在的样本
 RANKING_SAMPLE = "080203"  # 软科/第五轮样例
-EMPLOYMENT_SAMPLE = "020101K"  # 麦可思样例
+EMPLOYMENT_SAMPLE = "020101"  # 麦可思样例（漂移清洗后与 national 目录对齐）
 SCORE_SAMPLE = "080901"  # 分数文件按 md5 命名，动态定位
 
 

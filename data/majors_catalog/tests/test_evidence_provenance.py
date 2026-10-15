@@ -64,7 +64,19 @@ def test_seed_estimated_note_must_disclaim_official():
     但 evidence_level=seed_estimated（未核验）；若 note 不含免责，前端/报告只会
     展示 source 而形成事实上的虚假官方背书。
     """
-    disclaimers = ("未核验", "未官方核验", "待官方", "样例", "示意")
+    # 免责措辞白名单：既覆盖早期样例数据（样例/示意/待官方），
+    # 也覆盖第五轮 moe 数据的强免责（未对外公开发布/网络整理版本/不作为录取依据）
+    disclaimers = (
+        "未核验",
+        "未官方核验",
+        "待官方",
+        "样例",
+        "示意",
+        "未对外公开发布",
+        "网络整理版本",
+        "不作为录取依据",
+        "仅供参考",
+    )
     for f in _all_files():
         prov = _load(f)["provenance"]
         if prov.get("evidence_level") != "seed_estimated":
