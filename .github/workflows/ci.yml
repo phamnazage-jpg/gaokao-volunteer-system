@@ -75,6 +75,11 @@ jobs:
         # SEC-1 / T2-4: 拒绝 URL 内嵌明文凭据；远端认证应走 credential helper
         run: python scripts/check_no_plaintext_credentials.py
 
+      - name: Majors evidence governance
+        # EV-1 / D3-P1: rankings/employment/scores 数据必须带分级 provenance，
+        # official_release 必须可溯源（publisher + source_url + verified_by）
+        run: python scripts/check_majors_evidence.py
+
       - name: Supply chain scan (pip-audit)
         # M3/B7: 依赖带病上线无门禁 → 阻断已知漏洞
         if: matrix.python-version == '3.11'

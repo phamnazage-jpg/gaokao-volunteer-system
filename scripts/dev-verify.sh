@@ -122,6 +122,9 @@ run_checks() {
   log "docs consistency gate (T2-3 / DOC-1)"
   python scripts/check_docs_consistency.py
 
+  log "majors evidence gate (D3-P1 / EV-1)"
+  python scripts/check_majors_evidence.py
+
   log "repo artifact gate (GOV-1 / T1-3)"
   python scripts/check_repo_artifacts.py
 

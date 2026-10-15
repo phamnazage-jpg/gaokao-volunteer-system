@@ -7,6 +7,10 @@
 - 声明 official_release 的必须有 publisher + source_url + verified_by；
 - seed_estimated 必须有 note 说明。
 输出各 evidence_level 分布，供 dev-verify 消费。
+
+用法：
+  python scripts/check_majors_evidence.py [catalog_root]
+  catalog_root 缺省为 <repo>/data/majors_catalog；测试可用临时目录覆盖。
 """
 
 from __future__ import annotations
@@ -16,20 +20,22 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = ROOT / "data" / "majors_catalog"
+DEFAULT_BASE = ROOT / "data" / "majors_catalog"
 LEVELS = {"official_release", "official_derived", "seed_estimated"}
 
 
-def main() -> int:
+def run_gate(base: Path, root: Path | None = None) -> int:
+    """对给定 catalog root 执行门禁；返回 0=PASS / 1=FAIL。"""
+    root = root or ROOT
     counts: dict[str, int] = {}
     failures: list[str] = []
 
     for kind in ("rankings", "employment", "scores"):
-        base = BASE / kind
-        if not base.is_dir():
+        base_dir = base / kind
+        if not base_dir.is_dir():
             continue
-        for f in sorted(base.rglob("*.json")):
-            rel = f.relative_to(ROOT)
+        for f in sorted(base_dir.rglob("*.json")):
+            rel = f.relative_to(root)
             try:
                 d = json.loads(f.read_text(encoding="utf-8"))
             except json.JSONDecodeError as exc:
@@ -51,9 +57,10 @@ def main() -> int:
                     if not prov.get(k)
                 ]
                 if missing:
-                    failures.append(
-                        f"{rel}: official_release missing {missing}"
-                    )
+                    failures.append(f"{rel}: official_release missing {missing}")
+            elif level == "seed_estimated":
+                if not str(prov.get("note") or "").strip():
+                    failures.append(f"{rel}: seed_estimated missing note")
 
     print("majors evidence distribution:")
     for level, n in sorted(counts.items()):
@@ -66,6 +73,12 @@ def main() -> int:
         return 1
     print("majors evidence gate: PASS")
     return 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    argv = sys.argv[1:] if argv is None else argv
+    base = Path(argv[0]).resolve() if argv else DEFAULT_BASE
+    return run_gate(base)
 
 
 if __name__ == "__main__":

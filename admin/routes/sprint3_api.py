@@ -64,8 +64,11 @@ def _get_session_id(
     if not sid or len(sid) < 16:
         sid = _secrets.token_urlsafe(24)
         response.set_cookie(
-            _SESSION_COOKIE, sid,
-            max_age=_SESSION_MAX_AGE, httponly=True, samesite="lax",
+            _SESSION_COOKIE,
+            sid,
+            max_age=_SESSION_MAX_AGE,
+            httponly=True,
+            samesite="lax",
         )
     return sid
 
@@ -134,7 +137,8 @@ class MajorItem(BaseModel):
 
 class DataProvenance(BaseModel):
     """数据来源证据（D3-P1 证据化）。"""
-    evidence_level: str = ""       # official_release / official_derived / seed_estimated
+
+    evidence_level: str = ""  # official_release / official_derived / seed_estimated
     publisher: str | None = None
     source_url: str | None = None
     fetched_at: str | None = None
@@ -295,7 +299,6 @@ class ShareLinkStatsResponse(BaseModel):
     views: int
     uniqueVisitors: int
     lastAccessedAt: str | None = None
-
 
 
 class ChatProfile(BaseModel):
@@ -532,13 +535,16 @@ class PortalFullPlanResponse(BaseModel):
     plan: PortalPlanPayload
     createdAt: str
 
+
 _CATALOG_ROOT = Path(__file__).resolve().parents[2] / "data" / "majors_catalog"
 _FALLBACK_PROVINCE = "湖南"
 _SCHOOLS = [
     SchoolItem(id="10001", name="北京大学", province="北京", is985=True, is211=True),
     SchoolItem(id="10532", name="湖南大学", province="湖南", is985=True, is211=True),
     SchoolItem(id="10533", name="中南大学", province="湖南", is985=True, is211=True),
-    SchoolItem(id="10536", name="长沙理工大学", province="湖南", is985=False, is211=False),
+    SchoolItem(
+        id="10536", name="长沙理工大学", province="湖南", is985=False, is211=False
+    ),
 ]
 _ONE_PIXEL_PNG = base64.b64decode(
     "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/p9sAAAAASUVORK5CYII="
@@ -599,9 +605,18 @@ def _share_result_type(note: str | None) -> Literal["review_result", "report"]:
     return "review_result" if prefix == "review_result" else "report"
 
 
-def _share_item(link: Any, request: Request, result_type: Literal["review_result", "report"] | None = None) -> AdminShareLinkItem:
+def _share_item(
+    link: Any,
+    request: Request,
+    result_type: Literal["review_result", "report"] | None = None,
+) -> AdminShareLinkItem:
     data = link.to_dict()
-    stats = ShortLinkService(db_path=getattr(request.app.state.settings, "share_db_path")).get_stats(link.code) or {}
+    stats = (
+        ShortLinkService(
+            db_path=getattr(request.app.state.settings, "share_db_path")
+        ).get_stats(link.code)
+        or {}
+    )
     resolved_type = result_type or _share_result_type(link.note)
     return AdminShareLinkItem(
         code=link.code,
@@ -613,7 +628,8 @@ def _share_item(link: Any, request: Request, result_type: Literal["review_result
         revoked=bool(link.revoked),
         access_count=int(stats.get("access_count") or link.access_count or 0),
         unique_visitors=int(stats.get("unique_visitors") or 0),
-        last_access_at_iso=stats.get("last_access_at_iso") or data.get("last_access_at_iso"),
+        last_access_at_iso=stats.get("last_access_at_iso")
+        or data.get("last_access_at_iso"),
     )
 
 
@@ -628,7 +644,9 @@ def _share_stats(stats: dict[str, Any] | None) -> ShareLinkStatsResponse:
 
 def _share_trend(stats: dict[str, Any] | None) -> list[AdminShareLinkTrendPoint]:
     return [
-        AdminShareLinkTrendPoint(date=str(item.get("date") or ""), views=int(item.get("access_count") or 0))
+        AdminShareLinkTrendPoint(
+            date=str(item.get("date") or ""), views=int(item.get("access_count") or 0)
+        )
         for item in list((stats or {}).get("daily_accesses") or [])
         if isinstance(item, dict)
     ]
@@ -657,7 +675,9 @@ def _chat_reply(payload: ChatSendInput) -> str:
     )
 
 
-def _chat_response(payload: ChatSendInput, request: Request, sid: str = "") -> ChatSendResponse:
+def _chat_response(
+    payload: ChatSendInput, request: Request, sid: str = ""
+) -> ChatSendResponse:
     session_id = payload.sessionId or str(uuid4())
     now = _now_iso()
     user_message = ChatMessageResponse(
@@ -689,18 +709,24 @@ def _chat_response(payload: ChatSendInput, request: Request, sid: str = "") -> C
 
 
 @router.post("/chat/send", response_model=ChatSendResponse)
-def send_chat_message(payload: ChatSendInput, request: Request, sid: str = Depends(_get_session_id)) -> ChatSendResponse:
+def send_chat_message(
+    payload: ChatSendInput, request: Request, sid: str = Depends(_get_session_id)
+) -> ChatSendResponse:
     return _chat_response(payload, request, sid)
 
 
 @router.post("/chat/stream", response_model=ChatStreamResponse)
-def stream_chat_message(payload: ChatSendInput, request: Request, sid: str = Depends(_get_session_id)) -> ChatStreamResponse:
+def stream_chat_message(
+    payload: ChatSendInput, request: Request, sid: str = Depends(_get_session_id)
+) -> ChatStreamResponse:
     response = _chat_response(payload, request, sid)
     return ChatStreamResponse(content=response.assistantMessage.content)
 
 
 @router.get("/chat/history", response_model=ChatHistoryResponse)
-def get_chat_history(sessionId: str, request: Request, sid: str = Depends(_get_session_id)) -> ChatHistoryResponse:
+def get_chat_history(
+    sessionId: str, request: Request, sid: str = Depends(_get_session_id)
+) -> ChatHistoryResponse:
     consultation = _consultation_store(request, sid).get(sessionId)
     if consultation is None:
         raise HTTPException(status_code=404, detail="chat history not found")
@@ -708,7 +734,9 @@ def get_chat_history(sessionId: str, request: Request, sid: str = Depends(_get_s
 
 
 @router.get("/consultations", response_model=ConsultationListResponse)
-def list_consultations(request: Request, sid: str = Depends(_get_session_id)) -> ConsultationListResponse:
+def list_consultations(
+    request: Request, sid: str = Depends(_get_session_id)
+) -> ConsultationListResponse:
     items = [
         ConsultationItem(
             id=item.id,
@@ -723,7 +751,11 @@ def list_consultations(request: Request, sid: str = Depends(_get_session_id)) ->
 
 
 @router.post("/consultations", response_model=ConsultationItem)
-def create_consultation(payload: ConsultationCreateInput, request: Request, sid: str = Depends(_get_session_id)) -> ConsultationItem:
+def create_consultation(
+    payload: ConsultationCreateInput,
+    request: Request,
+    sid: str = Depends(_get_session_id),
+) -> ConsultationItem:
     now = _now_iso()
     consultation_id = str(uuid4())
     title = (payload.title or "新咨询").strip() or "新咨询"
@@ -734,11 +766,17 @@ def create_consultation(payload: ConsultationCreateInput, request: Request, sid:
         createdAt=now,
         updatedAt=now,
     )
-    return ConsultationItem(id=consultation_id, title=title, messageCount=0, createdAt=now, updatedAt=now)
+    return ConsultationItem(
+        id=consultation_id, title=title, messageCount=0, createdAt=now, updatedAt=now
+    )
 
 
-@router.get("/consultations/{consultation_id}", response_model=ConsultationDetailResponse)
-def get_consultation(consultation_id: str, request: Request, sid: str = Depends(_get_session_id)) -> ConsultationDetailResponse:
+@router.get(
+    "/consultations/{consultation_id}", response_model=ConsultationDetailResponse
+)
+def get_consultation(
+    consultation_id: str, request: Request, sid: str = Depends(_get_session_id)
+) -> ConsultationDetailResponse:
     consultation = _consultation_store(request, sid).get(consultation_id)
     if consultation is None:
         raise HTTPException(status_code=404, detail="consultation not found")
@@ -746,7 +784,12 @@ def get_consultation(consultation_id: str, request: Request, sid: str = Depends(
 
 
 @router.patch("/consultations/{consultation_id}", response_model=SuccessResponse)
-def update_consultation(consultation_id: str, payload: ConsultationUpdateInput, request: Request, sid: str = Depends(_get_session_id)) -> SuccessResponse:
+def update_consultation(
+    consultation_id: str,
+    payload: ConsultationUpdateInput,
+    request: Request,
+    sid: str = Depends(_get_session_id),
+) -> SuccessResponse:
     store = _consultation_store(request, sid)
     consultation = store.get(consultation_id)
     if consultation is None:
@@ -754,7 +797,9 @@ def update_consultation(consultation_id: str, payload: ConsultationUpdateInput, 
     store[consultation_id] = consultation.model_copy(
         update={
             "title": payload.title or consultation.title,
-            "messages": payload.messages if payload.messages is not None else consultation.messages,
+            "messages": payload.messages
+            if payload.messages is not None
+            else consultation.messages,
             "updatedAt": _now_iso(),
         }
     )
@@ -762,20 +807,26 @@ def update_consultation(consultation_id: str, payload: ConsultationUpdateInput, 
 
 
 @router.delete("/consultations/{consultation_id}", response_model=SuccessResponse)
-def delete_consultation(consultation_id: str, request: Request, sid: str = Depends(_get_session_id)) -> SuccessResponse:
+def delete_consultation(
+    consultation_id: str, request: Request, sid: str = Depends(_get_session_id)
+) -> SuccessResponse:
     if _consultation_store(request, sid).pop(consultation_id, None) is None:
         raise HTTPException(status_code=404, detail="consultation not found")
     return SuccessResponse()
 
 
 @router.get("/plans", response_model=PlanListResponse)
-def list_plans(request: Request, sid: str = Depends(_get_session_id)) -> PlanListResponse:
+def list_plans(
+    request: Request, sid: str = Depends(_get_session_id)
+) -> PlanListResponse:
     plans = list(_plan_store(request, sid).values())
     return PlanListResponse(plans=plans, total=len(plans))
 
 
 @router.post("/plans", response_model=PlanResponse)
-def create_plan(payload: PlanCreateInput, request: Request, sid: str = Depends(_get_session_id)) -> PlanResponse:
+def create_plan(
+    payload: PlanCreateInput, request: Request, sid: str = Depends(_get_session_id)
+) -> PlanResponse:
     plan_id = f"plan_{secrets.token_hex(4)}"
     plan = PlanResponse(
         id=plan_id,
@@ -790,7 +841,9 @@ def create_plan(payload: PlanCreateInput, request: Request, sid: str = Depends(_
 
 
 @router.get("/plans/{plan_id}", response_model=PlanResponse)
-def get_plan(plan_id: str, request: Request, sid: str = Depends(_get_session_id)) -> PlanResponse:
+def get_plan(
+    plan_id: str, request: Request, sid: str = Depends(_get_session_id)
+) -> PlanResponse:
     plan = _plan_store(request, sid).get(plan_id)
     if plan is None and plan_id == "plan-001":
         plan = _sample_plan(plan_id)
@@ -800,7 +853,12 @@ def get_plan(plan_id: str, request: Request, sid: str = Depends(_get_session_id)
 
 
 @router.put("/plans/{plan_id}", response_model=PlanResponse)
-def update_plan(plan_id: str, payload: PlanUpdateInput, request: Request, sid: str = Depends(_get_session_id)) -> PlanResponse:
+def update_plan(
+    plan_id: str,
+    payload: PlanUpdateInput,
+    request: Request,
+    sid: str = Depends(_get_session_id),
+) -> PlanResponse:
     store = _plan_store(request, sid)
     plan = store.get(plan_id)
     if plan is None:
@@ -818,10 +876,13 @@ def update_plan(plan_id: str, payload: PlanUpdateInput, request: Request, sid: s
 
 
 @router.delete("/plans/{plan_id}", response_model=SuccessResponse)
-def delete_plan(plan_id: str, request: Request, sid: str = Depends(_get_session_id)) -> SuccessResponse:
+def delete_plan(
+    plan_id: str, request: Request, sid: str = Depends(_get_session_id)
+) -> SuccessResponse:
     if _plan_store(request, sid).pop(plan_id, None) is None:
         raise HTTPException(status_code=404, detail="plan not found")
     return SuccessResponse()
+
 
 def _now_iso() -> str:
     return datetime.now(timezone.utc).isoformat()
@@ -852,7 +913,9 @@ def get_score_line(
         scoreType=scoreType,
         lines=[
             ScoreLineItem(batch="本科批", score=base_score, rank=102000),
-            ScoreLineItem(batch="特殊类型招生控制线", score=base_score + 55, rank=42000),
+            ScoreLineItem(
+                batch="特殊类型招生控制线", score=base_score + 55, rank=42000
+            ),
         ],
     )
 
@@ -885,13 +948,17 @@ def list_majors(keyword: str | None = None) -> MajorsResponse:
     for major in _catalog_loader()._majors:  # existing loader has no public list method
         if needle and needle not in major.name and needle not in major.code:
             continue
-        majors.append(MajorItem(
-            id=major.code, name=major.name, category=major.category,
-            discipline=getattr(major, "discipline", ""),
-            training=getattr(major, "training", ""),
-            core_courses=getattr(major, "core_courses", []),
-            employment=getattr(major, "employment", []),
-        ))
+        majors.append(
+            MajorItem(
+                id=major.code,
+                name=major.name,
+                category=major.category,
+                discipline=getattr(major, "discipline", ""),
+                training=getattr(major, "training", ""),
+                core_courses=getattr(major, "core_courses", []),
+                employment=getattr(major, "employment", []),
+            )
+        )
         if len(majors) >= 20:
             break
     return MajorsResponse(majors=majors, total=len(majors))
@@ -901,8 +968,13 @@ def list_majors(keyword: str | None = None) -> MajorsResponse:
 def get_major_scores(major_code: str, year: int = 2026) -> MajorScoreResponse:
     """专业分数数据——各省投档分数/位次。"""
     import hashlib
+
     scores_dir = _CATALOG_ROOT / "scores" / str(year)
-    fname = hashlib.md5(major_code.encode()).hexdigest()[:8] + ".json"
+    # scores 数据文件按 md5(major_name) 命名（生成侧约定），
+    # 因此需先把 major_code 解析为专业名；无法解析时直接 404。
+    major = _catalog_loader().lookup(major_code)
+    major_name = major.name if major is not None else major_code
+    fname = hashlib.md5(major_name.encode("utf-8")).hexdigest()[:8] + ".json"
     fpath = scores_dir / fname
     if not fpath.exists():
         raise HTTPException(status_code=404, detail="score data not found")
@@ -910,23 +982,27 @@ def get_major_scores(major_code: str, year: int = 2026) -> MajorScoreResponse:
     scores = []
     for prov in data.get("provinces", []):
         for sc in prov.get("schools", []):
-            scores.append(MajorScoreItem(
-                school=sc.get("school",""),
-                province=prov.get("province",""),
-                min_score=sc.get("min_score"),
-                min_rank=sc.get("min_rank"),
-                batch=sc.get("batch",""),
-            ))
+            scores.append(
+                MajorScoreItem(
+                    school=sc.get("school", ""),
+                    province=prov.get("province", ""),
+                    min_score=sc.get("min_score"),
+                    min_rank=sc.get("min_rank"),
+                    batch=sc.get("batch", ""),
+                )
+            )
     return MajorScoreResponse(
-        major_name=data.get("major_name",""),
-        year=data.get("year",year),
-        province_count=data.get("province_count",0),
+        major_name=data.get("major_name", ""),
+        year=data.get("year", year),
+        province_count=data.get("province_count", 0),
         scores=scores,
         provenance=DataProvenance(**(data.get("provenance") or {})) or None,
     )
 
 
-@router.get("/data-query/majors/{major_code}/rankings", response_model=MajorRankingResponse)
+@router.get(
+    "/data-query/majors/{major_code}/rankings", response_model=MajorRankingResponse
+)
 def get_major_rankings(major_code: str, year: int = 2024) -> MajorRankingResponse:
     """专业排行数据——学科评估/软科排名。"""
     fpath = _CATALOG_ROOT / "rankings" / str(year) / f"{major_code}.json"
@@ -935,15 +1011,17 @@ def get_major_rankings(major_code: str, year: int = 2024) -> MajorRankingRespons
     data = json.loads(fpath.read_text(encoding="utf-8"))
     rankings = [MajorRankingItem(**r) for r in data.get("rankings", [])]
     return MajorRankingResponse(
-        major_name=data.get("major_name",""),
-        year=data.get("year",year),
-        source=data.get("source",""),
+        major_name=data.get("major_name", ""),
+        year=data.get("year", year),
+        source=data.get("source", ""),
         rankings=rankings,
         provenance=DataProvenance(**(data.get("provenance") or {})) or None,
     )
 
 
-@router.get("/data-query/majors/{major_code}/employment", response_model=MajorEmploymentResponse)
+@router.get(
+    "/data-query/majors/{major_code}/employment", response_model=MajorEmploymentResponse
+)
 def get_major_employment(major_code: str, year: int = 2024) -> MajorEmploymentResponse:
     """专业就业数据——薪资/就业率/去向。"""
     fpath = _CATALOG_ROOT / "employment" / str(year) / f"{major_code}.json"
@@ -952,9 +1030,9 @@ def get_major_employment(major_code: str, year: int = 2024) -> MajorEmploymentRe
     data = json.loads(fpath.read_text(encoding="utf-8"))
     metrics = MajorEmploymentMetrics(**(data.get("metrics") or {}))
     return MajorEmploymentResponse(
-        major_name=data.get("major_name",""),
-        year=data.get("year",year),
-        source=data.get("source",""),
+        major_name=data.get("major_name", ""),
+        year=data.get("year", year),
+        source=data.get("source", ""),
         metrics=metrics,
         top_industries=data.get("top_industries", []),
         top_employers=data.get("top_employers", []),
@@ -969,13 +1047,18 @@ def list_schools(keyword: str | None = None) -> SchoolsResponse:
     schools = [
         school
         for school in _SCHOOLS
-        if not needle or needle in school.name or needle in school.province or needle in school.id
+        if not needle
+        or needle in school.name
+        or needle in school.province
+        or needle in school.id
     ]
     return SchoolsResponse(schools=schools, total=len(schools))
 
 
 @router.post("/review/start", response_model=ReviewStatusResponse)
-def start_review(payload: ReviewStartInput, request: Request, sid: str = Depends(_get_session_id)) -> ReviewStatusResponse:
+def start_review(
+    payload: ReviewStartInput, request: Request, sid: str = Depends(_get_session_id)
+) -> ReviewStatusResponse:
     review = ReviewStatusResponse(
         id=f"rvw_{secrets.token_hex(4)}",
         planId=payload.planId,
@@ -989,7 +1072,9 @@ def start_review(payload: ReviewStartInput, request: Request, sid: str = Depends
 
 
 @router.get("/review/{review_id}/status", response_model=ReviewStatusResponse)
-def get_review_status(review_id: str, request: Request, sid: str = Depends(_get_session_id)) -> ReviewStatusResponse:
+def get_review_status(
+    review_id: str, request: Request, sid: str = Depends(_get_session_id)
+) -> ReviewStatusResponse:
     review = _review_store(request, sid).get(review_id)
     if review is None:
         raise HTTPException(status_code=404, detail="review not found")
@@ -997,7 +1082,9 @@ def get_review_status(review_id: str, request: Request, sid: str = Depends(_get_
 
 
 @router.post("/review/action", response_model=ReviewStatusResponse)
-def apply_review_action(payload: ReviewActionInput, request: Request, sid: str = Depends(_get_session_id)) -> ReviewStatusResponse:
+def apply_review_action(
+    payload: ReviewActionInput, request: Request, sid: str = Depends(_get_session_id)
+) -> ReviewStatusResponse:
     review = _review_store(request, sid).get(payload.reviewId)
     if review is None:
         raise HTTPException(status_code=404, detail="review not found")
@@ -1021,11 +1108,14 @@ def apply_review_action(payload: ReviewActionInput, request: Request, sid: str =
 
 
 @router.post("/poster/generate", response_model=PosterGenerateResponse)
-def generate_poster(payload: PosterGenerateInput, request: Request, sid: str = Depends(_get_session_id)) -> PosterGenerateResponse:
+def generate_poster(
+    payload: PosterGenerateInput, request: Request, sid: str = Depends(_get_session_id)
+) -> PosterGenerateResponse:
     poster_dir = Path(__file__).resolve().parent.parent / "static" / "posters"
     poster_dir.mkdir(parents=True, exist_ok=True)
     import re as _re
-    safe_plan_id = _re.sub(r'[^A-Za-z0-9_-]', '_', payload.planId)[:64]
+
+    safe_plan_id = _re.sub(r"[^A-Za-z0-9_-]", "_", payload.planId)[:64]
     filename = f"{safe_plan_id}-{payload.template}-{secrets.token_hex(3)}.png"
     resolved = (poster_dir / filename).resolve()
     if not str(resolved).startswith(str(poster_dir.resolve())):
@@ -1056,7 +1146,9 @@ def generate_poster(payload: PosterGenerateInput, request: Request, sid: str = D
 
 
 @router.get("/poster/{job_id}/status", response_model=PosterStatusResponse)
-def get_poster_status(job_id: str, request: Request, sid: str = Depends(_get_session_id)) -> PosterStatusResponse:
+def get_poster_status(
+    job_id: str, request: Request, sid: str = Depends(_get_session_id)
+) -> PosterStatusResponse:
     poster = _poster_store(request, sid).get(job_id)
     if poster is None:
         raise HTTPException(status_code=404, detail="poster job not found")
@@ -1072,11 +1164,17 @@ def list_admin_posters(
     template: str | None = None,
     _: AdminUser = Depends(require_role("admin")),
 ) -> AdminPostersResponse:
-    posters = [item for store in _session_store(request, 'react_sprint4_posters').values() for item in store.values()]
+    posters = [
+        item
+        for store in _session_store(request, "react_sprint4_posters").values()
+        for item in store.values()
+    ]
     if status:
         posters = [poster for poster in posters if poster.status == status]
     items = posters[offset : offset + limit]
-    return AdminPostersResponse(total=len(posters), limit=limit, offset=offset, items=items)
+    return AdminPostersResponse(
+        total=len(posters), limit=limit, offset=offset, items=items
+    )
 
 
 @router.get("/llm/config", response_model=LLMConfigResponse)
@@ -1090,7 +1188,9 @@ def get_llm_config() -> LLMConfigResponse:
 
 
 @router.post("/llm/{provider}/enhance", response_model=AuditEnhancementResponse)
-def enhance_audit(provider: ProviderId, payload: AuditEnhanceInput) -> AuditEnhancementResponse:
+def enhance_audit(
+    provider: ProviderId, payload: AuditEnhanceInput
+) -> AuditEnhancementResponse:
     return AuditEnhancementResponse(
         summary=f"{provider} enhancement for {payload.planId}",
         provider=provider,
@@ -1126,7 +1226,9 @@ def create_assessment(payload: AssessmentInput) -> AssessmentResponse:
 
 
 @router.post("/audit/submit", response_model=AuditResponse)
-def submit_audit(payload: AuditSubmitInput, request: Request, sid: str = Depends(_get_session_id)) -> AuditResponse:
+def submit_audit(
+    payload: AuditSubmitInput, request: Request, sid: str = Depends(_get_session_id)
+) -> AuditResponse:
     audit = AuditResponse(
         auditId=f"audit_{secrets.token_hex(4)}",
         status="completed",
@@ -1145,7 +1247,9 @@ def submit_audit(payload: AuditSubmitInput, request: Request, sid: str = Depends
 
 
 @router.get("/audit/{audit_id}/status", response_model=AuditStatusResponse)
-def get_audit_status(audit_id: str, request: Request, sid: str = Depends(_get_session_id)) -> AuditStatusResponse:
+def get_audit_status(
+    audit_id: str, request: Request, sid: str = Depends(_get_session_id)
+) -> AuditStatusResponse:
     audit = _audit_store(request, sid).get(audit_id)
     if audit is None:
         raise HTTPException(status_code=404, detail="audit not found")
@@ -1174,7 +1278,9 @@ def list_admin_share_links(
         elif status == "active":
             links = [link for link in links if link.is_active()]
     items = [_share_item(link, request) for link in links[offset : offset + limit]]
-    return AdminShareLinksResponse(total=len(links), limit=limit, offset=offset, items=items)
+    return AdminShareLinksResponse(
+        total=len(links), limit=limit, offset=offset, items=items
+    )
 
 
 @router.get("/admin/share-links/{code}", response_model=AdminShareLinkDetailResponse)
@@ -1207,7 +1313,9 @@ def get_admin_share_link(
 
 
 @router.get("/portal/{token}/cwb", response_model=PortalCWBResponse)
-def get_portal_cwb_json(token: str, settings: Settings = Depends(get_settings_dep)) -> PortalCWBResponse:
+def get_portal_cwb_json(
+    token: str, settings: Settings = Depends(get_settings_dep)
+) -> PortalCWBResponse:
     from admin.routes.web_public import _build_portal_context, _resolve_order_from_token
 
     order = _resolve_order_from_token(token, settings)
@@ -1219,7 +1327,11 @@ def get_portal_cwb_json(token: str, settings: Settings = Depends(get_settings_de
     rank = int(intake.get("candidate_rank") or order.candidate_rank or 1)
     return PortalCWBResponse(
         token=token,
-        province=str(intake.get("candidate_province") or order.candidate_province or _FALLBACK_PROVINCE),
+        province=str(
+            intake.get("candidate_province")
+            or order.candidate_province
+            or _FALLBACK_PROVINCE
+        ),
         year=2026,
         scoreType=score_type,
         score=score,
@@ -1229,7 +1341,9 @@ def get_portal_cwb_json(token: str, settings: Settings = Depends(get_settings_de
 
 
 @router.get("/portal/{token}/full-plan", response_model=PortalFullPlanResponse)
-def get_portal_full_plan_json(token: str, settings: Settings = Depends(get_settings_dep)) -> PortalFullPlanResponse:
+def get_portal_full_plan_json(
+    token: str, settings: Settings = Depends(get_settings_dep)
+) -> PortalFullPlanResponse:
     from admin.routes.web_public import _resolve_order_from_token
 
     order = _resolve_order_from_token(token, settings)
@@ -1240,9 +1354,24 @@ def get_portal_full_plan_json(token: str, settings: Settings = Depends(get_setti
             id=f"plan-{order.id}",
             title=f"{province} 志愿方案",
             schools=[
-                PortalSchool(id="rush-1", name="中山大学", majors=["计算机类", "软件工程"], admissionProbability="冲"),
-                PortalSchool(id="stable-1", name="湖南大学", majors=["自动化", "信息安全"], admissionProbability="稳"),
-                PortalSchool(id="safe-1", name="长沙理工大学", majors=["电气工程", "交通运输"], admissionProbability="保"),
+                PortalSchool(
+                    id="rush-1",
+                    name="中山大学",
+                    majors=["计算机类", "软件工程"],
+                    admissionProbability="冲",
+                ),
+                PortalSchool(
+                    id="stable-1",
+                    name="湖南大学",
+                    majors=["自动化", "信息安全"],
+                    admissionProbability="稳",
+                ),
+                PortalSchool(
+                    id="safe-1",
+                    name="长沙理工大学",
+                    majors=["电气工程", "交通运输"],
+                    admissionProbability="保",
+                ),
             ],
         ),
         createdAt=_now_iso(),

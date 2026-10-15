@@ -2,7 +2,7 @@
 """SEC-1 / T2-4 门禁：拒绝仓库中的明文凭据。
 
 检测面：
-1. tracked 文件里 URL 内嵌凭据（``scheme://user:secret@host``）；
+1. tracked 文件里 URL 内嵌凭据（``scheme://user:pass@host`` 形式）；
 2. 本地 ``.git/config`` 的 remote URL 内嵌凭据（credential helper 化后应为 0）。
 
 远端认证应走 ``git credential helper``（本机 helper=store → ``~/.git-credentials``，
@@ -38,7 +38,10 @@ def _scan_text(text: str) -> list[str]:
         if not m:
             continue
         frag = m.group(0)
-        if any(marker in frag for marker in _ALLOW_MARKERS):
+        # 白名单判定：占位符片段本身 或 命中行的 host 部分含白名单标记
+        # （fragment 只到 '@' 为止，故 localhost 需按命中行判定）
+        line_ctx = line
+        if any(marker in frag or marker in line_ctx for marker in _ALLOW_MARKERS):
             continue
         hits.append(f"line {i}: {frag}")
     return hits
