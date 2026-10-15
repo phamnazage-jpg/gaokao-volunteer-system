@@ -7,8 +7,9 @@
  *   - DataQueryPage → data-query heavy
  *   - ReviewPage + PosterPreviewPage → review/poster
  */
-import { lazy } from 'react';
+import { lazy, Suspense } from 'react';
 import { createBrowserRouter, createMemoryRouter, type RouteObject } from 'react-router-dom';
+import { RouteFallback } from './components/shared/RouteFallback';
 import { HomePage } from './pages/HomePage';
 import { PlansPage } from './pages/PlansPage';
 import { PlanComparePage } from './pages/PlanComparePage';
@@ -89,6 +90,24 @@ const routes: RouteObject[] = [
       { path: '*', element: <NotFoundPage /> },
     ],
   },
+  // Dev-only 证据徽标隔离预览（生产构建通过 import.meta.env.DEV 死分支消除，不进入产物）
+  ...(import.meta.env.DEV
+    ? [
+        {
+          path: '/__preview/provenance',
+          element: (
+            <Suspense fallback={<RouteFallback />}>
+              {(() => {
+                const P = lazy(() =>
+                  import('./pages/dev/ProvenancePreviewPage').then((m) => ({ default: m.ProvenancePreviewPage })),
+                );
+                return <P />;
+              })()}
+            </Suspense>
+          ),
+        },
+      ]
+    : []),
 ];
 
 export const router = typeof window !== 'undefined' ? createBrowserRouter(routes) : createMemoryRouter(routes);

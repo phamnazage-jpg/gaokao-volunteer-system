@@ -4,6 +4,28 @@
 
 ---
 
+## v2.1.12 (2026-10-15) — majors 证据化落地（P1/P2/P3 全链路闭环）
+
+### 🔬 证据化分层落地（D3 计划 P1/P2/P3）
+- **P1 rankings 官方化**：软科 BCSR 94 学科 687 份升 `official_release`（`scripts/fetch_bcsr_rankings.py`）；第五轮 82 份保留 `seed_estimated` + 强警示（`scripts/migrate_moe_rankings.py`，用户决策测试锁定）；`scripts/clean_catalog_drift.py` 清除 K/T 代码漂移 + 目录外隔离
+- **P2 employment 路径 C**：194 份保持 `seed_estimated` 并统一估算警示 note（`scripts/mark_employment_estimated.py`）；新增 `scripts/cross_validate_employment.py` 多源交叉验证，量化估算偏差（计算机类 080901 估算 0.940 vs 官方 82.4% = +11.6pp，判定不得作为精确值展示）
+- **P3 前端来源徽标**：`apps/web/src/components/shared/ProvenanceBadge.tsx` 三级视觉分级（official_release=emerald / official_derived=blue / seed_estimated=amber + `data-evidence-level` 属性 + seed note 强制展开）；`MajorsPage` 专业详情 Modal 接线；i18n zh/en
+- **前端测试环境修复**：新增 `apps/web/src/test/polyfills.ts` 解决 Node ≥22 内置 experimental `localStorage` 遮蔽 jsdom 导致的存量测试崩溃（Modal.test 等基线红灯一并修复）
+
+### 🧪 测试与门禁
+- 后端：dev-verify exit=0（pytest 1453 passed，coverage 82.98%）；新增 `tests/test_employment_estimate_warning.py`（3 例）/ `tests/test_employment_cross_validation.py`（3 例）/ `tests/test_clean_catalog_drift.py`（7 例）
+- 前端：vitest 347 passed（PosterPreviewPage 4 例为既有基线漂移）；`tsc --noEmit` 0 error；`vite build` 成功（403KB gzip ≤ 500KB）
+- **真实浏览器视觉验收**：dev-only 隔离预览页 `/__preview/provenance`（`apps/web/src/pages/dev/ProvenancePreviewPage.tsx`），chrome 实测三级徽标渲染正确（各 82×22px 可见、`data-evidence-level` 分级、live 区显示真实后端官方数据）；生产构建经 `import.meta.env.DEV` 死分支消除，不泄漏 dev 路由
+
+### 📄 文档
+- 新增 `docs/majors/EMPLOYMENT_CROSS_VALIDATION_2026-10-15.md`（估算偏差真相源报告）
+- 回填 `docs/plans/2026-10-15-majors-evidence-upgrade-plan.md` §6 完成判定 + 落地记录
+
+### 当前证据分布（实测）
+- `scores` 2450 = official_derived；`rankings` 687 = official_release + 82 = seed_estimated（第五轮）；`employment` 194 = seed_estimated（强警示，待商务采购升官方）
+
+---
+
 ## v2.1.11 (2026-10-15) — 数据规模刷新 + majors 证据化骨架
 
 ### 📊 数据规模

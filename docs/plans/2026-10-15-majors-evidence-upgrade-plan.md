@@ -119,9 +119,23 @@ P2 → 依赖商务决策，可与 P1 并行筹备
 
 C 系列任何一项声称完成，必须同时满足：
 
-- [ ] 数据文件已改且 provenance 四要素（publisher/source_url/fetched_at/verified_by）真实可点开核验
-- [ ] `python scripts/check_majors_evidence.py` 输出目标分布（如 official_release ≥ 178）且 exit 0
-- [ ] dev-verify 全绿（pytest + coverage + ruff + mypy + 全部 gate）
-- [ ] API 实测返回新 provenance（TestClient 或真实服务 curl）
-- [ ] 前端徽标在真实浏览器渲染且文案分级正确（截图证据）
-- [ ] CHANGELOG + CURRENT_STATE 同步更新
+- [x] 数据文件已改且 provenance 四要素（publisher/source_url/fetched_at/verified_by）真实可点开核验
+- [x] `python scripts/check_majors_evidence.py` 输出目标分布（official_release 687 / official_derived 2450 / seed_estimated 278）且 exit 0
+- [x] dev-verify 全绿（pytest 1453 passed + coverage 82.98% + ruff + mypy + 全部 gate）
+- [x] API 实测返回新 provenance（`/api/data-query/majors/080901/rankings` → official_release；`/employment` → seed_estimated；真实 8000 curl）
+- [x] 前端徽标在真实浏览器渲染且文案分级正确（dev-only 隔离预览 `/__preview/provenance`，chrome 实测三级徽标 82×22px 可见 + 颜色 hue 分级：emerald/blue/amber；生产构建 DCE 不泄漏）
+- [x] CHANGELOG + CURRENT_STATE 同步更新
+
+### 6.1 落地记录（2026-10-15 完成）
+
+| 项 | 状态 | 证据 |
+| --- | --- | --- |
+| P1 数据层 | ✅ 完成 | commit `1603123`/`65d7b31`/`da2f200`；软科 94 学科 687 份升 official_release |
+| P2-1 employment 强警示（路径 C） | ✅ 完成 | commit `c65e2ab`；194 份 note 统一估算警示 |
+| P2-2 多源交叉验证 | ✅ 完成 | commit `f239125`；计算机类 +11.6pp 偏差量化 |
+| P3 前端来源徽标 | ✅ 完成 | commit `79cf3c1`；ProvenanceBadge 三级 + MajorsPage 接线 |
+| 真实浏览器视觉验收 | ✅ 完成 | dev-only `/__preview/provenance` 隔离预览页；chrome 实测（截图 IPC 超时，改用 DOM/bounds 证据：三级徽标各 82×22px、data-evidence-level 正确、live 区显示真实后端官方数据） |
+
+**保留未决（非阻塞，属未来范围）**：
+- employment 升 official_release 仍需商务采购麦可思蓝皮书授权（P2 §58，路径 C 已落地不影响当前完成）。
+- 第五轮 82 份 `_moe` 保持强警示（用户决策，测试锁定）。

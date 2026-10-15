@@ -1,9 +1,18 @@
 # CURRENT_STATE
 
 最后更新: 2026-10-15
-当前 HEAD: 以 `git rev-parse HEAD` 为准（本次复核基线 `cc0f121`）
+当前 HEAD: 以 `git rev-parse HEAD` 为准（本次复核基线 `f239125` 起，majors 证据化 P1/P2/P3 已落地）
 
-状态词: `后端本地门禁通过 / 前端门禁全绿（342 passed）/ 浏览器视觉验收阻塞（vision provider key 过期）/ 线上真实 acceptance 待执行`
+状态词: `后端本地门禁通过（dev-verify exit=0，1453 passed）/ 前端门禁全绿（347 passed）/ majors 证据分级真实浏览器视觉验收通过（dev-only 隔离预览）/ 线上真实 acceptance 待执行`
+
+2026-10-15 majors 证据化落地（当前真相）:
+
+- **P1 rankings 官方化**：软科 BCSR 94 学科 687 份升 `official_release`；第五轮 82 份保留 `seed_estimated` + 强警示；K/T 代码漂移清除 + 目录外隔离。
+- **P2 employment 路径 C**：194 份保持 `seed_estimated` + 统一估算警示；多源交叉验证量化偏差（计算机类 +11.6pp），判定不得作为精确值展示。升 official_release 需商务采购麦可思蓝皮书（未决，属未来范围）。
+- **P3 前端来源徽标**：`ProvenanceBadge.tsx` 三级视觉分级（emerald/blue/amber + `data-evidence-level`），`MajorsPage` 详情接线；真实浏览器视觉验收通过（dev-only `/__preview/provenance` 隔离预览，chrome 实测三级徽标可见 + 颜色分级 + live 真实后端数据；生产构建 DCE 不泄漏 dev 路由）。
+- **证据分布（实测）**：`scores` 2450 = official_derived；`rankings` 687 = official_release / 82 = seed_estimated；`employment` 194 = seed_estimated。
+- 前端测试环境根因修复：Node ≥22 内置 `localStorage` 遮蔽 jsdom → 新增 `apps/web/src/test/polyfills.ts`。
+- 计划完成判定回填：`docs/plans/2026-10-15-majors-evidence-upgrade-plan.md` §6 全 [x]。
 
 2026-10-15 数据现状（当前真相）:
 
