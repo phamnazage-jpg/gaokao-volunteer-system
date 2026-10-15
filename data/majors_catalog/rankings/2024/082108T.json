@@ -1,0 +1,73 @@
+{
+  "major_code": "082108T",
+  "major_name": "智能无人系统技术",
+  "year": 2024,
+  "ranking_system": "软科中国最好学科排名（BCSR）",
+  "discipline_code": "0826",
+  "rankings": [
+    {
+      "rank": 1,
+      "prev_rank": 1,
+      "tier": "前2名",
+      "school": "北京理工大学",
+      "score": 1403.0
+    },
+    {
+      "rank": 2,
+      "prev_rank": 2,
+      "tier": "前2名",
+      "school": "南京理工大学",
+      "score": 1199.0
+    },
+    {
+      "rank": 3,
+      "prev_rank": 3,
+      "tier": "前3名",
+      "school": "西北工业大学",
+      "score": 1165.0
+    },
+    {
+      "rank": 4,
+      "prev_rank": 4,
+      "tier": "前4名",
+      "school": "中北大学",
+      "score": 357.0
+    },
+    {
+      "rank": 5,
+      "prev_rank": 7,
+      "tier": "前30%",
+      "school": "中国人民解放军海军工程大学",
+      "score": 101.0
+    },
+    {
+      "rank": 6,
+      "prev_rank": 6,
+      "tier": "前40%",
+      "school": "南京航空航天大学",
+      "score": 96.0
+    },
+    {
+      "rank": 7,
+      "prev_rank": 5,
+      "tier": "前50%",
+      "school": "中国人民解放军火箭军工程大学",
+      "score": 87.0
+    },
+    {
+      "rank": 8,
+      "prev_rank": 8,
+      "tier": "前50%",
+      "school": "中国人民解放军陆军炮兵防空兵学院",
+      "score": 83.0
+    }
+  ],
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "上海软科教育信息咨询有限公司（软科中国最好学科排名）",
+    "source_url": "https://www.shanghairanking.cn/rankings/bcsr/2024/0826",
+    "fetched_at": "2026-10-15",
+    "verified_by": "agent:fetch_bcsr_rankings.py",
+    "note": "官方榜单数据；本科专业按 mappings/undergrad_to_bcsr.json 映射至软科一级学科口径（多对一），榜单学校为该学科研究生培养单位排名"
+  }
+}

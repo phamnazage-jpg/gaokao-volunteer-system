@@ -1,0 +1,87 @@
+{
+  "major_code": "081705T",
+  "major_name": "化妆品技术与工程",
+  "year": 2024,
+  "ranking_system": "软科中国最好学科排名（BCSR）",
+  "discipline_code": "0822",
+  "rankings": [
+    {
+      "rank": 1,
+      "prev_rank": 1,
+      "tier": "前2名",
+      "school": "江南大学",
+      "score": 1324.0
+    },
+    {
+      "rank": 2,
+      "prev_rank": 2,
+      "tier": "前2名",
+      "school": "华南理工大学",
+      "score": 946.0
+    },
+    {
+      "rank": 3,
+      "prev_rank": 3,
+      "tier": "前3名",
+      "school": "广西大学",
+      "score": 645.0
+    },
+    {
+      "rank": 4,
+      "prev_rank": 6,
+      "tier": "前4名",
+      "school": "齐鲁工业大学",
+      "score": 616.0
+    },
+    {
+      "rank": 5,
+      "prev_rank": 5,
+      "tier": "前30%",
+      "school": "四川大学",
+      "score": 523.0
+    },
+    {
+      "rank": 6,
+      "prev_rank": 4,
+      "tier": "前30%",
+      "school": "陕西科技大学",
+      "score": 485.0
+    },
+    {
+      "rank": 7,
+      "prev_rank": 7,
+      "tier": "前40%",
+      "school": "天津科技大学",
+      "score": 447.0
+    },
+    {
+      "rank": 8,
+      "prev_rank": 8,
+      "tier": "前40%",
+      "school": "南京林业大学",
+      "score": 307.0
+    },
+    {
+      "rank": 9,
+      "prev_rank": 9,
+      "tier": "前50%",
+      "school": "大连工业大学",
+      "score": 178.0
+    },
+    {
+      "rank": 10,
+      "prev_rank": 10,
+      "tier": "前50%",
+      "school": "湖北工业大学",
+      "score": 100.0
+    }
+  ],
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "上海软科教育信息咨询有限公司（软科中国最好学科排名）",
+    "source_url": "https://www.shanghairanking.cn/rankings/bcsr/2024/0822",
+    "fetched_at": "2026-10-15",
+    "verified_by": "agent:fetch_bcsr_rankings.py",
+    "note": "官方榜单数据；本科专业按 mappings/undergrad_to_bcsr.json 映射至软科一级学科口径（多对一），榜单学校为该学科研究生培养单位排名"
+  }
+}

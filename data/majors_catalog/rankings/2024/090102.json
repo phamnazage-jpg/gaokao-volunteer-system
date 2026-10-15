@@ -1,48 +1,199 @@
 {
-  "major_name": "种子科学与工程",
+  "major_code": "090102",
+  "major_name": "园艺",
   "year": 2024,
-  "source": "软科中国最好学科排名",
+  "ranking_system": "软科中国最好学科排名（BCSR）",
+  "discipline_code": "0901",
   "rankings": [
     {
-      "school": "中国农业大学",
       "rank": 1,
-      "tier": "A+",
-      "score": 95.5,
-      "is_key_discipline": true,
-      "is_double_first_class": true
+      "prev_rank": 1,
+      "tier": "前2名",
+      "school": "中国农业大学",
+      "score": 1590.0
     },
     {
-      "school": "南京农业大学",
       "rank": 2,
-      "tier": "A",
-      "score": 93.2,
-      "is_key_discipline": true,
-      "is_double_first_class": true
-    },
-    {
+      "prev_rank": 2,
+      "tier": "前2名",
       "school": "华中农业大学",
-      "rank": 3,
-      "tier": "A",
-      "score": 91.8,
-      "is_key_discipline": true,
-      "is_double_first_class": true
+      "score": 1225.0
     },
     {
-      "school": "浙江大学",
+      "rank": 3,
+      "prev_rank": 3,
+      "tier": "前7%",
+      "school": "南京农业大学",
+      "score": 1044.0
+    },
+    {
       "rank": 4,
-      "tier": "A-",
-      "score": 90.5,
-      "is_key_discipline": true,
-      "is_double_first_class": true
+      "prev_rank": 4,
+      "tier": "前12%",
+      "school": "扬州大学",
+      "score": 654.0
+    },
+    {
+      "rank": 5,
+      "prev_rank": 7,
+      "tier": "前12%",
+      "school": "西北农林科技大学",
+      "score": 621.0
+    },
+    {
+      "rank": 6,
+      "prev_rank": 5,
+      "tier": "前12%",
+      "school": "华南农业大学",
+      "score": 564.0
+    },
+    {
+      "rank": 7,
+      "prev_rank": 9,
+      "tier": "前20%",
+      "school": "四川农业大学",
+      "score": 518.0
+    },
+    {
+      "rank": 8,
+      "prev_rank": 6,
+      "tier": "前20%",
+      "school": "河南农业大学",
+      "score": 517.0
+    },
+    {
+      "rank": 9,
+      "prev_rank": 8,
+      "tier": "前20%",
+      "school": "山东农业大学",
+      "score": 501.0
+    },
+    {
+      "rank": 10,
+      "prev_rank": 17,
+      "tier": "前20%",
+      "school": "海南大学",
+      "score": 383.0
+    },
+    {
+      "rank": 11,
+      "prev_rank": 11,
+      "tier": "前30%",
+      "school": "沈阳农业大学",
+      "score": 374.0
+    },
+    {
+      "rank": 12,
+      "prev_rank": 12,
+      "tier": "前30%",
+      "school": "东北农业大学",
+      "score": 349.0
+    },
+    {
+      "rank": 13,
+      "prev_rank": 14,
+      "tier": "前30%",
+      "school": "福建农林大学",
+      "score": 339.0
+    },
+    {
+      "rank": 14,
+      "prev_rank": 13,
+      "tier": "前30%",
+      "school": "河北农业大学",
+      "score": 326.0
+    },
+    {
+      "rank": 15,
+      "prev_rank": 16,
+      "tier": "前30%",
+      "school": "山西农业大学",
+      "score": 316.0
+    },
+    {
+      "rank": 16,
+      "prev_rank": 10,
+      "tier": "前40%",
+      "school": "浙江大学",
+      "score": 308.0
+    },
+    {
+      "rank": 17,
+      "prev_rank": 15,
+      "tier": "前40%",
+      "school": "西南大学",
+      "score": 293.0
+    },
+    {
+      "rank": 18,
+      "prev_rank": 19,
+      "tier": "前40%",
+      "school": "甘肃农业大学",
+      "score": 262.0
+    },
+    {
+      "rank": 19,
+      "prev_rank": 18,
+      "tier": "前40%",
+      "school": "江西农业大学",
+      "score": 237.0
+    },
+    {
+      "rank": 20,
+      "prev_rank": 20,
+      "tier": "前40%",
+      "school": "湖南农业大学",
+      "score": 226.0
+    },
+    {
+      "rank": 21,
+      "prev_rank": 21,
+      "tier": "前50%",
+      "school": "安徽农业大学",
+      "score": 222.0
+    },
+    {
+      "rank": 22,
+      "prev_rank": 25,
+      "tier": "前50%",
+      "school": "浙江农林大学",
+      "score": 201.0
+    },
+    {
+      "rank": 23,
+      "prev_rank": null,
+      "tier": "前50%",
+      "school": "长江大学",
+      "score": 195.0
+    },
+    {
+      "rank": 24,
+      "prev_rank": 22,
+      "tier": "前50%",
+      "school": "内蒙古农业大学",
+      "score": 190.0
+    },
+    {
+      "rank": 25,
+      "prev_rank": 23,
+      "tier": "前50%",
+      "school": "石河子大学",
+      "score": 174.0
+    },
+    {
+      "rank": 26,
+      "prev_rank": null,
+      "tier": "前50%",
+      "school": "吉林农业大学",
+      "score": 164.0
     }
   ],
   "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
-    "declared_source": "软科中国最好学科排名"
+    "evidence_level": "official_release",
+    "publisher": "上海软科教育信息咨询有限公司（软科中国最好学科排名）",
+    "source_url": "https://www.shanghairanking.cn/rankings/bcsr/2024/0901",
+    "fetched_at": "2026-10-15",
+    "verified_by": "agent:fetch_bcsr_rankings.py",
+    "note": "官方榜单数据；本科专业按 mappings/undergrad_to_bcsr.json 映射至软科一级学科口径（多对一），榜单学校为该学科研究生培养单位排名"
   }
 }

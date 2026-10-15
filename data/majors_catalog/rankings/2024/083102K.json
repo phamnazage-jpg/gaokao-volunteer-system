@@ -42,7 +42,7 @@
     "source_url": null,
     "fetched_at": null,
     "verified_by": null,
-    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
+    "note": "整理/样例数据，非官方榜单。软科中国最好学科排名无「公安技术」学科榜单（公安院校特设专业类，见 mappings/undergrad_to_bcsr.json confidence=none），无法从官方渠道核验；仅供参考，不作为录取依据。",
     "declared_source": "软科中国最好学科排名"
   }
 }

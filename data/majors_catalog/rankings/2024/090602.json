@@ -1,0 +1,136 @@
+{
+  "major_code": "090602",
+  "major_name": "海洋渔业科学与技术",
+  "year": 2024,
+  "ranking_system": "软科中国最好学科排名（BCSR）",
+  "discipline_code": "0908",
+  "rankings": [
+    {
+      "rank": 1,
+      "prev_rank": 2,
+      "tier": "前2名",
+      "school": "中国海洋大学",
+      "score": 1234.0
+    },
+    {
+      "rank": 2,
+      "prev_rank": 1,
+      "tier": "前2名",
+      "school": "上海海洋大学",
+      "score": 1089.0
+    },
+    {
+      "rank": 3,
+      "prev_rank": 3,
+      "tier": "前3名",
+      "school": "宁波大学",
+      "score": 793.0
+    },
+    {
+      "rank": 4,
+      "prev_rank": 4,
+      "tier": "前12%",
+      "school": "华中农业大学",
+      "score": 626.0
+    },
+    {
+      "rank": 5,
+      "prev_rank": 6,
+      "tier": "前20%",
+      "school": "浙江海洋大学",
+      "score": 345.0
+    },
+    {
+      "rank": 6,
+      "prev_rank": 5,
+      "tier": "前20%",
+      "school": "大连海洋大学",
+      "score": 303.0
+    },
+    {
+      "rank": 7,
+      "prev_rank": 8,
+      "tier": "前30%",
+      "school": "集美大学",
+      "score": 261.0
+    },
+    {
+      "rank": 8,
+      "prev_rank": 9,
+      "tier": "前30%",
+      "school": "广东海洋大学",
+      "score": 229.0
+    },
+    {
+      "rank": 9,
+      "prev_rank": 7,
+      "tier": "前30%",
+      "school": "海南大学",
+      "score": 212.0
+    },
+    {
+      "rank": 10,
+      "prev_rank": 10,
+      "tier": "前30%",
+      "school": "西南大学",
+      "score": 172.0
+    },
+    {
+      "rank": 11,
+      "prev_rank": 11,
+      "tier": "前40%",
+      "school": "青岛农业大学",
+      "score": 157.0
+    },
+    {
+      "rank": 12,
+      "prev_rank": 15,
+      "tier": "前40%",
+      "school": "河南师范大学",
+      "score": 119.0
+    },
+    {
+      "rank": 13,
+      "prev_rank": 12,
+      "tier": "前40%",
+      "school": "南京农业大学",
+      "score": 116.0
+    },
+    {
+      "rank": 14,
+      "prev_rank": 13,
+      "tier": "前50%",
+      "school": "华南农业大学",
+      "score": 103.0
+    },
+    {
+      "rank": 15,
+      "prev_rank": 14,
+      "tier": "前50%",
+      "school": "湖州师范学院",
+      "score": 101.0
+    },
+    {
+      "rank": 16,
+      "prev_rank": null,
+      "tier": "前50%",
+      "school": "西北农林科技大学",
+      "score": 86.0
+    },
+    {
+      "rank": 17,
+      "prev_rank": null,
+      "tier": "前50%",
+      "school": "天津农学院",
+      "score": 72.0
+    }
+  ],
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "上海软科教育信息咨询有限公司（软科中国最好学科排名）",
+    "source_url": "https://www.shanghairanking.cn/rankings/bcsr/2024/0908",
+    "fetched_at": "2026-10-15",
+    "verified_by": "agent:fetch_bcsr_rankings.py",
+    "note": "官方榜单数据；本科专业按 mappings/undergrad_to_bcsr.json 映射至软科一级学科口径（多对一），榜单学校为该学科研究生培养单位排名"
+  }
+}
