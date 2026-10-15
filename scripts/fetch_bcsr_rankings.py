@@ -132,7 +132,7 @@ def main(argv: list[str] | None = None) -> int:
 
     all_maps, major_links = load_mapping()
     if args.discipline:
-        disciplines = {args.discipline}
+        disciplines: list[str] = [args.discipline]
     elif args.all:
         disciplines = sorted({m["bcsr_code"] for m in all_maps if m["bcsr_code"]})
     else:
