@@ -2,9 +2,86 @@ import { useState } from 'react';
 import { useIntl } from 'react-intl';
 import { DataTable, type DataTableColumn } from '@/components/shared/DataTable';
 import { Modal } from '@/components/shared/Modal';
-import { useMajorsQuery, type MajorsResponse } from '@/hooks/useDataQuery';
+import { ProvenanceBadge } from '@/components/shared/ProvenanceBadge';
+import {
+  useMajorsQuery,
+  useMajorRankingsQuery,
+  useMajorEmploymentQuery,
+  type MajorsResponse,
+} from '@/hooks/useDataQuery';
 
 type MajorRow = MajorsResponse['majors'][number];
+
+function MajorDetailPanel({ major }: { major: MajorRow }) {
+  const intl = useIntl();
+  const rankingsQuery = useMajorRankingsQuery(major.id);
+  const employmentQuery = useMajorEmploymentQuery(major.id);
+
+  return (
+    <div className="space-y-4">
+      <dl className="space-y-3">
+        <div className="flex justify-between gap-3">
+          <dt className="text-slate-500">{intl.formatMessage({ id: 'admin.majors.columns.id' })}</dt>
+          <dd className="font-semibold text-slate-950 dark:text-slate-100">{major.id}</dd>
+        </div>
+        <div className="flex justify-between gap-3">
+          <dt className="text-slate-500">{intl.formatMessage({ id: 'admin.majors.columns.category' })}</dt>
+          <dd className="font-semibold text-slate-950 dark:text-slate-100">{major.category}</dd>
+        </div>
+      </dl>
+
+      <section data-testid="major-detail-rankings" className="rounded-2xl border border-slate-100 p-4 dark:border-slate-800">
+        <div className="mb-2 flex items-center justify-between gap-2">
+          <h4 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+            {intl.formatMessage({ id: 'admin.majors.detail.rankings' })}
+          </h4>
+          <ProvenanceBadge provenance={rankingsQuery.data?.provenance} />
+        </div>
+        {rankingsQuery.isLoading && <p className="text-xs text-slate-500">{intl.formatMessage({ id: 'admin.majors.detail.loading' })}</p>}
+        {rankingsQuery.isError && <p className="text-xs text-slate-500">{intl.formatMessage({ id: 'admin.majors.detail.unavailable' })}</p>}
+        {rankingsQuery.data && rankingsQuery.data.rankings.length > 0 && (
+          <ol className="space-y-1 text-xs text-slate-600 dark:text-slate-300">
+            {rankingsQuery.data.rankings.slice(0, 5).map((item) => (
+              <li key={`${item.school}-${item.rank}`} className="flex justify-between gap-2">
+                <span>{item.rank}. {item.school}</span>
+                {item.tier && <span className="text-slate-400">{item.tier}</span>}
+              </li>
+            ))}
+          </ol>
+        )}
+      </section>
+
+      <section data-testid="major-detail-employment" className="rounded-2xl border border-slate-100 p-4 dark:border-slate-800">
+        <div className="mb-2 flex items-center justify-between gap-2">
+          <h4 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+            {intl.formatMessage({ id: 'admin.majors.detail.employment' })}
+          </h4>
+          <ProvenanceBadge provenance={employmentQuery.data?.provenance} />
+        </div>
+        {employmentQuery.isLoading && <p className="text-xs text-slate-500">{intl.formatMessage({ id: 'admin.majors.detail.loading' })}</p>}
+        {employmentQuery.isError && <p className="text-xs text-slate-500">{intl.formatMessage({ id: 'admin.majors.detail.unavailable' })}</p>}
+        {employmentQuery.data && (
+          <p className="text-xs text-slate-600 dark:text-slate-300">
+            {intl.formatMessage(
+              { id: 'admin.majors.detail.employmentSummary' },
+              {
+                rate: employmentQuery.data.metrics.employment_rate ?? '-',
+                salary: employmentQuery.data.metrics.avg_salary ?? '-',
+              },
+            )}
+          </p>
+        )}
+        {employmentQuery.data?.provenance?.evidence_level === 'seed_estimated' && employmentQuery.data.provenance.note && (
+          <p className="mt-1 text-xs leading-5 text-amber-600 dark:text-amber-300">{employmentQuery.data.provenance.note}</p>
+        )}
+      </section>
+
+      <p className="rounded-2xl bg-slate-50 p-4 text-sm leading-6 text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+        {intl.formatMessage({ id: 'admin.majors.detailNote' })}
+      </p>
+    </div>
+  );
+}
 
 export function AdminMajorsPage() {
   const intl = useIntl();
@@ -91,21 +168,7 @@ export function AdminMajorsPage() {
         description={selectedMajor ? intl.formatMessage({ id: 'admin.majors.detailDescription' }, { category: selectedMajor.category }) : undefined}
         onClose={() => setSelectedMajor(null)}
       >
-        {selectedMajor && (
-          <dl className="space-y-3">
-            <div className="flex justify-between gap-3">
-              <dt className="text-slate-500">{intl.formatMessage({ id: 'admin.majors.columns.id' })}</dt>
-              <dd className="font-semibold text-slate-950">{selectedMajor.id}</dd>
-            </div>
-            <div className="flex justify-between gap-3">
-              <dt className="text-slate-500">{intl.formatMessage({ id: 'admin.majors.columns.category' })}</dt>
-              <dd className="font-semibold text-slate-950">{selectedMajor.category}</dd>
-            </div>
-            <p className="rounded-2xl bg-slate-50 p-4 text-sm leading-6 text-slate-600">
-              {intl.formatMessage({ id: 'admin.majors.detailNote' })}
-            </p>
-          </dl>
-        )}
+        {selectedMajor && <MajorDetailPanel major={selectedMajor} />}
       </Modal>
     </div>
   );

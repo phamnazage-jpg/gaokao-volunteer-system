@@ -125,6 +125,48 @@ export const handlers = [
     });
   }),
 
+  // D3-P3 · 专业学科排名（official_release 证据级）
+  http.get(`${API}/data-query/majors/:code/rankings`, () => {
+    return HttpResponse.json({
+      major_name: '计算机科学与技术',
+      year: 2024,
+      source: '软科中国大学专业排名',
+      rankings: [
+        { school: '清华大学', rank: 1, tier: 'A+', score: 98.5, is_key_discipline: true, is_double_first_class: true },
+        { school: '北京大学', rank: 2, tier: 'A+', score: 97.2, is_key_discipline: true, is_double_first_class: true },
+      ],
+      provenance: {
+        evidence_level: 'official_release',
+        publisher: '软科',
+        source_url: 'https://www.shanghairanking.cn/',
+        fetched_at: '2026-10-15T10:00:00+08:00',
+        verified_by: 'fetch_bcsr_rankings.py',
+        note: '',
+      },
+    });
+  }),
+
+  // D3-P3 · 专业就业数据（seed_estimated 证据级，必须展示警示）
+  http.get(`${API}/data-query/majors/:code/employment`, () => {
+    return HttpResponse.json({
+      major_name: '计算机科学与技术',
+      year: 2024,
+      source: '麦可思中国大学生就业报告',
+      metrics: { employment_rate: 93.5, avg_salary: 12000 },
+      top_industries: [],
+      top_employers: [],
+      career_paths: [],
+      provenance: {
+        evidence_level: 'seed_estimated',
+        publisher: '麦可思',
+        source_url: null,
+        fetched_at: null,
+        verified_by: null,
+        note: '整理/样例数据，用于 schema 与产品链路打通；待官方来源核验。',
+      },
+    });
+  }),
+
   http.get(`${API}/data-query/schools`, ({ request }) => {
     const url = new URL(request.url);
     const keyword = (url.searchParams.get('keyword') ?? '').toLowerCase();

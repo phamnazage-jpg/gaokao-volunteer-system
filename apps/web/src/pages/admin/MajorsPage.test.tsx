@@ -21,6 +21,24 @@ describe('AdminMajorsPage', () => {
     expect(within(dialog).getByText('major-cs')).toBeInTheDocument();
   });
 
+  it('renders provenance badges for rankings (official_release) and employment (seed_estimated)', async () => {
+    const { user } = renderWithProviders(<AdminMajorsPage />);
+    await user.click(await screen.findByRole('button', { name: '查看 计算机科学与技术 详情' }));
+
+    const rankings = await screen.findByTestId('major-detail-rankings');
+    const rankingsBadge = within(rankings).getByTestId('provenance-badge');
+    expect(rankingsBadge).toHaveAttribute('data-evidence-level', 'official_release');
+    expect(rankingsBadge).toHaveTextContent('官方发布');
+    expect(within(rankings).getByText(/清华大学/)).toBeInTheDocument();
+
+    const employment = await screen.findByTestId('major-detail-employment');
+    const employmentBadge = within(employment).getByTestId('provenance-badge');
+    expect(employmentBadge).toHaveAttribute('data-evidence-level', 'seed_estimated');
+    expect(employmentBadge).toHaveTextContent('估算数据');
+    // seed_estimated 免责 note 必须在详情面板可见（反虚假完成铁律）
+    expect(within(employment).getAllByText(/待官方来源核验/).length).toBeGreaterThan(0);
+  });
+
   it('filters majors by keyword', async () => {
     const { user } = renderWithProviders(<AdminMajorsPage />);
 

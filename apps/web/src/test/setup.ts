@@ -11,6 +11,9 @@ import { afterAll, afterEach, beforeAll, beforeEach } from 'vitest';
 import { resetAllStores } from '@/stores';
 import { server } from './mocks/server';
 
+// 注意：localStorage polyfill 在 ./polyfills.ts（vitest setupFiles 首位）中注入，
+// 必须先于任何 store 模块求值，故不放在本文件。
+
 // ====== MSW 启动 / 关闭 ======
 beforeAll(() => {
   server.listen({ onUnhandledRequest: 'warn' });
