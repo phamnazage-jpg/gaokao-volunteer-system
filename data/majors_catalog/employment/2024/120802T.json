@@ -60,5 +60,14 @@
       "avg_salary": 12000,
       "growth": "合规→经理→总监"
     }
-  ]
+  ],
+  "provenance": {
+    "evidence_level": "seed_estimated",
+    "publisher": null,
+    "source_url": null,
+    "fetched_at": null,
+    "verified_by": null,
+    "note": "整理/样例数据，用于 schema 与产品链路打通；待官方来源（学科评估/软科/就业报告）核验后升级为 official_release",
+    "declared_source": "麦可思中国大学生就业报告"
+  }
 }

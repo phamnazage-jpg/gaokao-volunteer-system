@@ -618,5 +618,13 @@
         }
       ]
     }
-  ]
+  ],
+  "provenance": {
+    "evidence_level": "official_derived",
+    "publisher": "省级教育考试院（官方投档数据）",
+    "fetched_at": "2026-09-29",
+    "verified_by": "agent:opencode",
+    "note": "由 data/enrollment/ 官方投档数据反推生成；原始投档线已逐省核验",
+    "declared_source": "data/enrollment/ (official投档数据)"
+  }
 }
