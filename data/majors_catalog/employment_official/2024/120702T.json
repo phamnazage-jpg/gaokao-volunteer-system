@@ -1,0 +1,79 @@
+{
+  "major_code": "120702T",
+  "major_name": "标准化工程",
+  "year": 2024,
+  "matched_via_code": "120702",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.582,
+      "sample_count": 140,
+      "school_with_data": 5
+    },
+    "occupation_directions": [],
+    "expected_directions": [
+      {
+        "name": "公务员",
+        "ratio": "10"
+      },
+      {
+        "name": "考研",
+        "ratio": "10"
+      },
+      {
+        "name": "质量管理/测试工程师",
+        "ratio": "6"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "4"
+      },
+      {
+        "name": "认证/体系工程师/审核员",
+        "ratio": "4"
+      },
+      {
+        "name": "软件工程师",
+        "ratio": "4"
+      },
+      {
+        "name": "会计/会计师",
+        "ratio": "4"
+      },
+      {
+        "name": "销售代表",
+        "ratio": "4"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "020200",
+        "name": "应用经济学"
+      },
+      {
+        "code": "035101",
+        "name": "法律（非法学）"
+      },
+      {
+        "code": "083200",
+        "name": "食品科学与工程"
+      },
+      {
+        "code": "086003",
+        "name": "食品工程"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 12
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=3sofmlv1x5tqnd8c",
+    "fetched_at": "2026-10-15T23:10:32+0800",
+    "verified_by": null,
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。",
+    "declared_source": "学职平台职业调查"
+  }
+}

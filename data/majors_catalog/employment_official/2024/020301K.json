@@ -1,0 +1,154 @@
+{
+  "major_code": "020301K",
+  "major_name": "金融学",
+  "year": 2024,
+  "matched_via_code": "020301",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 4.054,
+      "sample_count": 82202,
+      "school_with_data": 392
+    },
+    "occupation_directions": [
+      {
+        "name": "财务助理",
+        "ratio": "6.69"
+      },
+      {
+        "name": "会计/会计师",
+        "ratio": "3.78"
+      },
+      {
+        "name": "公务员",
+        "ratio": "3.49"
+      },
+      {
+        "name": "销售代表",
+        "ratio": "3.49"
+      },
+      {
+        "name": "银行会计/柜员",
+        "ratio": "3.49"
+      },
+      {
+        "name": "银行客户服务",
+        "ratio": "3.20"
+      },
+      {
+        "name": "公司业务",
+        "ratio": "2.33"
+      },
+      {
+        "name": "投资/理财服务",
+        "ratio": "2.33"
+      },
+      {
+        "name": "助理/秘书/文员",
+        "ratio": "2.03"
+      },
+      {
+        "name": "证券/期货/外汇经纪人",
+        "ratio": "2.03"
+      },
+      {
+        "name": "行政专员/助理",
+        "ratio": "2.03"
+      },
+      {
+        "name": "审计专员/助理",
+        "ratio": "1.74"
+      },
+      {
+        "name": "初中教师",
+        "ratio": "1.74"
+      },
+      {
+        "name": "综合业务专员/助理",
+        "ratio": "1.74"
+      },
+      {
+        "name": "银行客户代表",
+        "ratio": "1.74"
+      },
+      {
+        "name": "出纳员",
+        "ratio": "1.74"
+      },
+      {
+        "name": "项目专员/助理",
+        "ratio": "1.45"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "证券分析/金融研究",
+        "ratio": "6"
+      },
+      {
+        "name": "考研",
+        "ratio": "6"
+      },
+      {
+        "name": "证券/期货/外汇经纪人",
+        "ratio": "5"
+      },
+      {
+        "name": "投资银行业务",
+        "ratio": "5"
+      },
+      {
+        "name": "公务员",
+        "ratio": "4"
+      },
+      {
+        "name": "公司业务",
+        "ratio": "4"
+      },
+      {
+        "name": "银行会计/柜员",
+        "ratio": "4"
+      },
+      {
+        "name": "信贷管理/资信评估/分析",
+        "ratio": "4"
+      }
+    ],
+    "entrepreneurship_industries": [
+      "教育",
+      "金融业",
+      "批发和零售业",
+      "信息传输、软件和信息技术服务业",
+      "制造业"
+    ],
+    "postgraduate_majors": [
+      {
+        "code": "020200",
+        "name": "应用经济学"
+      },
+      {
+        "code": "020204",
+        "name": "金融学"
+      },
+      {
+        "code": "025100",
+        "name": "金融"
+      },
+      {
+        "code": "025200",
+        "name": "应用统计"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 407
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=prrl4h12puriaw46",
+    "fetched_at": "2026-10-15T23:09:38+0800",
+    "verified_by": null,
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。",
+    "declared_source": "学职平台职业调查"
+  }
+}

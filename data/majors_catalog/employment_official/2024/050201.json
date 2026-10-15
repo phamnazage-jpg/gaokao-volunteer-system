@@ -1,0 +1,154 @@
+{
+  "major_code": "050201",
+  "major_name": "英语",
+  "year": 2024,
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.633,
+      "sample_count": 145991,
+      "school_with_data": 952
+    },
+    "occupation_directions": [
+      {
+        "name": "初中教师",
+        "ratio": "13.61"
+      },
+      {
+        "name": "高中教师",
+        "ratio": "12.81"
+      },
+      {
+        "name": "小学教师",
+        "ratio": "11.49"
+      },
+      {
+        "name": "销售代表",
+        "ratio": "3.17"
+      },
+      {
+        "name": "行政专员/助理",
+        "ratio": "2.64"
+      },
+      {
+        "name": "外贸/贸易专员/助理",
+        "ratio": "2.38"
+      },
+      {
+        "name": "助理/秘书/文员",
+        "ratio": "1.85"
+      },
+      {
+        "name": "英语翻译",
+        "ratio": "1.72"
+      },
+      {
+        "name": "市场专员/助理",
+        "ratio": "1.45"
+      },
+      {
+        "name": "公务员",
+        "ratio": "1.45"
+      },
+      {
+        "name": "人力资源专员/助理",
+        "ratio": "1.32"
+      },
+      {
+        "name": "教学/教务管理人员",
+        "ratio": "1.32"
+      },
+      {
+        "name": "项目专员/助理",
+        "ratio": "1.06"
+      },
+      {
+        "name": "大学教师",
+        "ratio": "1.06"
+      },
+      {
+        "name": "采购专员/助理",
+        "ratio": "0.79"
+      },
+      {
+        "name": "文档/资料管理",
+        "ratio": "0.66"
+      },
+      {
+        "name": "职业技术教师",
+        "ratio": "0.66"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "英语翻译",
+        "ratio": "15"
+      },
+      {
+        "name": "考研",
+        "ratio": "11"
+      },
+      {
+        "name": "大学教师",
+        "ratio": "7"
+      },
+      {
+        "name": "公务员",
+        "ratio": "6"
+      },
+      {
+        "name": "初中教师",
+        "ratio": "5"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "4"
+      },
+      {
+        "name": "高中教师",
+        "ratio": "4"
+      },
+      {
+        "name": "出国",
+        "ratio": "3"
+      }
+    ],
+    "entrepreneurship_industries": [
+      "教育",
+      "文化、体育和娱乐业",
+      "批发和零售业",
+      "采矿业",
+      "住宿和餐饮业",
+      "信息传输、软件和信息技术服务业"
+    ],
+    "postgraduate_majors": [
+      {
+        "code": "030500",
+        "name": "马克思主义理论"
+      },
+      {
+        "code": "035101",
+        "name": "法律（非法学）"
+      },
+      {
+        "code": "045108",
+        "name": "学科教学（英语）"
+      },
+      {
+        "code": "050200",
+        "name": "外国语言文学"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 983
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=17jj7pgv6zlerl1h",
+    "fetched_at": "2026-10-15T23:01:23+0800",
+    "verified_by": null,
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。",
+    "declared_source": "学职平台职业调查"
+  }
+}

@@ -190,6 +190,32 @@ class MajorEmploymentMetrics(BaseModel):
     further_study_rate: float | None = None
 
 
+class OccupationDirection(BaseModel):
+    name: str
+    ratio: str | None = None  # 人数占比(%)，字符串保留原始精度
+
+
+class PostgraduateMajor(BaseModel):
+    code: str | None = None
+    name: str | None = None
+
+
+class OfficialEmploymentMetrics(BaseModel):
+    """学职平台（教育部/学信网）官方「毕业发展」维度。"""
+
+    employment_satisfaction: dict | None = (
+        None  # {weighted_avg, sample_count, school_with_data}
+    )
+    occupation_directions: list[OccupationDirection] = []
+    expected_directions: list[OccupationDirection] = []
+    entrepreneurship_industries: list[str] = []
+    postgraduate_majors: list[PostgraduateMajor] = []
+    direction_scope: str = ""  # 空=本专业；非空=回退的专业类名
+    school_count: int = 0
+    source: str = ""
+    provenance: DataProvenance | None = None
+
+
 class MajorEmploymentResponse(BaseModel):
     major_name: str
     year: int
@@ -199,6 +225,9 @@ class MajorEmploymentResponse(BaseModel):
     top_employers: list[str] = []
     career_paths: list[dict] = []
     provenance: DataProvenance | None = None
+    official: OfficialEmploymentMetrics | None = (
+        None  # 官方维度（学职平台）；与估算 metrics 严格分离
+    )
 
 
 class MajorsResponse(BaseModel):
@@ -1023,12 +1052,41 @@ def get_major_rankings(major_code: str, year: int = 2024) -> MajorRankingRespons
     "/data-query/majors/{major_code}/employment", response_model=MajorEmploymentResponse
 )
 def get_major_employment(major_code: str, year: int = 2024) -> MajorEmploymentResponse:
-    """专业就业数据——薪资/就业率/去向。"""
+    """专业就业数据——双证据：估算指标（metrics）+ 官方维度（official，学职平台）。
+
+    两者严格分离：metrics 为估算（seed_estimated + 强警示），official 为
+    教育部/学信网学职平台官方「毕业发展」数据（official_release）。
+    """
     fpath = _CATALOG_ROOT / "employment" / str(year) / f"{major_code}.json"
     if not fpath.exists():
         raise HTTPException(status_code=404, detail="employment data not found")
     data = json.loads(fpath.read_text(encoding="utf-8"))
     metrics = MajorEmploymentMetrics(**(data.get("metrics") or {}))
+
+    # 官方维度（可选存在）
+    official: OfficialEmploymentMetrics | None = None
+    ofpath = _CATALOG_ROOT / "employment_official" / str(year) / f"{major_code}.json"
+    if ofpath.exists():
+        od = json.loads(ofpath.read_text(encoding="utf-8"))
+        og = od.get("official") or {}
+        official = OfficialEmploymentMetrics(
+            employment_satisfaction=og.get("employment_satisfaction"),
+            occupation_directions=[
+                OccupationDirection(**d) for d in og.get("occupation_directions", [])
+            ],
+            expected_directions=[
+                OccupationDirection(**d) for d in og.get("expected_directions", [])
+            ],
+            entrepreneurship_industries=og.get("entrepreneurship_industries", []),
+            postgraduate_majors=[
+                PostgraduateMajor(**m) for m in og.get("postgraduate_majors", [])
+            ],
+            direction_scope=og.get("direction_scope", ""),
+            school_count=og.get("school_count", 0),
+            source=od.get("source", ""),
+            provenance=DataProvenance(**(od.get("provenance") or {})) or None,
+        )
+
     return MajorEmploymentResponse(
         major_name=data.get("major_name", ""),
         year=data.get("year", year),
@@ -1038,6 +1096,7 @@ def get_major_employment(major_code: str, year: int = 2024) -> MajorEmploymentRe
         top_employers=data.get("top_employers", []),
         career_paths=data.get("career_paths", []),
         provenance=DataProvenance(**(data.get("provenance") or {})) or None,
+        official=official,
     )
 
 

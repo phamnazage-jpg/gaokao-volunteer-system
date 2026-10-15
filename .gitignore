@@ -122,3 +122,6 @@ apps/web/test-results/
 # 运行时残留（schema 迁移锁、临时测试产物）
 **/.schema_migrate.lock
 **/.hermes_test_tmp.txt
+
+# 外部抓取缓存（可随时重抓，不入库）
+/data/cache/

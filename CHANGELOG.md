@@ -4,6 +4,41 @@
 
 ---
 
+## v2.1.13 (2026-10-15) — employment 官方维度引入（学职平台，双证据分离）
+
+### 🔬 官方免费源接入（用户决策 A：暂不采购麦可思）
+- 替代源调研结论：学职平台「专业洞察」（教育部学生服务与素质发展中心/学信网，`xz.chsi.com.cn`）为推荐 `official_release` 有限维度源；阳光高考 412 需登录、ncss 仅高校级 PDF 非专业级。详见 `docs/majors/EMPLOYMENT_ALTERNATIVE_SOURCES_2026-10-15.md`
+- 新增 importer `scripts/fetch_xz_speciality.py`：并发抓 catalog（1778 专业）→ `ksyx.action`（院校满意度）+ 详情页内嵌 `byfzVo` JSON（从业方向/期望方向/创业行业/考研方向）；K/T 后缀专业自动回退无后缀代码匹配；支持断点续抓与 `--catalog-cache`
+- 产出 `data/majors_catalog/employment_official/2024/`：**193/194** 专业官方维度，全部 `official_release`（081605T 仅 1 所院校且无评分、050263T 学职目录缺失）
+
+### 🧱 双证据严格分离（后端/门禁/前端三层）
+- 后端 `admin/routes/sprint3_api.py`：`MajorEmploymentResponse` 新增独立 `official` 字段（`OfficialEmploymentMetrics`），与估算 `metrics` 物理分离；估算 `provenance` 仍为 `seed_estimated` + 强警示，**未改动任何 evidence_level 凑绿**
+- 前端 `MajorsPage`：详情 Modal 新增独立「官方就业维度（学职平台）」区块，带独立 `official_release` 徽标；`useDataQuery` schema + MSW mock 同步；i18n zh/en
+- 门禁 `admin/tests/test_majors_provenance_contract.py` 新增 3 例：official 必须带 publisher/source_url/note；估算级不得因引入官方维度而改变；官方区不得出现 `salary` / `employment_rate` 伪字段（官方不公布，不得伪造）
+
+### 🐛 修复
+- 修正就业率显示缺陷：后端存储为比例（0.94），前端直接拼 `%` 渲染成「0.94%」。新增 `apps/web/src/lib/format.ts` `formatRatePercent()` 归一化（兼容已是百分数的存量数据）+ 3 例单测
+- dev-only 预览页 `/__preview/provenance` 新增真实后端双证据 live 区（视觉验收用）
+
+### 🧪 测试与门禁
+- 后端：pytest 786 passed（`tests/` + `admin/tests/`）；契约测试含官方维度白名单与分级分离断言
+- 前端：vitest **355 passed / 88 files**（新增 MajorsPage 双证据渲染用例 + format 单测）；`tsc --noEmit` 0 error；`vite build` exit=0（T-B-25 通过）
+- **真实浏览器视觉验收**：vite 3100 + `/__preview/provenance` 实测——估算徽标 amber `oklch(48.998)`「估算数据」、官方徽标 emerald `oklch(165.612)`「官方发布」，各 82×22px，双区独立不同色；就业率正确显示「94%」；官方区显示 080901 就业满意度 3.952/5、样本 136,349、覆盖 991 所院校、从业方向占比、创业行业、考研方向
+
+### ⚠️ 官方口径诚实边界（非缺陷）
+- 薪酬指数/升学指数/就业省份在学职平台为服务端预渲染 PNG，无结构化数值，**未采集**
+- 官方**不公布专业级直接就业率与薪资绝对值**，故官方区不含这两项；满意度为 1-5 分制评分，非就业率
+- 90 份专业因样本量少回退到专业类口径（`direction_scope` 非空，前端有明确提示）
+
+### 📄 文档
+- 新增 `docs/majors/EMPLOYMENT_ALTERNATIVE_SOURCES_2026-10-15.md`（替代源调研，A/B/C 路径）
+- 本条目同步证据分布真相
+
+### 当前证据分布（实测）
+- `scores` 2450 = official_derived；`rankings` 687 = official_release + 82 = seed_estimated（第五轮）；`employment` 194 = seed_estimated（强警示）；`employment_official` 193 = official_release（新增，学职平台）
+
+---
+
 ## v2.1.12 (2026-10-15) — majors 证据化落地（P1/P2/P3 全链路闭环）
 
 ### 🔬 证据化分层落地（D3 计划 P1/P2/P3）

@@ -1,0 +1,107 @@
+{
+  "major_code": "030301",
+  "major_name": "社会学",
+  "year": 2024,
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.158,
+      "sample_count": 4815,
+      "school_with_data": 96
+    },
+    "occupation_directions": [
+      {
+        "name": "公务员",
+        "ratio": "20"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "13"
+      },
+      {
+        "name": "考研",
+        "ratio": "7"
+      },
+      {
+        "name": "助理/秘书/文员",
+        "ratio": "4"
+      },
+      {
+        "name": "人力资源专员/助理",
+        "ratio": "3"
+      },
+      {
+        "name": "警察",
+        "ratio": "2"
+      },
+      {
+        "name": "大学教师",
+        "ratio": "2"
+      },
+      {
+        "name": "行政专员/助理",
+        "ratio": "2"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "12"
+      },
+      {
+        "name": "公务员",
+        "ratio": "9"
+      },
+      {
+        "name": "大学教师",
+        "ratio": "4"
+      },
+      {
+        "name": "人力资源专员/助理",
+        "ratio": "4"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "4"
+      },
+      {
+        "name": "出国",
+        "ratio": "3"
+      },
+      {
+        "name": "律师",
+        "ratio": "2"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "030300",
+        "name": "社会学"
+      },
+      {
+        "code": "030301",
+        "name": "社会学"
+      },
+      {
+        "code": "030302",
+        "name": "人口学"
+      },
+      {
+        "code": "030303",
+        "name": "人类学"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 99
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=34pc94mu7lkhw0zt",
+    "fetched_at": "2026-10-15T22:58:25+0800",
+    "verified_by": null,
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。",
+    "declared_source": "学职平台职业调查"
+  }
+}

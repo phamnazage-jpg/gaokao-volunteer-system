@@ -164,6 +164,27 @@ export const handlers = [
         verified_by: null,
         note: '整理/样例数据，用于 schema 与产品链路打通；待官方来源核验。',
       },
+      official: {
+        employment_satisfaction: { weighted_avg: 3.95, sample_count: 136349, school_with_data: 954 },
+        occupation_directions: [
+          { name: '软件工程师', ratio: '26.55' },
+          { name: 'WEB前端开发', ratio: '5.29' },
+        ],
+        expected_directions: [{ name: '软件工程师', ratio: '15' }],
+        entrepreneurship_industries: ['信息传输、软件和信息技术服务业', '教育'],
+        postgraduate_majors: [{ code: '081200', name: '计算机科学与技术' }],
+        direction_scope: '',
+        school_count: 991,
+        source: '学职平台（教育部学生服务与素质发展中心/学信网）',
+        provenance: {
+          evidence_level: 'official_release',
+          publisher: '教育部学生服务与素质发展中心（学信网·学职平台）',
+          source_url: 'https://xz.chsi.com.cn/speciality/index.action',
+          fetched_at: '2026-10-15T00:00:00+0800',
+          verified_by: null,
+          note: '教育部/学信网学职平台官方「毕业发展」数据。',
+        },
+      },
     });
   }),
 

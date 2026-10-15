@@ -1,0 +1,119 @@
+{
+  "major_code": "090301",
+  "major_name": "动物科学",
+  "year": 2024,
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.876,
+      "sample_count": 8924,
+      "school_with_data": 81
+    },
+    "occupation_directions": [
+      {
+        "name": "事业单位人员",
+        "ratio": "16"
+      },
+      {
+        "name": "公务员",
+        "ratio": "12"
+      },
+      {
+        "name": "动物营养/饲料研发",
+        "ratio": "7"
+      },
+      {
+        "name": "考研",
+        "ratio": "6"
+      },
+      {
+        "name": "动物育种/养殖",
+        "ratio": "6"
+      },
+      {
+        "name": "畜牧师",
+        "ratio": "5"
+      },
+      {
+        "name": "销售代表",
+        "ratio": "4"
+      },
+      {
+        "name": "兽医",
+        "ratio": "0"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "15"
+      },
+      {
+        "name": "动物营养/饲料研发",
+        "ratio": "7"
+      },
+      {
+        "name": "公务员",
+        "ratio": "6"
+      },
+      {
+        "name": "动物育种/养殖",
+        "ratio": "6"
+      },
+      {
+        "name": "畜牧师",
+        "ratio": "4"
+      },
+      {
+        "name": "科研人员",
+        "ratio": "3"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "3"
+      },
+      {
+        "name": "兽医",
+        "ratio": "1"
+      }
+    ],
+    "entrepreneurship_industries": [
+      "农、林、牧、渔业",
+      "文化、体育和娱乐业",
+      "批发和零售业",
+      "住宿和餐饮业",
+      "水利、环境和公共设施管理业",
+      "科学研究和技术服务业",
+      "教育"
+    ],
+    "postgraduate_majors": [
+      {
+        "code": "071000",
+        "name": "生物学"
+      },
+      {
+        "code": "086000",
+        "name": "生物与医药"
+      },
+      {
+        "code": "090500",
+        "name": "畜牧学"
+      },
+      {
+        "code": "090501",
+        "name": "动物遗传育种与繁殖"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 88
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=v9t700eqipnzfe57",
+    "fetched_at": "2026-10-15T23:12:27+0800",
+    "verified_by": null,
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。",
+    "declared_source": "学职平台职业调查"
+  }
+}

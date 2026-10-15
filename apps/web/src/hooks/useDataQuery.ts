@@ -86,6 +86,31 @@ export const MajorEmploymentResponseSchema = z.object({
   top_employers: z.array(z.string()).default([]),
   career_paths: z.array(z.record(z.unknown())).default([]),
   provenance: DataProvenanceSchema.nullish(),
+  official: z
+    .object({
+      employment_satisfaction: z
+        .object({
+          weighted_avg: z.number().nullish(),
+          sample_count: z.number().int().nullish(),
+          school_with_data: z.number().int().nullish(),
+        })
+        .nullish(),
+      occupation_directions: z
+        .array(z.object({ name: z.string(), ratio: z.string().nullish() }))
+        .default([]),
+      expected_directions: z
+        .array(z.object({ name: z.string(), ratio: z.string().nullish() }))
+        .default([]),
+      entrepreneurship_industries: z.array(z.string()).default([]),
+      postgraduate_majors: z
+        .array(z.object({ code: z.string().nullish(), name: z.string().nullish() }))
+        .default([]),
+      direction_scope: z.string().default(''),
+      school_count: z.number().int().default(0),
+      source: z.string().default(''),
+      provenance: DataProvenanceSchema.nullish(),
+    })
+    .nullish(),
 });
 
 export type DataProvenance = z.infer<typeof DataProvenanceSchema>;

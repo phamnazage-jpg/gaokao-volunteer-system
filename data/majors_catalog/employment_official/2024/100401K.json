@@ -1,0 +1,96 @@
+{
+  "major_code": "100401K",
+  "major_name": "预防医学",
+  "year": 2024,
+  "matched_via_code": "100401",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.395,
+      "sample_count": 11160,
+      "school_with_data": 112
+    },
+    "occupation_directions": [
+      {
+        "name": "事业单位人员",
+        "ratio": "46"
+      },
+      {
+        "name": "卫生防疫、妇幼保健员",
+        "ratio": "17"
+      },
+      {
+        "name": "公务员",
+        "ratio": "11"
+      },
+      {
+        "name": "医疗管理人员",
+        "ratio": "6"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "18"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "12"
+      },
+      {
+        "name": "卫生防疫、妇幼保健员",
+        "ratio": "11"
+      },
+      {
+        "name": "公务员",
+        "ratio": "10"
+      },
+      {
+        "name": "科研人员",
+        "ratio": "5"
+      },
+      {
+        "name": "医疗管理人员",
+        "ratio": "4"
+      },
+      {
+        "name": "出国",
+        "ratio": "4"
+      },
+      {
+        "name": "大学教师",
+        "ratio": "3"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "100103",
+        "name": "病原生物学"
+      },
+      {
+        "code": "100400",
+        "name": "公共卫生与预防医学"
+      },
+      {
+        "code": "100401",
+        "name": "流行病与卫生统计学"
+      },
+      {
+        "code": "100402",
+        "name": "劳动卫生与环境卫生学"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 129
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=b2fvnplbhk7inks6",
+    "fetched_at": "2026-10-15T23:10:22+0800",
+    "verified_by": null,
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。",
+    "declared_source": "学职平台职业调查"
+  }
+}

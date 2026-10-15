@@ -1,0 +1,147 @@
+{
+  "major_code": "080902",
+  "major_name": "软件工程",
+  "year": 2024,
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 4.054,
+      "sample_count": 67630,
+      "school_with_data": 597
+    },
+    "occupation_directions": [
+      {
+        "name": "软件工程师",
+        "ratio": "39.44"
+      },
+      {
+        "name": "WEB前端开发",
+        "ratio": "6.22"
+      },
+      {
+        "name": "软件测试",
+        "ratio": "4.42"
+      },
+      {
+        "name": "IT技术支持/维护工程师",
+        "ratio": "2.45"
+      },
+      {
+        "name": "数据分析师",
+        "ratio": "1.96"
+      },
+      {
+        "name": "公务员",
+        "ratio": "1.80"
+      },
+      {
+        "name": "IT项目经理/主管",
+        "ratio": "1.31"
+      },
+      {
+        "name": "网络与信息安全工程师",
+        "ratio": "1.15"
+      },
+      {
+        "name": "信息技术专员",
+        "ratio": "0.98"
+      },
+      {
+        "name": "游戏设计/开发",
+        "ratio": "0.98"
+      },
+      {
+        "name": "系统工程师",
+        "ratio": "0.98"
+      },
+      {
+        "name": "互联网产品专员/助理",
+        "ratio": "0.98"
+      },
+      {
+        "name": "初中教师",
+        "ratio": "0.98"
+      },
+      {
+        "name": "小学教师",
+        "ratio": "0.82"
+      },
+      {
+        "name": "职业技术教师",
+        "ratio": "0.82"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "软件工程师",
+        "ratio": "20"
+      },
+      {
+        "name": "手机软件开发工程师",
+        "ratio": "7"
+      },
+      {
+        "name": "游戏设计/开发",
+        "ratio": "6"
+      },
+      {
+        "name": "考研",
+        "ratio": "6"
+      },
+      {
+        "name": "IT项目经理/主管",
+        "ratio": "5"
+      },
+      {
+        "name": "WEB前端开发",
+        "ratio": "5"
+      },
+      {
+        "name": "公务员",
+        "ratio": "3"
+      },
+      {
+        "name": "软件测试",
+        "ratio": "3"
+      }
+    ],
+    "entrepreneurship_industries": [
+      "信息传输、软件和信息技术服务业",
+      "教育",
+      "文化、体育和娱乐业",
+      "批发和零售业",
+      "住宿和餐饮业",
+      "科学研究和技术服务业",
+      "租赁和商务服务业"
+    ],
+    "postgraduate_majors": [
+      {
+        "code": "081200",
+        "name": "计算机科学与技术"
+      },
+      {
+        "code": "083500",
+        "name": "软件工程"
+      },
+      {
+        "code": "085400",
+        "name": "电子信息"
+      },
+      {
+        "code": "085404",
+        "name": "计算机技术"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 670
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=ikr0e389k541pjkp",
+    "fetched_at": "2026-10-15T23:06:55+0800",
+    "verified_by": null,
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。",
+    "declared_source": "学职平台职业调查"
+  }
+}

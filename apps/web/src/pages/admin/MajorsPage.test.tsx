@@ -39,6 +39,22 @@ describe('AdminMajorsPage', () => {
     expect(within(employment).getAllByText(/待官方来源核验/).length).toBeGreaterThan(0);
   });
 
+  it('renders official employment dimensions with an official_release badge, separated from estimates', async () => {
+    const { user } = renderWithProviders(<AdminMajorsPage />);
+    await user.click(await screen.findByRole('button', { name: '查看 计算机科学与技术 详情' }));
+
+    const official = await screen.findByTestId('major-detail-employment-official');
+    const officialBadge = within(official).getByTestId('provenance-badge');
+    // 官方维度必须是 official_release，且与估算区独立，不得同色同权重
+    expect(officialBadge).toHaveAttribute('data-evidence-level', 'official_release');
+    expect(officialBadge).toHaveTextContent('官方发布');
+
+    // 官方就业满意度与样本量可见
+    expect(within(official).getByText(/3\.95/)).toBeInTheDocument();
+    expect(within(official).getAllByText(/软件工程师/).length).toBeGreaterThan(0);
+    expect(within(official).getByText(/信息传输、软件和信息技术服务业/)).toBeInTheDocument();
+  });
+
   it('filters majors by keyword', async () => {
     const { user } = renderWithProviders(<AdminMajorsPage />);
 

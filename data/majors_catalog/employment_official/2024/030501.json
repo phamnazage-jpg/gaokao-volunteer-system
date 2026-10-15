@@ -1,0 +1,45 @@
+{
+  "major_code": "030501",
+  "major_name": "科学社会主义",
+  "year": 2024,
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 4.7,
+      "sample_count": 6,
+      "school_with_data": 1
+    },
+    "occupation_directions": [],
+    "expected_directions": [],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "030200",
+        "name": "政治学"
+      },
+      {
+        "code": "030203",
+        "name": "科学社会主义与国际共产主义运动"
+      },
+      {
+        "code": "030204",
+        "name": "中共党史"
+      },
+      {
+        "code": "030500",
+        "name": "马克思主义理论"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 1
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=ksylfrkrxqb173l5",
+    "fetched_at": "2026-10-15T22:58:35+0800",
+    "verified_by": null,
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。",
+    "declared_source": "学职平台职业调查"
+  }
+}

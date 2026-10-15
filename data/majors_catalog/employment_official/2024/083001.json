@@ -1,0 +1,119 @@
+{
+  "major_code": "083001",
+  "major_name": "生物工程",
+  "year": 2024,
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.028,
+      "sample_count": 21529,
+      "school_with_data": 270
+    },
+    "occupation_directions": [
+      {
+        "name": "生物工程/生物制药",
+        "ratio": "13"
+      },
+      {
+        "name": "公务员",
+        "ratio": "9"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "9"
+      },
+      {
+        "name": "考研",
+        "ratio": "5"
+      },
+      {
+        "name": "销售代表",
+        "ratio": "3"
+      },
+      {
+        "name": "科研人员",
+        "ratio": "3"
+      },
+      {
+        "name": "软件工程师",
+        "ratio": "2"
+      },
+      {
+        "name": "药品研发",
+        "ratio": "2"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "15"
+      },
+      {
+        "name": "生物工程/生物制药",
+        "ratio": "11"
+      },
+      {
+        "name": "科研人员",
+        "ratio": "5"
+      },
+      {
+        "name": "公务员",
+        "ratio": "4"
+      },
+      {
+        "name": "药品研发",
+        "ratio": "3"
+      },
+      {
+        "name": "出国",
+        "ratio": "3"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "2"
+      },
+      {
+        "name": "大学教师",
+        "ratio": "2"
+      }
+    ],
+    "entrepreneurship_industries": [
+      "教育",
+      "文化、体育和娱乐业",
+      "科学研究和技术服务业",
+      "农、林、牧、渔业",
+      "信息传输、软件和信息技术服务业",
+      "住宿和餐饮业",
+      "批发和零售业"
+    ],
+    "postgraduate_majors": [
+      {
+        "code": "071000",
+        "name": "生物学"
+      },
+      {
+        "code": "071005",
+        "name": "微生物学"
+      },
+      {
+        "code": "071009",
+        "name": "细胞生物学"
+      },
+      {
+        "code": "071010",
+        "name": "生物化学与分子生物学"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 289
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=74tcej33ev68k57t",
+    "fetched_at": "2026-10-15T23:12:11+0800",
+    "verified_by": null,
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。",
+    "declared_source": "学职平台职业调查"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "major_code": "130402",
+  "major_name": "绘画",
+  "year": 2024,
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.284,
+      "sample_count": 8788,
+      "school_with_data": 164
+    },
+    "occupation_directions": [
+      {
+        "name": "小学教师",
+        "ratio": "11.9"
+      },
+      {
+        "name": "初中教师",
+        "ratio": "9.7"
+      },
+      {
+        "name": "高中教师",
+        "ratio": "5.7"
+      },
+      {
+        "name": "绘画",
+        "ratio": "3.8"
+      },
+      {
+        "name": "教学/教务管理人员",
+        "ratio": "1.9"
+      },
+      {
+        "name": "摄影师/摄像师",
+        "ratio": "1.9"
+      },
+      {
+        "name": "行政专员/助理",
+        "ratio": "1.9"
+      },
+      {
+        "name": "大学教师",
+        "ratio": "1.6"
+      },
+      {
+        "name": "销售代表",
+        "ratio": "1.6"
+      },
+      {
+        "name": "多媒体/动画设计",
+        "ratio": "1.6"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "绘画",
+        "ratio": "25"
+      },
+      {
+        "name": "考研",
+        "ratio": "13"
+      },
+      {
+        "name": "大学教师",
+        "ratio": "8"
+      },
+      {
+        "name": "原画师",
+        "ratio": "5"
+      },
+      {
+        "name": "高中教师",
+        "ratio": "3"
+      },
+      {
+        "name": "公务员",
+        "ratio": "2"
+      },
+      {
+        "name": "艺术指导/舞美设计",
+        "ratio": "2"
+      },
+      {
+        "name": "出国",
+        "ratio": "2"
+      }
+    ],
+    "entrepreneurship_industries": [
+      "教育",
+      "文化、体育和娱乐业",
+      "信息传输、软件和信息技术服务业"
+    ],
+    "postgraduate_majors": [
+      {
+        "code": "035101",
+        "name": "法律（非法学）"
+      },
+      {
+        "code": "045113",
+        "name": "学科教学（美术）"
+      },
+      {
+        "code": "086200",
+        "name": "风景园林"
+      },
+      {
+        "code": "125100",
+        "name": "工商管理"
+      }
+    ],
+    "direction_scope": "美术学类",
+    "school_count": 189
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=0vevfj0mokvsdxdl",
+    "fetched_at": "2026-10-15T23:16:19+0800",
+    "verified_by": null,
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。",
+    "declared_source": "学职平台职业调查"
+  }
+}

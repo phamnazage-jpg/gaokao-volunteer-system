@@ -3,6 +3,7 @@ import { useIntl } from 'react-intl';
 import { DataTable, type DataTableColumn } from '@/components/shared/DataTable';
 import { Modal } from '@/components/shared/Modal';
 import { ProvenanceBadge } from '@/components/shared/ProvenanceBadge';
+import { formatRatePercent } from '@/lib/format';
 import {
   useMajorsQuery,
   useMajorRankingsQuery,
@@ -11,6 +12,31 @@ import {
 } from '@/hooks/useDataQuery';
 
 type MajorRow = MajorsResponse['majors'][number];
+
+type DirectionItem = { name: string; ratio?: string | null };
+
+function OfficialDirectionList({ labelId, items }: { labelId: string; items: DirectionItem[] }) {
+  const intl = useIntl();
+  if (!items || items.length === 0) return null;
+  return (
+    <div className="mt-3">
+      <p className="text-xs font-medium text-slate-700 dark:text-slate-200">
+        {intl.formatMessage({ id: labelId })}
+      </p>
+      <ul className="mt-1 space-y-0.5">
+        {items.slice(0, 8).map((it) => (
+          <li
+            key={`${labelId}-${it.name}`}
+            className="flex justify-between gap-2 text-xs text-slate-600 dark:text-slate-300"
+          >
+            <span>{it.name}</span>
+            {it.ratio != null && <span className="text-slate-400">{it.ratio}%</span>}
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
 
 function MajorDetailPanel({ major }: { major: MajorRow }) {
   const intl = useIntl();
@@ -65,7 +91,7 @@ function MajorDetailPanel({ major }: { major: MajorRow }) {
             {intl.formatMessage(
               { id: 'admin.majors.detail.employmentSummary' },
               {
-                rate: employmentQuery.data.metrics.employment_rate ?? '-',
+                rate: formatRatePercent(employmentQuery.data.metrics.employment_rate),
                 salary: employmentQuery.data.metrics.avg_salary ?? '-',
               },
             )}
@@ -75,6 +101,84 @@ function MajorDetailPanel({ major }: { major: MajorRow }) {
           <p className="mt-1 text-xs leading-5 text-amber-600 dark:text-amber-300">{employmentQuery.data.provenance.note}</p>
         )}
       </section>
+
+      {employmentQuery.data?.official && (
+        <section
+          data-testid="major-detail-employment-official"
+          className="rounded-2xl border border-slate-100 p-4 dark:border-slate-800"
+        >
+          <div className="mb-2 flex items-center justify-between gap-2">
+            <h4 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+              {intl.formatMessage({ id: 'admin.majors.detail.officialTitle' })}
+            </h4>
+            <ProvenanceBadge provenance={employmentQuery.data.official.provenance} />
+          </div>
+
+          {employmentQuery.data.official.direction_scope && (
+            <p className="mb-2 text-xs leading-5 text-slate-500 dark:text-slate-400">
+              {intl.formatMessage(
+                { id: 'admin.majors.detail.officialFallbackNote' },
+                { scope: employmentQuery.data.official.direction_scope },
+              )}
+            </p>
+          )}
+
+          {employmentQuery.data.official.employment_satisfaction?.weighted_avg != null && (
+            <p className="text-xs text-slate-600 dark:text-slate-300">
+              <span className="font-medium text-slate-700 dark:text-slate-200">
+                {intl.formatMessage({ id: 'admin.majors.detail.officialEmpSatisfaction' })}：
+              </span>
+              {intl.formatMessage(
+                { id: 'admin.majors.detail.officialEmpSatisfactionValue' },
+                {
+                  score: employmentQuery.data.official.employment_satisfaction.weighted_avg,
+                  count: employmentQuery.data.official.employment_satisfaction.sample_count ?? '-',
+                },
+              )}
+              <span className="ml-2 text-slate-400">
+                {intl.formatMessage(
+                  { id: 'admin.majors.detail.officialSchoolCount' },
+                  { n: employmentQuery.data.official.school_count },
+                )}
+              </span>
+            </p>
+          )}
+
+          <OfficialDirectionList
+            labelId="admin.majors.detail.officialOccupation"
+            items={employmentQuery.data.official.occupation_directions}
+          />
+          <OfficialDirectionList
+            labelId="admin.majors.detail.officialExpected"
+            items={employmentQuery.data.official.expected_directions}
+          />
+
+          {employmentQuery.data.official.entrepreneurship_industries.length > 0 && (
+            <div className="mt-3">
+              <p className="text-xs font-medium text-slate-700 dark:text-slate-200">
+                {intl.formatMessage({ id: 'admin.majors.detail.officialEntrepreneurship' })}
+              </p>
+              <p className="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300">
+                {employmentQuery.data.official.entrepreneurship_industries.join(' · ')}
+              </p>
+            </div>
+          )}
+
+          {employmentQuery.data.official.postgraduate_majors.length > 0 && (
+            <div className="mt-3">
+              <p className="text-xs font-medium text-slate-700 dark:text-slate-200">
+                {intl.formatMessage({ id: 'admin.majors.detail.officialPostgraduate' })}
+              </p>
+              <p className="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300">
+                {employmentQuery.data.official.postgraduate_majors
+                  .map((m) => m.name)
+                  .filter(Boolean)
+                  .join(' · ')}
+              </p>
+            </div>
+          )}
+        </section>
+      )}
 
       <p className="rounded-2xl bg-slate-50 p-4 text-sm leading-6 text-slate-600 dark:bg-slate-800 dark:text-slate-300">
         {intl.formatMessage({ id: 'admin.majors.detailNote' })}

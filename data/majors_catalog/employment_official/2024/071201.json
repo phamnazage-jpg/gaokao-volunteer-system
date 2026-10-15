@@ -1,0 +1,118 @@
+{
+  "major_code": "071201",
+  "major_name": "统计学",
+  "year": 2024,
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.764,
+      "sample_count": 12954,
+      "school_with_data": 225
+    },
+    "occupation_directions": [
+      {
+        "name": "公务员",
+        "ratio": "19"
+      },
+      {
+        "name": "银行会计/柜员",
+        "ratio": "9"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "8"
+      },
+      {
+        "name": "会计/会计师",
+        "ratio": "5"
+      },
+      {
+        "name": "考研",
+        "ratio": "3"
+      },
+      {
+        "name": "公司业务",
+        "ratio": "3"
+      },
+      {
+        "name": "数据分析师",
+        "ratio": "2"
+      },
+      {
+        "name": "个人业务",
+        "ratio": "2"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "10"
+      },
+      {
+        "name": "公务员",
+        "ratio": "5"
+      },
+      {
+        "name": "统计员",
+        "ratio": "5"
+      },
+      {
+        "name": "证券分析/金融研究",
+        "ratio": "5"
+      },
+      {
+        "name": "会计/会计师",
+        "ratio": "4"
+      },
+      {
+        "name": "数据分析师",
+        "ratio": "4"
+      },
+      {
+        "name": "风险控制",
+        "ratio": "3"
+      },
+      {
+        "name": "信贷管理/资信评估/分析",
+        "ratio": "3"
+      }
+    ],
+    "entrepreneurship_industries": [
+      "批发和零售业",
+      "科学研究和技术服务业",
+      "文化、体育和娱乐业",
+      "租赁和商务服务业",
+      "教育",
+      "农、林、牧、渔业"
+    ],
+    "postgraduate_majors": [
+      {
+        "code": "025100",
+        "name": "金融"
+      },
+      {
+        "code": "025200",
+        "name": "应用统计"
+      },
+      {
+        "code": "027000",
+        "name": "统计学"
+      },
+      {
+        "code": "045104",
+        "name": "学科教学（数学）"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 259
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=pzpjqosgnxb1g5uv",
+    "fetched_at": "2026-10-15T23:04:54+0800",
+    "verified_by": null,
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。",
+    "declared_source": "学职平台职业调查"
+  }
+}

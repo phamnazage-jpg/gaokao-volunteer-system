@@ -116,7 +116,7 @@ def test_missing_data_returns_404_not_empty_provenance(client):
 def test_evidence_levels_whitelisted_across_catalog():
     """静态断言：目录内所有 evidence_level 必须落在三级白名单。"""
     bad: list[str] = []
-    for kind in ("rankings", "employment", "scores"):
+    for kind in ("rankings", "employment", "scores", "employment_official"):
         for f in sorted((CATALOG_ROOT / kind).rglob("*.json")):
             try:
                 d = json.loads(f.read_text(encoding="utf-8"))
@@ -127,3 +127,52 @@ def test_evidence_levels_whitelisted_across_catalog():
             if level not in LEVELS:
                 bad.append(f"{f.relative_to(CATALOG_ROOT)}: {level!r}")
     assert bad == [], f"非法 evidence_level: {bad[:10]}"
+
+
+# ---- 官方维度（学职平台）双证据契约：official 与估算 metrics 严格分离 ----
+
+OFFICIAL_SAMPLE = "080901"  # 官方维度样本（学职平台有数据）
+
+
+def _fetch_employment(client, code: str) -> dict:
+    resp = client.get(f"/api/data-query/majors/{code}/employment")
+    assert resp.status_code == 200, resp.text
+    return resp.json()
+
+
+def test_official_dimension_has_valid_provenance(client):
+    """official 维度存在时必须透出 official_release + publisher + source_url。"""
+    body = _fetch_employment(client, OFFICIAL_SAMPLE)
+    official = body.get("official")
+    assert official is not None, "该专业无官方维度数据"
+    prov = official.get("provenance")
+    assert isinstance(prov, dict), "official 必须带 provenance"
+    assert prov["evidence_level"] == "official_release"
+    assert prov.get("publisher"), "official_release 必须带 publisher"
+    assert prov.get("source_url"), "official_release 必须带 source_url"
+    assert (prov.get("note") or "").strip(), "official_release 必须带口径 note"
+
+
+def test_official_separated_from_estimated_metrics(client):
+    """双证据严格分离：估算 metrics 与官方维度各自独立、级不同。
+
+    反虚假完成铁律：不得把官方维度混进估算 metrics，也不得为凑绿改
+    evidence_level。测试样本的估算仍为 seed_estimated，官方为 official_release。
+    """
+    body = _fetch_employment(client, OFFICIAL_SAMPLE)
+    official = body.get("official")
+    assert official is not None, "该专业无官方维度数据"
+    assert body["provenance"]["evidence_level"] == "seed_estimated", (
+        "官方维度引入后不得改动估算证据级（仍应为 seed_estimated）"
+    )
+    assert official["provenance"]["evidence_level"] == "official_release"
+
+
+def test_official_dimension_excludes_unavailable_metrics(client):
+    """官方维度不得伪造薪酬/直接就业率——这两项官方不公布，须保持缺席。"""
+    body = _fetch_employment(client, OFFICIAL_SAMPLE)
+    official = body.get("official")
+    assert official is not None, "该专业无官方维度数据"
+    # 官方维度字段白名单：不得出现 salary / employment_rate 伪字段
+    assert "salary" not in official and "employment_rate" not in official
+    # 就业满意度为 1-5 分制评分，不得被解读为就业率（语义字段名为 satisfaction）

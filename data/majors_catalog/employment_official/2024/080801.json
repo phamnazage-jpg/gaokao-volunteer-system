@@ -1,0 +1,123 @@
+{
+  "major_code": "080801",
+  "major_name": "自动化",
+  "year": 2024,
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 4.078,
+      "sample_count": 55547,
+      "school_with_data": 475
+    },
+    "occupation_directions": [
+      {
+        "name": "软件工程师",
+        "ratio": "11.33"
+      },
+      {
+        "name": "电气工程师",
+        "ratio": "6.67"
+      },
+      {
+        "name": "硬件工程师",
+        "ratio": "6.33"
+      },
+      {
+        "name": "自动化工程师",
+        "ratio": "5.00"
+      },
+      {
+        "name": "助理/秘书/文员",
+        "ratio": "2.67"
+      },
+      {
+        "name": "建筑工程师",
+        "ratio": "2.33"
+      },
+      {
+        "name": "公务员",
+        "ratio": "2.00"
+      },
+      {
+        "name": "售前/售后技术支持工程师",
+        "ratio": "1.67"
+      },
+      {
+        "name": "电力工程师/技术员",
+        "ratio": "1.67"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "12"
+      },
+      {
+        "name": "硬件工程师",
+        "ratio": "8"
+      },
+      {
+        "name": "软件工程师",
+        "ratio": "6"
+      },
+      {
+        "name": "自动化工程师",
+        "ratio": "5"
+      },
+      {
+        "name": "公务员",
+        "ratio": "3"
+      },
+      {
+        "name": "电子技术研发工程师",
+        "ratio": "2"
+      },
+      {
+        "name": "科研人员",
+        "ratio": "2"
+      },
+      {
+        "name": "电气工程师",
+        "ratio": "2"
+      }
+    ],
+    "entrepreneurship_industries": [
+      "教育",
+      "批发和零售业",
+      "信息传输、软件和信息技术服务业",
+      "制造业",
+      "金融业",
+      "文化、体育和娱乐业",
+      "农、林、牧、渔业"
+    ],
+    "postgraduate_majors": [
+      {
+        "code": "081100",
+        "name": "控制科学与工程"
+      },
+      {
+        "code": "085400",
+        "name": "电子信息"
+      },
+      {
+        "code": "085406",
+        "name": "控制工程"
+      },
+      {
+        "code": "085407",
+        "name": "仪器仪表工程"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 497
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=1fmwa6rijyc73jle",
+    "fetched_at": "2026-10-15T23:06:35+0800",
+    "verified_by": null,
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。",
+    "declared_source": "学职平台职业调查"
+  }
+}

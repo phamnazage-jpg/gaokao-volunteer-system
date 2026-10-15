@@ -1,0 +1,99 @@
+{
+  "major_code": "120503",
+  "major_name": "信息资源管理",
+  "year": 2024,
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 2.906,
+      "sample_count": 156,
+      "school_with_data": 13
+    },
+    "occupation_directions": [
+      {
+        "name": "图书管理员",
+        "ratio": "13"
+      },
+      {
+        "name": "工程造价/预结算",
+        "ratio": "4"
+      },
+      {
+        "name": "互联网产品专员/助理",
+        "ratio": "4"
+      },
+      {
+        "name": "会计/会计师",
+        "ratio": "4"
+      },
+      {
+        "name": "市场营销专员/助理",
+        "ratio": "4"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "9"
+      },
+      {
+        "name": "公务员",
+        "ratio": "8"
+      },
+      {
+        "name": "互联网产品专员/助理",
+        "ratio": "5"
+      },
+      {
+        "name": "咨询顾问/咨询员",
+        "ratio": "4"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "4"
+      },
+      {
+        "name": "大学教师",
+        "ratio": "4"
+      },
+      {
+        "name": "作家/编剧/撰稿人",
+        "ratio": "3"
+      },
+      {
+        "name": "数据分析师",
+        "ratio": "3"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "035101",
+        "name": "法律（非法学）"
+      },
+      {
+        "code": "100400",
+        "name": "公共卫生与预防医学"
+      },
+      {
+        "code": "105300",
+        "name": "公共卫生"
+      },
+      {
+        "code": "120100",
+        "name": "管理科学与工程"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 19
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=9sbpw7ycg8tfwzs6",
+    "fetched_at": "2026-10-15T23:14:46+0800",
+    "verified_by": null,
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。",
+    "declared_source": "学职平台职业调查"
+  }
+}

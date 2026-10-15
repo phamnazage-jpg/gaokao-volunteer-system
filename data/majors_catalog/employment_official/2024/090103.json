@@ -1,0 +1,119 @@
+{
+  "major_code": "090103",
+  "major_name": "植物保护",
+  "year": 2024,
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.599,
+      "sample_count": 5629,
+      "school_with_data": 56
+    },
+    "occupation_directions": [
+      {
+        "name": "公务员",
+        "ratio": "17"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "14"
+      },
+      {
+        "name": "农艺师",
+        "ratio": "10"
+      },
+      {
+        "name": "考研",
+        "ratio": "5"
+      },
+      {
+        "name": "销售代表",
+        "ratio": "4"
+      },
+      {
+        "name": "初中教师",
+        "ratio": "3"
+      },
+      {
+        "name": "林业技术人员",
+        "ratio": "3"
+      },
+      {
+        "name": "农业销售代表/农产品销售代表",
+        "ratio": "2"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "14"
+      },
+      {
+        "name": "公务员",
+        "ratio": "9"
+      },
+      {
+        "name": "科研人员",
+        "ratio": "6"
+      },
+      {
+        "name": "农艺师",
+        "ratio": "5"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "4"
+      },
+      {
+        "name": "林业技术人员",
+        "ratio": "3"
+      },
+      {
+        "name": "出国",
+        "ratio": "3"
+      },
+      {
+        "name": "大学教师",
+        "ratio": "2"
+      }
+    ],
+    "entrepreneurship_industries": [
+      "农、林、牧、渔业",
+      "租赁和商务服务业",
+      "教育",
+      "金融业",
+      "批发和零售业",
+      "信息传输、软件和信息技术服务业",
+      "电力、热力、燃气及水生产和供应"
+    ],
+    "postgraduate_majors": [
+      {
+        "code": "071000",
+        "name": "生物学"
+      },
+      {
+        "code": "086000",
+        "name": "生物与医药"
+      },
+      {
+        "code": "090100",
+        "name": "作物学"
+      },
+      {
+        "code": "090400",
+        "name": "植物保护"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 63
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=8b7biq3waug02swv",
+    "fetched_at": "2026-10-15T23:12:20+0800",
+    "verified_by": null,
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。",
+    "declared_source": "学职平台职业调查"
+  }
+}

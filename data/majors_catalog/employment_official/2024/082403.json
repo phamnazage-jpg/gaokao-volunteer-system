@@ -1,0 +1,111 @@
+{
+  "major_code": "082403",
+  "major_name": "林产化工",
+  "year": 2024,
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 2.964,
+      "sample_count": 547,
+      "school_with_data": 10
+    },
+    "occupation_directions": [
+      {
+        "name": "公务员",
+        "ratio": "24"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "6"
+      },
+      {
+        "name": "化工工程师",
+        "ratio": "6"
+      },
+      {
+        "name": "警察",
+        "ratio": "6"
+      },
+      {
+        "name": "化学实验室技术员/研究员",
+        "ratio": "3"
+      },
+      {
+        "name": "机械设备工程师",
+        "ratio": "3"
+      },
+      {
+        "name": "通信技术工程师",
+        "ratio": "3"
+      },
+      {
+        "name": "产品管理",
+        "ratio": "3"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "15"
+      },
+      {
+        "name": "公务员",
+        "ratio": "5"
+      },
+      {
+        "name": "出国",
+        "ratio": "5"
+      },
+      {
+        "name": "科研人员",
+        "ratio": "4"
+      },
+      {
+        "name": "化工工程师",
+        "ratio": "3"
+      },
+      {
+        "name": "大学教师",
+        "ratio": "2"
+      },
+      {
+        "name": "会计/会计师",
+        "ratio": "2"
+      },
+      {
+        "name": "化学实验室技术员/研究员",
+        "ratio": "2"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "070300",
+        "name": "化学"
+      },
+      {
+        "code": "080500",
+        "name": "材料科学与工程"
+      },
+      {
+        "code": "081700",
+        "name": "化学工程与技术"
+      },
+      {
+        "code": "082200",
+        "name": "轻工技术与工程"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 10
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=555yewbq3api1aeu",
+    "fetched_at": "2026-10-15T23:10:57+0800",
+    "verified_by": null,
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。",
+    "declared_source": "学职平台职业调查"
+  }
+}
