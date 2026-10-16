@@ -1,19 +1,40 @@
 {
   "major_code": "082006T",
-  "major_name": "飞行器质量与可靠性",
+  "major_name": "航空航天工程",
   "year": 2024,
-  "matched_via_code": "082006",
+  "matched_via_code": "name:082001",
   "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
   "official": {
     "employment_satisfaction": {
-      "weighted_avg": 3.792,
-      "sample_count": 168,
-      "school_with_data": 5
+      "weighted_avg": 3.799,
+      "sample_count": 232,
+      "school_with_data": 16
     },
     "occupation_directions": [],
-    "expected_directions": [],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "24"
+      },
+      {
+        "name": "飞机设计与制造",
+        "ratio": "10"
+      },
+      {
+        "name": "软件工程师",
+        "ratio": "7"
+      },
+      {
+        "name": "电力工程师/技术员",
+        "ratio": "3"
+      }
+    ],
     "entrepreneurship_industries": [],
     "postgraduate_majors": [
+      {
+        "code": "080100",
+        "name": "力学"
+      },
       {
         "code": "081100",
         "name": "控制科学与工程"
@@ -23,22 +44,18 @@
         "name": "航空宇航科学与技术"
       },
       {
-        "code": "083700",
-        "name": "安全科学与工程"
-      },
-      {
-        "code": "085400",
-        "name": "电子信息"
+        "code": "082501",
+        "name": "飞行器设计"
       }
     ],
     "direction_scope": "",
-    "school_count": 9
+    "school_count": 21
   },
   "provenance": {
     "evidence_level": "official_release",
     "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
-    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=se9aynr75hd8nrrn",
-    "fetched_at": "2026-10-15T23:10:11+0800",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=k1nh9cs1d8g6uucb",
+    "fetched_at": "2026-10-16T10:57:48+0800",
     "verified_by": null,
     "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。",
     "declared_source": "学职平台职业调查"

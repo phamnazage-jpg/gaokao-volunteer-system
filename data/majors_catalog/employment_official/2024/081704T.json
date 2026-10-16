@@ -1,44 +1,114 @@
 {
   "major_code": "081704T",
-  "major_name": "香料香精技术与工程",
+  "major_name": "轮机工程",
   "year": 2024,
-  "matched_via_code": "081704",
+  "matched_via_code": "name:081804",
   "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
   "official": {
     "employment_satisfaction": {
-      "weighted_avg": 4.2,
-      "sample_count": 5,
-      "school_with_data": 3
+      "weighted_avg": 4.244,
+      "sample_count": 4078,
+      "school_with_data": 22
     },
-    "occupation_directions": [],
-    "expected_directions": [],
+    "occupation_directions": [
+      {
+        "name": "建筑工程师",
+        "ratio": "5.7"
+      },
+      {
+        "name": "施工员",
+        "ratio": "5.2"
+      },
+      {
+        "name": "飞机驾驶/操作",
+        "ratio": "4.2"
+      },
+      {
+        "name": "船舶驾驶/操作",
+        "ratio": "3.1"
+      },
+      {
+        "name": "道路/桥梁/隧道工程技术",
+        "ratio": "3.1"
+      },
+      {
+        "name": "项目专员/助理",
+        "ratio": "3.1"
+      },
+      {
+        "name": "公务员",
+        "ratio": "2.6"
+      },
+      {
+        "name": "公交/地铁乘务",
+        "ratio": "2.6"
+      },
+      {
+        "name": "市政工程师",
+        "ratio": "2.6"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "15"
+      },
+      {
+        "name": "公务员",
+        "ratio": "7"
+      },
+      {
+        "name": "船舶设计与制造",
+        "ratio": "4"
+      },
+      {
+        "name": "科研人员",
+        "ratio": "3"
+      },
+      {
+        "name": "船舶驾驶/操作",
+        "ratio": "3"
+      },
+      {
+        "name": "出国",
+        "ratio": "3"
+      },
+      {
+        "name": "空调/热能工程师",
+        "ratio": "3"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "3"
+      }
+    ],
     "entrepreneurship_industries": [],
     "postgraduate_majors": [
       {
-        "code": "070300",
-        "name": "化学"
+        "code": "080700",
+        "name": "动力工程及工程热物理"
       },
       {
-        "code": "081700",
-        "name": "化学工程与技术"
+        "code": "082400",
+        "name": "船舶与海洋工程"
       },
       {
-        "code": "082200",
-        "name": "轻工技术与工程"
+        "code": "082402",
+        "name": "轮机工程"
       },
       {
-        "code": "083200",
-        "name": "食品科学与工程"
+        "code": "085500",
+        "name": "机械"
       }
     ],
-    "direction_scope": "",
-    "school_count": 7
+    "direction_scope": "交通运输类",
+    "school_count": 23
   },
   "provenance": {
     "evidence_level": "official_release",
     "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
-    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=hdbqa81imdbmi6es",
-    "fetched_at": "2026-10-15T23:10:12+0800",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=4r8x7le9xf2kkde1",
+    "fetched_at": "2026-10-16T10:57:45+0800",
     "verified_by": null,
     "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。",
     "declared_source": "学职平台职业调查"

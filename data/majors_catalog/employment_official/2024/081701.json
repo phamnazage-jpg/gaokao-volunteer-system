@@ -1,71 +1,72 @@
 {
   "major_code": "081701",
-  "major_name": "轻化工程",
+  "major_name": "交通运输",
   "year": 2024,
+  "matched_via_code": "name:081801",
   "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
   "official": {
     "employment_satisfaction": {
-      "weighted_avg": 3.473,
-      "sample_count": 3614,
-      "school_with_data": 47
+      "weighted_avg": 3.86,
+      "sample_count": 13200,
+      "school_with_data": 132
     },
     "occupation_directions": [
       {
+        "name": "建筑工程师",
+        "ratio": "5.7"
+      },
+      {
+        "name": "施工员",
+        "ratio": "5.2"
+      },
+      {
+        "name": "飞机驾驶/操作",
+        "ratio": "4.2"
+      },
+      {
+        "name": "船舶驾驶/操作",
+        "ratio": "3.1"
+      },
+      {
+        "name": "道路/桥梁/隧道工程技术",
+        "ratio": "3.1"
+      },
+      {
+        "name": "项目专员/助理",
+        "ratio": "3.1"
+      },
+      {
         "name": "公务员",
-        "ratio": "9"
+        "ratio": "2.6"
       },
       {
-        "name": "事业单位人员",
-        "ratio": "7"
+        "name": "公交/地铁乘务",
+        "ratio": "2.6"
       },
       {
-        "name": "考研",
-        "ratio": "5"
-      },
-      {
-        "name": "化学实验室技术员/研究员",
-        "ratio": "4"
-      },
-      {
-        "name": "化工工程师",
-        "ratio": "3"
-      },
-      {
-        "name": "服装/纺织品/皮革质量管理",
-        "ratio": "3"
-      },
-      {
-        "name": "大客户销售代表",
-        "ratio": "2"
-      },
-      {
-        "name": "销售代表",
-        "ratio": "2"
+        "name": "市政工程师",
+        "ratio": "2.6"
       }
     ],
     "expected_directions": [
       {
         "name": "考研",
-        "ratio": "13"
+        "ratio": "12"
       },
       {
         "name": "公务员",
         "ratio": "5"
       },
       {
-        "name": "出国",
+        "name": "事业单位人员",
         "ratio": "3"
       },
       {
-        "name": "化工工程师",
+        "name": "运输经理/主管",
         "ratio": "3"
       },
       {
-        "name": "化学实验室技术员/研究员",
-        "ratio": "2"
-      },
-      {
-        "name": "科研人员",
+        "name": "汽车动力系统工程师",
         "ratio": "2"
       },
       {
@@ -73,37 +74,41 @@
         "ratio": "2"
       },
       {
-        "name": "化学分析",
+        "name": "车站货运作业组织员",
+        "ratio": "2"
+      },
+      {
+        "name": "出国",
         "ratio": "2"
       }
     ],
     "entrepreneurship_industries": [],
     "postgraduate_majors": [
       {
-        "code": "081700",
-        "name": "化学工程与技术"
+        "code": "082300",
+        "name": "交通运输工程"
       },
       {
-        "code": "082100",
-        "name": "纺织科学与工程"
+        "code": "082303",
+        "name": "交通运输规划与管理"
       },
       {
-        "code": "082103",
-        "name": "纺织化学与染整工程"
+        "code": "085500",
+        "name": "机械"
       },
       {
-        "code": "082200",
-        "name": "轻工技术与工程"
+        "code": "085502",
+        "name": "车辆工程"
       }
     ],
-    "direction_scope": "",
-    "school_count": 51
+    "direction_scope": "交通运输类",
+    "school_count": 147
   },
   "provenance": {
     "evidence_level": "official_release",
     "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
-    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=y1tmo6wj73ith8uc",
-    "fetched_at": "2026-10-15T23:09:08+0800",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=0onz5441tn74ri6f",
+    "fetched_at": "2026-10-16T10:57:45+0800",
     "verified_by": null,
     "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。",
     "declared_source": "学职平台职业调查"

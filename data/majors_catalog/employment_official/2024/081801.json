@@ -1,79 +1,76 @@
 {
   "major_code": "081801",
-  "major_name": "交通运输",
+  "major_name": "飞行器设计与工程",
   "year": 2024,
+  "matched_via_code": "name:082002",
   "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
   "official": {
     "employment_satisfaction": {
-      "weighted_avg": 3.86,
-      "sample_count": 13200,
-      "school_with_data": 132
+      "weighted_avg": 3.841,
+      "sample_count": 1941,
+      "school_with_data": 24
     },
     "occupation_directions": [
       {
-        "name": "建筑工程师",
-        "ratio": "5.7"
+        "name": "考研",
+        "ratio": "16"
       },
       {
-        "name": "施工员",
-        "ratio": "5.2"
+        "name": "飞机设计与制造",
+        "ratio": "16"
       },
       {
-        "name": "飞机驾驶/操作",
-        "ratio": "4.2"
+        "name": "科研人员",
+        "ratio": "14"
       },
       {
-        "name": "船舶驾驶/操作",
-        "ratio": "3.1"
+        "name": "飞机维修/保养",
+        "ratio": "5"
       },
       {
-        "name": "道路/桥梁/隧道工程技术",
-        "ratio": "3.1"
-      },
-      {
-        "name": "项目专员/助理",
-        "ratio": "3.1"
+        "name": "参军",
+        "ratio": "5"
       },
       {
         "name": "公务员",
-        "ratio": "2.6"
+        "ratio": "4"
       },
       {
-        "name": "公交/地铁乘务",
-        "ratio": "2.6"
+        "name": "机械设计师",
+        "ratio": "4"
       },
       {
-        "name": "市政工程师",
-        "ratio": "2.6"
+        "name": "科研管理人员",
+        "ratio": "3"
       }
     ],
     "expected_directions": [
       {
         "name": "考研",
-        "ratio": "12"
+        "ratio": "22"
+      },
+      {
+        "name": "科研人员",
+        "ratio": "9"
+      },
+      {
+        "name": "飞机设计与制造",
+        "ratio": "9"
       },
       {
         "name": "公务员",
-        "ratio": "5"
+        "ratio": "3"
+      },
+      {
+        "name": "软件工程师",
+        "ratio": "3"
       },
       {
         "name": "事业单位人员",
-        "ratio": "3"
-      },
-      {
-        "name": "运输经理/主管",
-        "ratio": "3"
-      },
-      {
-        "name": "汽车动力系统工程师",
         "ratio": "2"
       },
       {
-        "name": "大学教师",
-        "ratio": "2"
-      },
-      {
-        "name": "车站货运作业组织员",
+        "name": "科研管理人员",
         "ratio": "2"
       },
       {
@@ -84,30 +81,30 @@
     "entrepreneurship_industries": [],
     "postgraduate_majors": [
       {
-        "code": "082300",
-        "name": "交通运输工程"
+        "code": "080100",
+        "name": "力学"
       },
       {
-        "code": "082303",
-        "name": "交通运输规划与管理"
+        "code": "080103",
+        "name": "流体力学"
       },
       {
-        "code": "085500",
-        "name": "机械"
+        "code": "081100",
+        "name": "控制科学与工程"
       },
       {
-        "code": "085502",
-        "name": "车辆工程"
+        "code": "082500",
+        "name": "航空宇航科学与技术"
       }
     ],
-    "direction_scope": "交通运输类",
-    "school_count": 147
+    "direction_scope": "",
+    "school_count": 34
   },
   "provenance": {
     "evidence_level": "official_release",
     "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
-    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=0onz5441tn74ri6f",
-    "fetched_at": "2026-10-15T23:09:35+0800",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=s7qid0fab0yfl4tj",
+    "fetched_at": "2026-10-16T10:57:46+0800",
     "verified_by": null,
     "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。",
     "declared_source": "学职平台职业调查"

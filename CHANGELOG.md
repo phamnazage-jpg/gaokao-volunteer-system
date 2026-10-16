@@ -9,7 +9,8 @@
 ### 🔬 官方免费源接入（用户决策 A：暂不采购麦可思）
 - 替代源调研结论：学职平台「专业洞察」（教育部学生服务与素质发展中心/学信网，`xz.chsi.com.cn`）为推荐 `official_release` 有限维度源；阳光高考 412 需登录、ncss 仅高校级 PDF 非专业级。详见 `docs/majors/EMPLOYMENT_ALTERNATIVE_SOURCES_2026-10-15.md`
 - 新增 importer `scripts/fetch_xz_speciality.py`：并发抓 catalog（1778 专业）→ `ksyx.action`（院校满意度）+ 详情页内嵌 `byfzVo` JSON（从业方向/期望方向/创业行业/考研方向）；K/T 后缀专业自动回退无后缀代码匹配；支持断点续抓与 `--catalog-cache`
-- 产出 `data/majors_catalog/employment_official/2024/`：**193/194** 专业官方维度，全部 `official_release`（081605T 仅 1 所院校且无评分、050263T 学职目录缺失）
+- 产出 `data/majors_catalog/employment_official/2024/`：**194/194** 专业官方维度，全部 `official_release`（081605T 有满意度但样本少，080807T 仅 5 所院校且无评分 → 前端判空不显示该行）
+- **专业身份按名称匹配（代码漂移修正）**：学职平台专业目录存在年际代码漂移（如本地 `081801`=飞行器设计与工程，而学职 `081801`=交通运输）。原 importer 仅按代码匹配，导致 35 份官方数据被**错挂到不相关专业**下。改为「专业名称优先、代码回退」匹配后重抓，194/194 名称与本地专业一致（仅 082009T 为同代码年际更名「无人机系统工程」→「无人驾驶航空器系统工程」，已列入门禁白名单）。新增门禁 `test_official_files_are_identity_consistent` 防复发
 
 ### 🧱 双证据严格分离（后端/门禁/前端三层）
 - 后端 `admin/routes/sprint3_api.py`：`MajorEmploymentResponse` 新增独立 `official` 字段（`OfficialEmploymentMetrics`），与估算 `metrics` 物理分离；估算 `provenance` 仍为 `seed_estimated` + 强警示，**未改动任何 evidence_level 凑绿**

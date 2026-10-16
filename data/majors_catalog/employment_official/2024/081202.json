@@ -1,109 +1,53 @@
 {
   "major_code": "081202",
-  "major_name": "遥感科学与技术",
+  "major_name": "导航工程",
   "year": 2024,
+  "matched_via_code": "name:081203",
   "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
   "official": {
     "employment_satisfaction": {
-      "weighted_avg": 3.795,
-      "sample_count": 1532,
-      "school_with_data": 53
+      "weighted_avg": 3.525,
+      "sample_count": 55,
+      "school_with_data": 8
     },
-    "occupation_directions": [
-      {
-        "name": "事业单位人员",
-        "ratio": "15"
-      },
-      {
-        "name": "公务员",
-        "ratio": "10"
-      },
-      {
-        "name": "建筑工程测绘/测量",
-        "ratio": "7"
-      },
-      {
-        "name": "软件工程师",
-        "ratio": "7"
-      },
-      {
-        "name": "考研",
-        "ratio": "7"
-      },
-      {
-        "name": "科研人员",
-        "ratio": "5"
-      },
-      {
-        "name": "互联网产品专员/助理",
-        "ratio": "3"
-      },
-      {
-        "name": "生态治理/规划",
-        "ratio": "3"
-      }
-    ],
+    "occupation_directions": [],
     "expected_directions": [
       {
-        "name": "考研",
-        "ratio": "18"
+        "name": "外贸/贸易专员/助理",
+        "ratio": "17"
       },
       {
-        "name": "软件工程师",
-        "ratio": "7"
-      },
-      {
-        "name": "科研人员",
-        "ratio": "5"
-      },
-      {
-        "name": "事业单位人员",
-        "ratio": "5"
-      },
-      {
-        "name": "公务员",
-        "ratio": "3"
-      },
-      {
-        "name": "出国",
-        "ratio": "3"
-      },
-      {
-        "name": "地质勘查/选矿/采矿",
-        "ratio": "3"
-      },
-      {
-        "name": "硬件工程师",
-        "ratio": "2"
+        "name": "信贷管理/资信评估/分析",
+        "ratio": "17"
       }
     ],
     "entrepreneurship_industries": [],
     "postgraduate_majors": [
       {
+        "code": "081000",
+        "name": "信息与通信工程"
+      },
+      {
+        "code": "081105",
+        "name": "导航、制导与控制"
+      },
+      {
         "code": "081600",
         "name": "测绘科学与技术"
       },
       {
-        "code": "081602",
-        "name": "摄影测量与遥感"
-      },
-      {
-        "code": "085400",
-        "name": "电子信息"
-      },
-      {
-        "code": "085700",
-        "name": "资源与环境"
+        "code": "081601",
+        "name": "大地测量学与测量工程"
       }
     ],
     "direction_scope": "",
-    "school_count": 75
+    "school_count": 10
   },
   "provenance": {
     "evidence_level": "official_release",
     "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
-    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=8qvf10epyqt1be8p",
-    "fetched_at": "2026-10-15T23:08:00+0800",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=8mr9e7nvdgp6n5zp",
+    "fetched_at": "2026-10-16T10:57:42+0800",
     "verified_by": null,
     "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。",
     "declared_source": "学职平台职业调查"

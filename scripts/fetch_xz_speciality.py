@@ -295,18 +295,37 @@ def main() -> int:
     # 断点续抓：已有产物跳过（便于分批/加速）
     pending = [c for c in codes if not (out_dir / f"{c}.json").exists()]
 
-    def _lookup(code: str) -> dict | None:
-        """学职平台专业目录不含 K/T 后缀（国家控制布点/特设专业），回退到无后缀代码。"""
+    by_name = {v.get("zymc"): k for k, v in mapping.items()}
+
+    def _local_name(code: str) -> str | None:
+        p = pathlib.Path("data/majors_catalog/employment/2024") / f"{code}.json"
+        if not p.exists():
+            return None
+        try:
+            return json.loads(p.read_text(encoding="utf-8")).get("major_name")
+        except Exception:
+            return None
+
+    def _lookup(code: str, name: str | None = None) -> dict | None:
+        """解析本地专业代码 → 学职源 specId。按身份（专业名称）优先匹配，代码仅作回退：
+        1) 代码直查；
+        2) K/T 后缀回退（学职目录不含国家控制布点/特设后缀）；
+        3) 若代码结果缺失或名称不一致（年际代码漂移，如本地 081801=飞行器设计与工程
+           而学职 081801=交通运输），改用专业名称精确匹配。"""
         spec = mapping.get(code)
         if spec is None and code and code[-1] in "KT":
-            spec = mapping.get(code[:-1])
-            if spec is not None:
-                spec = {**spec, "_matched_via": code[:-1]}
+            cand = mapping.get(code[:-1])
+            if cand is not None:
+                spec = {**cand, "_matched_via": code[:-1]}
+        if name and (spec is None or spec.get("zymc") != name):
+            alt = by_name.get(name)
+            if alt is not None:
+                spec = {**mapping[alt], "_matched_via": f"name:{alt}"}
         return spec
 
-    todo = [(c, _lookup(c)) for c in pending]
+    todo = [(c, _lookup(c, _local_name(c))) for c in pending]
     todo = [(c, s) for c, s in todo if s is not None]
-    unmatched = [c for c in pending if _lookup(c) is None]
+    unmatched = [c for c in pending if _lookup(c, _local_name(c)) is None]
 
     matched = len(codes) - len(pending)  # 已存在的计入
 

@@ -176,3 +176,42 @@ def test_official_dimension_excludes_unavailable_metrics(client):
     # 官方维度字段白名单：不得出现 salary / employment_rate 伪字段
     assert "salary" not in official and "employment_rate" not in official
     # 就业满意度为 1-5 分制评分，不得被解读为就业率（语义字段名为 satisfaction）
+
+
+# ---- 身份完整性：官方文件不得挂到错误的专业代码下（年际代码漂移回归） ----
+
+# 教育部对同一代码的年际更名（同一专业身份，非错挂）。仅允许此处列出的差异化。
+KNOWN_RENAMES = {
+    "082009T": {"旧名": "无人机系统工程", "现名": "无人驾驶航空器系统工程"},
+}
+
+
+def test_official_files_are_identity_consistent():
+    """官方维度文件 major_name 必须与其专业代码对应专业的名称一致。
+
+    回归背景：学职平台专业目录存在年际代码漂移（如本地 081801=飞行器设计与工程，
+    而学职 081801=交通运输），早期 importer 仅按代码匹配，导致 35 份官方数据被
+    挂到错误专业下。必须以「专业名称」为身份匹配依据。
+    """
+    est_dir = CATALOG_ROOT / "employment" / "2024"
+    off_dir = CATALOG_ROOT / "employment_official" / "2024"
+    if not off_dir.exists():
+        pytest.skip("官方维度目录不存在")
+    mismatches: list[str] = []
+    for est in sorted(est_dir.glob("*.json")):
+        code = est.stem
+        off = off_dir / f"{code}.json"
+        if not off.exists():
+            continue
+        local_name = json.loads(est.read_text(encoding="utf-8")).get("major_name")
+        off_name = json.loads(off.read_text(encoding="utf-8")).get("major_name")
+        if local_name == off_name:
+            continue
+        renamed = KNOWN_RENAMES.get(code, {})
+        if renamed.get("旧名") == local_name and renamed.get("现名") == off_name:
+            continue
+        mismatches.append(f"{code}: 本地={local_name!r} 官方={off_name!r}")
+    assert mismatches == [], (
+        "官方维度文件与专业代码身份不一致（代码漂移错挂）: "
+        + "; ".join(mismatches[:10])
+    )
