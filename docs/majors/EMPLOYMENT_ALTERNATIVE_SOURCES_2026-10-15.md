@@ -64,6 +64,8 @@ GET https://xz.chsi.com.cn/speciality/detail/ptbk.action?specId=<specId>
 - **在校生期望从业方向 / 已毕业人员从业方向 / 创业方向**
 - **已毕业学生就业省份**分布
 
+> 实现备注（2026-10-16）：薪酬指数 / 升学指数 / 就业省份在详情页仅为服务端预渲染 PNG（柱状图，无数据标签，见 `docs/majors/EMPLOYMENT_CHART_OCR_ASSESSMENT.md`），无结构化数值，已评估否决 OCR 方案，故官方维度未采集这三项。可结构化采集的是从业/期望方向、创业行业、考研方向与院校满意度。
+
 **院校维度：**
 ```
 GET https://xz.chsi.com.cn/speciality/ksyx.action?specId=<specId>&ssdm=&schoolType=&_t=<ts>
