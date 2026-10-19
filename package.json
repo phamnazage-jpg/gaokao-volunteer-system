@@ -15,6 +15,26 @@
     "chromatic": "turbo run chromatic",
     "clean": "turbo run clean && rm -rf node_modules .turbo"
   },
+  "pnpm": {
+    "overrides": {
+      "brace-expansion": "5.0.12",
+      "tmp": "0.2.7",
+      "tinypool": "2.2.0",
+      "handlebars": "4.7.10",
+      "proxy-addr": "2.0.8",
+      "axios": "1.20.0",
+      "fast-uri": "4.2.2",
+      "postcss": "8.5.31",
+      "source-map-js": "1.2.2",
+      "browserslist": "4.29.3",
+      "basic-ftp": "6.2.3",
+      "compression": "1.8.2",
+      "ip-address": "10.7.4",
+      "glob": "10.5.0",
+      "js-yaml": "4.3.2",
+      "react-router": "7.18.4"
+    }
+  },
   "devDependencies": {
     "turbo": "^2.3.3",
     "prettier": "^3.4.2",

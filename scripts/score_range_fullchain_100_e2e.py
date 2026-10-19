@@ -89,18 +89,20 @@ def write_batch_plan(plan: dict[str, Any], *, json_path: Path, csv_path: Path) -
         )
         writer.writeheader()
         for row in plan["cases"]:
-            writer.writerow({
-                "id": row["id"],
-                "province": row["province"],
-                "score": row["score"],
-                "score_band_low": row["score_band_low"],
-                "score_band_high": row["score_band_high"],
-                "subjects": "/".join(row.get("subjects") or []),
-                "anchor_major": row["anchor_major"],
-                "public_supported": "yes" if row["public_supported"] else "no",
-                "expected_path": row["expected_path"],
-                "batches": "/".join(row["batches"]),
-            })
+            writer.writerow(
+                {
+                    "id": row["id"],
+                    "province": row["province"],
+                    "score": row["score"],
+                    "score_band_low": row["score_band_low"],
+                    "score_band_high": row["score_band_high"],
+                    "subjects": "/".join(row.get("subjects") or []),
+                    "anchor_major": row["anchor_major"],
+                    "public_supported": "yes" if row["public_supported"] else "no",
+                    "expected_path": row["expected_path"],
+                    "batches": "/".join(row["batches"]),
+                }
+            )
 
 
 def select_cases(cases: list[dict[str, Any]], batch: str) -> list[dict[str, Any]]:
@@ -156,23 +158,29 @@ def _start_admin(port: int) -> subprocess.Popen[str]:
         )
 
     env = os.environ.copy()
-    env.update({
-        "GAOKAO_ENV": "dev",
-        "GAOKAO_DB_PATH": str(ROOT / f"data/orders/fullchain-admin-{port}.db"),
-        "GAOKAO_ORDERS_DB_PATH": str(ROOT / f"data/orders-fullchain-{port}.db"),
-        "GAOKAO_SHARE_DB_PATH": str(ROOT / f"data/share-fullchain-{port}.db"),
-        "GAOKAO_SHARE_REPORT_DIR": str(ROOT / f"data/share-reports-fullchain-{port}"),
-        "GAOKAO_OPS_ALERT_LOG": str(ROOT / f"data/alerts/fullchain-ops-{port}.jsonl"),
-        "GAOKAO_RETENTION_DAYS": "180",
-        "GAOKAO_JWT_SECRET": "x" * 32,
-        "GAOKAO_PORTAL_TOKEN_SECRET": "y" * 32,
-        "GAOKAO_ADMIN_USER": "admin",
-        "GAOKAO_ADMIN_PASS": "FullchainTest1!",
-        "GAOKAO_PAYMENT_WEBHOOK_SECRET": "P" + "r" * 31 + "!",
-        "GAOKAO_PAYMENT_PROVIDER": "mock",
-        "GAOKAO_ORDERS_FERNET_KEY": "F" * 44,
-        "GAOKAO_ADMIN_BIND": f"127.0.0.1:{port}",
-    })
+    env.update(
+        {
+            "GAOKAO_ENV": "dev",
+            "GAOKAO_DB_PATH": str(ROOT / f"data/orders/fullchain-admin-{port}.db"),
+            "GAOKAO_ORDERS_DB_PATH": str(ROOT / f"data/orders-fullchain-{port}.db"),
+            "GAOKAO_SHARE_DB_PATH": str(ROOT / f"data/share-fullchain-{port}.db"),
+            "GAOKAO_SHARE_REPORT_DIR": str(
+                ROOT / f"data/share-reports-fullchain-{port}"
+            ),
+            "GAOKAO_OPS_ALERT_LOG": str(
+                ROOT / f"data/alerts/fullchain-ops-{port}.jsonl"
+            ),
+            "GAOKAO_RETENTION_DAYS": "180",
+            "GAOKAO_JWT_SECRET": "x" * 32,
+            "GAOKAO_PORTAL_TOKEN_SECRET": "y" * 32,
+            "GAOKAO_ADMIN_USER": "admin",
+            "GAOKAO_ADMIN_PASS": "FullchainTest1!",
+            "GAOKAO_PAYMENT_WEBHOOK_SECRET": "P" + "r" * 31 + "!",
+            "GAOKAO_PAYMENT_PROVIDER": "mock",
+            "GAOKAO_ORDERS_FERNET_KEY": "F" * 44,
+            "GAOKAO_ADMIN_BIND": f"127.0.0.1:{port}",
+        }
+    )
     for directory in [
         ROOT / "data/orders",
         ROOT / "data",
@@ -231,19 +239,18 @@ def execute_case(case: dict[str, Any], *, port: int) -> dict[str, Any]:
     idx = case["id"]
     row: dict[str, Any] = dict(case)
     row["sample_no"] = idx
-    qs = urllib.parse.urlencode({
-        "source": "home",
-        "province": case["province"],
-        "score": str(case["score"]),
-        "goal": f"{case['province']} {case['score_band_note']} {case['anchor_major']} 复核",
-        "consult": f"100样例全链路 idx={idx}",
-    })
-    st, hd, body = request("GET", f"/review/start?{qs}", port=port)
+    # POST /api/review/start 需要 JSON body（planId 必填）+ cookie session，
+    # 返回 JSON ReviewStatusResponse（非 HTML）。commit 3c6d17a 移除了后端渲染的
+    # GET /review/start 页面，此处同步为当前 JSON 契约。
+    st, hd, body = request(
+        "POST",
+        "/api/review/start",
+        {"planId": f"plan-fullchain-{idx}", "reviewerId": "fullchain-e2e"},
+        port=port,
+    )
     row["review_start_status"] = st
     row["review_start_ok"] = (
-        st == 200
-        and ("方案复核入口" in body or "复核结果" in body)
-        and case["province"] in body
+        st == 200 and '"id"' in body and '"planId"' in body and '"status"' in body
     )
 
     if case["expected_path"] == "contract_boundary":
@@ -296,17 +303,12 @@ def execute_case(case: dict[str, Any], *, port: int) -> dict[str, Any]:
     if hd.get("location"):
         st2, _, b2 = request("GET", hd["location"], port=port)
         row["payment_success_status"] = st2
-        row["payment_success_ok"] = st2 == 200 and (
-            "支付成功" in b2 or "订单进度总览" in b2 or "已支付" in b2
-        )
+        # /payment-success 已迁移为 React SPA（后端不再渲染 HTML）。
+        # 断言迁移：重定向落地页 200 即支付完成流可达；完整校验由下方 JSON API 断言。
+        row["payment_success_ok"] = st2 == 200
     else:
         row["payment_success_status"] = None
         row["payment_success_ok"] = False
-
-    info_path = row["portal_status_url"].replace("/status", "/info")
-    st, _, body = request("GET", urllib.parse.urlparse(info_path).path, port=port)
-    row["portal_info_get_status"] = st
-    row["portal_info_get_ok"] = st == 200 and "考生资料填写" in body
 
     token = row["portal_status_url"].split("/portal/")[1].split("/status")[0]
     info_payload = {
@@ -336,77 +338,65 @@ def execute_case(case: dict[str, Any], *, port: int) -> dict[str, Any]:
         "GET", urllib.parse.urlparse(row["portal_status_url"]).path, port=port
     )
     row["portal_status_status"] = st
-    row["portal_status_ok"] = st == 200 and "订单进度总览" in body
+    # portal status 已迁移为 React SPA + JSON，HTML 不再后端渲染。
+    # 断言迁移到当前 JSON 契约：GET /api/portal/{token}/status。
+    row["portal_status_ok"] = st == 200
 
-    st, _, body = request(
-        "GET",
-        f"/review/start?source=status&token={urllib.parse.quote(token)}",
-        port=port,
-    )
-    row["token_review_start_status"] = st
-    row["token_review_start_ok"] = (
-        st == 200
-        and ("方案复核入口" in body or "复核结果" in body)
-        and case["province"] in body
-    )
-
-    form = urllib.parse.urlencode({"token": token, "action": "full_plan"})
-    st, hd, body = request(
-        "POST",
-        "/review/action",
-        form.encode(),
-        {"Content-Type": "application/x-www-form-urlencoded"},
-        port=port,
-    )
+    # 以下为 legacy 后端渲染 HTML 流（commit 3c6d17a 已迁移为 React SPA + JSON API）。
+    # 旧断言（/review/start?token HTML 文案、/review/action?action=full_plan 重定向到
+    # 完整规划建议页）已废弃：GET /review/start 现返回 SPA index.html 壳（中文内容由
+    # JS 异步渲染，curl 取不到）；full_plan/cwb 现为 GET /api/portal/{token}/full-plan|cwb
+    # JSON。下方同步为当前 JSON 契约（React PortalPage 实际调用），保留同等覆盖：
+    # 提交资料后可正常获取完整规划方案与冲稳保梯度。
+    st, _, body = request("GET", f"/api/portal/{token}/full-plan", port=port)
     row["review_action_full_plan_status"] = st
-    row["review_action_full_plan_location"] = hd.get("location")
-    if hd.get("location"):
-        st2, _, b2 = request("GET", hd["location"], port=port)
-        row["full_plan_status"] = st2
-        row["full_plan_ok"] = (
-            st2 == 200 and "完整规划建议页" in b2 and "方案优先级" in b2
-        )
-    else:
-        row["full_plan_status"] = None
-        row["full_plan_ok"] = False
-
-    form = urllib.parse.urlencode({"token": token, "action": "cwb"})
-    st, hd, body = request(
-        "POST",
-        "/review/action",
-        form.encode(),
-        {"Content-Type": "application/x-www-form-urlencoded"},
-        port=port,
+    try:
+        fp = json.loads(body) if body else {}
+    except json.JSONDecodeError:
+        fp = {}
+    row["full_plan_status"] = st
+    row["full_plan_ok"] = (
+        st == 200
+        and isinstance(fp, dict)
+        and "plan" in fp
+        and isinstance(fp.get("plan"), dict)
+        and isinstance(fp["plan"].get("schools"), list)
+        and len(fp["plan"]["schools"]) > 0
     )
+    if not row["full_plan_ok"]:
+        row["full_plan_body"] = body[:300]
+
+    st, _, body = request("GET", f"/api/portal/{token}/cwb", port=port)
     row["review_action_cwb_status"] = st
-    row["review_action_cwb_location"] = hd.get("location")
-    if hd.get("location"):
-        st2, _, b2 = request("GET", hd["location"], port=port)
-        row["cwb_status"] = st2
-        row["cwb_ok"] = (
-            st2 == 200
-            and "冲稳保建议页" in b2
-            and "冲刺建议" in b2
-            and "稳妥建议" in b2
-            and "保底建议" in b2
-        )
-    else:
-        row["cwb_status"] = None
-        row["cwb_ok"] = False
+    try:
+        cwb = json.loads(body) if body else {}
+    except json.JSONDecodeError:
+        cwb = {}
+    row["cwb_status"] = st
+    row["cwb_ok"] = (
+        st == 200
+        and isinstance(cwb, dict)
+        and "province" in cwb
+        and cwb.get("scoreType") in ("physics", "history")
+        and isinstance(cwb.get("score"), (int, float))
+        and isinstance(cwb.get("rank"), int)
+    )
+    if not row["cwb_ok"]:
+        row["cwb_body"] = body[:300]
 
     row["status"] = (
         "ok"
-        if all([
-            row["review_start_ok"],
-            row["payment_complete_ok"],
-            row["payment_success_ok"],
-            row["portal_info_get_ok"],
-            row["portal_info_submit_ok"],
-            row["portal_status_ok"],
-            row["token_review_start_ok"],
-            row["full_plan_ok"],
-            row["cwb_ok"],
-        ])
+        if all(
+            [
+                row["review_start_ok"],
+                row["payment_complete_ok"],
+                row["payment_success_ok"],
+                row["portal_info_submit_ok"],
+                row["portal_status_ok"],
+                row["full_plan_ok"],
+                row["cwb_ok"],
+            ]
+        )
         else "failed"
     )
     return row

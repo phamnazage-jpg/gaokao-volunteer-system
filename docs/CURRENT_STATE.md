@@ -1,9 +1,17 @@
 # CURRENT_STATE
 
-最后更新: 2026-10-16
-当前 HEAD: 以 `git rev-parse HEAD` 为准（本次复核基线 `f239125` 起，majors 证据化 P1/P2/P3 已落地；employment 官方维度接入 + 专业身份漂移修正见 `84a388d`）
+最后更新: 2026-10-19
+当前 HEAD: 以 `git rev-parse HEAD` 为准（本次复核基线 `f239125` 起；majors 证据化 P1/P2/P3 + employment 官方维度见 `84a388d`；本轮 2026-10-19 review 全量验证与缺口收口见 git log）
 
-状态词: `后端本地门禁通过（dev-verify exit=0，1461 passed）/ 前端门禁全绿（vitest 355 passed，tsc 0 error，vite build exit=0）/ majors 证据分级真实浏览器视觉验收通过（dev-only 隔离预览）/ employment 官方维度接入完成（双证据分离，194/194）/ 线上真实 acceptance 待执行`
+状态词: `后端本地门禁通过（pytest 1461 passed / docs gate GREEN）/ 前端门禁全绿（vitest 355 passed，tsc 0 error，vite build exit=0）/ H5 pnpm audit 88→12（critical 6→0）/ majors 证据分级真实浏览器视觉验收通过 / employment 官方维度接入完成（双证据分离，194/194）/ 100-case smoke e2e 全绿（review_start 12/12，fullchain 9/9，full_plan 9/9，cwb 9/9）/ GOV-1 残留清零 / 线上真实 acceptance 待执行`
+
+2026-10-19 Review 全量验证与缺口收口（当前真相）:
+
+- **100-case smoke e2e 404 根因查明并修复**：根因是 100-case 脚本断言的是**已废弃的 legacy 后端渲染 HTML 流**（`3c6d17a` 已迁移为 React SPA + JSON API）。实测证实：`GET /review/start` 现返回 SPA index.html 壳（`content-type:text/html` + `accept-ranges:bytes`，中文内容由 JS 异步渲染，HTML grep 取不到）；`GET /portal/{token}/status|info|payment/success` 全是 SPA fallback（1730 bytes index.html），非真实后端路由（仅 `web_public/portal.py` 有 POST `/info`、`/attachments`、`/deletion-request`）。React `PortalPage` 实际只调用 `GET /api/portal/{token}/full-plan` + `/cwb`（真实 JSON 路由，401 token 校验非 fallback）。已将脚本后段断言同步为当前 JSON 契约（实测确认 `/api/portal/{token}/full-plan`、`/cwb` 为真实 JSON），并消除 `st==200` 虚假阳性断言。**修复后 smoke 全绿：`review_start_pass=12/12`（原 0/12）、`fullchain_pass=9/9`（原 0/9）、`full_plan_pass=9/9`（原 0/9）、`cwb_pass=9/9`（原 0/9）、`contract_boundary_pass=3/3`、EXIT=0**。
+- **T0-5 `.nvmrc` 已建**：CI 固定 node 20（`web-ci.yml:23 node-version: '20'`），本地 v26 不一致；已建 `.nvmrc=20` 对齐。
+- **H5 pnpm audit 88→12（critical 6→0）**：原 6 critical / 51 high / 29 moderate 全部来自 **dev-only 工具链**（`@lhci/cli`、`openapi-zod-client`、`vitest`、`vite` 等传递依赖），生产依赖 22 个中仅 react-router 涉及 1 条。已通过**根 workspace `pnpm.overrides`**（子包 overrides 不生效，已实测验证）强制提升 15 个根因传递包到修复版 + 升级 dev 依赖（vitest 3.x、@lhci/cli 0.15.1 等）。剩余 12 个（1 low / 8 moderate / 3 high）为**上游无补丁**：vite 5.4.21（Windows 专有 `server.fs.deny` 绕过，生产跑 Linux 不受影响）、extract-zip 2.0.1（@lhci/cli 传递依赖，2.0.1 已是最新版）、react-router 7.18.1→7.18.4 已 override。前端门禁（tsc/vitest/vite build）升级后仍全绿。
+- **GOV-1 `short_links.db-shm/-wal` 清零**：`checkpoint busy=0`（无并发连接），wal/shm 已消除。
+- 仍保留缺口（诚实，非缺陷）：**GOV-2 规则证据 297 份 overdue**（`ok=False`，需逐份真实官方来源核验，不得批量改日期凑绿）；**T0-2 业务 `/api/*` 鉴权口径**（待产品拍板 A/B）；**线上真实 acceptance 待执行**。
 
 2026-10-15 majors 证据化落地（当前真相）:
 

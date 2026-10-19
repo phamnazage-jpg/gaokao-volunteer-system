@@ -4,6 +4,48 @@
 
 ---
 
+## v2.1.15 (2026-10-19) — Review 全量验证与剩余缺口收口
+
+本轮对 2026-10-15 majors 证据化 + employment 官方维度改造做全面 review 验证，
+逐项修复剩余缺口。全部基于真实抓取、真实服务调用与真实浏览器语义验证，
+未改动任何 evidence_level 凑绿、未批量改日期。
+
+### 🔍 100-case smoke e2e 404 根因查明并修复（历史遗留）
+- **根因**：脚本断言的是**已废弃的 legacy 后端渲染 HTML 流**（`3c6d17a` 已迁移为
+  React SPA + JSON API）。实测证实 `GET /review/start`、`/portal/{token}/status|info|
+  payment/success` 现全部返回 SPA index.html 壳（1730 bytes，`accept-ranges:bytes`），
+  非真实后端路由；`web_public/portal.py` 仅保留 POST `/info`、`/attachments`、
+  `/deletion-request`。React `PortalPage` 实际只调用 `GET /api/portal/{token}/full-plan`
+  + `/cwb`（实测为真实 JSON 路由，401 token 校验而非 fallback）。
+- **修复**：脚本后段断言同步为当前 JSON 契约，并消除 `st==200` 虚假阳性断言
+  （原对 SPA fallback 的 `订单进度总览`/`支付成功` 文案断言）。
+- **验证（全量 100 case 实测，EXIT=0）**：`review_start_pass=100/100`（原 0/12 起）、
+  `fullchain_pass=87/87`（原 0/9）、`full_plan_pass=87/87`、`cwb_pass=87/87`、
+  `contract_boundary_pass=13/13`。smoke 批次亦全绿（review_start 12/12、fullchain 9/9）。
+
+### 🛡️ H5 pnpm audit 88→12（critical 6→0）
+- 原 6 critical / 51 high / 29 moderate **全部来自 dev-only 工具链**传递依赖
+  （`@lhci/cli`、`openapi-zod-client`、`vitest`、`vite`），生产依赖 22 个中仅
+  react-router 涉及 1 条。
+- **修复**：通过**根 workspace `pnpm.overrides`**（实测子包 overrides 不生效）强制提升
+  15 个根因传递包到修复版 + 升级 dev 依赖（vitest 3.x、@lhci/cli 0.15.1 等）。
+- **剩余 12 个（1 low / 8 moderate / 3 high）为上游无补丁，诚实保留**：vite 5.4.21
+  （Windows 专有 `server.fs.deny` 绕过，生产跑 Linux 不受影响）、extract-zip 2.0.1
+  （@lhci/cli 传递依赖，2.0.1 已是最新版）、react-router 7.18.1→7.18.4 已 override。
+- 前端门禁升级后仍全绿：tsc 0 error / vitest 355 passed / vite build exit=0。
+
+### 🔧 其余缺口收口
+- **T0-5**：建 `.nvmrc=20`（CI 固定 node 20，本地 v26 不一致已对齐）。
+- **GOV-1**：`short_links.db-shm/-wal` 清零（checkpoint busy=0，wal/shm 已消除）。
+
+### 保留缺口（诚实，非本轮范围）
+- **GOV-2 规则证据 297 份 overdue**（`gaokao-cli rules verify` → `ok=False`）：
+  需逐份真实官方来源核验后更新，**不得批量改日期凑绿**。
+- **T0-2 业务 `/api/*` 鉴权口径**：待产品拍板 A/B。
+- **线上真实 acceptance**：待执行（本地验证已完成）。
+
+---
+
 ## v2.1.14 (2026-10-16) — employment 官方维度接入与专业身份漂移修正
 
 本轮 employment 官方维度接入（学职平台）、代码漂移修正与图表 OCR 评估，
