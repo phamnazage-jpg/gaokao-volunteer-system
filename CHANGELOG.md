@@ -4,7 +4,17 @@
 
 ---
 
-## v2.1.13 (2026-10-15) — employment 官方维度引入（学职平台，双证据分离）
+## v2.1.14 (2026-10-16) — employment 官方维度接入与专业身份漂移修正
+
+本轮 employment 官方维度接入（学职平台）、代码漂移修正与图表 OCR 评估，
+全部基于真实抓取与真实浏览器视觉验收，未改动任何 evidence_level 凑绿。
+
+### 🔍 全量 review 修正（2026-10-16）
+- 顶层门禁 `scripts/dev-verify.sh` 首次因文档新鲜度失败（CURRENT_STATE / CHANGELOG
+  头部日期仍为 2026-10-15，早于最近 fix 提交）→ 已同步至 2026-10-16。
+- 移除 `scripts/fetch_xz_speciality.py` 重写后遗留的无用 `import re`（ruff F401）。
+- 修正 CURRENT_STATE 过期数据声明：rankings 771（687 official + 84 seed_estimated，
+  旧值 82）、employment 194（旧值 247）、官方投档 18 省 / 161,297 条（旧值 166,704）。
 
 ### 🔬 官方免费源接入（用户决策 A：暂不采购麦可思）
 - 替代源调研结论：学职平台「专业洞察」（教育部学生服务与素质发展中心/学信网，`xz.chsi.com.cn`）为推荐 `official_release` 有限维度源；阳光高考 412 需登录、ncss 仅高校级 PDF 非专业级。详见 `docs/majors/EMPLOYMENT_ALTERNATIVE_SOURCES_2026-10-15.md`

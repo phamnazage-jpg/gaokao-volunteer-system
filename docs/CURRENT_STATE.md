@@ -1,13 +1,13 @@
 # CURRENT_STATE
 
-最后更新: 2026-10-15
-当前 HEAD: 以 `git rev-parse HEAD` 为准（本次复核基线 `f239125` 起，majors 证据化 P1/P2/P3 已落地）
+最后更新: 2026-10-16
+当前 HEAD: 以 `git rev-parse HEAD` 为准（本次复核基线 `f239125` 起，majors 证据化 P1/P2/P3 已落地；employment 官方维度接入 + 专业身份漂移修正见 `84a388d`）
 
-状态词: `后端本地门禁通过（dev-verify exit=0，786 passed）/ 前端门禁全绿（355 passed）/ majors 证据分级真实浏览器视觉验收通过（dev-only 隔离预览）/ employment 官方维度接入完成（双证据分离）/ 线上真实 acceptance 待执行`
+状态词: `后端本地门禁通过（dev-verify exit=0，1461 passed）/ 前端门禁全绿（vitest 355 passed，tsc 0 error，vite build exit=0）/ majors 证据分级真实浏览器视觉验收通过（dev-only 隔离预览）/ employment 官方维度接入完成（双证据分离，194/194）/ 线上真实 acceptance 待执行`
 
 2026-10-15 majors 证据化落地（当前真相）:
 
-- **P1 rankings 官方化**：软科 BCSR 94 学科 687 份升 `official_release`；第五轮 82 份保留 `seed_estimated` + 强警示；K/T 代码漂移清除 + 目录外隔离。
+- **P1 rankings 官方化**：软科 BCSR 94 学科 687 份升 `official_release`；第五轮 84 份保留 `seed_estimated` + 强警示；K/T 代码漂移清除 + 目录外隔离。
 - **P2 employment 路径 C**：194 份保持 `seed_estimated` + 统一估算警示；多源交叉验证量化偏差（计算机类 +11.6pp），判定不得作为精确值展示。
 - **employment 官方维度接入（2026-10-15 决策 A）**：用户暂不采购麦可思，改用官方免费源学职平台「专业洞察」（教育部学生服务与素质发展中心/学信网）引入可结构化维度。新增 `scripts/fetch_xz_speciality.py` + `data/majors_catalog/employment_official/2024/`（**194/194** 专业，全部 `official_release`）。**专业身份按名称匹配**（代码漂移修正：学职目录存在年际代码漂移，原按代码匹配曾致 35 份数据错挂，已改名称优先并加门禁 `test_official_files_are_identity_consistent`）。**双证据严格分离**：估算 `metrics` 仍 `seed_estimated` + 强警示，官方维度走独立 `official` 字段与独立区块/徽标，未改动任何 evidence_level 凑绿。官方口径诚实边界：满意度为 1-5 分制评分（非就业率）；薪酬指数/升学指数/就业省份为服务端 PNG 无结构化数值，未采集（OCR 方案已评估否决，见 `docs/majors/EMPLOYMENT_CHART_OCR_ASSESSMENT.md`）；官方不公布专业级直接就业率与薪资绝对值，故官方区不含这两项。
 - **P3 前端来源徽标**：`ProvenanceBadge.tsx` 三级视觉分级（emerald/blue/amber + `data-evidence-level`），`MajorsPage` 详情接线；真实浏览器视觉验收通过（dev-only `/__preview/provenance` 隔离预览，chrome 实测三级徽标可见 + 颜色分级 + live 真实后端数据；生产构建 DCE 不泄漏 dev 路由）。
@@ -17,8 +17,8 @@
 
 2026-10-15 数据现状（当前真相）:
 
-- 全国专业目录 692/692（增强信息全覆盖）；院校专业映射 3,440 所；官方投档数据 18 省 / 166,704 条；专业分数 2,450；专业排行 260；专业就业 247。
-- **证据化分层（已可量化）**：`scores` 2,450 份全部 `official_derived`（源自 `data/enrollment/` 官方投档）；`rankings` 260 / `employment` 247 仍全部 `seed_estimated`（样例数据，未核验）。下一步：rankings/employment 升级为证据化数据 + API 加 `provenance` 字段 + 测试门禁。
+- 全国专业目录 692/692（增强信息全覆盖）；院校专业映射 3,440 所；官方投档数据 18 省 / 161,297 条；专业分数 2,450；专业排行 771（687 官方 + 84 seed_estimated）；专业就业 194（seed_estimated）+ 194 官方维度（official_release）。
+- **证据化分层（已可量化，2026-10-16 实测）**：`scores` 2,450 份全部 `official_derived`（源自 `data/enrollment/` 官方投档）；`rankings` 687 `official_release` / 84 `seed_estimated`；`employment` 194 `seed_estimated`（麦可思估算，带统一警示）；`employment_official` 194 `official_release`（学职平台）。下一步（需商务决策）：employment 估算升级为官方/商业数据源。
 - Review 收口剩余未闭环（不得计入完成）：T0-2 业务 `/api/*` 鉴权口径（待产品拍板 A/B）、T0-5 Node 24 兼容（`.nvmrc` 未建）、H5 前端 `pnpm audit`（实测 6 critical / 51 high，web-ci 该步上线即红）、GOV-1 残留（`short_links.db-shm/-wal`）、EXT B1–B11 线上验收。
 - 规则证据数据债（GOV-2 硬失败下的真实状态）：`gaokao-cli rules verify` → `ok=False`，`overdue_evidence_rule_count=297`。续期必须逐份真实核验官方来源后更新，不得批量改日期凑绿。
 

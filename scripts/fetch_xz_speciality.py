@@ -25,7 +25,6 @@ import argparse
 import concurrent.futures as cf
 import json
 import pathlib
-import re
 import sys
 import time
 import urllib.request
