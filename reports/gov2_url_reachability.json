@@ -1,0 +1,3391 @@
+{
+  "total": 423,
+  "reachable": 350,
+  "unreachable": 73,
+  "results": [
+    {
+      "rule_id": "xizang-2026-official_url",
+      "url": "http://zsks.edu.xizang.gov.cn/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 39601,
+      "error": null
+    },
+    {
+      "rule_id": "xizang-2026-has_adjustment",
+      "url": "http://zsks.edu.xizang.gov.cn/71/74/7787.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 121204,
+      "error": null
+    },
+    {
+      "rule_id": "gansu-2026-subject_mode",
+      "url": "https://www.ganseea.cn/gaokaogaozhao/1884.html",
+      "status": 412,
+      "reachable": false,
+      "bytes": 3106,
+      "error": null
+    },
+    {
+      "rule_id": "xizang-2026-mode",
+      "url": "http://zsks.edu.xizang.gov.cn/71/74/7787.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 121204,
+      "error": null
+    },
+    {
+      "rule_id": "gansu-2026-retrieval_rule",
+      "url": "https://www.ganseea.cn/gaokaogaozhao/1884.html",
+      "status": 412,
+      "reachable": false,
+      "bytes": 3081,
+      "error": null
+    },
+    {
+      "rule_id": "xizang-2026-max_volunteers",
+      "url": "http://zsks.edu.xizang.gov.cn/71/74/7787.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 121204,
+      "error": null
+    },
+    {
+      "rule_id": "gansu-2026-official_url",
+      "url": "https://www.ganseea.cn/",
+      "status": 412,
+      "reachable": false,
+      "bytes": 3057,
+      "error": null
+    },
+    {
+      "rule_id": "gansu-2026-official_url",
+      "url": "https://www.ganseea.cn/gaokaogaozhao/1884.html",
+      "status": 412,
+      "reachable": false,
+      "bytes": 3129,
+      "error": null
+    },
+    {
+      "rule_id": "gansu-2026-mode",
+      "url": "https://www.ganseea.cn/gaokaogaozhao/1884.html",
+      "status": 412,
+      "reachable": false,
+      "bytes": 3020,
+      "error": null
+    },
+    {
+      "rule_id": "xizang-2026-max_majors_per_group",
+      "url": "http://zsks.edu.xizang.gov.cn/71/74/7787.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 121204,
+      "error": null
+    },
+    {
+      "rule_id": "hubei-2026-retrieval_rule",
+      "url": "https://www.hbksw.com/info/41/1049.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 9983,
+      "error": null
+    },
+    {
+      "rule_id": "hubei-2026-official_url",
+      "url": "https://www.hbea.edu.cn/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 47459,
+      "error": null
+    },
+    {
+      "rule_id": "hubei-2026-mode",
+      "url": "https://www.hbksw.com/info/41/1047.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 16931,
+      "error": null
+    },
+    {
+      "rule_id": "hubei-2026-max_majors_per_group",
+      "url": "https://www.hbksw.com/info/41/1047.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 16931,
+      "error": null
+    },
+    {
+      "rule_id": "hubei-2026-max_volunteers",
+      "url": "https://www.hbksw.com/info/41/1047.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 16931,
+      "error": null
+    },
+    {
+      "rule_id": "hunan-2026-batch",
+      "url": "http://jyt.hunan.gov.cn/jyt/sjyt/hnsjyksy/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 953,
+      "error": null
+    },
+    {
+      "rule_id": "hunan-2026-max_volunteers",
+      "url": "http://jyt.hunan.gov.cn/jyt/sjyt/hnsjyksy/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 953,
+      "error": null
+    },
+    {
+      "rule_id": "hunan-2026-mode",
+      "url": "http://jyt.hunan.gov.cn/jyt/sjyt/hnsjyksy/202604/t20260415_xxx.html",
+      "status": 404,
+      "reachable": false,
+      "bytes": 548,
+      "error": null
+    },
+    {
+      "rule_id": "xizang-2026-official_url",
+      "url": "http://zsks.edu.xizang.gov.cn/`",
+      "status": 404,
+      "reachable": false,
+      "bytes": 555,
+      "error": null
+    },
+    {
+      "rule_id": "gansu-2026-subject_mode",
+      "url": "https://www.ganseea.cn/gaokaogaozhao/1601.html",
+      "status": 412,
+      "reachable": false,
+      "bytes": 3112,
+      "error": null
+    },
+    {
+      "rule_id": "guangdong-2026-adjustment_scope",
+      "url": "https://eea.gd.gov.cn/tzgg/content/post_4896626.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 59958,
+      "error": null
+    },
+    {
+      "rule_id": "guangdong-2026-batch",
+      "url": "https://eea.gd.gov.cn/tzgg/content/post_4896626.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 59958,
+      "error": null
+    },
+    {
+      "rule_id": "xizang-2026-official_url",
+      "url": "http://zsks.edu.xizang.gov.cn/71/74/7787.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 121204,
+      "error": null
+    },
+    {
+      "rule_id": "guangdong-2026-collection_count",
+      "url": "https://eea.gd.gov.cn/tzgg/content/post_4896626.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 59958,
+      "error": null
+    },
+    {
+      "rule_id": "anhui-2026-official_url",
+      "url": "https://www.ahzsks.cn/`",
+      "status": 404,
+      "reachable": false,
+      "bytes": 9,
+      "error": null
+    },
+    {
+      "rule_id": "xizang-2026-retrieval_rule",
+      "url": "http://zsks.edu.xizang.gov.cn/71/74/7787.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 121204,
+      "error": null
+    },
+    {
+      "rule_id": "hunan-2026-official_url",
+      "url": "http://jyt.hunan.gov.cn/jyt/sjyt/hnsjyksy/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 953,
+      "error": null
+    },
+    {
+      "rule_id": "hubei-2026-subject_mode",
+      "url": "https://www.hbksw.com/info/5/2034.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 38892,
+      "error": null
+    },
+    {
+      "rule_id": "hunan-2026-official_url",
+      "url": "http://jyt.hunan.gov.cn/jyt/sjyt/hnsjyksy/zcwj/",
+      "status": 404,
+      "reachable": false,
+      "bytes": 548,
+      "error": null
+    },
+    {
+      "rule_id": "yunnan-2026-adjustment_scope",
+      "url": "https://www.ynzs.cn/html/content/7511.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 50611,
+      "error": null
+    },
+    {
+      "rule_id": "yunnan-2026-batch",
+      "url": "https://www.ynzs.cn/html/content/7511.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 50611,
+      "error": null
+    },
+    {
+      "rule_id": "guangdong-2026-exam_subject_total",
+      "url": "https://eea.gd.gov.cn/tzgg/content/post_4896626.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 59958,
+      "error": null
+    },
+    {
+      "rule_id": "guangdong-2026-adjustment_scope",
+      "url": "https://eea.gd.gov.cn/attachment/0/613/613821/4896626.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 700760,
+      "error": null
+    },
+    {
+      "rule_id": "yunnan-2026-exam_subject_total",
+      "url": "https://www.ynzs.cn/html/content/7511.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 50611,
+      "error": null
+    },
+    {
+      "rule_id": "guangdong-2026-collection_count",
+      "url": "https://eea.gd.gov.cn/attachment/0/613/613821/4896626.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 700760,
+      "error": null
+    },
+    {
+      "rule_id": "beijing-2026-adjustment_scope",
+      "url": "https://www.bjeea.cn/html/ksb/gaozhaozhuanban/2022/0330/81257.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 21341,
+      "error": null
+    },
+    {
+      "rule_id": "anhui-2026-official_url",
+      "url": "https://www.ahzsks.cn/ptgxzs/8931.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 18254,
+      "error": null
+    },
+    {
+      "rule_id": "xizang-2026-subject_mode",
+      "url": "http://zsks.edu.xizang.gov.cn/71/74/7787.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 121204,
+      "error": null
+    },
+    {
+      "rule_id": "guangdong-2026-batch",
+      "url": "https://eea.gd.gov.cn/attachment/0/613/613821/4896626.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 700760,
+      "error": null
+    },
+    {
+      "rule_id": "yunnan-2026-has_adjustment",
+      "url": "https://www.ynzs.cn/html/content/7511.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 50611,
+      "error": null
+    },
+    {
+      "rule_id": "beijing-2026-collection_count",
+      "url": "https://www.bjeea.cn/html/2026gz/cjwt/2026/0612/88212.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 17809,
+      "error": null
+    },
+    {
+      "rule_id": "hunan-2026-official_url",
+      "url": "http://www.hneeb.cn/",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "ConnectError"
+    },
+    {
+      "rule_id": "anhui-2026-official_url",
+      "url": "https://www.ahzsks.cn/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 31919,
+      "error": null
+    },
+    {
+      "rule_id": "yunnan-2026-max_majors_per_group",
+      "url": "https://www.ynzs.cn/html/content/7511.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 50611,
+      "error": null
+    },
+    {
+      "rule_id": "yunnan-2026-collection_count",
+      "url": "https://www.ynzs.cn/html/content/7511.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 50611,
+      "error": null
+    },
+    {
+      "rule_id": "beijing-2026-collection_count",
+      "url": "https://www.bjeea.cn/html/gkgz/tzgg/2026/0505/88114.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 146115,
+      "error": null
+    },
+    {
+      "rule_id": "guangdong-2026-has_adjustment",
+      "url": "https://eea.gd.gov.cn/tzgg/content/post_4896626.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 59958,
+      "error": null
+    },
+    {
+      "rule_id": "beijing-2026-batch",
+      "url": "https://www.bjeea.cn/html/gkgz/tzgg/2026/0614/88216.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 27739,
+      "error": null
+    },
+    {
+      "rule_id": "beijing-2026-adjustment_scope",
+      "url": "https://www.bjeea.cn/uploads/soft/260614/%E9%99%84%E4%BB%B6%EF%BC%9A%E5%BF%97%E6%84%BF%E6%A0%B7%E8%A1%A8.docx",
+      "status": 200,
+      "reachable": true,
+      "bytes": 87120,
+      "error": null
+    },
+    {
+      "rule_id": "yunnan-2026-max_volunteers",
+      "url": "https://www.ynzs.cn/html/content/7511.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 50611,
+      "error": null
+    },
+    {
+      "rule_id": "guangdong-2026-max_majors_per_group",
+      "url": "https://eea.gd.gov.cn/tzgg/content/post_4896626.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 59958,
+      "error": null
+    },
+    {
+      "rule_id": "guangdong-2026-exam_subject_total",
+      "url": "https://eea.gd.gov.cn/attachment/0/613/613821/4896626.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 700760,
+      "error": null
+    },
+    {
+      "rule_id": "jiangsu-2026-adjustment_scope",
+      "url": "https://www.jseea.cn/webfile/index/index_zkxx/2024-06-29/7212827085415387136.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 16552,
+      "error": null
+    },
+    {
+      "rule_id": "beijing-2026-exam_subject_total",
+      "url": "https://www.bjeea.cn/html/gkgz/tzgg/2026/0505/88114.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 146115,
+      "error": null
+    },
+    {
+      "rule_id": "jiangsu-2026-batch",
+      "url": "https://www.jseea.cn/webfile/index/index_zkxx/2026-06-10/7470370318775750656.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 19403,
+      "error": null
+    },
+    {
+      "rule_id": "yunnan-2026-mode",
+      "url": "https://www.ynzs.cn/html/content/7511.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 50611,
+      "error": null
+    },
+    {
+      "rule_id": "guangdong-2026-has_adjustment",
+      "url": "https://eea.gd.gov.cn/attachment/0/613/613821/4896626.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 700760,
+      "error": null
+    },
+    {
+      "rule_id": "jiangsu-2026-batch",
+      "url": "https://www.jseea.cn/webfile/index/index_zkxx/2025-06-25/7343571560269090816.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 19527,
+      "error": null
+    },
+    {
+      "rule_id": "yunnan-2026-official_url",
+      "url": "https://www.ynzs.cn/html/content/8350.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 22311,
+      "error": null
+    },
+    {
+      "rule_id": "beijing-2026-has_adjustment",
+      "url": "https://www.bjeea.cn/html/ksb/gaozhaozhuanban/2022/0330/81257.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 21341,
+      "error": null
+    },
+    {
+      "rule_id": "beijing-2026-max_majors_per_group",
+      "url": "https://www.bjeea.cn/html/ksb/gaozhaozhuanban/2022/0330/81257.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 21341,
+      "error": null
+    },
+    {
+      "rule_id": "yunnan-2026-official_url",
+      "url": "https://www.ynzs.cn/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 57066,
+      "error": null
+    },
+    {
+      "rule_id": "jiangsu-2026-has_adjustment",
+      "url": "https://www.jseea.cn/webfile/index/index_zkxx/2024-06-29/7212827085415387136.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 16552,
+      "error": null
+    },
+    {
+      "rule_id": "guangdong-2026-max_volunteers",
+      "url": "https://eea.gd.gov.cn/tzgg/content/post_4896626.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 59958,
+      "error": null
+    },
+    {
+      "rule_id": "jiangsu-2026-exam_subject_total",
+      "url": "http://jyt.jiangsu.gov.cn/art/2026/4/21/art_58320_11767036.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 14463,
+      "error": null
+    },
+    {
+      "rule_id": "yunnan-2026-official_url",
+      "url": "https://www.ynzs.cn/）发布的有关通知、公告，以免错过重要信息",
+      "status": 404,
+      "reachable": false,
+      "bytes": 1136,
+      "error": null
+    },
+    {
+      "rule_id": "yunnan-2026-official_url",
+      "url": "https://www.ynzs.cn/`",
+      "status": 404,
+      "reachable": false,
+      "bytes": 1136,
+      "error": null
+    },
+    {
+      "rule_id": "guangdong-2026-max_majors_per_group",
+      "url": "https://eea.gd.gov.cn/attachment/0/613/613821/4896626.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 700760,
+      "error": null
+    },
+    {
+      "rule_id": "beijing-2026-max_volunteers",
+      "url": "https://www.bjeea.cn/html/ksb/gaozhaozhuanban/2022/0330/81257.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 21341,
+      "error": null
+    },
+    {
+      "rule_id": "beijing-2026-max_majors_per_group",
+      "url": "https://www.bjeea.cn/uploads/soft/260614/%E9%99%84%E4%BB%B6%EF%BC%9A%E5%BF%97%E6%84%BF%E6%A0%B7%E8%A1%A8.docx",
+      "status": 200,
+      "reachable": true,
+      "bytes": 87120,
+      "error": null
+    },
+    {
+      "rule_id": "guangdong-2026-official_url",
+      "url": "https://eea.gd.gov.cn/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 64555,
+      "error": null
+    },
+    {
+      "rule_id": "yunnan-2026-retrieval_rule",
+      "url": "https://www.ynzs.cn/html/content/7511.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 50611,
+      "error": null
+    },
+    {
+      "rule_id": "jiangsu-2026-max_majors_per_group",
+      "url": "http://jyt.jiangsu.gov.cn/art/2026/4/21/art_58320_11767036.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 14463,
+      "error": null
+    },
+    {
+      "rule_id": "guangdong-2026-mode",
+      "url": "https://eea.gd.gov.cn/tzgg/content/post_4896626.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 59958,
+      "error": null
+    },
+    {
+      "rule_id": "jiangsu-2026-exam_subject_total",
+      "url": "http://jyt.jiangsu.gov.cn/art/2025/4/7/art_58320_11535062.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 59683,
+      "error": null
+    },
+    {
+      "rule_id": "guangdong-2026-official_url",
+      "url": "https://eea.gd.gov.cn/`",
+      "status": 404,
+      "reachable": false,
+      "bytes": 548,
+      "error": null
+    },
+    {
+      "rule_id": "beijing-2026-max_volunteers",
+      "url": "https://www.bjeea.cn/html/gkgz/tzgg/2026/0614/88216.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 27739,
+      "error": null
+    },
+    {
+      "rule_id": "yunnan-2026-subject_mode",
+      "url": "https://www.ynzs.cn/html/content/7511.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 50611,
+      "error": null
+    },
+    {
+      "rule_id": "guangdong-2026-mode",
+      "url": "https://eea.gd.gov.cn/attachment/0/613/613821/4896626.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 700760,
+      "error": null
+    },
+    {
+      "rule_id": "jiangsu-2026-max_majors_per_group",
+      "url": "http://jyt.jiangsu.gov.cn/art/2025/4/7/art_58320_11535062.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 59683,
+      "error": null
+    },
+    {
+      "rule_id": "chongqing-2026-adjustment_scope",
+      "url": "https://www.cqksy.cn/web/article/2025-06/17/content_6631.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 14093,
+      "error": null
+    },
+    {
+      "rule_id": "guangdong-2026-retrieval_rule",
+      "url": "https://eea.gd.gov.cn/tzgg/content/post_4896626.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 59958,
+      "error": null
+    },
+    {
+      "rule_id": "beijing-2026-has_adjustment",
+      "url": "https://www.bjeea.cn/uploads/soft/260614/%E9%99%84%E4%BB%B6%EF%BC%9A%E5%BF%97%E6%84%BF%E6%A0%B7%E8%A1%A8.docx",
+      "status": 200,
+      "reachable": true,
+      "bytes": 87120,
+      "error": null
+    },
+    {
+      "rule_id": "jiangsu-2026-max_volunteers",
+      "url": "https://www.jseea.cn/webfile/index/index_zkxx/2025-06-25/7343571560269090816.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 19527,
+      "error": null
+    },
+    {
+      "rule_id": "guangdong-2026-max_volunteers",
+      "url": "https://eea.gd.gov.cn/attachment/0/613/613821/4896626.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 700760,
+      "error": null
+    },
+    {
+      "rule_id": "zhejiang-2026-adjustment_scope",
+      "url": "https://www.zjzs.net/art/2026/6/17/art_45_12386.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 73718,
+      "error": null
+    },
+    {
+      "rule_id": "beijing-2026-mode",
+      "url": "https://www.bjeea.cn/html/gkgz/tzgg/2026/0614/88216.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 27739,
+      "error": null
+    },
+    {
+      "rule_id": "jiangsu-2026-mode",
+      "url": "https://www.jseea.cn/webfile/index/index_zkxx/2025-06-25/7343571560269090816.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 19527,
+      "error": null
+    },
+    {
+      "rule_id": "jiangsu-2026-max_volunteers",
+      "url": "https://www.jseea.cn/webfile/index/index_zkxx/2024-06-26/7211546384258830336.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 21591,
+      "error": null
+    },
+    {
+      "rule_id": "jiangsu-2026-mode",
+      "url": "https://www.jseea.cn/webfile/index/index_zkxx/2026-06-10/7470370318775750656.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 19403,
+      "error": null
+    },
+    {
+      "rule_id": "beijing-2026-mode",
+      "url": "https://www.bjeea.cn/html/ksb/gaozhaozhuanban/2022/0330/81257.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 21341,
+      "error": null
+    },
+    {
+      "rule_id": "guangdong-2026-subject_mode",
+      "url": "https://eea.gd.gov.cn/tzgg/content/post_4896626.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 59958,
+      "error": null
+    },
+    {
+      "rule_id": "zhejiang-2026-batch",
+      "url": "https://www.zjzs.net/art/2026/6/13/art_156_12376.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 28345,
+      "error": null
+    },
+    {
+      "rule_id": "zhejiang-2026-collection_count",
+      "url": "https://www.zjzs.net/art/2026/6/13/art_156_12376.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 28345,
+      "error": null
+    },
+    {
+      "rule_id": "beijing-2026-official_url",
+      "url": "https://www.bjeea.cn/html/gkgz/tzgg/2026/0614/88216.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 27739,
+      "error": null
+    },
+    {
+      "rule_id": "zhejiang-2026-batch",
+      "url": "https://www.zjzs.net/art/2026/5/20/art_30_12294.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 19424,
+      "error": null
+    },
+    {
+      "rule_id": "anhui-2026-mode",
+      "url": "https://www.ahzsks.cn/ptgxzs/8884.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 108399,
+      "error": null
+    },
+    {
+      "rule_id": "anhui-2026-has_adjustment",
+      "url": "https://www.ahzsks.cn/ptgxzs/8884.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 108399,
+      "error": null
+    },
+    {
+      "rule_id": "jiangsu-2026-official_url",
+      "url": "https://www.jseea.cn/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 63343,
+      "error": null
+    },
+    {
+      "rule_id": "anhui-2026-exam_subject_total",
+      "url": "https://www.ahzsks.cn/ptgxzs/8884.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 108399,
+      "error": null
+    },
+    {
+      "rule_id": "guangdong-2026-retrieval_rule",
+      "url": "https://eea.gd.gov.cn/attachment/0/613/613821/4896626.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 700760,
+      "error": null
+    },
+    {
+      "rule_id": "anhui-2026-max_volunteers",
+      "url": "https://www.ahzsks.cn/ptgxzs/8884.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 108399,
+      "error": null
+    },
+    {
+      "rule_id": "anhui-2026-max_majors_per_group",
+      "url": "https://www.ahzsks.cn/ptgxzs/8884.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 108399,
+      "error": null
+    },
+    {
+      "rule_id": "jiangsu-2026-collection_count",
+      "url": "https://www.jseea.cn/webfile/index/index_zkxx/2026-06-10/7470370318775750656.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 19403,
+      "error": null
+    },
+    {
+      "rule_id": "beijing-2026-official_url",
+      "url": "https://www.bjeea.cn/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 27987,
+      "error": null
+    },
+    {
+      "rule_id": "zhejiang-2026-collection_count",
+      "url": "https://www.zjzs.net/art/2026/6/17/art_45_12386.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 73718,
+      "error": null
+    },
+    {
+      "rule_id": "jiangsu-2026-official_url",
+      "url": "https://www.jseea.cn/webfile/index/index_zkxx/2025-06-25/7343571560269090816.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 19527,
+      "error": null
+    },
+    {
+      "rule_id": "zhejiang-2026-exam_subject_total",
+      "url": "https://www.zjzs.net/art/2026/5/20/art_30_12294.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 19424,
+      "error": null
+    },
+    {
+      "rule_id": "beijing-2026-retrieval_rule",
+      "url": "https://www.bjeea.cn/html/ksb/gaozhaozhuanban/2022/0330/81257.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 21341,
+      "error": null
+    },
+    {
+      "rule_id": "zhejiang-2026-has_adjustment",
+      "url": "https://www.zjzs.net/art/2026/6/17/art_45_12386.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 73718,
+      "error": null
+    },
+    {
+      "rule_id": "zhejiang-2026-has_adjustment",
+      "url": "https://www.zjzs.net/art/2026/5/20/art_30_12294.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 19424,
+      "error": null
+    },
+    {
+      "rule_id": "jiangsu-2026-retrieval_rule",
+      "url": "https://www.jseea.cn/webfile/index/index_zkxx/2024-06-26/7211546384258830336.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 21591,
+      "error": null
+    },
+    {
+      "rule_id": "jiangsu-2026-collection_count",
+      "url": "https://www.jseea.cn/webfile/index/index_zkxx/2025-06-25/7343571560269090816.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 19527,
+      "error": null
+    },
+    {
+      "rule_id": "guangxi-2026-adjustment_scope",
+      "url": "https://www.gxeea.cn/view/content_1013_32855.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 58329,
+      "error": null
+    },
+    {
+      "rule_id": "guangxi-2026-adjustment_scope",
+      "url": "https://www.gxeea.cn/view/content_1013_32810.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 89265,
+      "error": null
+    },
+    {
+      "rule_id": "beijing-2026-subject_mode",
+      "url": "https://www.bjeea.cn/html/gkgz/tzgg/2025/1021/87380.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 35663,
+      "error": null
+    },
+    {
+      "rule_id": "guangxi-2026-batch",
+      "url": "https://www.gxeea.cn/view/content_1013_32810.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 89265,
+      "error": null
+    },
+    {
+      "rule_id": "guangdong-2026-subject_mode",
+      "url": "https://eea.gd.gov.cn/attachment/0/613/613821/4896626.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 700760,
+      "error": null
+    },
+    {
+      "rule_id": "beijing-2026-subject_mode",
+      "url": "https://www.bjeea.cn/html/gkgz/tzgg/2026/0614/88216.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 27739,
+      "error": null
+    },
+    {
+      "rule_id": "chongqing-2026-batch",
+      "url": "https://www.cqksy.cn/web/article/2025-06/17/content_6631.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 14093,
+      "error": null
+    },
+    {
+      "rule_id": "zhejiang-2026-max_majors_per_group",
+      "url": "https://www.zjzs.net/art/2026/5/20/art_30_12294.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 19424,
+      "error": null
+    },
+    {
+      "rule_id": "guangxi-2026-exam_subject_total",
+      "url": "https://www.gxeea.cn/view/content_1013_32810.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 89265,
+      "error": null
+    },
+    {
+      "rule_id": "guangxi-2026-has_adjustment",
+      "url": "https://www.gxeea.cn/view/content_1013_32855.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 58329,
+      "error": null
+    },
+    {
+      "rule_id": "chongqing-2026-max_majors_per_group",
+      "url": "https://www.cqksy.cn/web/article/2025-06/17/content_6631.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 14093,
+      "error": null
+    },
+    {
+      "rule_id": "guangxi-2026-collection_count",
+      "url": "https://www.gxeea.cn/view/content_1013_32855.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 58329,
+      "error": null
+    },
+    {
+      "rule_id": "zhejiang-2026-max_majors_per_group",
+      "url": "https://www.zjzs.net/art/2026/6/17/art_45_12386.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 73718,
+      "error": null
+    },
+    {
+      "rule_id": "jiangsu-2026-official_url",
+      "url": "https://www.jseea.cn/`",
+      "status": 404,
+      "reachable": false,
+      "bytes": 12263,
+      "error": null
+    },
+    {
+      "rule_id": "zhejiang-2026-mode",
+      "url": "https://www.zjzs.net/art/2026/5/20/art_30_12294.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 19424,
+      "error": null
+    },
+    {
+      "rule_id": "zhejiang-2026-max_volunteers",
+      "url": "https://www.zjzs.net/art/2026/5/20/art_30_12294.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 19424,
+      "error": null
+    },
+    {
+      "rule_id": "guangxi-2026-max_majors_per_group",
+      "url": "https://www.gxeea.cn/view/content_1013_32810.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 89265,
+      "error": null
+    },
+    {
+      "rule_id": "jiangxi-2026-adjustment_scope",
+      "url": "http://www.jxeea.cn/jxsjyksy/cjwd22/content/content_1856080743677497344.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 19977,
+      "error": null
+    },
+    {
+      "rule_id": "chongqing-2026-max_volunteers",
+      "url": "https://www.cqksy.cn/web/article/2025-06/17/content_6631.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 14093,
+      "error": null
+    },
+    {
+      "rule_id": "zhejiang-2026-mode",
+      "url": "https://www.zjzs.net/art/2026/6/17/art_45_12386.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 73718,
+      "error": null
+    },
+    {
+      "rule_id": "zhejiang-2026-official_url",
+      "url": "https://www.zjzs.net/art/2026/6/13/art_156_12376.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 28345,
+      "error": null
+    },
+    {
+      "rule_id": "guangxi-2026-max_volunteers",
+      "url": "https://www.gxeea.cn/view/content_1013_32810.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 89265,
+      "error": null
+    },
+    {
+      "rule_id": "zhejiang-2026-max_volunteers",
+      "url": "https://www.zjzs.net/art/2026/6/13/art_156_12376.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 28345,
+      "error": null
+    },
+    {
+      "rule_id": "jiangxi-2026-collection_count",
+      "url": "http://www.jxeea.cn/jxsjyksy/cjwd22/content/content_1856071499628613632.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 20689,
+      "error": null
+    },
+    {
+      "rule_id": "zhejiang-2026-official_url",
+      "url": "https://www.zjzs.net/art/2026/6/17/art_45_12386.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 73718,
+      "error": null
+    },
+    {
+      "rule_id": "chongqing-2026-official_url",
+      "url": "https://www.cqksy.cn/web/article/2026-06/09/content_6993.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 18011,
+      "error": null
+    },
+    {
+      "rule_id": "jiangxi-2026-batch",
+      "url": "http://www.jxeea.cn/jxsjyksy/cjwd22/content/content_1856071499628613632.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 20689,
+      "error": null
+    },
+    {
+      "rule_id": "jiangxi-2026-exam_subject_total",
+      "url": "http://www.jxeea.cn/jxsjyksy/gkzhggw5049/content/content_1856054497186877440.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 19565,
+      "error": null
+    },
+    {
+      "rule_id": "guangxi-2026-official_url",
+      "url": "https://www.gxeea.cn/，下同）公布",
+      "status": 404,
+      "reachable": false,
+      "bytes": 548,
+      "error": null
+    },
+    {
+      "rule_id": "jiangsu-2026-subject_mode",
+      "url": "https://www.jseea.cn/webfile/index/index_zkxx/2021-10-25/25887.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 22063,
+      "error": null
+    },
+    {
+      "rule_id": "guangxi-2026-official_url",
+      "url": "https://www.gxeea.cn/view/content_1013_32855.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 58329,
+      "error": null
+    },
+    {
+      "rule_id": "chongqing-2026-has_adjustment",
+      "url": "https://www.cqksy.cn/web/article/2025-06/17/content_6631.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 14093,
+      "error": null
+    },
+    {
+      "rule_id": "jiangxi-2026-has_adjustment",
+      "url": "http://www.jxeea.cn/jxsjyksy/cjwd22/content/content_1856071455097688064.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 18965,
+      "error": null
+    },
+    {
+      "rule_id": "anhui-2026-retrieval_rule",
+      "url": "https://www.ahzsks.cn/ptgxzs/8884.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 108399,
+      "error": null
+    },
+    {
+      "rule_id": "jiangxi-2026-official_url",
+      "url": "http://www.jxeea.cn\\",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "RemoteProtocolError"
+    },
+    {
+      "rule_id": "zhejiang-2026-retrieval_rule",
+      "url": "https://www.zjzs.net/art/2026/6/17/art_45_12386.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 73718,
+      "error": null
+    },
+    {
+      "rule_id": "jiangxi-2026-has_adjustment",
+      "url": "http://www.jxeea.cn/jxsjyksy/cjwd22/content/content_1856080743677497344.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 19977,
+      "error": null
+    },
+    {
+      "rule_id": "guangxi-2026-collection_count",
+      "url": "https://www.gxeea.cn/view/content_619_32717.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 230277,
+      "error": null
+    },
+    {
+      "rule_id": "zhejiang-2026-subject_mode",
+      "url": "https://www.zjzs.net/art/2026/5/20/art_30_12294.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 19424,
+      "error": null
+    },
+    {
+      "rule_id": "zhejiang-2026-official_url",
+      "url": "https://www.zjzs.net/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 4884,
+      "error": null
+    },
+    {
+      "rule_id": "chongqing-2026-retrieval_rule",
+      "url": "https://www.cqksy.cn/web/article/2025-06/17/content_6632.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 15711,
+      "error": null
+    },
+    {
+      "rule_id": "jiangsu-2026-subject_mode",
+      "url": "https://www.jseea.cn/webfile/index/index_zkxx/2025-06-24/7343283115256713216.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 15863,
+      "error": null
+    },
+    {
+      "rule_id": "chongqing-2026-official_url",
+      "url": "https://www.cqksy.cn/`",
+      "status": 200,
+      "reachable": true,
+      "bytes": 61897,
+      "error": null
+    },
+    {
+      "rule_id": "guangxi-2026-official_url",
+      "url": "https://www.gxeea.cn/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 139936,
+      "error": null
+    },
+    {
+      "rule_id": "anhui-2026-subject_mode",
+      "url": "https://www.ahzsks.cn/ptgxzs/8884.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 108399,
+      "error": null
+    },
+    {
+      "rule_id": "jiangxi-2026-max_majors_per_group",
+      "url": "http://www.jxeea.cn/jxsjyksy/cjwd22/content/content_1856071455097688064.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 18965,
+      "error": null
+    },
+    {
+      "rule_id": "chongqing-2026-mode",
+      "url": "https://www.cqksy.cn/web/article/2025-06/17/content_6631.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 14093,
+      "error": null
+    },
+    {
+      "rule_id": "guangxi-2026-has_adjustment",
+      "url": "https://www.gxeea.cn/view/content_1013_32810.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 89265,
+      "error": null
+    },
+    {
+      "rule_id": "jiangxi-2026-max_volunteers",
+      "url": "http://www.jxeea.cn/jxsjyksy/cjwd22/content/content_1856071499628613632.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 20689,
+      "error": null
+    },
+    {
+      "rule_id": "guangxi-2026-retrieval_rule",
+      "url": "https://www.gxeea.cn/view/content_1013_32810.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 89265,
+      "error": null
+    },
+    {
+      "rule_id": "chongqing-2026-exam_subject_total",
+      "url": "https://jw.cq.gov.cn/zwxx_209/gggs/202505/t20250512_14601180.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 213544,
+      "error": null
+    },
+    {
+      "rule_id": "jiangxi-2026-mode",
+      "url": "http://www.jxeea.cn/jxsjyksy/cjwd22/content/content_1856071455097688064.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 18965,
+      "error": null
+    },
+    {
+      "rule_id": "chongqing-2026-official_url",
+      "url": "https://www.cqksy.cn/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 61897,
+      "error": null
+    },
+    {
+      "rule_id": "guangxi-2026-official_url",
+      "url": "https://www.gxeea.cn/`",
+      "status": 404,
+      "reachable": false,
+      "bytes": 548,
+      "error": null
+    },
+    {
+      "rule_id": "jiangxi-2026-retrieval_rule",
+      "url": "http://www.jxeea.cn/jxsjyksy/cjwd22/content/content_1856080703806443520.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 19425,
+      "error": null
+    },
+    {
+      "rule_id": "guangxi-2026-mode",
+      "url": "https://www.gxeea.cn/view/content_619_32717.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 230277,
+      "error": null
+    },
+    {
+      "rule_id": "jiangxi-2026-retrieval_rule",
+      "url": "http://www.jxeea.cn/jxsjyksy/gkzhggw5049/content/content_1856054061298028544.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 19490,
+      "error": null
+    },
+    {
+      "rule_id": "jiangxi-2026-official_url",
+      "url": "http://www.jxeea.cn/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 320868,
+      "error": null
+    },
+    {
+      "rule_id": "jiangxi-2026-subject_mode",
+      "url": "http://www.jxeea.cn/jxsjyksy/gkzhggw5049/content/content_1856054454090403840.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 20303,
+      "error": null
+    },
+    {
+      "rule_id": "guizhou-2026-batch",
+      "url": "http://zsksy.guizhou.gov.cn/ptgk/qtxx/202506/t20250625_88190180.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 76158,
+      "error": null
+    },
+    {
+      "rule_id": "guizhou-2026-collection_count",
+      "url": "http://zsksy.guizhou.gov.cn/ygpt/zjzy/202507/t20250725_88334559.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 24750,
+      "error": null
+    },
+    {
+      "rule_id": "jiangxi-2026-official_url",
+      "url": "http://www.jxeea.cn/ptgk49/list.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 248310,
+      "error": null
+    },
+    {
+      "rule_id": "jiangxi-2026-subject_mode",
+      "url": "http://www.jxeea.cn/jxsjyksy/gkzhggw5049/content/content_1856054497186877440.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 19565,
+      "error": null
+    },
+    {
+      "rule_id": "guangxi-2026-subject_mode",
+      "url": "https://www.gxeea.cn/view/content_1013_32810.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 89265,
+      "error": null
+    },
+    {
+      "rule_id": "fujian-2026-adjustment_scope",
+      "url": "http://www.eeafj.cn/gkptgkgsgg/20260612/14670.html",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "ConnectError"
+    },
+    {
+      "rule_id": "guizhou-2026-collection_count",
+      "url": "http://zsksy.guizhou.gov.cn/ygpt/zjzy/202507/t20250727_88341870.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 23893,
+      "error": null
+    },
+    {
+      "rule_id": "chongqing-2026-subject_mode",
+      "url": "https://jw.cq.gov.cn/zwxx_209/gggs/202505/t20250512_14601180.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 213544,
+      "error": null
+    },
+    {
+      "rule_id": "fujian-2026-has_adjustment",
+      "url": "http://www.eeafj.cn/gkptgkgsgg/20260612/14670.html",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "ConnectError"
+    },
+    {
+      "rule_id": "guizhou-2026-collection_count",
+      "url": "http://zsksy.guizhou.gov.cn/ygpt/zjzy/202507/t20250728_88347527.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 23911,
+      "error": null
+    },
+    {
+      "rule_id": "chongqing-2026-collection_count",
+      "url": "https://jw.cq.gov.cn/zwxx_209/gggs/202505/t20250512_14601180.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 213544,
+      "error": null
+    },
+    {
+      "rule_id": "fujian-2026-batch",
+      "url": "http://www.eeafj.cn/gkptgkgsgg/20260612/14670.html",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "ConnectError"
+    },
+    {
+      "rule_id": "fujian-2026-exam_subject_total",
+      "url": "http://www.eeafj.cn/gkptgkgsgg/20260612/14670.html",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "ConnectError"
+    },
+    {
+      "rule_id": "fujian-2026-official_url",
+      "url": "https://www.eeafj.cn/",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "ConnectError"
+    },
+    {
+      "rule_id": "fujian-2026-max_majors_per_group",
+      "url": "http://www.eeafj.cn/gkptgkgsgg/20260612/14670.html",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "ConnectError"
+    },
+    {
+      "rule_id": "guizhou-2026-exam_subject_total",
+      "url": "http://zsksy.guizhou.gov.cn/ptgk/qtxx/202506/t20250625_88190180.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 76158,
+      "error": null
+    },
+    {
+      "rule_id": "guizhou-2026-has_adjustment",
+      "url": "http://zsksy.guizhou.gov.cn/ptgk/qtxx/202506/t20250625_88190180.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 76158,
+      "error": null
+    },
+    {
+      "rule_id": "fujian-2026-max_volunteers",
+      "url": "http://www.eeafj.cn/gkptgkgsgg/20260612/14670.html",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "ConnectError"
+    },
+    {
+      "rule_id": "guizhou-2026-max_majors_per_group",
+      "url": "http://zsksy.guizhou.gov.cn/ptgk/qtxx/202506/t20250625_88190180.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 76158,
+      "error": null
+    },
+    {
+      "rule_id": "guizhou-2026-adjustment_scope",
+      "url": "http://zsksy.guizhou.gov.cn/ptgk/qtxx/202506/t20250625_88190180.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 76158,
+      "error": null
+    },
+    {
+      "rule_id": "fujian-2026-official_url",
+      "url": "https://www.eeafj.cn/`",
+      "status": 200,
+      "reachable": true,
+      "bytes": 2,
+      "error": null
+    },
+    {
+      "rule_id": "fujian-2026-collection_count",
+      "url": "http://www.eeafj.cn/gkptgkgsgg/20260612/14670.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 51668,
+      "error": null
+    },
+    {
+      "rule_id": "guizhou-2026-max_volunteers",
+      "url": "http://zsksy.guizhou.gov.cn/ptgk/qtxx/202506/t20250625_88190180.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 76158,
+      "error": null
+    },
+    {
+      "rule_id": "guizhou-2026-mode",
+      "url": "http://zsksy.guizhou.gov.cn/ptgk/qtxx/202506/t20250625_88190180.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 76158,
+      "error": null
+    },
+    {
+      "rule_id": "fujian-2026-mode",
+      "url": "http://www.eeafj.cn/gkptgkgsgg/20260612/14670.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 51668,
+      "error": null
+    },
+    {
+      "rule_id": "fujian-2026-retrieval_rule",
+      "url": "http://www.eeafj.cn/gkptgkgsgg/20260612/14670.html",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "ConnectError"
+    },
+    {
+      "rule_id": "fujian-2026-subject_mode",
+      "url": "http://www.eeafj.cn/gkptgkgsgg/20260612/14670.html",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "ConnectError"
+    },
+    {
+      "rule_id": "gansu-2026-adjustment_scope",
+      "url": "https://www.ganseea.cn/gaokaogaozhao/1884.html",
+      "status": 412,
+      "reachable": false,
+      "bytes": 3000,
+      "error": null
+    },
+    {
+      "rule_id": "guizhou-2026-official_url",
+      "url": "https://zsksy.guizhou.gov.cn/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 68569,
+      "error": null
+    },
+    {
+      "rule_id": "guizhou-2026-official_url",
+      "url": "https://zsksy.guizhou.gov.cn/`，因为政策通知、征集志愿和报名问答均从该域名发布",
+      "status": 404,
+      "reachable": false,
+      "bytes": 548,
+      "error": null
+    },
+    {
+      "rule_id": "guizhou-2026-retrieval_rule",
+      "url": "http://zsksy.guizhou.gov.cn/ptgk/qtxx/202506/t20250625_88190180.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 76158,
+      "error": null
+    },
+    {
+      "rule_id": "gansu-2026-batch",
+      "url": "https://www.ganseea.cn/gaokaogaozhao/1884.html",
+      "status": 412,
+      "reachable": false,
+      "bytes": 3001,
+      "error": null
+    },
+    {
+      "rule_id": "guizhou-2026-subject_mode",
+      "url": "http://zsksy.guizhou.gov.cn/tzgg/202410/t20241029_85995110.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 44935,
+      "error": null
+    },
+    {
+      "rule_id": "gansu-2026-collection_count",
+      "url": "https://www.ganseea.cn/gaokaogaozhao/1884.html",
+      "status": 412,
+      "reachable": false,
+      "bytes": 3106,
+      "error": null
+    },
+    {
+      "rule_id": "jilin-2026-adjustment_scope",
+      "url": "https://www.jleea.com.cn/front/content/202704",
+      "status": 200,
+      "reachable": true,
+      "bytes": 107880,
+      "error": null
+    },
+    {
+      "rule_id": "gansu-2026-exam_subject_total",
+      "url": "https://www.ganseea.cn/gaokaogaozhao/1884.html",
+      "status": 412,
+      "reachable": false,
+      "bytes": 3060,
+      "error": null
+    },
+    {
+      "rule_id": "jilin-2026-adjustment_scope",
+      "url": "https://www.jleea.com.cn/front/content/202714",
+      "status": 200,
+      "reachable": true,
+      "bytes": 107880,
+      "error": null
+    },
+    {
+      "rule_id": "jilin-2026-batch",
+      "url": "https://www.jleea.com.cn/front/content/202704",
+      "status": 200,
+      "reachable": true,
+      "bytes": 107880,
+      "error": null
+    },
+    {
+      "rule_id": "hainan-2026-adjustment_scope",
+      "url": "http://ea.hainan.gov.cn/ywdt/ptgkyjszsb/202605/t20260528_4083583.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 203986,
+      "error": null
+    },
+    {
+      "rule_id": "gansu-2026-exam_subject_total",
+      "url": "https://www.ganseea.cn/gaokaogaozhao/1601.html",
+      "status": 412,
+      "reachable": false,
+      "bytes": 3102,
+      "error": null
+    },
+    {
+      "rule_id": "jilin-2026-collection_count",
+      "url": "https://www.jleea.com.cn/front/content/202704",
+      "status": 200,
+      "reachable": true,
+      "bytes": 107880,
+      "error": null
+    },
+    {
+      "rule_id": "hainan-2026-batch",
+      "url": "http://ea.hainan.gov.cn/ywdt/ptgkyjszsb/202605/t20260528_4083583.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 203986,
+      "error": null
+    },
+    {
+      "rule_id": "gansu-2026-has_adjustment",
+      "url": "https://www.ganseea.cn/gaokaogaozhao/1884.html",
+      "status": 412,
+      "reachable": false,
+      "bytes": 3050,
+      "error": null
+    },
+    {
+      "rule_id": "jilin-2026-exam_subject_total",
+      "url": "https://www.jleea.com.cn/front/content/202052",
+      "status": 200,
+      "reachable": true,
+      "bytes": 107880,
+      "error": null
+    },
+    {
+      "rule_id": "anhui-2026-collection_count",
+      "url": "https://www.ahzsks.cn/ptgxzs/8931.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 18254,
+      "error": null
+    },
+    {
+      "rule_id": "hainan-2026-collection_count",
+      "url": "http://ea.hainan.gov.cn/ywdt/ptgkyjszsb/202605/t20260528_4083583.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 203986,
+      "error": null
+    },
+    {
+      "rule_id": "jilin-2026-has_adjustment",
+      "url": "https://www.jleea.com.cn/front/content/202704",
+      "status": 200,
+      "reachable": true,
+      "bytes": 107880,
+      "error": null
+    },
+    {
+      "rule_id": "jilin-2026-collection_count",
+      "url": "https://www.jleea.com.cn/site1/ksxm_gdjyks/9942/page/1/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 333772,
+      "error": null
+    },
+    {
+      "rule_id": "hainan-2026-exam_subject_total",
+      "url": "http://ea.hainan.gov.cn/ywdt/ptgkyjszsb/202605/t20260528_4083583.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 203986,
+      "error": null
+    },
+    {
+      "rule_id": "gansu-2026-max_majors_per_group",
+      "url": "https://www.ganseea.cn/gaokaogaozhao/1884.html",
+      "status": 412,
+      "reachable": false,
+      "bytes": 3102,
+      "error": null
+    },
+    {
+      "rule_id": "jilin-2026-official_url",
+      "url": "https://gk.jleea.com.cn`",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "RemoteProtocolError"
+    },
+    {
+      "rule_id": "jilin-2026-has_adjustment",
+      "url": "https://www.jleea.com.cn/front/content/202714",
+      "status": 200,
+      "reachable": true,
+      "bytes": 107880,
+      "error": null
+    },
+    {
+      "rule_id": "gansu-2026-max_volunteers",
+      "url": "https://www.ganseea.cn/gaokaogaozhao/1884.html",
+      "status": 412,
+      "reachable": false,
+      "bytes": 3020,
+      "error": null
+    },
+    {
+      "rule_id": "hainan-2026-has_adjustment",
+      "url": "http://ea.hainan.gov.cn/ywdt/ptgkyjszsb/202605/t20260528_4083583.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 203986,
+      "error": null
+    },
+    {
+      "rule_id": "hainan-2026-max_majors_per_group",
+      "url": "http://ea.hainan.gov.cn/ywdt/ptgkyjszsb/202605/t20260528_4083583.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 203986,
+      "error": null
+    },
+    {
+      "rule_id": "jilin-2026-max_majors_per_group",
+      "url": "https://www.jleea.com.cn/front/content/202704",
+      "status": 200,
+      "reachable": true,
+      "bytes": 107880,
+      "error": null
+    },
+    {
+      "rule_id": "jilin-2026-max_volunteers",
+      "url": "https://www.jleea.com.cn/front/content/202714",
+      "status": 200,
+      "reachable": true,
+      "bytes": 107880,
+      "error": null
+    },
+    {
+      "rule_id": "hainan-2026-max_volunteers",
+      "url": "http://ea.hainan.gov.cn/ywdt/ptgkyjszsb/202605/t20260528_4083583.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 203986,
+      "error": null
+    },
+    {
+      "rule_id": "hainan-2026-mode",
+      "url": "http://ea.hainan.gov.cn/ywdt/ptgkyjszsb/202605/t20260528_4083583.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 203986,
+      "error": null
+    },
+    {
+      "rule_id": "jilin-2026-max_volunteers",
+      "url": "https://www.jleea.com.cn/front/content/202704",
+      "status": 200,
+      "reachable": true,
+      "bytes": 107880,
+      "error": null
+    },
+    {
+      "rule_id": "hainan-2026-official_url",
+      "url": "http://ea.hainan.gov.cn/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 113704,
+      "error": null
+    },
+    {
+      "rule_id": "anhui-2026-adjustment_scope",
+      "url": "https://www.ahzsks.cn/ptgxzs/8939.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 23851,
+      "error": null
+    },
+    {
+      "rule_id": "hainan-2026-official_url",
+      "url": "http://ea.hainan.gov.cn/ywdt/ztzl/2021gkxxzl/index.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 74601,
+      "error": null
+    },
+    {
+      "rule_id": "jilin-2026-mode",
+      "url": "https://www.jleea.com.cn/front/content/202714",
+      "status": 200,
+      "reachable": true,
+      "bytes": 107880,
+      "error": null
+    },
+    {
+      "rule_id": "jilin-2026-mode",
+      "url": "https://www.jleea.com.cn/front/content/202704",
+      "status": 200,
+      "reachable": true,
+      "bytes": 107880,
+      "error": null
+    },
+    {
+      "rule_id": "jilin-2026-official_url",
+      "url": "https://www.jleea.com.cn/`",
+      "status": 404,
+      "reachable": false,
+      "bytes": 19678,
+      "error": null
+    },
+    {
+      "rule_id": "shanghai-2026-exam_subject_total",
+      "url": "http://www.shmeea.edu.cn/page/17410/20160913/5770.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 3935,
+      "error": null
+    },
+    {
+      "rule_id": "shanghai-2026-has_adjustment",
+      "url": "https://www.shmeea.edu.cn/page/06300/20250425/19280.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 45060,
+      "error": null
+    },
+    {
+      "rule_id": "jilin-2026-official_url",
+      "url": "https://www.jleea.com.cn/front/content/202714",
+      "status": 200,
+      "reachable": true,
+      "bytes": 107880,
+      "error": null
+    },
+    {
+      "rule_id": "hainan-2026-official_url",
+      "url": "https://ea.hainan.gov.cn/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 113704,
+      "error": null
+    },
+    {
+      "rule_id": "hainan-2026-retrieval_rule",
+      "url": "http://ea.hainan.gov.cn/ywdt/ptgkyjszsb/202605/t20260528_4083583.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 203986,
+      "error": null
+    },
+    {
+      "rule_id": "jilin-2026-official_url",
+      "url": "https://www.jleea.com.cn/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 301963,
+      "error": null
+    },
+    {
+      "rule_id": "shanghai-2026-max_volunteers",
+      "url": "https://www.shmeea.edu.cn/page/06300/20250425/19280.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 45060,
+      "error": null
+    },
+    {
+      "rule_id": "hainan-2026-subject_mode",
+      "url": "http://ea.hainan.gov.cn/ywdt/ptgkyjszsb/202605/t20260528_4083583.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 203986,
+      "error": null
+    },
+    {
+      "rule_id": "jilin-2026-retrieval_rule",
+      "url": "https://www.jleea.com.cn/front/content/202714",
+      "status": 200,
+      "reachable": true,
+      "bytes": 107880,
+      "error": null
+    },
+    {
+      "rule_id": "shanghai-2026-mode",
+      "url": "https://www.shmeea.edu.cn/page/06300/20250425/19280.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 45060,
+      "error": null
+    },
+    {
+      "rule_id": "shanghai-2026-official_url",
+      "url": "https://www.shmeea.edu.cn/page/08000/20250623/19544.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 21719,
+      "error": null
+    },
+    {
+      "rule_id": "jilin-2026-retrieval_rule",
+      "url": "https://www.jleea.com.cn/front/content/202704",
+      "status": 200,
+      "reachable": true,
+      "bytes": 107880,
+      "error": null
+    },
+    {
+      "rule_id": "liaoning-2026-adjustment_scope",
+      "url": "https://www.lnzsks.com/newsinfo/IMS_20240619_44007_hZ6qDmgcpv.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 51675,
+      "error": null
+    },
+    {
+      "rule_id": "shanghai-2026-official_url",
+      "url": "https://www.shmeea.edu.cn/page/index.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 19930,
+      "error": null
+    },
+    {
+      "rule_id": "jilin-2026-subject_mode",
+      "url": "https://www.jleea.com.cn/front/content/202052",
+      "status": 200,
+      "reachable": true,
+      "bytes": 107880,
+      "error": null
+    },
+    {
+      "rule_id": "liaoning-2026-collection_count",
+      "url": "https://www.lnzsks.com/listinfo/NewsList_1104_1.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 11953,
+      "error": null
+    },
+    {
+      "rule_id": "shanghai-2026-official_url",
+      "url": "https://www.shmeea.edu.cn/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 4975,
+      "error": null
+    },
+    {
+      "rule_id": "liaoning-2026-collection_count",
+      "url": "https://www.lnzsks.com/newsinfo/IMS_20250726_45068_Tcqe5rupvh.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 9011,
+      "error": null
+    },
+    {
+      "rule_id": "liaoning-2026-batch",
+      "url": "https://www.lnzsks.com/newsinfo/IMS_20240619_44007_hZ6qDmgcpv.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 51675,
+      "error": null
+    },
+    {
+      "rule_id": "liaoning-2026-collection_count",
+      "url": "https://www.lnzsks.com/newsinfo/IMS_20250730_45083_LdXKut8W21.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 9137,
+      "error": null
+    },
+    {
+      "rule_id": "hebei-2026-batch",
+      "url": "https://www.hebeea.edu.cn/c/2026-06-17/493051.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 132741,
+      "error": null
+    },
+    {
+      "rule_id": "hebei-2026-collection_count",
+      "url": "https://www.hebeea.edu.cn/c/2026-06-17/493051.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 132741,
+      "error": null
+    },
+    {
+      "rule_id": "shanghai-2026-retrieval_rule",
+      "url": "https://www.shmeea.edu.cn/page/08000/20240719/18690.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 52249,
+      "error": null
+    },
+    {
+      "rule_id": "shanghai-2026-subject_mode",
+      "url": "https://www.shmeea.edu.cn/page/06300/20250425/19280.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 45060,
+      "error": null
+    },
+    {
+      "rule_id": "hebei-2026-exam_subject_total",
+      "url": "https://www.hebeea.edu.cn/c/2026-06-17/493051.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 132741,
+      "error": null
+    },
+    {
+      "rule_id": "liaoning-2026-exam_subject_total",
+      "url": "https://www.lnzsks.com/newsinfo/IMS_20201229_40023_h475A2vmua.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 29916,
+      "error": null
+    },
+    {
+      "rule_id": "liaoning-2026-has_adjustment",
+      "url": "https://www.lnzsks.com/newsinfo/IMS_20240619_44007_hZ6qDmgcpv.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 51675,
+      "error": null
+    },
+    {
+      "rule_id": "sichuan-2026-adjustment_scope",
+      "url": "http://www.sceea.cn/Html/202604/Newsdetail_4767.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 140388,
+      "error": null
+    },
+    {
+      "rule_id": "hebei-2026-official_url",
+      "url": "http://www.hebeea.edu.cn，或直接访问https：//gk.hebeea.edu.cn），通过志愿填报系统进行志愿填报",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "InvalidURL"
+    },
+    {
+      "rule_id": "liaoning-2026-max_majors_per_group",
+      "url": "https://www.lnzsks.com/newsinfo/IMS_20240619_44007_hZ6qDmgcpv.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 51675,
+      "error": null
+    },
+    {
+      "rule_id": "sichuan-2026-batch",
+      "url": "http://www.sceea.cn/Html/202604/Newsdetail_4767.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 140388,
+      "error": null
+    },
+    {
+      "rule_id": "shanghai-2026-subject_mode",
+      "url": "http://www.shmeea.edu.cn/page/17112/20160914/3521.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 102893,
+      "error": null
+    },
+    {
+      "rule_id": "sichuan-2026-collection_count",
+      "url": "http://www.sceea.cn/Html/202604/Newsdetail_4767.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 140388,
+      "error": null
+    },
+    {
+      "rule_id": "sichuan-2026-exam_subject_total",
+      "url": "http://www.sceea.cn/Html/202604/Newsdetail_4767.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 140388,
+      "error": null
+    },
+    {
+      "rule_id": "hebei-2026-adjustment_scope",
+      "url": "https://file.hebeea.edu.cn/upload/resources/file/2026/06/16/27068.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 281270,
+      "error": null
+    },
+    {
+      "rule_id": "sichuan-2026-has_adjustment",
+      "url": "http://www.sceea.cn/Html/202604/Newsdetail_4767.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 140388,
+      "error": null
+    },
+    {
+      "rule_id": "liaoning-2026-official_url",
+      "url": "https://www.lnzsks.com/）进入“网报中心”",
+      "status": 404,
+      "reachable": false,
+      "bytes": 4439,
+      "error": null
+    },
+    {
+      "rule_id": "shanghai-2026-max_majors_per_group",
+      "url": "https://www.shmeea.edu.cn/page/06300/20250425/19280.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 45060,
+      "error": null
+    },
+    {
+      "rule_id": "liaoning-2026-official_url",
+      "url": "https://gkzy.lnzsks.com`",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "RemoteProtocolError"
+    },
+    {
+      "rule_id": "liaoning-2026-max_volunteers",
+      "url": "https://www.lnzsks.com/newsinfo/IMS_20240619_44007_hZ6qDmgcpv.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 51675,
+      "error": null
+    },
+    {
+      "rule_id": "liaoning-2026-mode",
+      "url": "https://www.lnzsks.com/newsinfo/IMS_20240619_44007_hZ6qDmgcpv.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 51675,
+      "error": null
+    },
+    {
+      "rule_id": "hebei-2026-official_url",
+      "url": "https://gk.hebeea.edu.cn`",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "RemoteProtocolError"
+    },
+    {
+      "rule_id": "sichuan-2026-max_majors_per_group",
+      "url": "http://www.sceea.cn/Html/202604/Newsdetail_4767.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 140388,
+      "error": null
+    },
+    {
+      "rule_id": "hebei-2026-official_url",
+      "url": "https://www.hebeea.edu.cn/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 42358,
+      "error": null
+    },
+    {
+      "rule_id": "hebei-2026-mode",
+      "url": "https://www.hebeea.edu.cn/c/2026-06-17/493051.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 132741,
+      "error": null
+    },
+    {
+      "rule_id": "shanghai-2026-exam_subject_total",
+      "url": "http://www.shmeea.edu.cn/page/17112/20160914/3521.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 102893,
+      "error": null
+    },
+    {
+      "rule_id": "sichuan-2026-official_url",
+      "url": "https://www.sceea.cn/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 59399,
+      "error": null
+    },
+    {
+      "rule_id": "sichuan-2026-max_volunteers",
+      "url": "http://www.sceea.cn/Html/202604/Newsdetail_4767.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 140388,
+      "error": null
+    },
+    {
+      "rule_id": "liaoning-2026-official_url",
+      "url": "https://www.lnzsks.com/newsinfo/IMS_20240619_44007_hZ6qDmgcpv.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 51675,
+      "error": null
+    },
+    {
+      "rule_id": "liaoning-2026-official_url",
+      "url": "https://www.lnzsks.com/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 38139,
+      "error": null
+    },
+    {
+      "rule_id": "sichuan-2026-official_url",
+      "url": "http://www.sceea.cn/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 59399,
+      "error": null
+    },
+    {
+      "rule_id": "sichuan-2026-mode",
+      "url": "http://www.sceea.cn/Html/202604/Newsdetail_4767.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 140388,
+      "error": null
+    },
+    {
+      "rule_id": "hebei-2026-official_url",
+      "url": "https://www.hebeea.edu.cn/`",
+      "status": 404,
+      "reachable": false,
+      "bytes": 6783,
+      "error": null
+    },
+    {
+      "rule_id": "liaoning-2026-official_url",
+      "url": "https://www.lnzsks.com/`",
+      "status": 404,
+      "reachable": false,
+      "bytes": 4439,
+      "error": null
+    },
+    {
+      "rule_id": "sichuan-2026-official_url",
+      "url": "https://www.sceea.cn/`",
+      "status": 403,
+      "reachable": false,
+      "bytes": 2625,
+      "error": null
+    },
+    {
+      "rule_id": "hebei-2026-official_url",
+      "url": "https://www.hebeea.edu.cn/c/2026-06-17/493051.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 132741,
+      "error": null
+    },
+    {
+      "rule_id": "anhui-2026-batch",
+      "url": "https://www.ahzsks.cn/ptgxzs/8884.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 108399,
+      "error": null
+    },
+    {
+      "rule_id": "hebei-2026-retrieval_rule",
+      "url": "https://www.hebeea.edu.cn/c/2026-06-17/493051.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 132741,
+      "error": null
+    },
+    {
+      "rule_id": "hebei-2026-subject_mode",
+      "url": "https://www.hebeea.edu.cn/c/2026-06-17/493051.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 132741,
+      "error": null
+    },
+    {
+      "rule_id": "sichuan-2026-retrieval_rule",
+      "url": "http://www.sceea.cn/Html/202604/Newsdetail_4767.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 140388,
+      "error": null
+    },
+    {
+      "rule_id": "liaoning-2026-retrieval_rule",
+      "url": "https://www.lnzsks.com/newsinfo/IMS_20240619_44007_hZ6qDmgcpv.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 51675,
+      "error": null
+    },
+    {
+      "rule_id": "hebei-2026-has_adjustment",
+      "url": "https://file.hebeea.edu.cn/upload/resources/file/2026/06/16/27068.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 281270,
+      "error": null
+    },
+    {
+      "rule_id": "sichuan-2026-subject_mode",
+      "url": "http://www.sceea.cn/Html/202604/Newsdetail_4767.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 140388,
+      "error": null
+    },
+    {
+      "rule_id": "liaoning-2026-subject_mode",
+      "url": "https://www.lnzsks.com/newsinfo/IMS_20201229_40023_h475A2vmua.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 29916,
+      "error": null
+    },
+    {
+      "rule_id": "tianjin-2026-adjustment_scope",
+      "url": "http://www.zhaokao.net/gkck/system/2026/06/16/030009834.shtml",
+      "status": 200,
+      "reachable": true,
+      "bytes": 456,
+      "error": null
+    },
+    {
+      "rule_id": "tianjin-2026-batch",
+      "url": "http://www.zhaokao.net/gkck/system/2026/06/16/030009834.shtml",
+      "status": 200,
+      "reachable": true,
+      "bytes": 456,
+      "error": null
+    },
+    {
+      "rule_id": "hebei-2026-max_majors_per_group",
+      "url": "https://file.hebeea.edu.cn/upload/resources/file/2026/06/16/27068.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 281270,
+      "error": null
+    },
+    {
+      "rule_id": "jilin-2026-exam_subject_total",
+      "url": "http://www.jleea.com.cn/u/cms/www/2026/06/16/2066753530684858370.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 18895700,
+      "error": null
+    },
+    {
+      "rule_id": "tianjin-2026-collection_count",
+      "url": "http://www.zhaokao.net/gkck/system/2026/06/16/030009834.shtml",
+      "status": 200,
+      "reachable": true,
+      "bytes": 456,
+      "error": null
+    },
+    {
+      "rule_id": "anhui-2026-collection_count",
+      "url": "https://www.ahzsks.cn/pic/image/20260612/20260612093346_537.png",
+      "status": 200,
+      "reachable": true,
+      "bytes": 350143,
+      "error": null
+    },
+    {
+      "rule_id": "hebei-2026-max_volunteers",
+      "url": "https://file.hebeea.edu.cn/upload/resources/file/2026/06/16/27068.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 281270,
+      "error": null
+    },
+    {
+      "rule_id": "heilongjiang-2026-batch",
+      "url": "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18920.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 63548,
+      "error": null
+    },
+    {
+      "rule_id": "heilongjiang-2026-adjustment_scope",
+      "url": "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18920.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 63548,
+      "error": null
+    },
+    {
+      "rule_id": "heilongjiang-2026-collection_count",
+      "url": "https://www.lzk.hl.cn/gkpd/gkxx/202606/t20260617_19794.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 27247,
+      "error": null
+    },
+    {
+      "rule_id": "heilongjiang-2026-collection_count",
+      "url": "https://www.lzk.hl.cn/gkpd/gkxx/202507/t20250729_19528.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 23185,
+      "error": null
+    },
+    {
+      "rule_id": "qinghai-2026-adjustment_scope",
+      "url": "https://www.qhjyks.com/gkzhgg/zcwj/5153.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 76681,
+      "error": null
+    },
+    {
+      "rule_id": "heilongjiang-2026-adjustment_scope",
+      "url": "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18921.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 314825,
+      "error": null
+    },
+    {
+      "rule_id": "tianjin-2026-adjustment_scope",
+      "url": "http://www.zhaokao.net/zwgk/doc/003/000/114/00300011419_edf58f9e.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 920332,
+      "error": null
+    },
+    {
+      "rule_id": "qinghai-2026-exam_subject_total",
+      "url": "https://www.qhjyks.com/gkzhgg/zcwj/5153.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 76681,
+      "error": null
+    },
+    {
+      "rule_id": "tianjin-2026-has_adjustment",
+      "url": "http://www.zhaokao.net/gkck/system/2026/06/16/030009834.shtml",
+      "status": 200,
+      "reachable": true,
+      "bytes": 456,
+      "error": null
+    },
+    {
+      "rule_id": "tianjin-2026-batch",
+      "url": "http://www.zhaokao.net/zwgk/doc/003/000/114/00300011419_edf58f9e.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 920332,
+      "error": null
+    },
+    {
+      "rule_id": "tianjin-2026-max_majors_per_group",
+      "url": "http://www.zhaokao.net/gkck/system/2026/06/16/030009834.shtml",
+      "status": 200,
+      "reachable": true,
+      "bytes": 456,
+      "error": null
+    },
+    {
+      "rule_id": "heilongjiang-2026-official_url",
+      "url": "https://www.hljea.org.cn）或黑龙江省招生考试信息港网站（https://www.lzk.hl.cn），点击页面“网报中心”栏目，选择“2026年黑龙江省高考网上填报志愿入口”，输入个人信息登录志愿填报系统",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "InvalidURL"
+    },
+    {
+      "rule_id": "heilongjiang-2026-exam_subject_total",
+      "url": "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18920.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 63548,
+      "error": null
+    },
+    {
+      "rule_id": "qinghai-2026-batch",
+      "url": "https://www.qhjyks.com/ztzl/ptgkz/5807.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 205029,
+      "error": null
+    },
+    {
+      "rule_id": "qinghai-2026-max_majors_per_group",
+      "url": "https://www.qhjyks.com/gkzhgg/zcwj/5153.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 76681,
+      "error": null
+    },
+    {
+      "rule_id": "qinghai-2026-collection_count",
+      "url": "https://www.qhjyks.com/ztzl/ptgkz/5807.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 205029,
+      "error": null
+    },
+    {
+      "rule_id": "qinghai-2026-has_adjustment",
+      "url": "https://www.qhjyks.com/gkzhgg/zcwj/5153.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 76681,
+      "error": null
+    },
+    {
+      "rule_id": "tianjin-2026-max_volunteers",
+      "url": "http://www.zhaokao.net/gkck/system/2026/06/16/030009834.shtml",
+      "status": 200,
+      "reachable": true,
+      "bytes": 456,
+      "error": null
+    },
+    {
+      "rule_id": "heilongjiang-2026-has_adjustment",
+      "url": "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18920.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 63548,
+      "error": null
+    },
+    {
+      "rule_id": "tianjin-2026-official_url",
+      "url": "http://www.zhaokao.net/gkck/system/2026/06/16/030009834.shtml",
+      "status": 200,
+      "reachable": true,
+      "bytes": 456,
+      "error": null
+    },
+    {
+      "rule_id": "tianjin-2026-exam_subject_total",
+      "url": "http://www.zhaokao.net/zwgk/doc/003/000/114/00300011419_edf58f9e.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 920332,
+      "error": null
+    },
+    {
+      "rule_id": "qinghai-2026-mode",
+      "url": "https://www.qhjyks.com/gkzhgg/zcwj/5153.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 76681,
+      "error": null
+    },
+    {
+      "rule_id": "qinghai-2026-official_url",
+      "url": "https://www.qhjyks.com/`",
+      "status": 404,
+      "reachable": false,
+      "bytes": 548,
+      "error": null
+    },
+    {
+      "rule_id": "qinghai-2026-max_volunteers",
+      "url": "https://www.qhjyks.com/ztzl/ptgkz/5807.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 205029,
+      "error": null
+    },
+    {
+      "rule_id": "tianjin-2026-official_url",
+      "url": "http://www.zhaokao.net/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 36453,
+      "error": null
+    },
+    {
+      "rule_id": "heilongjiang-2026-official_url",
+      "url": "https://www.lzk.hl.cn/gkpd/gkxx/202606/t20260617_19794.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 27247,
+      "error": null
+    },
+    {
+      "rule_id": "qinghai-2026-official_url",
+      "url": "https://www.qhjyks.com/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 50923,
+      "error": null
+    },
+    {
+      "rule_id": "tianjin-2026-official_url",
+      "url": "http://www.zhaokao.net/`",
+      "status": 404,
+      "reachable": false,
+      "bytes": 552,
+      "error": null
+    },
+    {
+      "rule_id": "heilongjiang-2026-official_url",
+      "url": "https://www.lzk.hl.cn/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 120504,
+      "error": null
+    },
+    {
+      "rule_id": "shandong-2026-adjustment_scope",
+      "url": "https://www.sdzk.cn/Floadup/file/20260518/6391471212594395957059302.doc",
+      "status": 200,
+      "reachable": true,
+      "bytes": 647680,
+      "error": null
+    },
+    {
+      "rule_id": "shandong-2026-adjustment_scope",
+      "url": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=7200",
+      "status": 200,
+      "reachable": true,
+      "bytes": 31545,
+      "error": null
+    },
+    {
+      "rule_id": "tianjin-2026-mode",
+      "url": "http://www.zhaokao.net/zwgk/doc/003/000/114/00300011419_edf58f9e.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 920332,
+      "error": null
+    },
+    {
+      "rule_id": "heilongjiang-2026-has_adjustment",
+      "url": "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18921.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 314825,
+      "error": null
+    },
+    {
+      "rule_id": "shandong-2026-collection_count",
+      "url": "https://www.sdzk.cn/Floadup/file/20260518/6391471212594395957059302.doc",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "UnicodeEncodeError"
+    },
+    {
+      "rule_id": "heilongjiang-2026-official_url",
+      "url": "https://www.lzk.hl.cn/`",
+      "status": 404,
+      "reachable": false,
+      "bytes": 1163,
+      "error": null
+    },
+    {
+      "rule_id": "qinghai-2026-official_url",
+      "url": "https://www.qhjyks.com/ztzl/ptgkz/5807.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 205029,
+      "error": null
+    },
+    {
+      "rule_id": "shandong-2026-exam_subject_total",
+      "url": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=7200",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "UnicodeEncodeError"
+    },
+    {
+      "rule_id": "heilongjiang-2026-max_majors_per_group",
+      "url": "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18921.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 314825,
+      "error": null
+    },
+    {
+      "rule_id": "heilongjiang-2026-max_volunteers",
+      "url": "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18921.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 314825,
+      "error": null
+    },
+    {
+      "rule_id": "shandong-2026-exam_subject_total",
+      "url": "https://www.sdzk.cn/Floadup/file/20260518/6391471212594395957059302.doc",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "UnicodeEncodeError"
+    },
+    {
+      "rule_id": "qinghai-2026-subject_mode",
+      "url": "https://www.qhjyks.com/gkzhgg/zcwj/5153.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 76681,
+      "error": null
+    },
+    {
+      "rule_id": "shandong-2026-batch",
+      "url": "https://www.sdzk.cn/Floadup/file/20260518/6391471212594395957059302.doc",
+      "status": 200,
+      "reachable": true,
+      "bytes": 647680,
+      "error": null
+    },
+    {
+      "rule_id": "shandong-2026-has_adjustment",
+      "url": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=7200",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "UnicodeEncodeError"
+    },
+    {
+      "rule_id": "tianjin-2026-official_url",
+      "url": "http://www.zhaokao.net/zwgk/doc/003/000/114/00300011419_edf58f9e.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 920332,
+      "error": null
+    },
+    {
+      "rule_id": "tianjin-2026-retrieval_rule",
+      "url": "http://www.zhaokao.net/gkck/system/2025/06/20/030008742.shtml",
+      "status": 200,
+      "reachable": true,
+      "bytes": 42468,
+      "error": null
+    },
+    {
+      "rule_id": "shandong-2026-has_adjustment",
+      "url": "https://www.sdzk.cn/Floadup/file/20260518/6391471212594395957059302.doc",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "UnicodeEncodeError"
+    },
+    {
+      "rule_id": "heilongjiang-2026-mode",
+      "url": "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18921.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 314825,
+      "error": null
+    },
+    {
+      "rule_id": "tianjin-2026-subject_mode",
+      "url": "http://www.zhaokao.net/gkck/system/2026/06/16/030009834.shtml",
+      "status": 200,
+      "reachable": true,
+      "bytes": 456,
+      "error": null
+    },
+    {
+      "rule_id": "shandong-2026-max_majors_per_group",
+      "url": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=7200",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "UnicodeEncodeError"
+    },
+    {
+      "rule_id": "shandong-2026-batch",
+      "url": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=7200",
+      "status": 200,
+      "reachable": true,
+      "bytes": 31545,
+      "error": null
+    },
+    {
+      "rule_id": "shandong-2026-collection_count",
+      "url": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=7200",
+      "status": 200,
+      "reachable": true,
+      "bytes": 31545,
+      "error": null
+    },
+    {
+      "rule_id": "shandong-2026-max_majors_per_group",
+      "url": "https://www.sdzk.cn/Floadup/file/20260518/6391471212594395957059302.doc",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "UnicodeEncodeError"
+    },
+    {
+      "rule_id": "qinghai-2026-retrieval_rule",
+      "url": "https://www.qhjyks.com/ztzl/ptgkz/5807.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 205029,
+      "error": null
+    },
+    {
+      "rule_id": "heilongjiang-2026-subject_mode",
+      "url": "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18920.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 63548,
+      "error": null
+    },
+    {
+      "rule_id": "shandong-2026-max_volunteers",
+      "url": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=7200",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "UnicodeEncodeError"
+    },
+    {
+      "rule_id": "heilongjiang-2026-retrieval_rule",
+      "url": "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18920.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 63548,
+      "error": null
+    },
+    {
+      "rule_id": "henan-2026-batch",
+      "url": "https://www.haeea.cn/a/202606/43687_a1c48ff1.shtml",
+      "status": 412,
+      "reachable": false,
+      "bytes": 2616,
+      "error": null
+    },
+    {
+      "rule_id": "shandong-2026-max_volunteers",
+      "url": "https://www.sdzk.cn/Floadup/file/20260518/6391471212594395957059302.doc",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "UnicodeEncodeError"
+    },
+    {
+      "rule_id": "heilongjiang-2026-retrieval_rule",
+      "url": "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18921.htm",
+      "status": 200,
+      "reachable": true,
+      "bytes": 314825,
+      "error": null
+    },
+    {
+      "rule_id": "henan-2026-official_url",
+      "url": "https://www.haeea.cn），点击“河南省普通高校招生考生服务平台”（https://pzwb.haeea.cn），按有关规定和时间进行填报",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "InvalidURL"
+    },
+    {
+      "rule_id": "tianjin-2026-subject_mode",
+      "url": "http://www.zhaokao.net/zwgk/doc/003/000/114/00300011419_edf58f9e.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 920332,
+      "error": null
+    },
+    {
+      "rule_id": "shandong-2026-mode",
+      "url": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=7200",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "UnicodeEncodeError"
+    },
+    {
+      "rule_id": "xinjiang-2026-official_url",
+      "url": "https://www.xjzk.gov.cn），在“普通高考网上志愿填报系统”中完成志愿填报",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "InvalidURL"
+    },
+    {
+      "rule_id": "shandong-2026-mode",
+      "url": "https://www.sdzk.cn/Floadup/file/20260518/6391471212594395957059302.doc",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "UnicodeEncodeError"
+    },
+    {
+      "rule_id": "tianjin-2026-retrieval_rule",
+      "url": "http://www.zhaokao.net/zwgk/doc/003/000/114/00300011419_edf58f9e.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 920332,
+      "error": null
+    },
+    {
+      "rule_id": "xinjiang-2026-batch",
+      "url": "http://www.xjzk.gov.cn/c/2026-05-06/495190.shtml",
+      "status": 200,
+      "reachable": true,
+      "bytes": 178614,
+      "error": null
+    },
+    {
+      "rule_id": "shandong-2026-official_url",
+      "url": "https://www.sdzk.cn/",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "UnicodeEncodeError"
+    },
+    {
+      "rule_id": "xinjiang-2026-adjustment_scope",
+      "url": "http://www.xjzk.gov.cn/upload/resources/file/2026/06/12/30062.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 1748727,
+      "error": null
+    },
+    {
+      "rule_id": "xinjiang-2026-exam_subject_total",
+      "url": "http://www.xjzk.gov.cn/c/2026-05-06/495190.shtml",
+      "status": 200,
+      "reachable": true,
+      "bytes": 178614,
+      "error": null
+    },
+    {
+      "rule_id": "shandong-2026-retrieval_rule",
+      "url": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=7200",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "UnicodeEncodeError"
+    },
+    {
+      "rule_id": "henan-2026-official_url",
+      "url": "https://www.haeea.cn`",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "RemoteProtocolError"
+    },
+    {
+      "rule_id": "xinjiang-2026-collection_count",
+      "url": "http://www.xjzk.gov.cn/c/2026-05-06/495190.shtml",
+      "status": 200,
+      "reachable": true,
+      "bytes": 178614,
+      "error": null
+    },
+    {
+      "rule_id": "shandong-2026-retrieval_rule",
+      "url": "https://www.sdzk.cn/Floadup/file/20260518/6391471212594395957059302.doc",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "UnicodeEncodeError"
+    },
+    {
+      "rule_id": "xinjiang-2026-official_url",
+      "url": "https://www.xjzk.gov.cn",
+      "status": 200,
+      "reachable": true,
+      "bytes": 44445,
+      "error": null
+    },
+    {
+      "rule_id": "xinjiang-2026-max_majors_per_group",
+      "url": "http://www.xjzk.gov.cn/c/2026-05-06/495190.shtml",
+      "status": 200,
+      "reachable": true,
+      "bytes": 178614,
+      "error": null
+    },
+    {
+      "rule_id": "shandong-2026-subject_mode",
+      "url": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=7200",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "UnicodeEncodeError"
+    },
+    {
+      "rule_id": "xinjiang-2026-official_url",
+      "url": "https://www.xjzk.gov.cn`",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "RemoteProtocolError"
+    },
+    {
+      "rule_id": "xinjiang-2026-has_adjustment",
+      "url": "http://www.xjzk.gov.cn/upload/resources/file/2026/06/12/30062.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 1748727,
+      "error": null
+    },
+    {
+      "rule_id": "shandong-2026-subject_mode",
+      "url": "https://www.sdzk.cn/Floadup/file/20260518/6391471212594395957059302.doc",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "UnicodeEncodeError"
+    },
+    {
+      "rule_id": "xinjiang-2026-official_url",
+      "url": "https://www.xjzk.gov.cn/",
+      "status": 200,
+      "reachable": true,
+      "bytes": 44445,
+      "error": null
+    },
+    {
+      "rule_id": "xinjiang-2026-max_volunteers",
+      "url": "http://www.xjzk.gov.cn/c/2026-05-06/495190.shtml",
+      "status": 200,
+      "reachable": true,
+      "bytes": 178614,
+      "error": null
+    },
+    {
+      "rule_id": "henan-2026-official_url",
+      "url": "https://www.haeea.cn/a/202606/43688_93a78308.shtml",
+      "status": 412,
+      "reachable": false,
+      "bytes": 2636,
+      "error": null
+    },
+    {
+      "rule_id": "xinjiang-2026-mode",
+      "url": "http://www.xjzk.gov.cn/c/2026-05-06/495190.shtml",
+      "status": 200,
+      "reachable": true,
+      "bytes": 178614,
+      "error": null
+    },
+    {
+      "rule_id": "henan-2026-official_url",
+      "url": "https://www.haeea.cn/",
+      "status": 412,
+      "reachable": false,
+      "bytes": 2554,
+      "error": null
+    },
+    {
+      "rule_id": "xinjiang-2026-official_url",
+      "url": "http://www.xjzk.gov.cn/c/2026-05-06/495190.shtml",
+      "status": 200,
+      "reachable": true,
+      "bytes": 178614,
+      "error": null
+    },
+    {
+      "rule_id": "xinjiang-2026-official_url",
+      "url": "http://www.xjzk.gov.cn/upload/resources/file/2026/06/12/30062.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 1748727,
+      "error": null
+    },
+    {
+      "rule_id": "hubei-2026-adjustment_scope",
+      "url": "https://www.hbksw.com/info/41/1053.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 9382,
+      "error": null
+    },
+    {
+      "rule_id": "xinjiang-2026-retrieval_rule",
+      "url": "http://www.xjzk.gov.cn/c/2026-05-06/495190.shtml",
+      "status": 200,
+      "reachable": true,
+      "bytes": 178614,
+      "error": null
+    },
+    {
+      "rule_id": "hubei-2026-batch",
+      "url": "https://www.hbksw.com/info/41/1047.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 16931,
+      "error": null
+    },
+    {
+      "rule_id": "xinjiang-2026-subject_mode",
+      "url": "http://www.xjzk.gov.cn/c/2026-05-06/495190.shtml",
+      "status": 200,
+      "reachable": true,
+      "bytes": 178614,
+      "error": null
+    },
+    {
+      "rule_id": "shanghai-2026-adjustment_scope",
+      "url": "https://www.shmeea.edu.cn/page/06300/20250425/19280.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 45060,
+      "error": null
+    },
+    {
+      "rule_id": "xizang-2026-adjustment_scope",
+      "url": "http://zsks.edu.xizang.gov.cn/71/74/7787.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 121204,
+      "error": null
+    },
+    {
+      "rule_id": "hubei-2026-collection_count",
+      "url": "https://www.hbksw.com/info/41/1026.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 11373,
+      "error": null
+    },
+    {
+      "rule_id": "shanghai-2026-batch",
+      "url": "https://www.shmeea.edu.cn/page/06300/20250425/19280.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 45060,
+      "error": null
+    },
+    {
+      "rule_id": "xizang-2026-batch",
+      "url": "http://zsks.edu.xizang.gov.cn/71/74/7787.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 121204,
+      "error": null
+    },
+    {
+      "rule_id": "shanghai-2026-batch",
+      "url": "https://www.shmeea.edu.cn/page/08000/20250623/19544.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 21719,
+      "error": null
+    },
+    {
+      "rule_id": "hubei-2026-collection_count",
+      "url": "https://www.hbksw.com/info/6/2270.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 117422,
+      "error": null
+    },
+    {
+      "rule_id": "xizang-2026-collection_count",
+      "url": "http://zsks.edu.xizang.gov.cn/71/74/7787.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 121204,
+      "error": null
+    },
+    {
+      "rule_id": "hubei-2026-exam_subject_total",
+      "url": "https://www.hbksw.com/info/5/2034.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 38892,
+      "error": null
+    },
+    {
+      "rule_id": "shanghai-2026-collection_count",
+      "url": "https://www.shmeea.edu.cn/page/06300/20250425/19280.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 45060,
+      "error": null
+    },
+    {
+      "rule_id": "xizang-2026-exam_subject_total",
+      "url": "http://zsks.edu.xizang.gov.cn/71/74/7787.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 121204,
+      "error": null
+    },
+    {
+      "rule_id": "shanghai-2026-collection_count",
+      "url": "https://www.shmeea.edu.cn/page/08000/20240722/18696.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 21363,
+      "error": null
+    },
+    {
+      "rule_id": "hubei-2026-has_adjustment",
+      "url": "https://www.hbksw.com/info/41/1047.html",
+      "status": 200,
+      "reachable": true,
+      "bytes": 16931,
+      "error": null
+    },
+    {
+      "rule_id": "henan-2026-max_volunteers",
+      "url": "https://xcoss.henan.gov.cn/typtfile/20260427/cc9d5c1a332341f0a7d9223f54f0cf62.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 261038,
+      "error": null
+    },
+    {
+      "rule_id": "henan-2026-max_majors_per_group",
+      "url": "https://xcoss.henan.gov.cn/typtfile/20260427/cc9d5c1a332341f0a7d9223f54f0cf62.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 261038,
+      "error": null
+    },
+    {
+      "rule_id": "henan-2026-adjustment_scope",
+      "url": "https://xcoss.henan.gov.cn/typtfile/20260427/cc9d5c1a332341f0a7d9223f54f0cf62.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 261038,
+      "error": null
+    },
+    {
+      "rule_id": "henan-2026-batch",
+      "url": "https://xcoss.henan.gov.cn/typtfile/20260427/cc9d5c1a332341f0a7d9223f54f0cf62.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 261038,
+      "error": null
+    },
+    {
+      "rule_id": "henan-2026-collection_count",
+      "url": "https://xcoss.henan.gov.cn/typtfile/20260427/cc9d5c1a332341f0a7d9223f54f0cf62.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 261038,
+      "error": null
+    },
+    {
+      "rule_id": "henan-2026-mode",
+      "url": "https://xcoss.henan.gov.cn/typtfile/20260427/cc9d5c1a332341f0a7d9223f54f0cf62.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 261038,
+      "error": null
+    },
+    {
+      "rule_id": "henan-2026-has_adjustment",
+      "url": "https://xcoss.henan.gov.cn/typtfile/20260427/cc9d5c1a332341f0a7d9223f54f0cf62.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 261038,
+      "error": null
+    },
+    {
+      "rule_id": "henan-2026-exam_subject_total",
+      "url": "https://xcoss.henan.gov.cn/typtfile/20260427/cc9d5c1a332341f0a7d9223f54f0cf62.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 261038,
+      "error": null
+    },
+    {
+      "rule_id": "henan-2026-retrieval_rule",
+      "url": "https://xcoss.henan.gov.cn/typtfile/20260427/cc9d5c1a332341f0a7d9223f54f0cf62.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 261038,
+      "error": null
+    },
+    {
+      "rule_id": "henan-2026-subject_mode",
+      "url": "https://xcoss.henan.gov.cn/typtfile/20260427/cc9d5c1a332341f0a7d9223f54f0cf62.pdf",
+      "status": 200,
+      "reachable": true,
+      "bytes": 261038,
+      "error": null
+    },
+    {
+      "rule_id": "qinghai-2026-official_url",
+      "url": "http://www.qhzk.com/`",
+      "status": null,
+      "reachable": false,
+      "bytes": 0,
+      "error": "ReadTimeout"
+    }
+  ]
+}

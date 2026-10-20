@@ -3,7 +3,7 @@
 最后更新: 2026-10-19
 当前 HEAD: 以 `git rev-parse HEAD` 为准（本次复核基线 `f239125` 起；majors 证据化 P1/P2/P3 + employment 官方维度见 `84a388d`；本轮 2026-10-19 review 全量验证与缺口收口见 git log）
 
-状态词: `后端本地门禁通过（pytest 1461 passed / docs gate GREEN）/ 前端门禁全绿（vitest 355 passed，tsc 0 error，vite build exit=0）/ H5 pnpm audit 88→12（critical 6→0）/ majors 证据分级真实浏览器视觉验收通过 / employment 官方维度接入完成（双证据分离，194/194）/ 100-case smoke e2e 全绿（review_start 12/12，fullchain 9/9，full_plan 9/9，cwb 9/9）/ GOV-1 残留清零 / 线上真实 acceptance 待执行`
+状态词: `后端本地门禁通过（pytest 1467 passed / docs gate GREEN）/ 前端门禁全绿（vitest 355 passed，tsc 0 error，vite build exit=0）/ H5 pnpm audit 88→12（critical 6→0）/ majors 证据分级真实浏览器视觉验收通过 / employment 官方维度接入完成（双证据分离，194/194）/ 100-case e2e 全绿（全量 review_start 100/100，fullchain 87/87，full_plan 87/87，cwb 87/87，contract_boundary 13/13）/ GOV-1 残留清零 / T0-2 方案 A 实施完成（写端点 per-IP 限流，pytest 无回归）/ GOV-2 官方 URL 核验完成（350/423 可达，73 数据债已登记）/ 线上真实 acceptance 待执行`
 
 2026-10-19 Review 全量验证与缺口收口（当前真相）:
 

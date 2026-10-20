@@ -19,6 +19,7 @@ from uuid import uuid4
 import secrets as _secrets
 from fastapi import APIRouter, Cookie, Depends, HTTPException, Request, Response
 from pydantic import BaseModel, Field
+from admin.rate_limit import request_api_write_limit
 
 from admin.auth import require_role
 from admin.config import Settings, get_settings_dep
@@ -89,7 +90,12 @@ def _scoped_store(request: Request, name: str, sid: str) -> _BoundedStore:
     return root[sid]
 
 
-router = APIRouter(prefix="/api", tags=["react-sprint3"])
+router = APIRouter(
+    prefix="/api",
+    tags=["react-sprint3"],
+    # T0-2 方案 A：匿名可用架构下的写端点 per-IP 速率限制（防匿名滥用）。
+    dependencies=[Depends(request_api_write_limit())],
+)
 
 ScoreType = Literal["physics", "history"]
 ReviewStatus = Literal[

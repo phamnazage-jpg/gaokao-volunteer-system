@@ -4,6 +4,42 @@
 
 ---
 
+## v2.1.16 (2026-10-19) — T0-2 方案 A 实施与 GOV-2 官方 URL 核验
+
+本轮推进上一版保留的 3 项缺口：T0-2 鉴权口径（A 方案已拍板并实施）、GOV-2 证据核验
+（官方 URL 真实可达性扫描完成，登记数据债）、线上 acceptance（本机无生产环境，保留）。
+
+### 🔐 T0-2 方案 A：匿名架构下的写端点 per-IP 限流（已实施验证）
+- **产品口径**：维持"匿名可用、非账号体系"（方案 A），不对业务 `/api/*` 引入强鉴权；
+  改为对状态型写端点施加 per-IP 速率限制，防止匿名滥用。
+- **实现**：新增 `admin/rate_limit.py`（与下单限流器同口径：滑动窗口 +
+  `threading.Lock` 全路径加锁，超限抛 `BusinessError(BIZ_RATE_LIMITED)` → HTTP 429）。
+  router 级 `dependencies=[Depends(request_api_write_limit())]` 统一注入，**仅写方法
+  （POST/PUT/DELETE/PATCH）限流，读方法（GET/HEAD/OPTIONS）放行**（避免误伤读接口）。
+- **关键修正**：方案 A 文档原列"删 stub 端点"，实测**前提不成立**——`/api/assessment`、
+  `/api/llm/{provider}/enhance` 返回 422（真实端点，有 schema 校验），
+  `LLMEnhancement.tsx`/`useLLMEnhanceMutation.ts`/`useAssessmentMutations.ts` 真实消费，
+  不可删。故本轮只实施限流 + 文档声明。
+- **测试**：新增 `tests/test_api_rate_limit.py` 4 用例（写方法超阈值 429、不同 IP 独立桶、
+  键含端点族前缀、真实 app 仅写方法限流读放行）。全量 `pytest 1467 passed` 无回归。
+
+### 📜 GOV-2 规则证据官方 URL 核验（数据债登记，未改日期）
+- **真相**：`rules verify` 显示 `missing_evidence_rule_count=0`、`stale_rule_count=0`，
+  仅 `overdue_evidence_rule_count=297`——证据**文件都在**，仅"下次复核时间"统一过期
+  （191 份 2026-07-20、76 份 2026-07-15、6 份 2026-06-30 等，均早于今日 2026-10-19）。
+- **核验**：新增 `scripts/gov2_url_check.py` 并发扫描 298 条证据中的官方 URL 真实可达性：
+  **350/423 可达、73 不可达**（甘肃/福建/山东/河南/河北等省 official_url 全挂；
+  含 18×404 页面已删、17×412 防爬、15×502 站点宕、9×SSL/timeout）。
+- **结论**：续期必须逐份**真实抓取内容比对规则值**后更新复核时间，**不得批量改日期凑绿**；
+  不可达省份需先修复官方源再续期。本轮仅登记数据债（`reports/gov2_evidence_inventory.json`
+  + `reports/gov2_url_reachability.json`），未修改任何证据日期。
+
+### 保留缺口
+- **GOV-2 续期**：需授权做官方内容核验（不可达省份需先修复数据源），本轮未改。
+- **线上真实 acceptance**：本机无生产域名/部署环境，待部署后执行。
+
+---
+
 ## v2.1.15 (2026-10-19) — Review 全量验证与剩余缺口收口
 
 本轮对 2026-10-15 majors 证据化 + employment 官方维度改造做全面 review 验证，
