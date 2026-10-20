@@ -78,17 +78,17 @@ async def run() -> None:
             res = await coro
             results.append(res)
             if i % 40 == 0:
-                ok = sum(1 for x in results if x["reachable"])
-                print(f"  [{i}/{len(pairs)}] reachable={ok}")
+                ok_count = sum(1 for x in results if x["reachable"])
+                print(f"  [{i}/{len(pairs)}] reachable={ok_count}")
 
-    ok = [r for r in results if r["reachable"]]
-    bad = [r for r in results if not r["reachable"]]
+    ok_list = [r for r in results if r["reachable"]]
+    bad_list = [r for r in results if not r["reachable"]]
     OUT.write_text(
         json.dumps(
             {
                 "total": len(results),
-                "reachable": len(ok),
-                "unreachable": len(bad),
+                "reachable": len(ok_list),
+                "unreachable": len(bad_list),
                 "results": results,
             },
             ensure_ascii=False,
@@ -96,7 +96,7 @@ async def run() -> None:
         ),
         encoding="utf-8",
     )
-    print(f"\n可达 {len(ok)} / {len(results)}  不可达 {len(bad)}")
+    print(f"\n可达 {len(ok_list)} / {len(results)}  不可达 {len(bad_list)}")
     print(f"已导出: {OUT}")
 
 

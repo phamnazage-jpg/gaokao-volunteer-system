@@ -10,6 +10,8 @@ import json
 import re
 from pathlib import Path
 
+from typing import Any
+
 ROOT = Path(__file__).resolve().parent.parent
 EVID = ROOT / "rules" / "_evidence"
 REVIEW_RE = re.compile(r"下次复核时间\s*[:：]\s*(\S+)")
@@ -17,7 +19,7 @@ URL_RE = re.compile(r"""https?://[^\s)"'\">]+""")
 
 
 def main() -> None:
-    rows = []
+    rows: list[dict[str, Any]] = []
     for prov_dir in sorted(EVID.iterdir()):
         if not prov_dir.is_dir():
             continue
