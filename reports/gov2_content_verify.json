@@ -1,0 +1,5969 @@
+{
+  "total": 299,
+  "verdicts": {
+    "no_url": 9,
+    "no_quote_text": 31,
+    "quote_not_found": 98,
+    "verifiable_ok": 83,
+    "unknown": 13,
+    "quote_ok_value_missing": 65
+  },
+  "results": [
+    {
+      "rule_id": "hunan-2026-has_adjustment",
+      "province": "hunan",
+      "file": "rules/_evidence/hunan/hunan-2026-has_adjustment.md",
+      "review_date": "2026-09-01",
+      "values": [
+        "true"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_url"
+    },
+    {
+      "rule_id": "gansu-2026-collection_count",
+      "province": "gansu",
+      "file": "rules/_evidence/gansu/gansu-2026-collection_count.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "2"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "hunan-2026-max_majors_per_group",
+      "province": "hunan",
+      "file": "rules/_evidence/hunan/hunan-2026-max_majors_per_group.md",
+      "review_date": "2026-09-01",
+      "values": [
+        "6"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_url"
+    },
+    {
+      "rule_id": "tianjin-2026-max_volunteers",
+      "province": "tianjin",
+      "file": "rules/_evidence/tianjin/tianjin-2026-max_volunteers.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "50"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://www.zhaokao.net/gkck/system/2026/06/16/030009834.shtml"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "guizhou-2026-exam_subject_total",
+      "province": "guizhou",
+      "file": "rules/_evidence/guizhou/guizhou-2026-exam_subject_total.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://zsksy.guizhou.gov.cn/ptgk/qtxx/202506/t20250625_88190180.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 2,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "beijing-2026-batch",
+      "province": "beijing",
+      "file": "rules/_evidence/beijing/beijing-2026-batch.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "本科批"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.bjeea.cn/html/gkgz/tzgg/2026/0614/88216.html"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "yunnan-2026-mode",
+      "province": "yunnan",
+      "file": "rules/_evidence/yunnan/yunnan-2026-mode.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "院校专业组"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.ynzs.cn/html/content/7511.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 2,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "README",
+      "province": "_evidence",
+      "file": "rules/_evidence/README.md",
+      "review_date": "YYYY-MM-DD",
+      "values": [],
+      "quotes_count": 1,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_url"
+    },
+    {
+      "rule_id": "guizhou-2026-collection_count",
+      "province": "guizhou",
+      "file": "rules/_evidence/guizhou/guizhou-2026-collection_count.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "3"
+      ],
+      "quotes_count": 3,
+      "checked_urls": [
+        "http://zsksy.guizhou.gov.cn/ygpt/zjzy/202507/t20250725_88334559.html",
+        "http://zsksy.guizhou.gov.cn/ygpt/zjzy/202507/t20250727_88341870.html",
+        "http://zsksy.guizhou.gov.cn/ygpt/zjzy/202507/t20250728_88347527.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "shandong-2026-max_volunteers",
+      "province": "shandong",
+      "file": "rules/_evidence/shandong/shandong-2026-max_volunteers.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "96"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.sdzk.cn/NewsInfo.aspx?NewsID=7200"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": "UnicodeEncodeError",
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "beijing-2026-adjustment_scope",
+      "province": "beijing",
+      "file": "rules/_evidence/beijing/beijing-2026-adjustment_scope.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "组内专业"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.bjeea.cn/html/ksb/gaozhaozhuanban/2022/0330/81257.html",
+        "https://www.bjeea.cn/uploads/soft/260614/%E9%99%84%E4%BB%B6%EF%BC%9A%E5%BF%97%E6%84%BF%E6%A0%B7%E8%A1%A8.docx"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "shandong-2026-max_majors_per_group",
+      "province": "shandong",
+      "file": "rules/_evidence/shandong/shandong-2026-max_majors_per_group.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "1"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.sdzk.cn/NewsInfo.aspx?NewsID=7200"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": "UnicodeEncodeError",
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "shandong-2026-mode",
+      "province": "shandong",
+      "file": "rules/_evidence/shandong/shandong-2026-mode.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "专业+学校"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": "UnicodeEncodeError",
+      "verdict": "unknown"
+    },
+    {
+      "rule_id": "yunnan-2026-official_url",
+      "province": "yunnan",
+      "file": "rules/_evidence/yunnan/yunnan-2026-official_url.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "https://www.ynzs.cn/"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.ynzs.cn/html/content/8350.html",
+        "https://www.ynzs.cn/"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "hunan-2026-max_volunteers",
+      "province": "hunan",
+      "file": "rules/_evidence/hunan/hunan-2026-max_volunteers.md",
+      "review_date": "2026-09-01",
+      "values": [
+        "45"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://jyt.hunan.gov.cn/jyt/sjyt/hnsjyksy/"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "tianjin-2026-mode",
+      "province": "tianjin",
+      "file": "rules/_evidence/tianjin/tianjin-2026-mode.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "院校专业组"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://www.zhaokao.net/zwgk/doc/003/000/114/00300011419_edf58f9e.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "beijing-2026-collection_count",
+      "province": "beijing",
+      "file": "rules/_evidence/beijing/beijing-2026-collection_count.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "null"
+      ],
+      "quotes_count": 3,
+      "checked_urls": [
+        "https://www.bjeea.cn/html/2026gz/cjwt/2026/0612/88212.html",
+        "https://www.bjeea.cn/html/gkgz/tzgg/2026/0505/88114.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "gansu-2026-has_adjustment",
+      "province": "gansu",
+      "file": "rules/_evidence/gansu/gansu-2026-has_adjustment.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "true"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "yunnan-2026-retrieval_rule",
+      "province": "yunnan",
+      "file": "rules/_evidence/yunnan/yunnan-2026-retrieval_rule.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "分数优先、遵循志愿"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.ynzs.cn/html/content/7511.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "beijing-2026-exam_subject_total",
+      "province": "beijing",
+      "file": "rules/_evidence/beijing/beijing-2026-exam_subject_total.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.bjeea.cn/html/gkgz/tzgg/2026/0505/88114.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 2,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "heilongjiang-2026-exam_subject_total",
+      "province": "heilongjiang",
+      "file": "rules/_evidence/heilongjiang/heilongjiang-2026-exam_subject_total.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18920.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 2,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "shandong-2026-official_url",
+      "province": "shandong",
+      "file": "rules/_evidence/shandong/shandong-2026-official_url.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "https://www.sdzk.cn/"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": "UnicodeEncodeError",
+      "verdict": "unknown"
+    },
+    {
+      "rule_id": "guizhou-2026-has_adjustment",
+      "province": "guizhou",
+      "file": "rules/_evidence/guizhou/guizhou-2026-has_adjustment.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "false"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://zsksy.guizhou.gov.cn/ptgk/qtxx/202506/t20250625_88190180.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "hunan-2026-mode",
+      "province": "hunan",
+      "file": "rules/_evidence/hunan/hunan-2026-mode.md",
+      "review_date": "2026-09-01（招生季结束后）",
+      "values": [
+        "院校专业组"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "unknown"
+    },
+    {
+      "rule_id": "anhui-2026-adjustment_scope",
+      "province": "anhui",
+      "file": "rules/_evidence/anhui/anhui-2026-adjustment_scope.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "组内专业"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.ahzsks.cn/ptgxzs/8939.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "jilin-2026-max_majors_per_group",
+      "province": "jilin",
+      "file": "rules/_evidence/jilin/jilin-2026-max_majors_per_group.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "6"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.jleea.com.cn/front/content/202704"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "gansu-2026-max_majors_per_group",
+      "province": "gansu",
+      "file": "rules/_evidence/gansu/gansu-2026-max_majors_per_group.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "6"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "guizhou-2026-max_majors_per_group",
+      "province": "guizhou",
+      "file": "rules/_evidence/guizhou/guizhou-2026-max_majors_per_group.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "1"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://zsksy.guizhou.gov.cn/ptgk/qtxx/202506/t20250625_88190180.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "hunan-2026-official_url",
+      "province": "hunan",
+      "file": "rules/_evidence/hunan/hunan-2026-official_url.md",
+      "review_date": "2027-01-01",
+      "values": [
+        "http://jyt.hunan.gov.cn/jyt/sjyt/hnsjyksy/"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "yunnan-2026-subject_mode",
+      "province": "yunnan",
+      "file": "rules/_evidence/yunnan/yunnan-2026-subject_mode.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "3+1+2"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.ynzs.cn/html/content/7511.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "shandong-2026-retrieval_rule",
+      "province": "shandong",
+      "file": "rules/_evidence/shandong/shandong-2026-retrieval_rule.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "分数优先、遵循志愿；同分按单科顺序比较，志愿顺序前者优先投档"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "beijing-2026-has_adjustment",
+      "province": "beijing",
+      "file": "rules/_evidence/beijing/beijing-2026-has_adjustment.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "true"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.bjeea.cn/html/ksb/gaozhaozhuanban/2022/0330/81257.html",
+        "https://www.bjeea.cn/uploads/soft/260614/%E9%99%84%E4%BB%B6%EF%BC%9A%E5%BF%97%E6%84%BF%E6%A0%B7%E8%A1%A8.docx"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "guizhou-2026-max_volunteers",
+      "province": "guizhou",
+      "file": "rules/_evidence/guizhou/guizhou-2026-max_volunteers.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "96"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://zsksy.guizhou.gov.cn/ptgk/qtxx/202506/t20250625_88190180.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "jilin-2026-max_volunteers",
+      "province": "jilin",
+      "file": "rules/_evidence/jilin/jilin-2026-max_volunteers.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "50"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.jleea.com.cn/front/content/202714",
+        "https://www.jleea.com.cn/front/content/202704"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "guizhou-2026-mode",
+      "province": "guizhou",
+      "file": "rules/_evidence/guizhou/guizhou-2026-mode.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "专业+学校"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "gansu-2026-max_volunteers",
+      "province": "gansu",
+      "file": "rules/_evidence/gansu/gansu-2026-max_volunteers.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "45"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "heilongjiang-2026-official_url",
+      "province": "heilongjiang",
+      "file": "rules/_evidence/heilongjiang/heilongjiang-2026-official_url.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "https://www.lzk.hl.cn/"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "hunan-2026-retrieval_rule",
+      "province": "hunan",
+      "file": "rules/_evidence/hunan/hunan-2026-retrieval_rule.md",
+      "review_date": "2026-09-01",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_url"
+    },
+    {
+      "rule_id": "beijing-2026-max_majors_per_group",
+      "province": "beijing",
+      "file": "rules/_evidence/beijing/beijing-2026-max_majors_per_group.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "6"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.bjeea.cn/html/ksb/gaozhaozhuanban/2022/0330/81257.html",
+        "https://www.bjeea.cn/uploads/soft/260614/%E9%99%84%E4%BB%B6%EF%BC%9A%E5%BF%97%E6%84%BF%E6%A0%B7%E8%A1%A8.docx"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "shandong-2026-subject_mode",
+      "province": "shandong",
+      "file": "rules/_evidence/shandong/shandong-2026-subject_mode.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "3+3"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "heilongjiang-2026-has_adjustment",
+      "province": "heilongjiang",
+      "file": "rules/_evidence/heilongjiang/heilongjiang-2026-has_adjustment.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "true"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18921.htm",
+        "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18920.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "jilin-2026-subject_mode",
+      "province": "jilin",
+      "file": "rules/_evidence/jilin/jilin-2026-subject_mode.md",
+      "review_date": "2026-06-30",
+      "values": [
+        "3+1+2"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.jleea.com.cn/front/content/202052"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "gansu-2026-batch",
+      "province": "gansu",
+      "file": "rules/_evidence/gansu/gansu-2026-batch.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "本科批"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": "ConnectError",
+      "verdict": "unknown"
+    },
+    {
+      "rule_id": "jilin-2026-retrieval_rule",
+      "province": "jilin",
+      "file": "rules/_evidence/jilin/jilin-2026-retrieval_rule.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.jleea.com.cn/front/content/202714",
+        "https://www.jleea.com.cn/front/content/202704"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "beijing-2026-max_volunteers",
+      "province": "beijing",
+      "file": "rules/_evidence/beijing/beijing-2026-max_volunteers.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "30"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.bjeea.cn/html/ksb/gaozhaozhuanban/2022/0330/81257.html",
+        "https://www.bjeea.cn/html/gkgz/tzgg/2026/0614/88216.html"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "heilongjiang-2026-max_volunteers",
+      "province": "heilongjiang",
+      "file": "rules/_evidence/heilongjiang/heilongjiang-2026-max_volunteers.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "40"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18921.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "hunan-2026-subject_mode",
+      "province": "hunan",
+      "file": "rules/_evidence/hunan/hunan-2026-subject_mode.md",
+      "review_date": "2026-09-01",
+      "values": [
+        "3+1+2"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_url"
+    },
+    {
+      "rule_id": "guizhou-2026-official_url",
+      "province": "guizhou",
+      "file": "rules/_evidence/guizhou/guizhou-2026-official_url.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "https://zsksy.guizhou.gov.cn/"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://zsksy.guizhou.gov.cn/"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "jilin-2026-mode",
+      "province": "jilin",
+      "file": "rules/_evidence/jilin/jilin-2026-mode.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "院校专业组"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.jleea.com.cn/front/content/202714",
+        "https://www.jleea.com.cn/front/content/202704"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "xinjiang-2026-batch",
+      "province": "xinjiang",
+      "file": "rules/_evidence/xinjiang/xinjiang-2026-batch.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "本科一批"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "gansu-2026-mode",
+      "province": "gansu",
+      "file": "rules/_evidence/gansu/gansu-2026-mode.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "院校专业组"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "unknown"
+    },
+    {
+      "rule_id": "tianjin-2026-retrieval_rule",
+      "province": "tianjin",
+      "file": "rules/_evidence/tianjin/tianjin-2026-retrieval_rule.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://www.zhaokao.net/gkck/system/2025/06/20/030008742.shtml",
+        "http://www.zhaokao.net/zwgk/doc/003/000/114/00300011419_edf58f9e.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "beijing-2026-mode",
+      "province": "beijing",
+      "file": "rules/_evidence/beijing/beijing-2026-mode.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "院校专业组"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.bjeea.cn/html/gkgz/tzgg/2026/0614/88216.html",
+        "https://www.bjeea.cn/html/ksb/gaozhaozhuanban/2022/0330/81257.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "heilongjiang-2026-retrieval_rule",
+      "province": "heilongjiang",
+      "file": "rules/_evidence/heilongjiang/heilongjiang-2026-retrieval_rule.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 3,
+      "checked_urls": [
+        "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18921.htm",
+        "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18920.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "heilongjiang-2026-subject_mode",
+      "province": "heilongjiang",
+      "file": "rules/_evidence/heilongjiang/heilongjiang-2026-subject_mode.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "3+1+2"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18920.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "guizhou-2026-retrieval_rule",
+      "province": "guizhou",
+      "file": "rules/_evidence/guizhou/guizhou-2026-retrieval_rule.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://zsksy.guizhou.gov.cn/ptgk/qtxx/202506/t20250625_88190180.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "xinjiang-2026-adjustment_scope",
+      "province": "xinjiang",
+      "file": "rules/_evidence/xinjiang/xinjiang-2026-adjustment_scope.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "全部专业"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://www.xjzk.gov.cn/upload/resources/file/2026/06/12/30062.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "gansu-2026-official_url",
+      "province": "gansu",
+      "file": "rules/_evidence/gansu/gansu-2026-official_url.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "https://www.ganseea.cn/"
+      ],
+      "quotes_count": 3,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "unknown"
+    },
+    {
+      "rule_id": "jilin-2026-official_url",
+      "province": "jilin",
+      "file": "rules/_evidence/jilin/jilin-2026-official_url.md",
+      "review_date": "2026-06-30",
+      "values": [
+        "https://www.jleea.com.cn/"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.jleea.com.cn/",
+        "https://www.jleea.com.cn/front/content/202714"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": "RemoteProtocolError",
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "liaoning-2026-adjustment_scope",
+      "province": "liaoning",
+      "file": "rules/_evidence/liaoning/liaoning-2026-adjustment_scope.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "无"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.lnzsks.com/newsinfo/IMS_20240619_44007_hZ6qDmgcpv.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "shanghai-2026-adjustment_scope",
+      "province": "shanghai",
+      "file": "rules/_evidence/shanghai/shanghai-2026-adjustment_scope.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "组内专业"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.shmeea.edu.cn/page/06300/20250425/19280.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "guizhou-2026-subject_mode",
+      "province": "guizhou",
+      "file": "rules/_evidence/guizhou/guizhou-2026-subject_mode.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "3+1+2"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "gansu-2026-retrieval_rule",
+      "province": "gansu",
+      "file": "rules/_evidence/gansu/gansu-2026-retrieval_rule.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "zhejiang-2026-exam_subject_total",
+      "province": "zhejiang",
+      "file": "rules/_evidence/zhejiang/zhejiang-2026-exam_subject_total.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.zjzs.net/art/2026/5/20/art_30_12294.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 2,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "jiangsu-2026-batch",
+      "province": "jiangsu",
+      "file": "rules/_evidence/jiangsu/jiangsu-2026-batch.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "本科批"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "gansu-2026-exam_subject_total",
+      "province": "gansu",
+      "file": "rules/_evidence/gansu/gansu-2026-exam_subject_total.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "unknown"
+    },
+    {
+      "rule_id": "xinjiang-2026-collection_count",
+      "province": "xinjiang",
+      "file": "rules/_evidence/xinjiang/xinjiang-2026-collection_count.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "1"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://www.xjzk.gov.cn/c/2026-05-06/495190.shtml"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "heilongjiang-2026-max_majors_per_group",
+      "province": "heilongjiang",
+      "file": "rules/_evidence/heilongjiang/heilongjiang-2026-max_majors_per_group.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "6"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18921.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "beijing-2026-official_url",
+      "province": "beijing",
+      "file": "rules/_evidence/beijing/beijing-2026-official_url.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "https://www.bjeea.cn/"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.bjeea.cn/html/gkgz/tzgg/2026/0614/88216.html",
+        "https://www.bjeea.cn/"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "jiangsu-2026-adjustment_scope",
+      "province": "jiangsu",
+      "file": "rules/_evidence/jiangsu/jiangsu-2026-adjustment_scope.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "组内专业"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.jseea.cn/webfile/index/index_zkxx/2024-06-29/7212827085415387136.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "zhejiang-2026-adjustment_scope",
+      "province": "zhejiang",
+      "file": "rules/_evidence/zhejiang/zhejiang-2026-adjustment_scope.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "无"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.zjzs.net/art/2026/6/17/art_45_12386.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "zhejiang-2026-has_adjustment",
+      "province": "zhejiang",
+      "file": "rules/_evidence/zhejiang/zhejiang-2026-has_adjustment.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "false"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.zjzs.net/art/2026/5/20/art_30_12294.html",
+        "https://www.zjzs.net/art/2026/6/17/art_45_12386.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "beijing-2026-retrieval_rule",
+      "province": "beijing",
+      "file": "rules/_evidence/beijing/beijing-2026-retrieval_rule.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.bjeea.cn/html/ksb/gaozhaozhuanban/2022/0330/81257.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "xinjiang-2026-exam_subject_total",
+      "province": "xinjiang",
+      "file": "rules/_evidence/xinjiang/xinjiang-2026-exam_subject_total.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://www.xjzk.gov.cn/c/2026-05-06/495190.shtml"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "zhejiang-2026-batch",
+      "province": "zhejiang",
+      "file": "rules/_evidence/zhejiang/zhejiang-2026-batch.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "普通批"
+      ],
+      "quotes_count": 3,
+      "checked_urls": [
+        "https://www.zjzs.net/art/2026/5/20/art_30_12294.html",
+        "https://www.zjzs.net/art/2026/6/13/art_156_12376.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "gansu-2026-subject_mode",
+      "province": "gansu",
+      "file": "rules/_evidence/gansu/gansu-2026-subject_mode.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "3+1+2"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "unknown"
+    },
+    {
+      "rule_id": "zhejiang-2026-collection_count",
+      "province": "zhejiang",
+      "file": "rules/_evidence/zhejiang/zhejiang-2026-collection_count.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "1"
+      ],
+      "quotes_count": 3,
+      "checked_urls": [
+        "https://www.zjzs.net/art/2026/6/13/art_156_12376.html",
+        "https://www.zjzs.net/art/2026/6/17/art_45_12386.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 3,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "liaoning-2026-collection_count",
+      "province": "liaoning",
+      "file": "rules/_evidence/liaoning/liaoning-2026-collection_count.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "2"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.lnzsks.com/listinfo/NewsList_1104_1.html",
+        "https://www.lnzsks.com/newsinfo/IMS_20250726_45068_Tcqe5rupvh.htm",
+        "https://www.lnzsks.com/newsinfo/IMS_20250730_45083_LdXKut8W21.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "hainan-2026-adjustment_scope",
+      "province": "hainan",
+      "file": "rules/_evidence/hainan/hainan-2026-adjustment_scope.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "组内专业"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://ea.hainan.gov.cn/ywdt/ptgkyjszsb/202605/t20260528_4083583.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "hainan-2026-batch",
+      "province": "hainan",
+      "file": "rules/_evidence/hainan/hainan-2026-batch.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "本科批"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "shanghai-2026-collection_count",
+      "province": "shanghai",
+      "file": "rules/_evidence/shanghai/shanghai-2026-collection_count.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "2"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.shmeea.edu.cn/page/06300/20250425/19280.html",
+        "https://www.shmeea.edu.cn/page/08000/20240722/18696.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "zhejiang-2026-max_majors_per_group",
+      "province": "zhejiang",
+      "file": "rules/_evidence/zhejiang/zhejiang-2026-max_majors_per_group.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "1"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.zjzs.net/art/2026/5/20/art_30_12294.html",
+        "https://www.zjzs.net/art/2026/6/17/art_45_12386.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "henan-2026-adjustment_scope",
+      "province": "henan",
+      "file": "rules/_evidence/henan/henan-2026-adjustment_scope.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "组内专业"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://xcoss.henan.gov.cn/typtfile/20260427/cc9d5c1a332341f0a7d9223f54f0cf62.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "liaoning-2026-has_adjustment",
+      "province": "liaoning",
+      "file": "rules/_evidence/liaoning/liaoning-2026-has_adjustment.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "false"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.lnzsks.com/newsinfo/IMS_20240619_44007_hZ6qDmgcpv.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "liaoning-2026-batch",
+      "province": "liaoning",
+      "file": "rules/_evidence/liaoning/liaoning-2026-batch.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "本科批"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.lnzsks.com/newsinfo/IMS_20240619_44007_hZ6qDmgcpv.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "shanghai-2026-batch",
+      "province": "shanghai",
+      "file": "rules/_evidence/shanghai/shanghai-2026-batch.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "本科批"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.shmeea.edu.cn/page/06300/20250425/19280.html",
+        "https://www.shmeea.edu.cn/page/08000/20250623/19544.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "zhejiang-2026-max_volunteers",
+      "province": "zhejiang",
+      "file": "rules/_evidence/zhejiang/zhejiang-2026-max_volunteers.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "80"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.zjzs.net/art/2026/5/20/art_30_12294.html",
+        "https://www.zjzs.net/art/2026/6/13/art_156_12376.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "xinjiang-2026-has_adjustment",
+      "province": "xinjiang",
+      "file": "rules/_evidence/xinjiang/xinjiang-2026-has_adjustment.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "true"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://www.xjzk.gov.cn/upload/resources/file/2026/06/12/30062.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "hainan-2026-collection_count",
+      "province": "hainan",
+      "file": "rules/_evidence/hainan/hainan-2026-collection_count.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "2"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "heilongjiang-2026-mode",
+      "province": "heilongjiang",
+      "file": "rules/_evidence/heilongjiang/heilongjiang-2026-mode.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "院校专业组"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18921.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 2,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "tianjin-2026-official_url",
+      "province": "tianjin",
+      "file": "rules/_evidence/tianjin/tianjin-2026-official_url.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "http://www.zhaokao.net/"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://www.zhaokao.net/gkck/system/2026/06/16/030009834.shtml",
+        "http://www.zhaokao.net/zwgk/doc/003/000/114/00300011419_edf58f9e.pdf",
+        "http://www.zhaokao.net/"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "henan-2026-exam_subject_total",
+      "province": "henan",
+      "file": "rules/_evidence/henan/henan-2026-exam_subject_total.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "jiangsu-2026-collection_count",
+      "province": "jiangsu",
+      "file": "rules/_evidence/jiangsu/jiangsu-2026-collection_count.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "null"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.jseea.cn/webfile/index/index_zkxx/2026-06-10/7470370318775750656.html",
+        "https://www.jseea.cn/webfile/index/index_zkxx/2025-06-25/7343571560269090816.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "jiangsu-2026-exam_subject_total",
+      "province": "jiangsu",
+      "file": "rules/_evidence/jiangsu/jiangsu-2026-exam_subject_total.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 3,
+      "checked_urls": [
+        "http://jyt.jiangsu.gov.cn/art/2026/4/21/art_58320_11767036.html",
+        "http://jyt.jiangsu.gov.cn/art/2025/4/7/art_58320_11535062.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 2,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "henan-2026-collection_count",
+      "province": "henan",
+      "file": "rules/_evidence/henan/henan-2026-collection_count.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "null"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://xcoss.henan.gov.cn/typtfile/20260427/cc9d5c1a332341f0a7d9223f54f0cf62.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "liaoning-2026-exam_subject_total",
+      "province": "liaoning",
+      "file": "rules/_evidence/liaoning/liaoning-2026-exam_subject_total.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.lnzsks.com/newsinfo/IMS_20201229_40023_h475A2vmua.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 2,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "liaoning-2026-max_majors_per_group",
+      "province": "liaoning",
+      "file": "rules/_evidence/liaoning/liaoning-2026-max_majors_per_group.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "1"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.lnzsks.com/newsinfo/IMS_20240619_44007_hZ6qDmgcpv.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "shanghai-2026-max_majors_per_group",
+      "province": "shanghai",
+      "file": "rules/_evidence/shanghai/shanghai-2026-max_majors_per_group.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "4"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.shmeea.edu.cn/page/06300/20250425/19280.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "zhejiang-2026-mode",
+      "province": "zhejiang",
+      "file": "rules/_evidence/zhejiang/zhejiang-2026-mode.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "专业+学校"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.zjzs.net/art/2026/5/20/art_30_12294.html",
+        "https://www.zjzs.net/art/2026/6/17/art_45_12386.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "beijing-2026-subject_mode",
+      "province": "beijing",
+      "file": "rules/_evidence/beijing/beijing-2026-subject_mode.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "3+3"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.bjeea.cn/html/gkgz/tzgg/2025/1021/87380.html",
+        "https://www.bjeea.cn/html/gkgz/tzgg/2026/0614/88216.html"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "shanghai-2026-has_adjustment",
+      "province": "shanghai",
+      "file": "rules/_evidence/shanghai/shanghai-2026-has_adjustment.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "true"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.shmeea.edu.cn/page/06300/20250425/19280.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "henan-2026-has_adjustment",
+      "province": "henan",
+      "file": "rules/_evidence/henan/henan-2026-has_adjustment.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "true"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://xcoss.henan.gov.cn/typtfile/20260427/cc9d5c1a332341f0a7d9223f54f0cf62.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "henan-2026-batch",
+      "province": "henan",
+      "file": "rules/_evidence/henan/henan-2026-batch.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "本科批"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://xcoss.henan.gov.cn/typtfile/20260427/cc9d5c1a332341f0a7d9223f54f0cf62.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "xinjiang-2026-max_majors_per_group",
+      "province": "xinjiang",
+      "file": "rules/_evidence/xinjiang/xinjiang-2026-max_majors_per_group.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "6"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://www.xjzk.gov.cn/c/2026-05-06/495190.shtml"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "shanghai-2026-exam_subject_total",
+      "province": "shanghai",
+      "file": "rules/_evidence/shanghai/shanghai-2026-exam_subject_total.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "660"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://www.shmeea.edu.cn/page/17410/20160913/5770.html",
+        "http://www.shmeea.edu.cn/page/17112/20160914/3521.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "hainan-2026-exam_subject_total",
+      "province": "hainan",
+      "file": "rules/_evidence/hainan/hainan-2026-exam_subject_total.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "900"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://ea.hainan.gov.cn/ywdt/ptgkyjszsb/202605/t20260528_4083583.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "chongqing-2026-adjustment_scope",
+      "province": "chongqing",
+      "file": "rules/_evidence/chongqing/chongqing-2026-adjustment_scope.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "无"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.cqksy.cn/web/article/2025-06/17/content_6631.html"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "liaoning-2026-max_volunteers",
+      "province": "liaoning",
+      "file": "rules/_evidence/liaoning/liaoning-2026-max_volunteers.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "112"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.lnzsks.com/newsinfo/IMS_20240619_44007_hZ6qDmgcpv.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "shanghai-2026-max_volunteers",
+      "province": "shanghai",
+      "file": "rules/_evidence/shanghai/shanghai-2026-max_volunteers.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "24"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.shmeea.edu.cn/page/06300/20250425/19280.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "chongqing-2026-batch",
+      "province": "chongqing",
+      "file": "rules/_evidence/chongqing/chongqing-2026-batch.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "本科批"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.cqksy.cn/web/article/2025-06/17/content_6631.html"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "jiangsu-2026-has_adjustment",
+      "province": "jiangsu",
+      "file": "rules/_evidence/jiangsu/jiangsu-2026-has_adjustment.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "true"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.jseea.cn/webfile/index/index_zkxx/2024-06-29/7212827085415387136.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "shanghai-2026-mode",
+      "province": "shanghai",
+      "file": "rules/_evidence/shanghai/shanghai-2026-mode.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "院校专业组"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "henan-2026-max_majors_per_group",
+      "province": "henan",
+      "file": "rules/_evidence/henan/henan-2026-max_majors_per_group.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "6"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://xcoss.henan.gov.cn/typtfile/20260427/cc9d5c1a332341f0a7d9223f54f0cf62.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "xinjiang-2026-mode",
+      "province": "xinjiang",
+      "file": "rules/_evidence/xinjiang/xinjiang-2026-mode.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "传统"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://www.xjzk.gov.cn/c/2026-05-06/495190.shtml"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "jiangsu-2026-max_majors_per_group",
+      "province": "jiangsu",
+      "file": "rules/_evidence/jiangsu/jiangsu-2026-max_majors_per_group.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "6"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://jyt.jiangsu.gov.cn/art/2026/4/21/art_58320_11767036.html",
+        "http://jyt.jiangsu.gov.cn/art/2025/4/7/art_58320_11535062.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "xinjiang-2026-max_volunteers",
+      "province": "xinjiang",
+      "file": "rules/_evidence/xinjiang/xinjiang-2026-max_volunteers.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "18"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://www.xjzk.gov.cn/c/2026-05-06/495190.shtml"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "hainan-2026-has_adjustment",
+      "province": "hainan",
+      "file": "rules/_evidence/hainan/hainan-2026-has_adjustment.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "true"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://ea.hainan.gov.cn/ywdt/ptgkyjszsb/202605/t20260528_4083583.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "liaoning-2026-mode",
+      "province": "liaoning",
+      "file": "rules/_evidence/liaoning/liaoning-2026-mode.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "专业+学校"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.lnzsks.com/newsinfo/IMS_20240619_44007_hZ6qDmgcpv.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "zhejiang-2026-retrieval_rule",
+      "province": "zhejiang",
+      "file": "rules/_evidence/zhejiang/zhejiang-2026-retrieval_rule.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.zjzs.net/art/2026/6/17/art_45_12386.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "guangdong-2026-batch",
+      "province": "guangdong",
+      "file": "rules/_evidence/guangdong/guangdong-2026-batch.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "本科批"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://eea.gd.gov.cn/tzgg/content/post_4896626.html",
+        "https://eea.gd.gov.cn/attachment/0/613/613821/4896626.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "zhejiang-2026-official_url",
+      "province": "zhejiang",
+      "file": "rules/_evidence/zhejiang/zhejiang-2026-official_url.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "https://www.zjzs.net/"
+      ],
+      "quotes_count": 3,
+      "checked_urls": [
+        "https://www.zjzs.net/art/2026/6/13/art_156_12376.html",
+        "https://www.zjzs.net/art/2026/6/17/art_45_12386.html",
+        "https://www.zjzs.net/"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "hainan-2026-max_majors_per_group",
+      "province": "hainan",
+      "file": "rules/_evidence/hainan/hainan-2026-max_majors_per_group.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "6"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://ea.hainan.gov.cn/ywdt/ptgkyjszsb/202605/t20260528_4083583.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "zhejiang-2026-subject_mode",
+      "province": "zhejiang",
+      "file": "rules/_evidence/zhejiang/zhejiang-2026-subject_mode.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "3+3"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.zjzs.net/art/2026/5/20/art_30_12294.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "chongqing-2026-collection_count",
+      "province": "chongqing",
+      "file": "rules/_evidence/chongqing/chongqing-2026-collection_count.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "null"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://jw.cq.gov.cn/zwxx_209/gggs/202505/t20250512_14601180.html"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "xinjiang-2026-retrieval_rule",
+      "province": "xinjiang",
+      "file": "rules/_evidence/xinjiang/xinjiang-2026-retrieval_rule.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://www.xjzk.gov.cn/c/2026-05-06/495190.shtml"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "jiangsu-2026-max_volunteers",
+      "province": "jiangsu",
+      "file": "rules/_evidence/jiangsu/jiangsu-2026-max_volunteers.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "40"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.jseea.cn/webfile/index/index_zkxx/2024-06-26/7211546384258830336.html",
+        "https://www.jseea.cn/webfile/index/index_zkxx/2025-06-25/7343571560269090816.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "chongqing-2026-has_adjustment",
+      "province": "chongqing",
+      "file": "rules/_evidence/chongqing/chongqing-2026-has_adjustment.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "false"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.cqksy.cn/web/article/2025-06/17/content_6631.html"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "jiangsu-2026-mode",
+      "province": "jiangsu",
+      "file": "rules/_evidence/jiangsu/jiangsu-2026-mode.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "院校专业组"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.jseea.cn/webfile/index/index_zkxx/2025-06-25/7343571560269090816.html",
+        "https://www.jseea.cn/webfile/index/index_zkxx/2026-06-10/7470370318775750656.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "guangdong-2026-exam_subject_total",
+      "province": "guangdong",
+      "file": "rules/_evidence/guangdong/guangdong-2026-exam_subject_total.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://eea.gd.gov.cn/tzgg/content/post_4896626.html",
+        "https://eea.gd.gov.cn/attachment/0/613/613821/4896626.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "shanghai-2026-retrieval_rule",
+      "province": "shanghai",
+      "file": "rules/_evidence/shanghai/shanghai-2026-retrieval_rule.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "xinjiang-2026-official_url",
+      "province": "xinjiang",
+      "file": "rules/_evidence/xinjiang/xinjiang-2026-official_url.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "https://www.xjzk.gov.cn/"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.xjzk.gov.cn",
+        "http://www.xjzk.gov.cn/c/2026-05-06/495190.shtml",
+        "http://www.xjzk.gov.cn/upload/resources/file/2026/06/12/30062.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": "InvalidURL",
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "jiangsu-2026-official_url",
+      "province": "jiangsu",
+      "file": "rules/_evidence/jiangsu/jiangsu-2026-official_url.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "https://www.jseea.cn/"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.jseea.cn/",
+        "https://www.jseea.cn/webfile/index/index_zkxx/2025-06-25/7343571560269090816.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "hainan-2026-max_volunteers",
+      "province": "hainan",
+      "file": "rules/_evidence/hainan/hainan-2026-max_volunteers.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "30"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://ea.hainan.gov.cn/ywdt/ptgkyjszsb/202605/t20260528_4083583.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "chongqing-2026-max_majors_per_group",
+      "province": "chongqing",
+      "file": "rules/_evidence/chongqing/chongqing-2026-max_majors_per_group.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "1"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.cqksy.cn/web/article/2025-06/17/content_6631.html"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "henan-2026-official_url",
+      "province": "henan",
+      "file": "rules/_evidence/henan/henan-2026-official_url.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "https://www.haeea.cn/"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "guangdong-2026-has_adjustment",
+      "province": "guangdong",
+      "file": "rules/_evidence/guangdong/guangdong-2026-has_adjustment.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "true"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://eea.gd.gov.cn/tzgg/content/post_4896626.html",
+        "https://eea.gd.gov.cn/attachment/0/613/613821/4896626.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "guangdong-2026-adjustment_scope",
+      "province": "guangdong",
+      "file": "rules/_evidence/guangdong/guangdong-2026-adjustment_scope.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "组内专业"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://eea.gd.gov.cn/tzgg/content/post_4896626.html",
+        "https://eea.gd.gov.cn/attachment/0/613/613821/4896626.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "henan-2026-max_volunteers",
+      "province": "henan",
+      "file": "rules/_evidence/henan/henan-2026-max_volunteers.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "48"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://xcoss.henan.gov.cn/typtfile/20260427/cc9d5c1a332341f0a7d9223f54f0cf62.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "jiangsu-2026-retrieval_rule",
+      "province": "jiangsu",
+      "file": "rules/_evidence/jiangsu/jiangsu-2026-retrieval_rule.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.jseea.cn/webfile/index/index_zkxx/2024-06-26/7211546384258830336.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "xinjiang-2026-subject_mode",
+      "province": "xinjiang",
+      "file": "rules/_evidence/xinjiang/xinjiang-2026-subject_mode.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "传统"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://www.xjzk.gov.cn/c/2026-05-06/495190.shtml"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 2,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "hainan-2026-official_url",
+      "province": "hainan",
+      "file": "rules/_evidence/hainan/hainan-2026-official_url.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "https://ea.hainan.gov.cn/"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "hainan-2026-mode",
+      "province": "hainan",
+      "file": "rules/_evidence/hainan/hainan-2026-mode.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "院校专业组"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://ea.hainan.gov.cn/ywdt/ptgkyjszsb/202605/t20260528_4083583.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "henan-2026-retrieval_rule",
+      "province": "henan",
+      "file": "rules/_evidence/henan/henan-2026-retrieval_rule.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "liaoning-2026-retrieval_rule",
+      "province": "liaoning",
+      "file": "rules/_evidence/liaoning/liaoning-2026-retrieval_rule.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.lnzsks.com/newsinfo/IMS_20240619_44007_hZ6qDmgcpv.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "national-2026-parallel-volunteer-principle",
+      "province": "national",
+      "file": "rules/_evidence/national/national-2026-parallel-volunteer-principle.md",
+      "review_date": "2026-09-15",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_url"
+    },
+    {
+      "rule_id": "liaoning-2026-official_url",
+      "province": "liaoning",
+      "file": "rules/_evidence/liaoning/liaoning-2026-official_url.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "https://www.lnzsks.com/"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.lnzsks.com/newsinfo/IMS_20240619_44007_hZ6qDmgcpv.htm",
+        "https://www.lnzsks.com/"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "henan-2026-mode",
+      "province": "henan",
+      "file": "rules/_evidence/henan/henan-2026-mode.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "院校专业组"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://xcoss.henan.gov.cn/typtfile/20260427/cc9d5c1a332341f0a7d9223f54f0cf62.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "guangdong-2026-max_majors_per_group",
+      "province": "guangdong",
+      "file": "rules/_evidence/guangdong/guangdong-2026-max_majors_per_group.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "6"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://eea.gd.gov.cn/tzgg/content/post_4896626.html",
+        "https://eea.gd.gov.cn/attachment/0/613/613821/4896626.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "guangdong-2026-max_volunteers",
+      "province": "guangdong",
+      "file": "rules/_evidence/guangdong/guangdong-2026-max_volunteers.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "45"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://eea.gd.gov.cn/tzgg/content/post_4896626.html",
+        "https://eea.gd.gov.cn/attachment/0/613/613821/4896626.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "chongqing-2026-max_volunteers",
+      "province": "chongqing",
+      "file": "rules/_evidence/chongqing/chongqing-2026-max_volunteers.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "96"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.cqksy.cn/web/article/2025-06/17/content_6631.html"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "henan-2026-subject_mode",
+      "province": "henan",
+      "file": "rules/_evidence/henan/henan-2026-subject_mode.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "3+1+2"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "xizang-2026-adjustment_scope",
+      "province": "xizang",
+      "file": "rules/_evidence/xizang/xizang-2026-adjustment_scope.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "全部专业"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://zsks.edu.xizang.gov.cn/71/74/7787.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "guangdong-2026-official_url",
+      "province": "guangdong",
+      "file": "rules/_evidence/guangdong/guangdong-2026-official_url.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "https://eea.gd.gov.cn/"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://eea.gd.gov.cn/"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "liaoning-2026-subject_mode",
+      "province": "liaoning",
+      "file": "rules/_evidence/liaoning/liaoning-2026-subject_mode.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "3+1+2"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.lnzsks.com/newsinfo/IMS_20201229_40023_h475A2vmua.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "hainan-2026-retrieval_rule",
+      "province": "hainan",
+      "file": "rules/_evidence/hainan/hainan-2026-retrieval_rule.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://ea.hainan.gov.cn/ywdt/ptgkyjszsb/202605/t20260528_4083583.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "chongqing-2026-mode",
+      "province": "chongqing",
+      "file": "rules/_evidence/chongqing/chongqing-2026-mode.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "专业+学校"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.cqksy.cn/web/article/2025-06/17/content_6631.html"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "jiangxi-2026-adjustment_scope",
+      "province": "jiangxi",
+      "file": "rules/_evidence/jiangxi/jiangxi-2026-adjustment_scope.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "组内专业"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://www.jxeea.cn/jxsjyksy/cjwd22/content/content_1856080743677497344.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "tianjin-2026-subject_mode",
+      "province": "tianjin",
+      "file": "rules/_evidence/tianjin/tianjin-2026-subject_mode.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "3+3"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://www.zhaokao.net/zwgk/doc/003/000/114/00300011419_edf58f9e.pdf",
+        "http://www.zhaokao.net/gkck/system/2026/06/16/030009834.shtml"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "xizang-2026-batch",
+      "province": "xizang",
+      "file": "rules/_evidence/xizang/xizang-2026-batch.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "本科二批"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://zsks.edu.xizang.gov.cn/71/74/7787.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "sichuan-2026-adjustment_scope",
+      "province": "sichuan",
+      "file": "rules/_evidence/sichuan/sichuan-2026-adjustment_scope.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "全部专业"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://www.sceea.cn/Html/202604/Newsdetail_4767.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "hainan-2026-subject_mode",
+      "province": "hainan",
+      "file": "rules/_evidence/hainan/hainan-2026-subject_mode.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "3+3"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://ea.hainan.gov.cn/ywdt/ptgkyjszsb/202605/t20260528_4083583.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "xizang-2026-collection_count",
+      "province": "xizang",
+      "file": "rules/_evidence/xizang/xizang-2026-collection_count.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "null"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://zsks.edu.xizang.gov.cn/71/74/7787.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "chongqing-2026-official_url",
+      "province": "chongqing",
+      "file": "rules/_evidence/chongqing/chongqing-2026-official_url.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "https://www.cqksy.cn/"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.cqksy.cn/web/article/2026-06/09/content_6993.html",
+        "https://www.cqksy.cn/",
+        "https://www.cqksy.cn/`"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "shanghai-2026-subject_mode",
+      "province": "shanghai",
+      "file": "rules/_evidence/shanghai/shanghai-2026-subject_mode.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "3+3"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.shmeea.edu.cn/page/06300/20250425/19280.html",
+        "http://www.shmeea.edu.cn/page/17112/20160914/3521.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "jiangxi-2026-batch",
+      "province": "jiangxi",
+      "file": "rules/_evidence/jiangxi/jiangxi-2026-batch.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "本科批"
+      ],
+      "quotes_count": 3,
+      "checked_urls": [
+        "http://www.jxeea.cn/jxsjyksy/cjwd22/content/content_1856071499628613632.html"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "chongqing-2026-retrieval_rule",
+      "province": "chongqing",
+      "file": "rules/_evidence/chongqing/chongqing-2026-retrieval_rule.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.cqksy.cn/web/article/2025-06/17/content_6632.html"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "sichuan-2026-batch",
+      "province": "sichuan",
+      "file": "rules/_evidence/sichuan/sichuan-2026-batch.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "本科一批"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://www.sceea.cn/Html/202604/Newsdetail_4767.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "hubei-2026-adjustment_scope",
+      "province": "hubei",
+      "file": "rules/_evidence/hubei/hubei-2026-adjustment_scope.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "组内专业"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.hbksw.com/info/41/1053.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "sichuan-2026-collection_count",
+      "province": "sichuan",
+      "file": "rules/_evidence/sichuan/sichuan-2026-collection_count.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "null"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://www.sceea.cn/Html/202604/Newsdetail_4767.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "jiangsu-2026-subject_mode",
+      "province": "jiangsu",
+      "file": "rules/_evidence/jiangsu/jiangsu-2026-subject_mode.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "3+1+2"
+      ],
+      "quotes_count": 3,
+      "checked_urls": [
+        "https://www.jseea.cn/webfile/index/index_zkxx/2021-10-25/25887.html",
+        "https://www.jseea.cn/webfile/index/index_zkxx/2025-06-24/7343283115256713216.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "guangdong-2026-retrieval_rule",
+      "province": "guangdong",
+      "file": "rules/_evidence/guangdong/guangdong-2026-retrieval_rule.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://eea.gd.gov.cn/tzgg/content/post_4896626.html",
+        "https://eea.gd.gov.cn/attachment/0/613/613821/4896626.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "guangdong-2026-mode",
+      "province": "guangdong",
+      "file": "rules/_evidence/guangdong/guangdong-2026-mode.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "院校专业组"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://eea.gd.gov.cn/tzgg/content/post_4896626.html",
+        "https://eea.gd.gov.cn/attachment/0/613/613821/4896626.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "sichuan-2026-exam_subject_total",
+      "province": "sichuan",
+      "file": "rules/_evidence/sichuan/sichuan-2026-exam_subject_total.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://www.sceea.cn/Html/202604/Newsdetail_4767.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 2,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "xizang-2026-exam_subject_total",
+      "province": "xizang",
+      "file": "rules/_evidence/xizang/xizang-2026-exam_subject_total.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://zsks.edu.xizang.gov.cn/71/74/7787.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "jiangxi-2026-collection_count",
+      "province": "jiangxi",
+      "file": "rules/_evidence/jiangxi/jiangxi-2026-collection_count.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "2"
+      ],
+      "quotes_count": 3,
+      "checked_urls": [
+        "http://www.jxeea.cn/jxsjyksy/cjwd22/content/content_1856071499628613632.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 3,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "jiangxi-2026-exam_subject_total",
+      "province": "jiangxi",
+      "file": "rules/_evidence/jiangxi/jiangxi-2026-exam_subject_total.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "guangdong-2026-collection_count",
+      "province": "guangdong",
+      "file": "rules/_evidence/guangdong/guangdong-2026-collection_count.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "null"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://eea.gd.gov.cn/tzgg/content/post_4896626.html",
+        "https://eea.gd.gov.cn/attachment/0/613/613821/4896626.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "qinghai-2026-adjustment_scope",
+      "province": "qinghai",
+      "file": "rules/_evidence/qinghai/qinghai-2026-adjustment_scope.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "无"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.qhjyks.com/gkzhgg/zcwj/5153.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "shanghai-2026-official_url",
+      "province": "shanghai",
+      "file": "rules/_evidence/shanghai/shanghai-2026-official_url.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "https://www.shmeea.edu.cn/"
+      ],
+      "quotes_count": 3,
+      "checked_urls": [
+        "https://www.shmeea.edu.cn/page/08000/20250623/19544.html",
+        "https://www.shmeea.edu.cn/page/index.html",
+        "https://www.shmeea.edu.cn/"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "sichuan-2026-has_adjustment",
+      "province": "sichuan",
+      "file": "rules/_evidence/sichuan/sichuan-2026-has_adjustment.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "true"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://www.sceea.cn/Html/202604/Newsdetail_4767.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "hubei-2026-batch",
+      "province": "hubei",
+      "file": "rules/_evidence/hubei/hubei-2026-batch.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "本科批"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.hbksw.com/info/41/1047.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 2,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "hubei-2026-collection_count",
+      "province": "hubei",
+      "file": "rules/_evidence/hubei/hubei-2026-collection_count.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "2"
+      ],
+      "quotes_count": 3,
+      "checked_urls": [
+        "https://www.hbksw.com/info/41/1026.html",
+        "https://www.hbksw.com/info/6/2270.html"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "xizang-2026-has_adjustment",
+      "province": "xizang",
+      "file": "rules/_evidence/xizang/xizang-2026-has_adjustment.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "true"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://zsks.edu.xizang.gov.cn/71/74/7787.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "chongqing-2026-subject_mode",
+      "province": "chongqing",
+      "file": "rules/_evidence/chongqing/chongqing-2026-subject_mode.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "3+1+2"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://jw.cq.gov.cn/zwxx_209/gggs/202505/t20250512_14601180.html"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "hubei-2026-exam_subject_total",
+      "province": "hubei",
+      "file": "rules/_evidence/hubei/hubei-2026-exam_subject_total.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.hbksw.com/info/5/2034.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "hebei-2026-batch",
+      "province": "hebei",
+      "file": "rules/_evidence/hebei/hebei-2026-batch.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "普通批"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.hebeea.edu.cn/c/2026-06-17/493051.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "xizang-2026-max_majors_per_group",
+      "province": "xizang",
+      "file": "rules/_evidence/xizang/xizang-2026-max_majors_per_group.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "4"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://zsks.edu.xizang.gov.cn/71/74/7787.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "sichuan-2026-max_majors_per_group",
+      "province": "sichuan",
+      "file": "rules/_evidence/sichuan/sichuan-2026-max_majors_per_group.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "6"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://www.sceea.cn/Html/202604/Newsdetail_4767.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "guangxi-2026-adjustment_scope",
+      "province": "guangxi",
+      "file": "rules/_evidence/guangxi/guangxi-2026-adjustment_scope.md",
+      "review_date": "2026-07-10",
+      "values": [
+        "组内专业"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.gxeea.cn/view/content_1013_32855.htm",
+        "https://www.gxeea.cn/view/content_1013_32810.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "chongqing-2026-exam_subject_total",
+      "province": "chongqing",
+      "file": "rules/_evidence/chongqing/chongqing-2026-exam_subject_total.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://jw.cq.gov.cn/zwxx_209/gggs/202505/t20250512_14601180.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "qinghai-2026-has_adjustment",
+      "province": "qinghai",
+      "file": "rules/_evidence/qinghai/qinghai-2026-has_adjustment.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "false"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.qhjyks.com/gkzhgg/zcwj/5153.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "qinghai-2026-batch",
+      "province": "qinghai",
+      "file": "rules/_evidence/qinghai/qinghai-2026-batch.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "本科批"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.qhjyks.com/ztzl/ptgkz/5807.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "jiangxi-2026-has_adjustment",
+      "province": "jiangxi",
+      "file": "rules/_evidence/jiangxi/jiangxi-2026-has_adjustment.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "true"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://www.jxeea.cn/jxsjyksy/cjwd22/content/content_1856071455097688064.html",
+        "http://www.jxeea.cn/jxsjyksy/cjwd22/content/content_1856080743677497344.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "guangxi-2026-batch",
+      "province": "guangxi",
+      "file": "rules/_evidence/guangxi/guangxi-2026-batch.md",
+      "review_date": "2026-07-10",
+      "values": [
+        "本科批"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.gxeea.cn/view/content_1013_32810.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "fujian-2026-adjustment_scope",
+      "province": "fujian",
+      "file": "rules/_evidence/fujian/fujian-2026-adjustment_scope.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "组内专业"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://www.eeafj.cn/gkptgkgsgg/20260612/14670.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "sichuan-2026-max_volunteers",
+      "province": "sichuan",
+      "file": "rules/_evidence/sichuan/sichuan-2026-max_volunteers.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "45"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "guangdong-2026-subject_mode",
+      "province": "guangdong",
+      "file": "rules/_evidence/guangdong/guangdong-2026-subject_mode.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "3+1+2"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://eea.gd.gov.cn/tzgg/content/post_4896626.html",
+        "https://eea.gd.gov.cn/attachment/0/613/613821/4896626.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "guangxi-2026-collection_count",
+      "province": "guangxi",
+      "file": "rules/_evidence/guangxi/guangxi-2026-collection_count.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "null"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.gxeea.cn/view/content_1013_32855.htm",
+        "https://www.gxeea.cn/view/content_619_32717.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "fujian-2026-batch",
+      "province": "fujian",
+      "file": "rules/_evidence/fujian/fujian-2026-batch.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "本科批"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": "ConnectError",
+      "verdict": "unknown"
+    },
+    {
+      "rule_id": "hebei-2026-exam_subject_total",
+      "province": "hebei",
+      "file": "rules/_evidence/hebei/hebei-2026-exam_subject_total.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.hebeea.edu.cn/c/2026-06-17/493051.html"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "qinghai-2026-exam_subject_total",
+      "province": "qinghai",
+      "file": "rules/_evidence/qinghai/qinghai-2026-exam_subject_total.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.qhjyks.com/gkzhgg/zcwj/5153.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "jiangxi-2026-max_majors_per_group",
+      "province": "jiangxi",
+      "file": "rules/_evidence/jiangxi/jiangxi-2026-max_majors_per_group.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "6"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://www.jxeea.cn/jxsjyksy/cjwd22/content/content_1856071455097688064.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "hubei-2026-has_adjustment",
+      "province": "hubei",
+      "file": "rules/_evidence/hubei/hubei-2026-has_adjustment.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "true"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.hbksw.com/info/41/1047.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "guangxi-2026-exam_subject_total",
+      "province": "guangxi",
+      "file": "rules/_evidence/guangxi/guangxi-2026-exam_subject_total.md",
+      "review_date": "2026-07-10",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.gxeea.cn/view/content_1013_32810.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "fujian-2026-exam_subject_total",
+      "province": "fujian",
+      "file": "rules/_evidence/fujian/fujian-2026-exam_subject_total.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "hebei-2026-adjustment_scope",
+      "province": "hebei",
+      "file": "rules/_evidence/hebei/hebei-2026-adjustment_scope.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "无"
+      ],
+      "quotes_count": 3,
+      "checked_urls": [
+        "https://file.hebeea.edu.cn/upload/resources/file/2026/06/16/27068.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "qinghai-2026-collection_count",
+      "province": "qinghai",
+      "file": "rules/_evidence/qinghai/qinghai-2026-collection_count.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "null"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.qhjyks.com/ztzl/ptgkz/5807.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "fujian-2026-collection_count",
+      "province": "fujian",
+      "file": "rules/_evidence/fujian/fujian-2026-collection_count.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "2"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://www.eeafj.cn/gkptgkgsgg/20260612/14670.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "qinghai-2026-max_majors_per_group",
+      "province": "qinghai",
+      "file": "rules/_evidence/qinghai/qinghai-2026-max_majors_per_group.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "1"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.qhjyks.com/gkzhgg/zcwj/5153.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "guangxi-2026-has_adjustment",
+      "province": "guangxi",
+      "file": "rules/_evidence/guangxi/guangxi-2026-has_adjustment.md",
+      "review_date": "2026-07-10",
+      "values": [
+        "true"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.gxeea.cn/view/content_1013_32855.htm",
+        "https://www.gxeea.cn/view/content_1013_32810.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "jiangxi-2026-max_volunteers",
+      "province": "jiangxi",
+      "file": "rules/_evidence/jiangxi/jiangxi-2026-max_volunteers.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "45"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://www.jxeea.cn/jxsjyksy/cjwd22/content/content_1856071499628613632.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 2,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "hebei-2026-collection_count",
+      "province": "hebei",
+      "file": "rules/_evidence/hebei/hebei-2026-collection_count.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "2"
+      ],
+      "quotes_count": 3,
+      "checked_urls": [
+        "https://www.hebeea.edu.cn/c/2026-06-17/493051.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 3,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "hubei-2026-max_majors_per_group",
+      "province": "hubei",
+      "file": "rules/_evidence/hubei/hubei-2026-max_majors_per_group.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "6"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.hbksw.com/info/41/1047.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "sichuan-2026-mode",
+      "province": "sichuan",
+      "file": "rules/_evidence/sichuan/sichuan-2026-mode.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "传统"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://www.sceea.cn/Html/202604/Newsdetail_4767.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 2,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "xizang-2026-max_volunteers",
+      "province": "xizang",
+      "file": "rules/_evidence/xizang/xizang-2026-max_volunteers.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "10"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://zsks.edu.xizang.gov.cn/71/74/7787.html"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "xizang-2026-mode",
+      "province": "xizang",
+      "file": "rules/_evidence/xizang/xizang-2026-mode.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "传统"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://zsks.edu.xizang.gov.cn/71/74/7787.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 2,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "guangxi-2026-max_majors_per_group",
+      "province": "guangxi",
+      "file": "rules/_evidence/guangxi/guangxi-2026-max_majors_per_group.md",
+      "review_date": "2026-07-10",
+      "values": [
+        "20"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "jiangxi-2026-mode",
+      "province": "jiangxi",
+      "file": "rules/_evidence/jiangxi/jiangxi-2026-mode.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "院校专业组"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://www.jxeea.cn/jxsjyksy/cjwd22/content/content_1856071455097688064.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "qinghai-2026-mode",
+      "province": "qinghai",
+      "file": "rules/_evidence/qinghai/qinghai-2026-mode.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "专业+学校"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.qhjyks.com/gkzhgg/zcwj/5153.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "qinghai-2026-max_volunteers",
+      "province": "qinghai",
+      "file": "rules/_evidence/qinghai/qinghai-2026-max_volunteers.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "96"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.qhjyks.com/ztzl/ptgkz/5807.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "hubei-2026-max_volunteers",
+      "province": "hubei",
+      "file": "rules/_evidence/hubei/hubei-2026-max_volunteers.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "45"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.hbksw.com/info/41/1047.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "fujian-2026-has_adjustment",
+      "province": "fujian",
+      "file": "rules/_evidence/fujian/fujian-2026-has_adjustment.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "true"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://www.eeafj.cn/gkptgkgsgg/20260612/14670.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "sichuan-2026-official_url",
+      "province": "sichuan",
+      "file": "rules/_evidence/sichuan/sichuan-2026-official_url.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "https://www.sceea.cn/"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://www.sceea.cn/",
+        "https://www.sceea.cn/"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "sichuan-2026-retrieval_rule",
+      "province": "sichuan",
+      "file": "rules/_evidence/sichuan/sichuan-2026-retrieval_rule.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "位次优先、遵循志愿、一轮投档"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://www.sceea.cn/Html/202604/Newsdetail_4767.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 2,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "fujian-2026-max_majors_per_group",
+      "province": "fujian",
+      "file": "rules/_evidence/fujian/fujian-2026-max_majors_per_group.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "6"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://www.eeafj.cn/gkptgkgsgg/20260612/14670.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "hebei-2026-mode",
+      "province": "hebei",
+      "file": "rules/_evidence/hebei/hebei-2026-mode.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "专业+学校"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.hebeea.edu.cn/c/2026-06-17/493051.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "hubei-2026-mode",
+      "province": "hubei",
+      "file": "rules/_evidence/hubei/hubei-2026-mode.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "院校专业组"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.hbksw.com/info/41/1047.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "guangxi-2026-max_volunteers",
+      "province": "guangxi",
+      "file": "rules/_evidence/guangxi/guangxi-2026-max_volunteers.md",
+      "review_date": "2026-07-10",
+      "values": [
+        "40"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.gxeea.cn/view/content_1013_32810.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "xizang-2026-retrieval_rule",
+      "province": "xizang",
+      "file": "rules/_evidence/xizang/xizang-2026-retrieval_rule.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://zsks.edu.xizang.gov.cn/71/74/7787.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "jiangxi-2026-official_url",
+      "province": "jiangxi",
+      "file": "rules/_evidence/jiangxi/jiangxi-2026-official_url.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "http://www.jxeea.cn/"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://www.jxeea.cn/",
+        "http://www.jxeea.cn/ptgk49/list.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": "RemoteProtocolError",
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "sichuan-2026-subject_mode",
+      "province": "sichuan",
+      "file": "rules/_evidence/sichuan/sichuan-2026-subject_mode.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "传统"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://www.sceea.cn/Html/202604/Newsdetail_4767.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "jiangxi-2026-retrieval_rule",
+      "province": "jiangxi",
+      "file": "rules/_evidence/jiangxi/jiangxi-2026-retrieval_rule.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://www.jxeea.cn/jxsjyksy/cjwd22/content/content_1856080703806443520.html",
+        "http://www.jxeea.cn/jxsjyksy/gkzhggw5049/content/content_1856054061298028544.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "xizang-2026-subject_mode",
+      "province": "xizang",
+      "file": "rules/_evidence/xizang/xizang-2026-subject_mode.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "传统"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://zsks.edu.xizang.gov.cn/71/74/7787.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 2,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "hubei-2026-official_url",
+      "province": "hubei",
+      "file": "rules/_evidence/hubei/hubei-2026-official_url.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "https://www.hbea.edu.cn/"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.hbea.edu.cn/"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "yunnan-2026-adjustment_scope",
+      "province": "yunnan",
+      "file": "rules/_evidence/yunnan/yunnan-2026-adjustment_scope.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "组内专业"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.ynzs.cn/html/content/7511.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "fujian-2026-max_volunteers",
+      "province": "fujian",
+      "file": "rules/_evidence/fujian/fujian-2026-max_volunteers.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "50"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://www.eeafj.cn/gkptgkgsgg/20260612/14670.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "xizang-2026-official_url",
+      "province": "xizang",
+      "file": "rules/_evidence/xizang/xizang-2026-official_url.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "http://zsks.edu.xizang.gov.cn/"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://zsks.edu.xizang.gov.cn/",
+        "http://zsks.edu.xizang.gov.cn/71/74/7787.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 2,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "anhui-2026-collection_count",
+      "province": "anhui",
+      "file": "rules/_evidence/anhui/anhui-2026-collection_count.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "1"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.ahzsks.cn/ptgxzs/8931.htm",
+        "https://www.ahzsks.cn/pic/image/20260612/20260612093346_537.png"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "hubei-2026-retrieval_rule",
+      "province": "hubei",
+      "file": "rules/_evidence/hubei/hubei-2026-retrieval_rule.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.hbksw.com/info/41/1049.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "hebei-2026-max_majors_per_group",
+      "province": "hebei",
+      "file": "rules/_evidence/hebei/hebei-2026-max_majors_per_group.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "1"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://file.hebeea.edu.cn/upload/resources/file/2026/06/16/27068.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "jiangxi-2026-subject_mode",
+      "province": "jiangxi",
+      "file": "rules/_evidence/jiangxi/jiangxi-2026-subject_mode.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "3+1+2"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://www.jxeea.cn/jxsjyksy/gkzhggw5049/content/content_1856054454090403840.html",
+        "http://www.jxeea.cn/jxsjyksy/gkzhggw5049/content/content_1856054497186877440.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "yunnan-2026-batch",
+      "province": "yunnan",
+      "file": "rules/_evidence/yunnan/yunnan-2026-batch.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "本科批"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.ynzs.cn/html/content/7511.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 2,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "qinghai-2026-subject_mode",
+      "province": "qinghai",
+      "file": "rules/_evidence/qinghai/qinghai-2026-subject_mode.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "3+1+2"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.qhjyks.com/gkzhgg/zcwj/5153.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 2,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "fujian-2026-mode",
+      "province": "fujian",
+      "file": "rules/_evidence/fujian/fujian-2026-mode.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "院校专业组"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": "ConnectError",
+      "verdict": "unknown"
+    },
+    {
+      "rule_id": "guangxi-2026-mode",
+      "province": "guangxi",
+      "file": "rules/_evidence/guangxi/guangxi-2026-mode.md",
+      "review_date": "2026-07-10",
+      "values": [
+        "院校专业组"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.gxeea.cn/view/content_619_32717.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "hebei-2026-official_url",
+      "province": "hebei",
+      "file": "rules/_evidence/hebei/hebei-2026-official_url.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "https://www.hebeea.edu.cn/"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.hebeea.edu.cn/",
+        "https://www.hebeea.edu.cn/c/2026-06-17/493051.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": "InvalidURL",
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "shandong-2026-adjustment_scope",
+      "province": "shandong",
+      "file": "rules/_evidence/shandong/shandong-2026-adjustment_scope.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "无"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "hubei-2026-subject_mode",
+      "province": "hubei",
+      "file": "rules/_evidence/hubei/hubei-2026-subject_mode.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "3+1+2"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.hbksw.com/info/5/2034.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "yunnan-2026-collection_count",
+      "province": "yunnan",
+      "file": "rules/_evidence/yunnan/yunnan-2026-collection_count.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "null"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.ynzs.cn/html/content/7511.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "hebei-2026-max_volunteers",
+      "province": "hebei",
+      "file": "rules/_evidence/hebei/hebei-2026-max_volunteers.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "96"
+      ],
+      "quotes_count": 3,
+      "checked_urls": [
+        "https://file.hebeea.edu.cn/upload/resources/file/2026/06/16/27068.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "hebei-2026-retrieval_rule",
+      "province": "hebei",
+      "file": "rules/_evidence/hebei/hebei-2026-retrieval_rule.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.hebeea.edu.cn/c/2026-06-17/493051.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "hebei-2026-has_adjustment",
+      "province": "hebei",
+      "file": "rules/_evidence/hebei/hebei-2026-has_adjustment.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "false"
+      ],
+      "quotes_count": 3,
+      "checked_urls": [
+        "https://file.hebeea.edu.cn/upload/resources/file/2026/06/16/27068.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "guangxi-2026-official_url",
+      "province": "guangxi",
+      "file": "rules/_evidence/guangxi/guangxi-2026-official_url.md",
+      "review_date": "2026-07-10",
+      "values": [
+        "https://www.gxeea.cn/"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.gxeea.cn/view/content_1013_32855.htm",
+        "https://www.gxeea.cn/"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "hunan-2026-adjustment_scope",
+      "province": "hunan",
+      "file": "rules/_evidence/hunan/hunan-2026-adjustment_scope.md",
+      "review_date": "2026-09-01",
+      "values": [
+        "组内专业"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_url"
+    },
+    {
+      "rule_id": "tianjin-2026-adjustment_scope",
+      "province": "tianjin",
+      "file": "rules/_evidence/tianjin/tianjin-2026-adjustment_scope.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "组内专业"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://www.zhaokao.net/zwgk/doc/003/000/114/00300011419_edf58f9e.pdf",
+        "http://www.zhaokao.net/gkck/system/2026/06/16/030009834.shtml"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "shandong-2026-batch",
+      "province": "shandong",
+      "file": "rules/_evidence/shandong/shandong-2026-batch.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "普通批"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": "UnicodeEncodeError",
+      "verdict": "unknown"
+    },
+    {
+      "rule_id": "guangxi-2026-retrieval_rule",
+      "province": "guangxi",
+      "file": "rules/_evidence/guangxi/guangxi-2026-retrieval_rule.md",
+      "review_date": "2026-07-10",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.gxeea.cn/view/content_1013_32810.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "fujian-2026-official_url",
+      "province": "fujian",
+      "file": "rules/_evidence/fujian/fujian-2026-official_url.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "https://www.eeafj.cn/"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.eeafj.cn/",
+        "https://www.eeafj.cn/`"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "tianjin-2026-collection_count",
+      "province": "tianjin",
+      "file": "rules/_evidence/tianjin/tianjin-2026-collection_count.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "2"
+      ],
+      "quotes_count": 3,
+      "checked_urls": [
+        "http://www.zhaokao.net/gkck/system/2026/06/16/030009834.shtml"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "yunnan-2026-exam_subject_total",
+      "province": "yunnan",
+      "file": "rules/_evidence/yunnan/yunnan-2026-exam_subject_total.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.ynzs.cn/html/content/7511.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "hebei-2026-subject_mode",
+      "province": "hebei",
+      "file": "rules/_evidence/hebei/hebei-2026-subject_mode.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "3+1+2"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.hebeea.edu.cn/c/2026-06-17/493051.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "anhui-2026-batch",
+      "province": "anhui",
+      "file": "rules/_evidence/anhui/anhui-2026-batch.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "本科批"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.ahzsks.cn/ptgxzs/8884.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "guangxi-2026-subject_mode",
+      "province": "guangxi",
+      "file": "rules/_evidence/guangxi/guangxi-2026-subject_mode.md",
+      "review_date": "2026-07-10",
+      "values": [
+        "3+1+2"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.gxeea.cn/view/content_1013_32810.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "hunan-2026-batch",
+      "province": "hunan",
+      "file": "rules/_evidence/hunan/hunan-2026-batch.md",
+      "review_date": "2026-09-01",
+      "values": [
+        "本科批"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://jyt.hunan.gov.cn/jyt/sjyt/hnsjyksy/"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "shandong-2026-collection_count",
+      "province": "shandong",
+      "file": "rules/_evidence/shandong/shandong-2026-collection_count.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "2"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "tianjin-2026-exam_subject_total",
+      "province": "tianjin",
+      "file": "rules/_evidence/tianjin/tianjin-2026-exam_subject_total.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "tianjin-2026-batch",
+      "province": "tianjin",
+      "file": "rules/_evidence/tianjin/tianjin-2026-batch.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "本科批"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://www.zhaokao.net/gkck/system/2026/06/16/030009834.shtml",
+        "http://www.zhaokao.net/zwgk/doc/003/000/114/00300011419_edf58f9e.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "fujian-2026-subject_mode",
+      "province": "fujian",
+      "file": "rules/_evidence/fujian/fujian-2026-subject_mode.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "3+1+2"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "jilin-2026-adjustment_scope",
+      "province": "jilin",
+      "file": "rules/_evidence/jilin/jilin-2026-adjustment_scope.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "组内专业"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.jleea.com.cn/front/content/202704",
+        "https://www.jleea.com.cn/front/content/202714"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "yunnan-2026-has_adjustment",
+      "province": "yunnan",
+      "file": "rules/_evidence/yunnan/yunnan-2026-has_adjustment.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "true"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.ynzs.cn/html/content/7511.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "fujian-2026-retrieval_rule",
+      "province": "fujian",
+      "file": "rules/_evidence/fujian/fujian-2026-retrieval_rule.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://www.eeafj.cn/gkptgkgsgg/20260612/14670.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 2,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "hunan-2026-collection_count",
+      "province": "hunan",
+      "file": "rules/_evidence/hunan/hunan-2026-collection_count.md",
+      "review_date": "2026-09-01",
+      "values": [
+        "2"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_url"
+    },
+    {
+      "rule_id": "jilin-2026-batch",
+      "province": "jilin",
+      "file": "rules/_evidence/jilin/jilin-2026-batch.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "本科批"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.jleea.com.cn/front/content/202704"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "shandong-2026-exam_subject_total",
+      "province": "shandong",
+      "file": "rules/_evidence/shandong/shandong-2026-exam_subject_total.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": "UnicodeEncodeError",
+      "verdict": "unknown"
+    },
+    {
+      "rule_id": "guizhou-2026-adjustment_scope",
+      "province": "guizhou",
+      "file": "rules/_evidence/guizhou/guizhou-2026-adjustment_scope.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "无"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "http://zsksy.guizhou.gov.cn/ptgk/qtxx/202506/t20250625_88190180.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "qinghai-2026-official_url",
+      "province": "qinghai",
+      "file": "rules/_evidence/qinghai/qinghai-2026-official_url.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "https://www.qhjyks.com/"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.qhjyks.com/ztzl/ptgkz/5807.htm",
+        "https://www.qhjyks.com/",
+        "http://www.qhzk.com/`"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "tianjin-2026-has_adjustment",
+      "province": "tianjin",
+      "file": "rules/_evidence/tianjin/tianjin-2026-has_adjustment.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "true"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://www.zhaokao.net/gkck/system/2026/06/16/030009834.shtml"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "heilongjiang-2026-batch",
+      "province": "heilongjiang",
+      "file": "rules/_evidence/heilongjiang/heilongjiang-2026-batch.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "本科批"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18920.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "gansu-2026-adjustment_scope",
+      "province": "gansu",
+      "file": "rules/_evidence/gansu/gansu-2026-adjustment_scope.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "组内专业"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "unknown"
+    },
+    {
+      "rule_id": "yunnan-2026-max_majors_per_group",
+      "province": "yunnan",
+      "file": "rules/_evidence/yunnan/yunnan-2026-max_majors_per_group.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "10"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.ynzs.cn/html/content/7511.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "hunan-2026-exam_subject_total",
+      "province": "hunan",
+      "file": "rules/_evidence/hunan/hunan-2026-exam_subject_total.md",
+      "review_date": "2026-09-01",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_url"
+    },
+    {
+      "rule_id": "anhui-2026-exam_subject_total",
+      "province": "anhui",
+      "file": "rules/_evidence/anhui/anhui-2026-exam_subject_total.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.ahzsks.cn/ptgxzs/8884.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "shandong-2026-has_adjustment",
+      "province": "shandong",
+      "file": "rules/_evidence/shandong/shandong-2026-has_adjustment.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "false"
+      ],
+      "quotes_count": 0,
+      "checked_urls": [],
+      "reachable": false,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "no_quote_text"
+    },
+    {
+      "rule_id": "guizhou-2026-batch",
+      "province": "guizhou",
+      "file": "rules/_evidence/guizhou/guizhou-2026-batch.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "本科批"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://zsksy.guizhou.gov.cn/ptgk/qtxx/202506/t20250625_88190180.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 2,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "yunnan-2026-max_volunteers",
+      "province": "yunnan",
+      "file": "rules/_evidence/yunnan/yunnan-2026-max_volunteers.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "40"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.ynzs.cn/html/content/7511.html"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 1,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "tianjin-2026-max_majors_per_group",
+      "province": "tianjin",
+      "file": "rules/_evidence/tianjin/tianjin-2026-max_majors_per_group.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "6"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "http://www.zhaokao.net/gkck/system/2026/06/16/030009834.shtml"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "qinghai-2026-retrieval_rule",
+      "province": "qinghai",
+      "file": "rules/_evidence/qinghai/qinghai-2026-retrieval_rule.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.qhjyks.com/ztzl/ptgkz/5807.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "jilin-2026-has_adjustment",
+      "province": "jilin",
+      "file": "rules/_evidence/jilin/jilin-2026-has_adjustment.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "true"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.jleea.com.cn/front/content/202704",
+        "https://www.jleea.com.cn/front/content/202714"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "anhui-2026-has_adjustment",
+      "province": "anhui",
+      "file": "rules/_evidence/anhui/anhui-2026-has_adjustment.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "true"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.ahzsks.cn/ptgxzs/8884.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "heilongjiang-2026-collection_count",
+      "province": "heilongjiang",
+      "file": "rules/_evidence/heilongjiang/heilongjiang-2026-collection_count.md",
+      "review_date": "2027-10-20",
+      "values": [
+        "2"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.lzk.hl.cn/gkpd/gkxx/202606/t20260617_19794.htm",
+        "https://www.lzk.hl.cn/gkpd/gkxx/202507/t20250729_19528.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": true,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "verifiable_ok"
+    },
+    {
+      "rule_id": "jilin-2026-collection_count",
+      "province": "jilin",
+      "file": "rules/_evidence/jilin/jilin-2026-collection_count.md",
+      "review_date": "2026-07-25",
+      "values": [
+        "2"
+      ],
+      "quotes_count": 3,
+      "checked_urls": [
+        "https://www.jleea.com.cn/front/content/202704",
+        "https://www.jleea.com.cn/site1/ksxm_gdjyks/9942/page/1/"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "anhui-2026-max_majors_per_group",
+      "province": "anhui",
+      "file": "rules/_evidence/anhui/anhui-2026-max_majors_per_group.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "6"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.ahzsks.cn/ptgxzs/8884.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "anhui-2026-max_volunteers",
+      "province": "anhui",
+      "file": "rules/_evidence/anhui/anhui-2026-max_volunteers.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "45"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.ahzsks.cn/ptgxzs/8884.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "heilongjiang-2026-adjustment_scope",
+      "province": "heilongjiang",
+      "file": "rules/_evidence/heilongjiang/heilongjiang-2026-adjustment_scope.md",
+      "review_date": "2026-07-20",
+      "values": [
+        "组内专业"
+      ],
+      "quotes_count": 1,
+      "checked_urls": [
+        "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18921.htm",
+        "https://www.lzk.hl.cn/gkpd/gkxx/202401/t20240129_18920.htm"
+      ],
+      "reachable": true,
+      "quote_verified": true,
+      "value_verified": false,
+      "n_ok_quotes": 1,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_ok_value_missing"
+    },
+    {
+      "rule_id": "anhui-2026-official_url",
+      "province": "anhui",
+      "file": "rules/_evidence/anhui/anhui-2026-official_url.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "https://www.ahzsks.cn/"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.ahzsks.cn/ptgxzs/8931.htm",
+        "https://www.ahzsks.cn/"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "anhui-2026-mode",
+      "province": "anhui",
+      "file": "rules/_evidence/anhui/anhui-2026-mode.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "院校专业组"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.ahzsks.cn/ptgxzs/8884.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "anhui-2026-retrieval_rule",
+      "province": "anhui",
+      "file": "rules/_evidence/anhui/anhui-2026-retrieval_rule.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "分数优先、遵循志愿；缺额时可视情多轮次投档"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.ahzsks.cn/ptgxzs/8884.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "anhui-2026-subject_mode",
+      "province": "anhui",
+      "file": "rules/_evidence/anhui/anhui-2026-subject_mode.md",
+      "review_date": "2026-07-15",
+      "values": [
+        "3+1+2"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.ahzsks.cn/ptgxzs/8884.htm"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    },
+    {
+      "rule_id": "jilin-2026-exam_subject_total",
+      "province": "jilin",
+      "file": "rules/_evidence/jilin/jilin-2026-exam_subject_total.md",
+      "review_date": "2026-06-30",
+      "values": [
+        "750"
+      ],
+      "quotes_count": 2,
+      "checked_urls": [
+        "https://www.jleea.com.cn/front/content/202052",
+        "http://www.jleea.com.cn/u/cms/www/2026/06/16/2066753530684858370.pdf"
+      ],
+      "reachable": true,
+      "quote_verified": false,
+      "value_verified": false,
+      "n_ok_quotes": 0,
+      "n_ok_values": 0,
+      "error": null,
+      "verdict": "quote_not_found"
+    }
+  ]
+}
