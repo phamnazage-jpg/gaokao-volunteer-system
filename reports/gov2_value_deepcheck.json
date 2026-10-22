@@ -1,0 +1,757 @@
+{
+  "total": 34,
+  "verdicts": {
+    "value_genuinely_missing": 30,
+    "value_ok_raw": 2,
+    "value_ok_norm": 2
+  },
+  "results": [
+    {
+      "rule_id": "heilongjiang-2026-retrieval_rule",
+      "province": "heilongjiang",
+      "file": "rules/_evidence/heilongjiang/heilongjiang-2026-retrieval_rule.md",
+      "quotes_hit": 2,
+      "checked_urls": 2,
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "分数优先、遵循志愿、一次投档",
+          "raw": false,
+          "norm": false
+        },
+        {
+          "value": "分数优先、遵循志愿、一次投档",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "guizhou-2026-retrieval_rule",
+      "province": "guizhou",
+      "file": "rules/_evidence/guizhou/guizhou-2026-retrieval_rule.md",
+      "quotes_hit": 1,
+      "checked_urls": 1,
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "分数优先、遵循志愿、一次投档",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "shanghai-2026-adjustment_scope",
+      "province": "shanghai",
+      "file": "rules/_evidence/shanghai/shanghai-2026-adjustment_scope.md",
+      "quotes_hit": 1,
+      "checked_urls": 1,
+      "values": [
+        "组内专业"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "组内专业",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "jiangsu-2026-adjustment_scope",
+      "province": "jiangsu",
+      "file": "rules/_evidence/jiangsu/jiangsu-2026-adjustment_scope.md",
+      "quotes_hit": 2,
+      "checked_urls": 1,
+      "values": [
+        "组内专业"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "组内专业",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "beijing-2026-retrieval_rule",
+      "province": "beijing",
+      "file": "rules/_evidence/beijing/beijing-2026-retrieval_rule.md",
+      "quotes_hit": 1,
+      "checked_urls": 1,
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "分数优先、遵循志愿、一次投档",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "zhejiang-2026-batch",
+      "province": "zhejiang",
+      "file": "rules/_evidence/zhejiang/zhejiang-2026-batch.md",
+      "quotes_hit": 2,
+      "checked_urls": 2,
+      "values": [
+        "普通批"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "普通批",
+          "raw": false,
+          "norm": false
+        },
+        {
+          "value": "普通批",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "hainan-2026-adjustment_scope",
+      "province": "hainan",
+      "file": "rules/_evidence/hainan/hainan-2026-adjustment_scope.md",
+      "quotes_hit": 1,
+      "checked_urls": 1,
+      "values": [
+        "组内专业"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "组内专业",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "shanghai-2026-batch",
+      "province": "shanghai",
+      "file": "rules/_evidence/shanghai/shanghai-2026-batch.md",
+      "quotes_hit": 1,
+      "checked_urls": 2,
+      "values": [
+        "本科批"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "本科批",
+          "raw": false,
+          "norm": false
+        },
+        {
+          "value": "本科批",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "zhejiang-2026-mode",
+      "province": "zhejiang",
+      "file": "rules/_evidence/zhejiang/zhejiang-2026-mode.md",
+      "quotes_hit": 1,
+      "checked_urls": 2,
+      "values": [
+        "专业+学校"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "专业+学校",
+          "raw": false,
+          "norm": false
+        },
+        {
+          "value": "专业+学校",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "shanghai-2026-exam_subject_total",
+      "province": "shanghai",
+      "file": "rules/_evidence/shanghai/shanghai-2026-exam_subject_total.md",
+      "quotes_hit": 1,
+      "checked_urls": 2,
+      "values": [
+        "660"
+      ],
+      "val_hit_raw": true,
+      "val_hit_norm": true,
+      "val_detail": [
+        {
+          "value": "660",
+          "raw": true,
+          "norm": true
+        },
+        {
+          "value": "660",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_ok_raw"
+    },
+    {
+      "rule_id": "zhejiang-2026-retrieval_rule",
+      "province": "zhejiang",
+      "file": "rules/_evidence/zhejiang/zhejiang-2026-retrieval_rule.md",
+      "quotes_hit": 2,
+      "checked_urls": 1,
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "分数优先、遵循志愿、一次投档",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "zhejiang-2026-subject_mode",
+      "province": "zhejiang",
+      "file": "rules/_evidence/zhejiang/zhejiang-2026-subject_mode.md",
+      "quotes_hit": 1,
+      "checked_urls": 1,
+      "values": [
+        "3+3"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "3+3",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "xinjiang-2026-retrieval_rule",
+      "province": "xinjiang",
+      "file": "rules/_evidence/xinjiang/xinjiang-2026-retrieval_rule.md",
+      "quotes_hit": 1,
+      "checked_urls": 1,
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "分数优先、遵循志愿、一次投档",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "jiangsu-2026-retrieval_rule",
+      "province": "jiangsu",
+      "file": "rules/_evidence/jiangsu/jiangsu-2026-retrieval_rule.md",
+      "quotes_hit": 2,
+      "checked_urls": 1,
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "分数优先、遵循志愿、一次投档",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "liaoning-2026-retrieval_rule",
+      "province": "liaoning",
+      "file": "rules/_evidence/liaoning/liaoning-2026-retrieval_rule.md",
+      "quotes_hit": 1,
+      "checked_urls": 1,
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "分数优先、遵循志愿、一次投档",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "xizang-2026-adjustment_scope",
+      "province": "xizang",
+      "file": "rules/_evidence/xizang/xizang-2026-adjustment_scope.md",
+      "quotes_hit": 1,
+      "checked_urls": 1,
+      "values": [
+        "全部专业"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "全部专业",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "hainan-2026-retrieval_rule",
+      "province": "hainan",
+      "file": "rules/_evidence/hainan/hainan-2026-retrieval_rule.md",
+      "quotes_hit": 2,
+      "checked_urls": 1,
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "分数优先、遵循志愿、一次投档",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "jiangxi-2026-adjustment_scope",
+      "province": "jiangxi",
+      "file": "rules/_evidence/jiangxi/jiangxi-2026-adjustment_scope.md",
+      "quotes_hit": 2,
+      "checked_urls": 1,
+      "values": [
+        "组内专业"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "组内专业",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "sichuan-2026-adjustment_scope",
+      "province": "sichuan",
+      "file": "rules/_evidence/sichuan/sichuan-2026-adjustment_scope.md",
+      "quotes_hit": 2,
+      "checked_urls": 1,
+      "values": [
+        "全部专业"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "全部专业",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "hainan-2026-subject_mode",
+      "province": "hainan",
+      "file": "rules/_evidence/hainan/hainan-2026-subject_mode.md",
+      "quotes_hit": 1,
+      "checked_urls": 1,
+      "values": [
+        "3+3"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": true,
+      "val_detail": [
+        {
+          "value": "3+3",
+          "raw": false,
+          "norm": true
+        }
+      ],
+      "error": null,
+      "verdict": "value_ok_norm"
+    },
+    {
+      "rule_id": "shanghai-2026-subject_mode",
+      "province": "shanghai",
+      "file": "rules/_evidence/shanghai/shanghai-2026-subject_mode.md",
+      "quotes_hit": 1,
+      "checked_urls": 2,
+      "values": [
+        "3+3"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": true,
+      "val_detail": [
+        {
+          "value": "3+3",
+          "raw": false,
+          "norm": false
+        },
+        {
+          "value": "3+3",
+          "raw": false,
+          "norm": true
+        }
+      ],
+      "error": null,
+      "verdict": "value_ok_norm"
+    },
+    {
+      "rule_id": "sichuan-2026-batch",
+      "province": "sichuan",
+      "file": "rules/_evidence/sichuan/sichuan-2026-batch.md",
+      "quotes_hit": 1,
+      "checked_urls": 1,
+      "values": [
+        "本科一批"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "本科一批",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "hubei-2026-adjustment_scope",
+      "province": "hubei",
+      "file": "rules/_evidence/hubei/hubei-2026-adjustment_scope.md",
+      "quotes_hit": 1,
+      "checked_urls": 1,
+      "values": [
+        "组内专业"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "组内专业",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "jiangsu-2026-subject_mode",
+      "province": "jiangsu",
+      "file": "rules/_evidence/jiangsu/jiangsu-2026-subject_mode.md",
+      "quotes_hit": 2,
+      "checked_urls": 2,
+      "values": [
+        "3+1+2"
+      ],
+      "val_hit_raw": true,
+      "val_hit_norm": true,
+      "val_detail": [
+        {
+          "value": "3+1+2",
+          "raw": true,
+          "norm": true
+        },
+        {
+          "value": "3+1+2",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_ok_raw"
+    },
+    {
+      "rule_id": "fujian-2026-adjustment_scope",
+      "province": "fujian",
+      "file": "rules/_evidence/fujian/fujian-2026-adjustment_scope.md",
+      "quotes_hit": 0,
+      "checked_urls": 0,
+      "values": [
+        "组内专业"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [],
+      "error": "ConnectError",
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "qinghai-2026-mode",
+      "province": "qinghai",
+      "file": "rules/_evidence/qinghai/qinghai-2026-mode.md",
+      "quotes_hit": 2,
+      "checked_urls": 1,
+      "values": [
+        "专业+学校"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "专业+学校",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "hebei-2026-mode",
+      "province": "hebei",
+      "file": "rules/_evidence/hebei/hebei-2026-mode.md",
+      "quotes_hit": 1,
+      "checked_urls": 1,
+      "values": [
+        "专业+学校"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "专业+学校",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "xizang-2026-retrieval_rule",
+      "province": "xizang",
+      "file": "rules/_evidence/xizang/xizang-2026-retrieval_rule.md",
+      "quotes_hit": 1,
+      "checked_urls": 1,
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "分数优先、遵循志愿、一次投档",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "jiangxi-2026-retrieval_rule",
+      "province": "jiangxi",
+      "file": "rules/_evidence/jiangxi/jiangxi-2026-retrieval_rule.md",
+      "quotes_hit": 2,
+      "checked_urls": 2,
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "分数优先、遵循志愿、一次投档",
+          "raw": false,
+          "norm": false
+        },
+        {
+          "value": "分数优先、遵循志愿、一次投档",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "yunnan-2026-adjustment_scope",
+      "province": "yunnan",
+      "file": "rules/_evidence/yunnan/yunnan-2026-adjustment_scope.md",
+      "quotes_hit": 1,
+      "checked_urls": 1,
+      "values": [
+        "组内专业"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "组内专业",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "hubei-2026-subject_mode",
+      "province": "hubei",
+      "file": "rules/_evidence/hubei/hubei-2026-subject_mode.md",
+      "quotes_hit": 1,
+      "checked_urls": 1,
+      "values": [
+        "3+1+2"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "3+1+2",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "hebei-2026-subject_mode",
+      "province": "hebei",
+      "file": "rules/_evidence/hebei/hebei-2026-subject_mode.md",
+      "quotes_hit": 2,
+      "checked_urls": 1,
+      "values": [
+        "3+1+2"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "3+1+2",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "fujian-2026-retrieval_rule",
+      "province": "fujian",
+      "file": "rules/_evidence/fujian/fujian-2026-retrieval_rule.md",
+      "quotes_hit": 0,
+      "checked_urls": 0,
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [],
+      "error": "ConnectError",
+      "verdict": "value_genuinely_missing"
+    },
+    {
+      "rule_id": "heilongjiang-2026-adjustment_scope",
+      "province": "heilongjiang",
+      "file": "rules/_evidence/heilongjiang/heilongjiang-2026-adjustment_scope.md",
+      "quotes_hit": 1,
+      "checked_urls": 2,
+      "values": [
+        "组内专业"
+      ],
+      "val_hit_raw": false,
+      "val_hit_norm": false,
+      "val_detail": [
+        {
+          "value": "组内专业",
+          "raw": false,
+          "norm": false
+        },
+        {
+          "value": "组内专业",
+          "raw": false,
+          "norm": false
+        }
+      ],
+      "error": null,
+      "verdict": "value_genuinely_missing"
+    }
+  ]
+}

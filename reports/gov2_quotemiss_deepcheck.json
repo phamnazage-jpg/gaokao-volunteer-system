@@ -1,0 +1,1987 @@
+{
+  "total": 98,
+  "verdicts": {
+    "content_not_found": 90,
+    "unreachable": 1,
+    "url_type_no_content": 7
+  },
+  "results": [
+    {
+      "rule_id": "tianjin-2026-max_volunteers",
+      "province": "tianjin",
+      "file": "rules/_evidence/tianjin/tianjin-2026-max_volunteers.md",
+      "field": "max_volunteers",
+      "keywords": [
+        "志愿",
+        "个志愿",
+        "填报",
+        "志愿数"
+      ],
+      "values": [
+        "50"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "beijing-2026-batch",
+      "province": "beijing",
+      "file": "rules/_evidence/beijing/beijing-2026-batch.md",
+      "field": "batch",
+      "keywords": [
+        "本科批",
+        "提前批",
+        "本科一批",
+        "本科二批",
+        "普通批",
+        "专科"
+      ],
+      "values": [
+        "本科批"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "shandong-2026-max_volunteers",
+      "province": "shandong",
+      "file": "rules/_evidence/shandong/shandong-2026-max_volunteers.md",
+      "field": "max_volunteers",
+      "keywords": [
+        "志愿",
+        "个志愿",
+        "填报",
+        "志愿数"
+      ],
+      "values": [
+        "96"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": "UnicodeEncodeError",
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "beijing-2026-adjustment_scope",
+      "province": "beijing",
+      "file": "rules/_evidence/beijing/beijing-2026-adjustment_scope.md",
+      "field": "adjustment_scope",
+      "keywords": [
+        "组内",
+        "专业调剂",
+        "调剂范围",
+        "组间"
+      ],
+      "values": [
+        "组内专业"
+      ],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "shandong-2026-max_majors_per_group",
+      "province": "shandong",
+      "file": "rules/_evidence/shandong/shandong-2026-max_majors_per_group.md",
+      "field": "max_majors_per_group",
+      "keywords": [
+        "专业",
+        "个志愿专业",
+        "专业数",
+        "组内专业"
+      ],
+      "values": [],
+      "checked_urls": 0,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": "UnicodeEncodeError",
+      "verdict": "unreachable"
+    },
+    {
+      "rule_id": "yunnan-2026-official_url",
+      "province": "yunnan",
+      "file": "rules/_evidence/yunnan/yunnan-2026-official_url.md",
+      "field": "official_url",
+      "keywords": [],
+      "values": [],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "url_type_no_content"
+    },
+    {
+      "rule_id": "hunan-2026-max_volunteers",
+      "province": "hunan",
+      "file": "rules/_evidence/hunan/hunan-2026-max_volunteers.md",
+      "field": "max_volunteers",
+      "keywords": [
+        "志愿",
+        "个志愿",
+        "填报",
+        "志愿数"
+      ],
+      "values": [
+        "45"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "tianjin-2026-mode",
+      "province": "tianjin",
+      "file": "rules/_evidence/tianjin/tianjin-2026-mode.md",
+      "field": "mode",
+      "keywords": [
+        "院校专业组",
+        "专业",
+        "志愿模式",
+        "院校"
+      ],
+      "values": [
+        "院校专业组"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "anhui-2026-adjustment_scope",
+      "province": "anhui",
+      "file": "rules/_evidence/anhui/anhui-2026-adjustment_scope.md",
+      "field": "adjustment_scope",
+      "keywords": [
+        "组内",
+        "专业调剂",
+        "调剂范围",
+        "组间"
+      ],
+      "values": [
+        "组内专业"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "jilin-2026-max_majors_per_group",
+      "province": "jilin",
+      "file": "rules/_evidence/jilin/jilin-2026-max_majors_per_group.md",
+      "field": "max_majors_per_group",
+      "keywords": [
+        "专业",
+        "个志愿专业",
+        "专业数",
+        "组内专业"
+      ],
+      "values": [],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "beijing-2026-has_adjustment",
+      "province": "beijing",
+      "file": "rules/_evidence/beijing/beijing-2026-has_adjustment.md",
+      "field": "has_adjustment",
+      "keywords": [
+        "调剂",
+        "服从",
+        "专业调剂"
+      ],
+      "values": [],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "jilin-2026-max_volunteers",
+      "province": "jilin",
+      "file": "rules/_evidence/jilin/jilin-2026-max_volunteers.md",
+      "field": "max_volunteers",
+      "keywords": [
+        "志愿",
+        "个志愿",
+        "填报",
+        "志愿数"
+      ],
+      "values": [
+        "50"
+      ],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "beijing-2026-max_majors_per_group",
+      "province": "beijing",
+      "file": "rules/_evidence/beijing/beijing-2026-max_majors_per_group.md",
+      "field": "max_majors_per_group",
+      "keywords": [
+        "专业",
+        "个志愿专业",
+        "专业数",
+        "组内专业"
+      ],
+      "values": [],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "jilin-2026-subject_mode",
+      "province": "jilin",
+      "file": "rules/_evidence/jilin/jilin-2026-subject_mode.md",
+      "field": "subject_mode",
+      "keywords": [
+        "3+3",
+        "3+1+2",
+        "科目",
+        "选科",
+        "模式"
+      ],
+      "values": [
+        "3+1+2"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "jilin-2026-retrieval_rule",
+      "province": "jilin",
+      "file": "rules/_evidence/jilin/jilin-2026-retrieval_rule.md",
+      "field": "retrieval_rule",
+      "keywords": [
+        "投档",
+        "分数优先",
+        "遵循志愿",
+        "一次投档",
+        "一轮投档"
+      ],
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "beijing-2026-max_volunteers",
+      "province": "beijing",
+      "file": "rules/_evidence/beijing/beijing-2026-max_volunteers.md",
+      "field": "max_volunteers",
+      "keywords": [
+        "志愿",
+        "个志愿",
+        "填报",
+        "志愿数"
+      ],
+      "values": [
+        "30"
+      ],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": true,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "heilongjiang-2026-max_volunteers",
+      "province": "heilongjiang",
+      "file": "rules/_evidence/heilongjiang/heilongjiang-2026-max_volunteers.md",
+      "field": "max_volunteers",
+      "keywords": [
+        "志愿",
+        "个志愿",
+        "填报",
+        "志愿数"
+      ],
+      "values": [
+        "40"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": true,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "jilin-2026-mode",
+      "province": "jilin",
+      "file": "rules/_evidence/jilin/jilin-2026-mode.md",
+      "field": "mode",
+      "keywords": [
+        "院校专业组",
+        "专业",
+        "志愿模式",
+        "院校"
+      ],
+      "values": [
+        "院校专业组"
+      ],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "tianjin-2026-retrieval_rule",
+      "province": "tianjin",
+      "file": "rules/_evidence/tianjin/tianjin-2026-retrieval_rule.md",
+      "field": "retrieval_rule",
+      "keywords": [
+        "投档",
+        "分数优先",
+        "遵循志愿",
+        "一次投档",
+        "一轮投档"
+      ],
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": true,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "xinjiang-2026-adjustment_scope",
+      "province": "xinjiang",
+      "file": "rules/_evidence/xinjiang/xinjiang-2026-adjustment_scope.md",
+      "field": "adjustment_scope",
+      "keywords": [
+        "组内",
+        "专业调剂",
+        "调剂范围",
+        "组间"
+      ],
+      "values": [
+        "全部专业"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "jilin-2026-official_url",
+      "province": "jilin",
+      "file": "rules/_evidence/jilin/jilin-2026-official_url.md",
+      "field": "official_url",
+      "keywords": [],
+      "values": [],
+      "checked_urls": 3,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "url_type_no_content"
+    },
+    {
+      "rule_id": "liaoning-2026-adjustment_scope",
+      "province": "liaoning",
+      "file": "rules/_evidence/liaoning/liaoning-2026-adjustment_scope.md",
+      "field": "adjustment_scope",
+      "keywords": [
+        "组内",
+        "专业调剂",
+        "调剂范围",
+        "组间"
+      ],
+      "values": [],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "henan-2026-adjustment_scope",
+      "province": "henan",
+      "file": "rules/_evidence/henan/henan-2026-adjustment_scope.md",
+      "field": "adjustment_scope",
+      "keywords": [
+        "组内",
+        "专业调剂",
+        "调剂范围",
+        "组间"
+      ],
+      "values": [
+        "组内专业"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "liaoning-2026-has_adjustment",
+      "province": "liaoning",
+      "file": "rules/_evidence/liaoning/liaoning-2026-has_adjustment.md",
+      "field": "has_adjustment",
+      "keywords": [
+        "调剂",
+        "服从",
+        "专业调剂"
+      ],
+      "values": [],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "xinjiang-2026-has_adjustment",
+      "province": "xinjiang",
+      "file": "rules/_evidence/xinjiang/xinjiang-2026-has_adjustment.md",
+      "field": "has_adjustment",
+      "keywords": [
+        "调剂",
+        "服从",
+        "专业调剂"
+      ],
+      "values": [],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "tianjin-2026-official_url",
+      "province": "tianjin",
+      "file": "rules/_evidence/tianjin/tianjin-2026-official_url.md",
+      "field": "official_url",
+      "keywords": [],
+      "values": [],
+      "checked_urls": 3,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "url_type_no_content"
+    },
+    {
+      "rule_id": "henan-2026-collection_count",
+      "province": "henan",
+      "file": "rules/_evidence/henan/henan-2026-collection_count.md",
+      "field": "collection_count",
+      "keywords": [
+        "志愿",
+        "投档",
+        "次数"
+      ],
+      "values": [],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "liaoning-2026-max_majors_per_group",
+      "province": "liaoning",
+      "file": "rules/_evidence/liaoning/liaoning-2026-max_majors_per_group.md",
+      "field": "max_majors_per_group",
+      "keywords": [
+        "专业",
+        "个志愿专业",
+        "专业数",
+        "组内专业"
+      ],
+      "values": [],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "beijing-2026-subject_mode",
+      "province": "beijing",
+      "file": "rules/_evidence/beijing/beijing-2026-subject_mode.md",
+      "field": "subject_mode",
+      "keywords": [
+        "3+3",
+        "3+1+2",
+        "科目",
+        "选科",
+        "模式"
+      ],
+      "values": [
+        "3+3"
+      ],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "henan-2026-has_adjustment",
+      "province": "henan",
+      "file": "rules/_evidence/henan/henan-2026-has_adjustment.md",
+      "field": "has_adjustment",
+      "keywords": [
+        "调剂",
+        "服从",
+        "专业调剂"
+      ],
+      "values": [],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "henan-2026-batch",
+      "province": "henan",
+      "file": "rules/_evidence/henan/henan-2026-batch.md",
+      "field": "batch",
+      "keywords": [
+        "本科批",
+        "提前批",
+        "本科一批",
+        "本科二批",
+        "普通批",
+        "专科"
+      ],
+      "values": [
+        "本科批"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "chongqing-2026-adjustment_scope",
+      "province": "chongqing",
+      "file": "rules/_evidence/chongqing/chongqing-2026-adjustment_scope.md",
+      "field": "adjustment_scope",
+      "keywords": [
+        "组内",
+        "专业调剂",
+        "调剂范围",
+        "组间"
+      ],
+      "values": [],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "chongqing-2026-batch",
+      "province": "chongqing",
+      "file": "rules/_evidence/chongqing/chongqing-2026-batch.md",
+      "field": "batch",
+      "keywords": [
+        "本科批",
+        "提前批",
+        "本科一批",
+        "本科二批",
+        "普通批",
+        "专科"
+      ],
+      "values": [
+        "本科批"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": true,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "henan-2026-max_majors_per_group",
+      "province": "henan",
+      "file": "rules/_evidence/henan/henan-2026-max_majors_per_group.md",
+      "field": "max_majors_per_group",
+      "keywords": [
+        "专业",
+        "个志愿专业",
+        "专业数",
+        "组内专业"
+      ],
+      "values": [],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "guangdong-2026-batch",
+      "province": "guangdong",
+      "file": "rules/_evidence/guangdong/guangdong-2026-batch.md",
+      "field": "batch",
+      "keywords": [
+        "本科批",
+        "提前批",
+        "本科一批",
+        "本科二批",
+        "普通批",
+        "专科"
+      ],
+      "values": [
+        "本科批"
+      ],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "chongqing-2026-collection_count",
+      "province": "chongqing",
+      "file": "rules/_evidence/chongqing/chongqing-2026-collection_count.md",
+      "field": "collection_count",
+      "keywords": [
+        "志愿",
+        "投档",
+        "次数"
+      ],
+      "values": [],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "chongqing-2026-has_adjustment",
+      "province": "chongqing",
+      "file": "rules/_evidence/chongqing/chongqing-2026-has_adjustment.md",
+      "field": "has_adjustment",
+      "keywords": [
+        "调剂",
+        "服从",
+        "专业调剂"
+      ],
+      "values": [],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "guangdong-2026-exam_subject_total",
+      "province": "guangdong",
+      "file": "rules/_evidence/guangdong/guangdong-2026-exam_subject_total.md",
+      "field": "exam_subject_total",
+      "keywords": [
+        "总分",
+        "750",
+        "660",
+        "600",
+        "500",
+        "450",
+        "分"
+      ],
+      "values": [
+        "750"
+      ],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": true,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "chongqing-2026-max_majors_per_group",
+      "province": "chongqing",
+      "file": "rules/_evidence/chongqing/chongqing-2026-max_majors_per_group.md",
+      "field": "max_majors_per_group",
+      "keywords": [
+        "专业",
+        "个志愿专业",
+        "专业数",
+        "组内专业"
+      ],
+      "values": [],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "guangdong-2026-has_adjustment",
+      "province": "guangdong",
+      "file": "rules/_evidence/guangdong/guangdong-2026-has_adjustment.md",
+      "field": "has_adjustment",
+      "keywords": [
+        "调剂",
+        "服从",
+        "专业调剂"
+      ],
+      "values": [],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "guangdong-2026-adjustment_scope",
+      "province": "guangdong",
+      "file": "rules/_evidence/guangdong/guangdong-2026-adjustment_scope.md",
+      "field": "adjustment_scope",
+      "keywords": [
+        "组内",
+        "专业调剂",
+        "调剂范围",
+        "组间"
+      ],
+      "values": [
+        "组内专业"
+      ],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "henan-2026-max_volunteers",
+      "province": "henan",
+      "file": "rules/_evidence/henan/henan-2026-max_volunteers.md",
+      "field": "max_volunteers",
+      "keywords": [
+        "志愿",
+        "个志愿",
+        "填报",
+        "志愿数"
+      ],
+      "values": [
+        "48"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": true,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "henan-2026-mode",
+      "province": "henan",
+      "file": "rules/_evidence/henan/henan-2026-mode.md",
+      "field": "mode",
+      "keywords": [
+        "院校专业组",
+        "专业",
+        "志愿模式",
+        "院校"
+      ],
+      "values": [
+        "院校专业组"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "guangdong-2026-max_majors_per_group",
+      "province": "guangdong",
+      "file": "rules/_evidence/guangdong/guangdong-2026-max_majors_per_group.md",
+      "field": "max_majors_per_group",
+      "keywords": [
+        "专业",
+        "个志愿专业",
+        "专业数",
+        "组内专业"
+      ],
+      "values": [],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "guangdong-2026-max_volunteers",
+      "province": "guangdong",
+      "file": "rules/_evidence/guangdong/guangdong-2026-max_volunteers.md",
+      "field": "max_volunteers",
+      "keywords": [
+        "志愿",
+        "个志愿",
+        "填报",
+        "志愿数"
+      ],
+      "values": [
+        "45"
+      ],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": true,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "chongqing-2026-max_volunteers",
+      "province": "chongqing",
+      "file": "rules/_evidence/chongqing/chongqing-2026-max_volunteers.md",
+      "field": "max_volunteers",
+      "keywords": [
+        "志愿",
+        "个志愿",
+        "填报",
+        "志愿数"
+      ],
+      "values": [
+        "96"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": true,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "chongqing-2026-mode",
+      "province": "chongqing",
+      "file": "rules/_evidence/chongqing/chongqing-2026-mode.md",
+      "field": "mode",
+      "keywords": [
+        "院校专业组",
+        "专业",
+        "志愿模式",
+        "院校"
+      ],
+      "values": [
+        "专业+学校"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "tianjin-2026-subject_mode",
+      "province": "tianjin",
+      "file": "rules/_evidence/tianjin/tianjin-2026-subject_mode.md",
+      "field": "subject_mode",
+      "keywords": [
+        "3+3",
+        "3+1+2",
+        "科目",
+        "选科",
+        "模式"
+      ],
+      "values": [
+        "3+3"
+      ],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "chongqing-2026-official_url",
+      "province": "chongqing",
+      "file": "rules/_evidence/chongqing/chongqing-2026-official_url.md",
+      "field": "official_url",
+      "keywords": [],
+      "values": [],
+      "checked_urls": 3,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "url_type_no_content"
+    },
+    {
+      "rule_id": "jiangxi-2026-batch",
+      "province": "jiangxi",
+      "file": "rules/_evidence/jiangxi/jiangxi-2026-batch.md",
+      "field": "batch",
+      "keywords": [
+        "本科批",
+        "提前批",
+        "本科一批",
+        "本科二批",
+        "普通批",
+        "专科"
+      ],
+      "values": [
+        "本科批"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": true,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "chongqing-2026-retrieval_rule",
+      "province": "chongqing",
+      "file": "rules/_evidence/chongqing/chongqing-2026-retrieval_rule.md",
+      "field": "retrieval_rule",
+      "keywords": [
+        "投档",
+        "分数优先",
+        "遵循志愿",
+        "一次投档",
+        "一轮投档"
+      ],
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": true,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "guangdong-2026-retrieval_rule",
+      "province": "guangdong",
+      "file": "rules/_evidence/guangdong/guangdong-2026-retrieval_rule.md",
+      "field": "retrieval_rule",
+      "keywords": [
+        "投档",
+        "分数优先",
+        "遵循志愿",
+        "一次投档",
+        "一轮投档"
+      ],
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "guangdong-2026-mode",
+      "province": "guangdong",
+      "file": "rules/_evidence/guangdong/guangdong-2026-mode.md",
+      "field": "mode",
+      "keywords": [
+        "院校专业组",
+        "专业",
+        "志愿模式",
+        "院校"
+      ],
+      "values": [
+        "院校专业组"
+      ],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "guangdong-2026-collection_count",
+      "province": "guangdong",
+      "file": "rules/_evidence/guangdong/guangdong-2026-collection_count.md",
+      "field": "collection_count",
+      "keywords": [
+        "志愿",
+        "投档",
+        "次数"
+      ],
+      "values": [],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "hubei-2026-collection_count",
+      "province": "hubei",
+      "file": "rules/_evidence/hubei/hubei-2026-collection_count.md",
+      "field": "collection_count",
+      "keywords": [
+        "志愿",
+        "投档",
+        "次数"
+      ],
+      "values": [],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "chongqing-2026-subject_mode",
+      "province": "chongqing",
+      "file": "rules/_evidence/chongqing/chongqing-2026-subject_mode.md",
+      "field": "subject_mode",
+      "keywords": [
+        "3+3",
+        "3+1+2",
+        "科目",
+        "选科",
+        "模式"
+      ],
+      "values": [
+        "3+1+2"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "guangxi-2026-adjustment_scope",
+      "province": "guangxi",
+      "file": "rules/_evidence/guangxi/guangxi-2026-adjustment_scope.md",
+      "field": "adjustment_scope",
+      "keywords": [
+        "组内",
+        "专业调剂",
+        "调剂范围",
+        "组间"
+      ],
+      "values": [
+        "组内专业"
+      ],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "qinghai-2026-batch",
+      "province": "qinghai",
+      "file": "rules/_evidence/qinghai/qinghai-2026-batch.md",
+      "field": "batch",
+      "keywords": [
+        "本科批",
+        "提前批",
+        "本科一批",
+        "本科二批",
+        "普通批",
+        "专科"
+      ],
+      "values": [
+        "本科批"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": true,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "guangxi-2026-batch",
+      "province": "guangxi",
+      "file": "rules/_evidence/guangxi/guangxi-2026-batch.md",
+      "field": "batch",
+      "keywords": [
+        "本科批",
+        "提前批",
+        "本科一批",
+        "本科二批",
+        "普通批",
+        "专科"
+      ],
+      "values": [
+        "本科批"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "guangdong-2026-subject_mode",
+      "province": "guangdong",
+      "file": "rules/_evidence/guangdong/guangdong-2026-subject_mode.md",
+      "field": "subject_mode",
+      "keywords": [
+        "3+3",
+        "3+1+2",
+        "科目",
+        "选科",
+        "模式"
+      ],
+      "values": [
+        "3+1+2"
+      ],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "guangxi-2026-collection_count",
+      "province": "guangxi",
+      "file": "rules/_evidence/guangxi/guangxi-2026-collection_count.md",
+      "field": "collection_count",
+      "keywords": [
+        "志愿",
+        "投档",
+        "次数"
+      ],
+      "values": [],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "hebei-2026-exam_subject_total",
+      "province": "hebei",
+      "file": "rules/_evidence/hebei/hebei-2026-exam_subject_total.md",
+      "field": "exam_subject_total",
+      "keywords": [
+        "总分",
+        "750",
+        "660",
+        "600",
+        "500",
+        "450",
+        "分"
+      ],
+      "values": [
+        "750"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": true,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "guangxi-2026-exam_subject_total",
+      "province": "guangxi",
+      "file": "rules/_evidence/guangxi/guangxi-2026-exam_subject_total.md",
+      "field": "exam_subject_total",
+      "keywords": [
+        "总分",
+        "750",
+        "660",
+        "600",
+        "500",
+        "450",
+        "分"
+      ],
+      "values": [
+        "750"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": true,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "hebei-2026-adjustment_scope",
+      "province": "hebei",
+      "file": "rules/_evidence/hebei/hebei-2026-adjustment_scope.md",
+      "field": "adjustment_scope",
+      "keywords": [
+        "组内",
+        "专业调剂",
+        "调剂范围",
+        "组间"
+      ],
+      "values": [],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "guangxi-2026-has_adjustment",
+      "province": "guangxi",
+      "file": "rules/_evidence/guangxi/guangxi-2026-has_adjustment.md",
+      "field": "has_adjustment",
+      "keywords": [
+        "调剂",
+        "服从",
+        "专业调剂"
+      ],
+      "values": [],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "xizang-2026-max_volunteers",
+      "province": "xizang",
+      "file": "rules/_evidence/xizang/xizang-2026-max_volunteers.md",
+      "field": "max_volunteers",
+      "keywords": [
+        "志愿",
+        "个志愿",
+        "填报",
+        "志愿数"
+      ],
+      "values": [
+        "10"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": true,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "qinghai-2026-max_volunteers",
+      "province": "qinghai",
+      "file": "rules/_evidence/qinghai/qinghai-2026-max_volunteers.md",
+      "field": "max_volunteers",
+      "keywords": [
+        "志愿",
+        "个志愿",
+        "填报",
+        "志愿数"
+      ],
+      "values": [
+        "96"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": true,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "guangxi-2026-max_volunteers",
+      "province": "guangxi",
+      "file": "rules/_evidence/guangxi/guangxi-2026-max_volunteers.md",
+      "field": "max_volunteers",
+      "keywords": [
+        "志愿",
+        "个志愿",
+        "填报",
+        "志愿数"
+      ],
+      "values": [
+        "40"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": true,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "anhui-2026-collection_count",
+      "province": "anhui",
+      "file": "rules/_evidence/anhui/anhui-2026-collection_count.md",
+      "field": "collection_count",
+      "keywords": [
+        "志愿",
+        "投档",
+        "次数"
+      ],
+      "values": [],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "hebei-2026-max_majors_per_group",
+      "province": "hebei",
+      "file": "rules/_evidence/hebei/hebei-2026-max_majors_per_group.md",
+      "field": "max_majors_per_group",
+      "keywords": [
+        "专业",
+        "个志愿专业",
+        "专业数",
+        "组内专业"
+      ],
+      "values": [],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "guangxi-2026-mode",
+      "province": "guangxi",
+      "file": "rules/_evidence/guangxi/guangxi-2026-mode.md",
+      "field": "mode",
+      "keywords": [
+        "院校专业组",
+        "专业",
+        "志愿模式",
+        "院校"
+      ],
+      "values": [
+        "院校专业组"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "hebei-2026-max_volunteers",
+      "province": "hebei",
+      "file": "rules/_evidence/hebei/hebei-2026-max_volunteers.md",
+      "field": "max_volunteers",
+      "keywords": [
+        "志愿",
+        "个志愿",
+        "填报",
+        "志愿数"
+      ],
+      "values": [
+        "96"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": true,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "hebei-2026-has_adjustment",
+      "province": "hebei",
+      "file": "rules/_evidence/hebei/hebei-2026-has_adjustment.md",
+      "field": "has_adjustment",
+      "keywords": [
+        "调剂",
+        "服从",
+        "专业调剂"
+      ],
+      "values": [],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "guangxi-2026-official_url",
+      "province": "guangxi",
+      "file": "rules/_evidence/guangxi/guangxi-2026-official_url.md",
+      "field": "official_url",
+      "keywords": [],
+      "values": [],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "url_type_no_content"
+    },
+    {
+      "rule_id": "tianjin-2026-adjustment_scope",
+      "province": "tianjin",
+      "file": "rules/_evidence/tianjin/tianjin-2026-adjustment_scope.md",
+      "field": "adjustment_scope",
+      "keywords": [
+        "组内",
+        "专业调剂",
+        "调剂范围",
+        "组间"
+      ],
+      "values": [
+        "组内专业"
+      ],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "guangxi-2026-retrieval_rule",
+      "province": "guangxi",
+      "file": "rules/_evidence/guangxi/guangxi-2026-retrieval_rule.md",
+      "field": "retrieval_rule",
+      "keywords": [
+        "投档",
+        "分数优先",
+        "遵循志愿",
+        "一次投档",
+        "一轮投档"
+      ],
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "fujian-2026-official_url",
+      "province": "fujian",
+      "file": "rules/_evidence/fujian/fujian-2026-official_url.md",
+      "field": "official_url",
+      "keywords": [],
+      "values": [],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": "ConnectError",
+      "verdict": "url_type_no_content"
+    },
+    {
+      "rule_id": "tianjin-2026-collection_count",
+      "province": "tianjin",
+      "file": "rules/_evidence/tianjin/tianjin-2026-collection_count.md",
+      "field": "collection_count",
+      "keywords": [
+        "志愿",
+        "投档",
+        "次数"
+      ],
+      "values": [],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "anhui-2026-batch",
+      "province": "anhui",
+      "file": "rules/_evidence/anhui/anhui-2026-batch.md",
+      "field": "batch",
+      "keywords": [
+        "本科批",
+        "提前批",
+        "本科一批",
+        "本科二批",
+        "普通批",
+        "专科"
+      ],
+      "values": [
+        "本科批"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "guangxi-2026-subject_mode",
+      "province": "guangxi",
+      "file": "rules/_evidence/guangxi/guangxi-2026-subject_mode.md",
+      "field": "subject_mode",
+      "keywords": [
+        "3+3",
+        "3+1+2",
+        "科目",
+        "选科",
+        "模式"
+      ],
+      "values": [
+        "3+1+2"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "hunan-2026-batch",
+      "province": "hunan",
+      "file": "rules/_evidence/hunan/hunan-2026-batch.md",
+      "field": "batch",
+      "keywords": [
+        "本科批",
+        "提前批",
+        "本科一批",
+        "本科二批",
+        "普通批",
+        "专科"
+      ],
+      "values": [
+        "本科批"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "tianjin-2026-batch",
+      "province": "tianjin",
+      "file": "rules/_evidence/tianjin/tianjin-2026-batch.md",
+      "field": "batch",
+      "keywords": [
+        "本科批",
+        "提前批",
+        "本科一批",
+        "本科二批",
+        "普通批",
+        "专科"
+      ],
+      "values": [
+        "本科批"
+      ],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "jilin-2026-adjustment_scope",
+      "province": "jilin",
+      "file": "rules/_evidence/jilin/jilin-2026-adjustment_scope.md",
+      "field": "adjustment_scope",
+      "keywords": [
+        "组内",
+        "专业调剂",
+        "调剂范围",
+        "组间"
+      ],
+      "values": [
+        "组内专业"
+      ],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "jilin-2026-batch",
+      "province": "jilin",
+      "file": "rules/_evidence/jilin/jilin-2026-batch.md",
+      "field": "batch",
+      "keywords": [
+        "本科批",
+        "提前批",
+        "本科一批",
+        "本科二批",
+        "普通批",
+        "专科"
+      ],
+      "values": [
+        "本科批"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "tianjin-2026-has_adjustment",
+      "province": "tianjin",
+      "file": "rules/_evidence/tianjin/tianjin-2026-has_adjustment.md",
+      "field": "has_adjustment",
+      "keywords": [
+        "调剂",
+        "服从",
+        "专业调剂"
+      ],
+      "values": [],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "anhui-2026-exam_subject_total",
+      "province": "anhui",
+      "file": "rules/_evidence/anhui/anhui-2026-exam_subject_total.md",
+      "field": "exam_subject_total",
+      "keywords": [
+        "总分",
+        "750",
+        "660",
+        "600",
+        "500",
+        "450",
+        "分"
+      ],
+      "values": [
+        "750"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": true,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "tianjin-2026-max_majors_per_group",
+      "province": "tianjin",
+      "file": "rules/_evidence/tianjin/tianjin-2026-max_majors_per_group.md",
+      "field": "max_majors_per_group",
+      "keywords": [
+        "专业",
+        "个志愿专业",
+        "专业数",
+        "组内专业"
+      ],
+      "values": [],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "qinghai-2026-retrieval_rule",
+      "province": "qinghai",
+      "file": "rules/_evidence/qinghai/qinghai-2026-retrieval_rule.md",
+      "field": "retrieval_rule",
+      "keywords": [
+        "投档",
+        "分数优先",
+        "遵循志愿",
+        "一次投档",
+        "一轮投档"
+      ],
+      "values": [
+        "分数优先、遵循志愿、一次投档"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": true,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "jilin-2026-has_adjustment",
+      "province": "jilin",
+      "file": "rules/_evidence/jilin/jilin-2026-has_adjustment.md",
+      "field": "has_adjustment",
+      "keywords": [
+        "调剂",
+        "服从",
+        "专业调剂"
+      ],
+      "values": [],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "anhui-2026-has_adjustment",
+      "province": "anhui",
+      "file": "rules/_evidence/anhui/anhui-2026-has_adjustment.md",
+      "field": "has_adjustment",
+      "keywords": [
+        "调剂",
+        "服从",
+        "专业调剂"
+      ],
+      "values": [],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "jilin-2026-collection_count",
+      "province": "jilin",
+      "file": "rules/_evidence/jilin/jilin-2026-collection_count.md",
+      "field": "collection_count",
+      "keywords": [
+        "志愿",
+        "投档",
+        "次数"
+      ],
+      "values": [],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "anhui-2026-max_majors_per_group",
+      "province": "anhui",
+      "file": "rules/_evidence/anhui/anhui-2026-max_majors_per_group.md",
+      "field": "max_majors_per_group",
+      "keywords": [
+        "专业",
+        "个志愿专业",
+        "专业数",
+        "组内专业"
+      ],
+      "values": [],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "anhui-2026-max_volunteers",
+      "province": "anhui",
+      "file": "rules/_evidence/anhui/anhui-2026-max_volunteers.md",
+      "field": "max_volunteers",
+      "keywords": [
+        "志愿",
+        "个志愿",
+        "填报",
+        "志愿数"
+      ],
+      "values": [
+        "45"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": true,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "anhui-2026-official_url",
+      "province": "anhui",
+      "file": "rules/_evidence/anhui/anhui-2026-official_url.md",
+      "field": "official_url",
+      "keywords": [],
+      "values": [],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "url_type_no_content"
+    },
+    {
+      "rule_id": "anhui-2026-mode",
+      "province": "anhui",
+      "file": "rules/_evidence/anhui/anhui-2026-mode.md",
+      "field": "mode",
+      "keywords": [
+        "院校专业组",
+        "专业",
+        "志愿模式",
+        "院校"
+      ],
+      "values": [
+        "院校专业组"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "anhui-2026-retrieval_rule",
+      "province": "anhui",
+      "file": "rules/_evidence/anhui/anhui-2026-retrieval_rule.md",
+      "field": "retrieval_rule",
+      "keywords": [
+        "投档",
+        "分数优先",
+        "遵循志愿",
+        "一次投档",
+        "一轮投档"
+      ],
+      "values": [
+        "分数优先、遵循志愿；缺额时可视情多轮次投档"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "anhui-2026-subject_mode",
+      "province": "anhui",
+      "file": "rules/_evidence/anhui/anhui-2026-subject_mode.md",
+      "field": "subject_mode",
+      "keywords": [
+        "3+3",
+        "3+1+2",
+        "科目",
+        "选科",
+        "模式"
+      ],
+      "values": [
+        "3+1+2"
+      ],
+      "checked_urls": 1,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": false,
+      "error": null,
+      "verdict": "content_not_found"
+    },
+    {
+      "rule_id": "jilin-2026-exam_subject_total",
+      "province": "jilin",
+      "file": "rules/_evidence/jilin/jilin-2026-exam_subject_total.md",
+      "field": "exam_subject_total",
+      "keywords": [
+        "总分",
+        "750",
+        "660",
+        "600",
+        "500",
+        "450",
+        "分"
+      ],
+      "values": [
+        "750"
+      ],
+      "checked_urls": 2,
+      "rule_paras_found": 0,
+      "rule_paras_sample": [],
+      "value_hit": true,
+      "error": null,
+      "verdict": "content_not_found"
+    }
+  ]
+}
