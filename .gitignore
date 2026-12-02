@@ -125,3 +125,6 @@ apps/web/test-results/
 
 # 外部抓取缓存（可随时重抓，不入库）
 /data/cache/
+
+# 专业数据抓取中间产物
+/data/majors_catalog/cache/
