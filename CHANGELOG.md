@@ -4,6 +4,148 @@
 
 ---
 
+## v2.1.21 (2026-12-01) — 就业评价维度与薪资分位展示（薪酬仍不伪造）
+
+### 📊 数据
+- 新增 `scripts/enrich_employment_ratings.py`：从学职平台详情页 `basicVo` 抽取
+  `official.rating`（就业情况 / 综合 / 教学质量 / 办学条件四类学生评价分与样本量），
+  770 份全部带字段，其中 515 份有有效样本（其余平台评价人数为 0，不写空评分）。
+- `salary_index_scope` 仅记录薪酬指数口径（本专业 203 / 专业类 310），
+  **不含薪酬数值**：复核确认平台薪酬指数只有无数据标签的 PNG，按既有评估不 OCR、不伪造。
+- 修正历史错挂：估算文件 `employment/2024/080807T.json`（实为「智慧海洋技术」）
+  更名到正确代码 `081905T.json`；国家目录中 `080807T` 为「工业智能」，
+  与昨日补入的官方维度一致。
+
+### 🔧 工程
+- API `OfficialEmploymentMetrics` / zod `official` 新增 `rating` 字段；
+  前端官方区展示「就业情况评价 …（学生评价，非就业率）」，
+  估算区展示薪资分位 P25/P50/P75/P90 并保留估算警示，两者证据严格分离。
+- 新增数据门禁：学生评价必须带正整数样本量、评分落在 1-5、不得包含薪资/就业率字段、
+  `salary_index_scope` 只能是「本专业」或「专业类」。
+- 前端新增薪资分位与评价维度测试；契约测试因错挂修正恢复全绿。
+
+### 📝 文档
+- 更新 `SCHEMA.md` / `METADATA.md` / `CURRENT_STATE.md` / `MAJOR_DATA_SOURCE_OF_TRUTH.md`；
+  `EMPLOYMENT_CHART_OCR_ASSESSMENT.md` 追加 2026-12-01 复核留痕；
+  报告见 `reports/EMPLOYMENT_SALARY_REFINEMENT_2026-12-01.md`。
+
+### ✅ 验证
+- 专业数据 45 项测试全绿；就业契约 13 项全绿；证据门禁 PASS；
+  前端专项 6 项全绿、`tsc --noEmit` 0 error；文档一致性门禁 ok。
+
+---
+
+## v2.1.20 (2026-11-30) — 就业信息完善（低样本提示 + 缺口复核 + 目录快照版本化）
+
+### 📊 数据
+- 复核 2026 目录中 117 个无官方就业数据的专业：28 个在学职平台有目录条目，重试后仅
+  `080807T` 工业智能存在实质数据（满意度 6 样本、从业方向 14 条，方向为专业类兜底），
+  补入后 `employment_official/2024/` **769 → 770 份**，覆盖 767/883（86.9%）。
+  其余 116 个专业平台确实无结构化数据，保持留空，不编造。
+- 学职平台专业目录快照版本化为
+  `data/majors_catalog/cache/xz_catalog_2026-10-15.json`（1,778 条代码→specId），
+  解决原始 `data/cache/` 被 .gitignore 忽略导致扩展不可复现的问题。
+
+### 🔧 工程
+- `MajorsPage.tsx`：官方满意度 `sample_count < 30` 时显示醒目的低置信度提示；
+  大样本不显示，避免误导。中英文案同步。
+- `handlers.ts` / `MajorsPage.test.tsx`：补低样本与大样本两条前端测试路径。
+- `test_employment_coverage.py`：新增 2 项门禁——满意度必须携带正整数样本量与评分、
+  学职平台目录快照必须可解析且字段完整。
+
+### 📝 文档
+- 同步 `METADATA.md` / `SCHEMA.md` / `CURRENT_STATE.md` / `MAJOR_DATA_SOURCE_OF_TRUTH.md`；
+  报告见 `reports/EMPLOYMENT_REFINEMENT_2026-11-30.md`。
+
+### ✅ 验证
+- 专业数据 44 项测试全绿；证据门禁 PASS（`official_release` 2,846）；
+  前端 5 项测试全绿、`tsc --noEmit` 0 error。
+
+---
+
+## v2.1.19 (2026-11-29) — 专业排名与就业信息扩展（金平果 + 学职平台 769 份）
+
+### 📊 数据
+- **就业官方维度 194 → 769 份**：`fetch_xz_speciality.py` 新增 `--names-from`，从学职平台
+  批量抓取官方就业维度，覆盖 2026 目录 766/883（86.8%）；706 份有就业满意度、624 份
+  有从业方向、669 份有升学专业。全部 `official_release` + 官方详情页 URL。
+- **新增金平果本科专业排名旁路** `rankings_nseac/2026/`：423 份 2026 版分专业竞争力
+  榜单（中国科教评价网），本科专业口径，与软科 BCSR 学科口径不同，独立存放不混排；
+  只公布等级不公布分数（`score=null`）。
+- 新增 `scripts/normalize_employment_official.py`：补 640 份 `verified_by`、清 28 份空文件。
+
+### 🔧 工程
+- API 修复「仅官方就业/仅旁路排名」分支：此前只扩官方数据会因估算文件缺失而 404；
+  现估算区全空、顶层 provenance 为空、证据仅在 `official.provenance`，不编造指标。
+- 补齐就业契约既有丢字段：`salary_p90 / unemployment_rate / top_cities`；
+  排名响应新增 `alternate_rankings / alternate_source`。
+- 前端 `MajorsPage` 分块展示金平果旁路榜单；仅在有估算值时渲染就业摘要，
+  避免仅官方专业显示空的“就业率/薪资”。
+- 门禁扩展：`check_majors_evidence.py` 与 provenance 测试纳入 `employment_official`；
+  新增 `test_employment_coverage.py`（5 项）与 `test_nseac_rankings.py`（5 项）。
+
+### 📝 文档
+- 同步 `SCHEMA.md` / `METADATA.md` / `CURRENT_STATE.md` /
+  `MAJOR_DATA_SOURCE_OF_TRUTH.md`（新增 §2.4 就业真相源）。
+- 诚实边界：软科 BCMR 排名本体需授权（实测 401），未抓取；官方不公布专业级
+  直接就业率与薪资，207 份满意度样本量 <30。
+
+### ✅ 验证
+- 专业数据相关 65 项测试全绿；前端 tsc 0 error；证据门禁 PASS。
+
+---
+
+## v2.1.18 (2026-11-28) — 国家级专业目录更新到教育部 2026 版（883 专业）
+
+### 📊 数据
+- 新增 `scripts/update_national_catalog.py`：从教育部官方 PDF（2024/2025/2026）
+  用 pdftotext 解析重建 `national/<year>.json` 与 `latest.json`，默认 dry-run，`--apply` 写盘。
+- `national/latest.json` 与新增 `national/2026.json` 升级到 **2026 版 883 专业 / 13 门类 / 92 专业类**；
+  2024 版 692 专业历史快照保留，继续作为衍生数据覆盖测试基准。
+- 年度增量与官方公布一致：2025 版 845（增 29 种）、2026 版 883（净增 38 种）。
+- 2026 新增「交叉学科」门类：15 种专业，其中 11 种由原工学/医学迁入（代码改为 `1400xx`，
+  `notes` 保留原专业代码），另 4 种为全新专业（具身智能、脑机科学与技术、工程互联网、深地科学与工程）。
+
+### 🐛 修复
+- 旧 latest 中 25 条 `name` 为空（带学位授予注释的行被错误解析）按官方 PDF 修复。
+- `year_added` 不再统一为 1998：从 2024 版官方 PDF「增设年度」列提取 309 条真实年份。
+- 代码标注变更（如护理学 `101101` → `101101K`）不再误判为新专业。
+
+### ✅ 验证
+- 新增 `data/majors_catalog/tests/test_national_catalog.py`（10 项门禁）：
+  版本/快照一致性、代码唯一、字段非空、门类合法、交叉学科原代码注记、新增年份标注、
+  防编造增强字段、历史快照不可变。
+- 2026 新增 38 专业无 scores/rankings/employment 衍生数据，留空不编造（诚实缺口）。
+
+---
+
+## v2.1.17 (2026-11-27) — 专业排名数据补齐 2025/2026 + 公安类 5 专业覆盖
+
+### 📊 数据
+- `scripts/fetch_bcsr_rankings.py` 新增 `--year`，按年写独立目录，不覆盖历史榜单。
+- 抓取软科 BCSR **2025**（2025-10 发布）与 **2026**（2026-10-15 发布）官方榜单：
+  两年各 81 学科 / **687 份**，抓取失败 0，`source_url` 按年份指向对应学科页。
+- `scripts/fill_unmapped_rankings.py`（新增）补齐软科无对应学科的公安学/公安技术
+  5 专业（030601K 治安学、030602K 侦查学、030603K 边防管理、083101K 刑事科学技术、
+  083102K 消防工程）2024/2025/2026 共 **15 份**，改用艾瑞深校友会网公开发布的
+  中国大学专业排名（研究型/应用型分榜，`track` 标记）。替换原 3 专业无文件、
+  2 专业编造分数的 `seed_estimated` 占位数据；校友会不公布分数，`score` 恒为 `null`。
+- 覆盖度：2024/2025/2026 主文件均 **692/692 专业全覆盖**；2024 另保留 82 份
+  第五轮学科评估 `seed_estimated` 存档。
+
+### 🔌 契约
+- `GET /api/data-query/majors/{code}/rankings` 不再静默丢弃
+  `ranking_system / discipline_code / prev_rank / track / star`；官方 BCSR 的
+  `source` 不再退化为空串（回退到 `ranking_system`）。
+- 前端 Zod schema 与 `MajorsPage` 详情列表同步透出榜单体系与分榜类型。
+
+### ✅ 验证
+- 新增 `data/majors_catalog/tests/test_rankings_coverage.py`：年度覆盖、年份一致性、
+  来源 URL 年份、防复制旧年份、校友会禁编造分数共 12 用例。
+- `scripts/check_majors_evidence.py` PASS；专业数据相关 pytest **41 passed**。
+
+---
+
 ## v2.1.16 (2026-10-20) — T0-2 方案 A 实施与 GOV-2 官方 URL 核验
 
 本轮推进上一版保留的 3 项缺口：T0-2 鉴权口径（A 方案已拍板并实施）、GOV-2 证据核验

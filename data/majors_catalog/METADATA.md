@@ -1,31 +1,46 @@
 # data/majors_catalog
 
-当前状态: `MVP curated subset`
-最后更新: 2026-06-17
+当前状态: `full_catalog`（国家级目录 + 专业衍生数据）
+最后更新: 2026-12-01
 
 ## 说明
 
-- 本目录用于存放“国家级专业目录 / 校级招生专业目录”的结构化真相源。
-- **当前仅落地国家级目录 MVP 子集**，目的是先闭合模型、loader、CLI、测试与门禁。
-- 当前数据**不是完整教育部目录全集**，不能误读为完整覆盖。
+- 本目录存放“国家级专业目录 / 校级招生专业目录 / 专业衍生数据”的结构化真相源。
+- 国家级目录已更新到教育部 2026 本科专业目录全集（883 专业，13 门类 / 92 专业类）。
+- `latest.json` 与 `2024.json` 不再同内容：前者为 2026 版当前真相源，后者保留 2024 版历史快照（衍生数据覆盖测试基准）。
+- 专业衍生数据全部带 `provenance` 证据分级，详见 `SCHEMA.md`。
 
 ## 当前已落地
 
-- `national/2024.json`
-- `national/latest.json`
-- `schools/2026/10001.json`（北京大学示例骨架）
+- `national/2024.json`（2024 版 692 专业历史快照）
+- `national/2026.json` + `national/latest.json`（2026 版 883 专业，当前真相源）
+- `scripts/update_national_catalog.py`（从教育部官方 PDF 可复现更新目录）
+- `schools/`（3,440 所院校 / 45,861 条专业映射）
+- `scores/2026/`（2,450 份，`official_derived`）
+- `rankings/2024|2025|2026/`（各 692 专业主文件全覆盖；2024 另有 82 份 `_moe` 存档）
+- `rankings_nseac/2026/`（金平果/中评榜本科专业排名旁路数据，2026 版 423 专业；
+  本科专业口径，与软科 BCSR 学科口径不同，独立存放不混排）
+- `employment/2024/`（194 份 `seed_estimated`）+ `employment_official/2024/`
+  （**770 份 `official_release`**，学职平台官方就业维度，覆盖 2026 目录 767/883）
+- `scripts/enrich_employment_ratings.py`（从详情页 `basicVo` 补学生评价维度：
+  `official.rating` 770 份带字段 / 515 份有有效样本；`salary_index_scope` 仅口径标记，无薪酬数值）
+- `cache/xz_catalog_2026-10-15.json`（学职平台专业目录快照，1,778 条代码→specId；
+  原始 `data/cache/xz_catalog.json` 被 .gitignore 忽略，此快照保证扩展可复现）
 - `changes/2024-2026.md`（版本化更新策略与变更记录入口）
 
 ## coverage_mode
 
-- `mvp_subset`: 人工精选子集，用于当前 Phase2 架构闭环与回归验证
-- 后续完整目录落地后，改为 `full_catalog`
+- `full_catalog`: 国家级目录全集（883 专业）；2026 版新增 38 专业暂无衍生数据，属正常缺口，禁止编造
+- 排名覆盖 692/692（以 2024 快照为基准；软科 687 + 校友会补齐 5 个公安类专业）
+- 校级目录仍为批量抓取数据，非人工逐条校订，勿据此宣称“招生章程已逐条核验”
 
 ## 下一步
 
-1. 扩充国家级目录到完整教育部 2024 本科专业目录
-2. 新增 `schools/<year>/<school_code>.json`
-3. 接入 majors validation 到 audit engine
+1. 教育部每年 4 月发布新版目录后，运行 `scripts/update_national_catalog.py --year <year> --apply`
+2. 软科 BCSR 每年 10 月发布后增量刷新 `rankings/<year>/`
+3. 校友会补齐专业（公安类）每年 4 月发布后刷新
+4. 为新进入目录的专业补齐 scores/rankings/employment（必须带 provenance，禁止估算冒充官方）
+5. 校级目录按招生章程逐条核验，提升 `mapping_status` 可信度
 
 ## 版本化更新策略
 

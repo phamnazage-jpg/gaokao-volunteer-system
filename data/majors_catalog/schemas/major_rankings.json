@@ -1,34 +1,69 @@
 {
-  "schema_version": "1.0",
-  "description": "专业排行数据模型——学科评估/软科排名",
+  "schema_version": "2.0",
+  "description": "专业排行数据模型（2026-11-27 实际落地口径；软科 BCSR 主源 + 校友会补齐源 + 第五轮存档）",
   "structure": {
-    "major_code": "str",
+    "major_code": "str（教育部本科专业代码）",
     "major_name": "str",
-    "year": "int (评估年份)",
-    "source": "str (教育部学科评估/软科/校友会/QS/THE)",
-    "source_url": "str",
+    "year": "int（榜单发布年份：2024/2025/2026）",
+    "ranking_system": "str（软科中国最好学科排名（BCSR） / 校友会中国大学专业排名（研究型 / 应用型））",
+    "discipline_code": "str | null（软科一级学科代码；校友会补齐为 null）",
     "rankings": [
       {
+        "rank": "int（全国排名，并列同名次）",
+        "prev_rank": "int | null（上年名次；校友会为 null）",
+        "tier": "str（软科：前3%/前7%/前12%…；校友会：A++/A+/A/B++/B+/B/C/D）",
         "school": "str",
-        "school_code": "str",
-        "rank": "int (排名)",
-        "tier": "str (A+/A/A-/B+/B/B-/C+/C/C- 或 1-100)",
-        "score": "float (评分，可选)",
-        "indicators": {
-          "faculty": "int (师资，0-100)",
-          "research": "int (科研，0-100)",
-          "employment": "int (就业，0-100)",
-          "reputation": "int (声誉，0-100)"
-        },
-        "is_key_discipline": "bool (国家重点学科)",
-        "is_double_first_class": "bool (双一流学科)"
+        "score": "float | null（软科总分；校友会不公布分数，恒为 null）",
+        "star": "str（校友会星级，如 6★；软科为空）",
+        "track": "str（校友会分榜：研究型/应用型；软科为空）",
+        "is_key_discipline": "bool（可选，历史存档字段）",
+        "is_double_first_class": "bool（可选，历史存档字段）"
       }
-    ]
+    ],
+    "provenance": {
+      "evidence_level": "official_release | official_derived | seed_estimated",
+      "publisher": "str | null",
+      "source_url": "str | null",
+      "fetched_at": "str | null（ISO date）",
+      "verified_by": "str | null",
+      "note": "str（seed_estimated 必须含免责措辞）"
+    }
   },
   "data_sources": [
-    "教育部第四/五轮学科评估",
-    "软科中国最好学科排名",
-    "校友会专业排名"
+    {
+      "name": "软科中国最好学科排名（BCSR）",
+      "years": [2024, 2025, 2026],
+      "files_per_year": 687,
+      "url_pattern": "https://www.shanghairanking.cn/rankings/bcsr/{year}/{discipline_code}",
+      "mapping": "data/majors_catalog/mappings/undergrad_to_bcsr.json",
+      "evidence_level": "official_release"
+    },
+    {
+      "name": "校友会中国大学专业排名",
+      "years": [2024, 2025, 2026],
+      "majors": ["030601K", "030602K", "030603K", "083101K", "083102K"],
+      "publisher": "艾瑞深校友会网（Cuaa.net）",
+      "reason": "软科无公安学/公安技术一级学科榜单（mapping confidence=none）",
+      "evidence_level": "official_release"
+    },
+    {
+      "name": "教育部第五轮学科评估（网络整理版）",
+      "years": [2024],
+      "files": 82,
+      "filename_pattern": "<major_code>_moe.json",
+      "evidence_level": "seed_estimated",
+      "disclaimer": "未对外公开发布，不作为录取依据"
+    }
   ],
-  "api_endpoint": "/api/majors/{code}/rankings"
+  "api_endpoint": "/api/data-query/majors/{major_code}/rankings?year=<year>",
+  "write_scripts": [
+    "scripts/fetch_bcsr_rankings.py --year <year> --apply",
+    "scripts/fill_unmapped_rankings.py --apply"
+  ],
+  "tests": [
+    "admin/tests/test_majors_provenance_contract.py",
+    "data/majors_catalog/tests/test_evidence_provenance.py",
+    "data/majors_catalog/tests/test_rankings_coverage.py",
+    "tests/test_majors_evidence_gate.py"
+  ]
 }

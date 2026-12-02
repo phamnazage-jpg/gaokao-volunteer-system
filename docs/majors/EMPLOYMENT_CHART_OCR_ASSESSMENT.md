@@ -92,3 +92,17 @@ employment 官方维度接入（学职平台）后，薪酬指数 / 升学指数
 - 官方维度 note 中"薪酬指数/升学指数/就业省份为图片、无结构化数值，未采集"的表述**保持不变**，本文件为其决策依据。
 - 不新增 OCR 依赖、不改动 importer、不放宽任何 evidence_level。
 - 若未来改走 C/D，需重开评估并更新本文件与 `docs/CURRENT_STATE.md`。
+
+---
+
+## 7. 复核留痕（2026-12-01）
+
+重新抓取 080901 详情页并穷举内嵌 JSON 键（`resultJson` / `basicVo` / `byfzVo` /
+`specDistributions` / `zttjList` / `zyjdInfo` / `employment` 等），确认：
+
+- `byfzVo.salaryImgVo` 仍仅含 `imgId`、`showColorDesc`、`statsByXk`，**无任何数值字段**；
+- `basicVo` 仅有学生评价分（`employment` / `overAll` / `teachingQuality` / `schCondition`）
+  与评价人数，语义为学生评价，**不是薪酬或就业率**；
+- 结论维持不变：不 OCR、不采集薪酬指数数值。本轮只新增 `official.rating`
+  （学生评价维度，770 份带字段 / 515 份有有效样本）与 `salary_index_scope`
+  （仅口径标记：本专业 203 份 / 专业类 310 份），不写入任何薪酬数值。

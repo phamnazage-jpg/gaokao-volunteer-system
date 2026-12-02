@@ -1,6 +1,6 @@
 # MAJOR_DATA_SOURCE_OF_TRUTH
 
-最后更新: 2026-06-18
+最后更新: 2026-11-29
 真相源: 本文件是"专业目录"维度的入口索引。
 审计上下文: `docs/PROJECT_PLANNING_REALIGNMENT_2026-06-16.md` §2.3-2.4
 设计上下文: `docs/DESIGN_RULES_TRUSTED_CLI_2026-06-16.md` §4
@@ -10,10 +10,11 @@
 
 ## 1. 范围
 
-本文件收敛以下两类信息:
+本文件收敛以下三类信息:
 
 - 教育部本科专业目录(国家级)
 - 高校招生专业目录(校级)
+- 专业衍生数据(排名/分数/就业，均带 provenance 证据分级)
 
 ---
 
@@ -21,13 +22,25 @@
 
 | 类别            | 路径                                                    | 格式     | 写入方式                  |
 | --------------- | ------------------------------------------------------- | -------- | ------------------------- |
-| 国家级专业目录  | `data/majors_catalog/national/<year>.json`              | JSON     | 半自动抓取 + 人工校对     |
-| 国家级当前      | `data/majors_catalog/national/latest.json`              | JSON     | 当前先用同内容副本锁定    |
+| 国家级专业目录  | `data/majors_catalog/national/<year>.json`              | JSON     | `scripts/update_national_catalog.py --apply`（官方 PDF） |
+| 国家级当前      | `data/majors_catalog/national/latest.json`              | JSON     | 当前指向 2026 版（883 专业），与 `2026.json` 同内容 |
 | 校级招生专业    | `data/majors_catalog/schools/<year>/<school_code>.json` | JSON     | 人工为主,来源高校招生章程 |
 | 元数据          | `data/majors_catalog/METADATA.md`                       | Markdown | 人工维护                  |
 | 已撤销/新设清单 | `data/majors_catalog/changes/2024-2026.md`              | Markdown | 人工维护                  |
+| 专业排名(软科)  | `data/majors_catalog/rankings/<year>/<major_code>.json` | JSON     | `scripts/fetch_bcsr_rankings.py --year <year> --apply` |
+| 专业排名(补齐)  | 同上（公安学/公安技术 5 专业）                          | JSON     | `scripts/fill_unmapped_rankings.py --apply` |
+| 专业分数        | `data/majors_catalog/scores/<year>/<md5(name)[:8]>.json` | JSON    | 官方投档反推，`official_derived` |
+| 专业就业        | `employment/` + `employment_official/`                  | JSON     | 估算/官方双证据严格分离    |
 
-### 2.1 当前已落地范围（2026-06-18）
+### 2.0 国家级目录版本现状（2026-11-28）
+
+- `national/2024.json`：2024 版 692 专业历史快照，**作为 rankings/scores 覆盖测试基准，勿改**。
+- `national/2026.json` + `national/latest.json`：教育部 2026 版官方目录，**883 专业 / 13 门类 / 92 专业类**，当前 loader 真相源。
+- 官方来源（教育部 PDF）：2024 `s4930/.../W020240319305498791768.pdf`、2025 `s4930/.../W020250422312780837078.pdf`、2026 `s3882/.../W020260427440749576927.pdf`。
+- 年度增量与交叉学科迁入清单见 `data/majors_catalog/changes/2024-2026.md`。
+- 2026 新增 38 专业暂无衍生数据（scores/rankings/employment），留空不编造。
+
+### 2.1 当前已落地范围（2026-06-18，历史）
 
 执行 Phase 2 Batch 1/2/3 后，`P2-3` 已形成当前最小可信闭环：
 
@@ -48,6 +61,54 @@
 - 更多学校 `schools/<year>/` 批量目录（仅 1 所样本）
 - 国家层第二批扩面（>13 个专业）
 - 国家层 2026 版（当前是 2024 版快照）
+
+---
+
+## 2.3 专业排名真相源（2026-11-27 补齐）
+
+- **主源：软科中国最好学科排名（BCSR）**，每年 10 月发布；
+  `scripts/fetch_bcsr_rankings.py --year <year> --apply` 按
+  `mappings/undergrad_to_bcsr.json`（92 本科专业类 → 94 软科学科）生成
+  `rankings/<year>/<major_code>.json`，`evidence_level=official_release`。
+  2024/2025/2026 各 687 份，零抓取失败。
+- **补齐源：艾瑞深校友会网中国大学专业排名**，用于软科无对应学科的
+  公安学类/公安技术类 5 个专业（030601K/030602K/030603K/083101K/083102K）；
+  `scripts/fill_unmapped_rankings.py --apply` 逐年生成。`track` 区分研究型/应用型，
+  发布方不公布分数，故 `score=null`（禁止编造）。
+- **存档源：教育部第五轮学科评估网络整理版**（`*_moe.json`，82 份，2024），
+  `evidence_level=seed_estimated` + 强免责声明，**不作为录取依据**。
+- 覆盖度：2024/2025/2026 三个年度主文件均 **692/692** 专业全覆盖；
+  API `GET /api/data-query/majors/{code}/rankings?year=<year>` 已透出
+  `source / ranking_system / discipline_code / prev_rank / track / star`。
+- 年份真实性由 `data/majors_catalog/tests/test_rankings_coverage.py` 门禁保护：
+  缺专业、复制旧年数据、伪造分数、丢 track 均会失败。
+- **旁路源：金平果（中评榜）中国大学分专业竞争力排行榜**（2026-11-29 新增），
+  中国科教评价网公开发布，`scripts/fetch_nseac_rankings.py` 抓取 423 个 2026 榜单写入
+  `rankings_nseac/2026/`。**本科专业口径**（直接按专业名），与 BCSR「专业类→一级学科」
+  映射口径不同，**独立存放、不混排**；只发布等级（5★+/5★/5★-/4★/3★）不发布分数，
+  故 `score=null`；名次并列跳号按发布页原样保留。API 通过
+  `alternate_rankings/alternate_source` 透出。
+- **未采用：软科中国大学专业排名（BCMR）**。页面 Payload 仅含报告元数据，
+  排名本体走需授权的 `/api/v2010/*`（实测 401），无法无授权批量抓取，未写入任何数据。
+
+## 2.4 专业就业真相源（2026-11-29 扩展）
+
+- **官方源：学职平台**（教育部学生服务与素质发展中心/学信网），
+  `scripts/fetch_xz_speciality.py` 抓取就业满意度（按样本量加权）、从业/期望方向、
+  创业行业、升学专业，落 `employment_official/<year>/`，`official_release`。
+  2026-11-30 由 194 份扩展到 **770 份**（覆盖 2026 目录 767/883；2026-11-29 首轮 769 份，
+  本轮重试学职平台有目录条目的 28 个缺口，仅 `080807T` 工业智能新增实质数据）；
+  `scripts/normalize_employment_official.py` 统一补 `verified_by` 并清理空文件。
+  学职平台目录快照版本化为 `data/majors_catalog/cache/xz_catalog_2026-10-15.json`（1,778 条），
+  避免原始 `data/cache/` 被 .gitignore 忽略后无法复现。
+  2026-12-01 新增 `scripts/enrich_employment_ratings.py`：从详情页 `basicVo` 补充
+  `official.rating`（就业/综合/教学质量/办学条件四类学生评价分与样本量），770 份带字段、
+  515 份有有效样本；`salary_index_scope` 仅标记薪酬指数口径，**不含薪酬数值**。
+- **估算源：麦可思中国大学生就业报告**（`employment/2024/`，194 份 `seed_estimated`），
+  无原始文件与 source_url，**仅覆盖精选专业**，带统一估算警示，不得作为精确值展示。
+- **诚实边界**：官方不公布专业级直接就业率与薪资绝对值，官方区不含这两项；
+  薪酬指数/升学指数/就业省份在平台仅 PNG 无结构化数值，未采集；
+  208 份满意度样本量 <30，前端详情面板已加醒目的低置信度提示，且样本量必须随评分一起返回。
 
 ---
 
