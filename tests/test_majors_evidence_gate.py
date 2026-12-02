@@ -30,7 +30,7 @@ def _write(kind: str, tmp_path: Path, payload: dict) -> None:
 
 
 def _init(tmp_path: Path) -> None:
-    for kind in ("rankings", "employment", "scores"):
+    for kind in ("rankings", "employment", "employment_official", "scores"):
         (tmp_path / kind / "2024").mkdir(parents=True, exist_ok=True)
 
 

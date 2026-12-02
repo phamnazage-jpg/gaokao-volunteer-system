@@ -30,7 +30,7 @@ def run_gate(base: Path, root: Path | None = None) -> int:
     counts: dict[str, int] = {}
     failures: list[str] = []
 
-    for kind in ("rankings", "employment", "scores"):
+    for kind in ("rankings", "employment", "employment_official", "scores"):
         base_dir = base / kind
         if not base_dir.is_dir():
             continue

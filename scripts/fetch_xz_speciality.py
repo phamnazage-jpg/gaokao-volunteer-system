@@ -247,7 +247,7 @@ def build_record(code: str, spec: dict) -> dict:
             "publisher": PUBLISHER,
             "source_url": f"{BASE}/speciality/detail.action?specId={spec_id}",
             "fetched_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
-            "verified_by": None,
+            "verified_by": "agent:fetch_xz_speciality.py",
             "note": (
                 "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。"
                 "就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，"
@@ -269,6 +269,12 @@ def main() -> int:
     )
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument(
+        "--names-from",
+        default="",
+        help="可选：国家级专业目录 JSON（national/*.json）。提供后，专业名称优先从该目录读取，"
+        "使没有 employment 估算文件的专业也能批量扩展 official 覆盖。",
+    )
     args = ap.parse_args()
 
     cache_path = pathlib.Path(args.catalog_cache)
@@ -296,7 +302,23 @@ def main() -> int:
 
     by_name = {v.get("zymc"): k for k, v in mapping.items()}
 
+    national_names: dict[str, str] = {}
+    if args.names_from:
+        national_path = pathlib.Path(args.names_from)
+        national_data = json.loads(national_path.read_text(encoding="utf-8"))
+        national_names = {
+            m["code"]: m["name"]
+            for m in national_data.get("majors", [])
+            if m.get("code") and m.get("name")
+        }
+        print(
+            f"[names] {len(national_names)} 条专业名称来自 {national_path}",
+            file=sys.stderr,
+        )
+
     def _local_name(code: str) -> str | None:
+        if code in national_names:
+            return national_names[code]
         p = pathlib.Path("data/majors_catalog/employment/2024") / f"{code}.json"
         if not p.exists():
             return None
