@@ -103,11 +103,12 @@ if(r.ok&&r.data.access_token){
 var token=r.data.access_token;
 var expires=Date.now()+(r.data.expires_in||3600)*1000;
 try{
-localStorage.setItem('admin_token',token);
-localStorage.setItem('admin_token_expires',String(expires));
+// token 仅存 sessionStorage：localStorage 可被任意 XSS 长期读取。
 sessionStorage.setItem('admin_token',token);
+sessionStorage.setItem('admin_token_expires',String(expires));
 }catch(e){}
-window.location.href='/admin/dashboard?t='+encodeURIComponent(token);
+// 不再通过 URL query 传递 token（会进 access log / 浏览器历史）。
+window.location.href='/admin/dashboard';
 }else{
 var msg=(r.data&&r.data.message)||'登录失败，请检查用户名和密码';
 showError(msg);
