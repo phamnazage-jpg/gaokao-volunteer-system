@@ -1,0 +1,107 @@
+{
+  "major_code": "082005",
+  "major_name": "飞行器环境与生命保障工程",
+  "year": 2024,
+  "matched_via_code": "082005",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.337,
+      "sample_count": 65,
+      "school_with_data": 2
+    },
+    "occupation_directions": [
+      {
+        "name": "飞机设计与制造",
+        "ratio": "28"
+      },
+      {
+        "name": "科研人员",
+        "ratio": "11"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "23"
+      },
+      {
+        "name": "科研人员",
+        "ratio": "9"
+      },
+      {
+        "name": "飞机设计与制造",
+        "ratio": "7"
+      },
+      {
+        "name": "人力资源专员/助理",
+        "ratio": "3"
+      },
+      {
+        "name": "建筑工程师",
+        "ratio": "3"
+      },
+      {
+        "name": "空调/热能工程师",
+        "ratio": "2"
+      },
+      {
+        "name": "销售行政专员/助理",
+        "ratio": "2"
+      },
+      {
+        "name": "出国",
+        "ratio": "2"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "080103",
+        "name": "流体力学"
+      },
+      {
+        "code": "080200",
+        "name": "机械工程"
+      },
+      {
+        "code": "080700",
+        "name": "动力工程及工程热物理"
+      },
+      {
+        "code": "082500",
+        "name": "航空宇航科学与技术"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 2,
+    "rating": {
+      "employment": {
+        "score": 3.3,
+        "sample_count": 65
+      },
+      "overall": {
+        "score": 3.6,
+        "sample_count": 70
+      },
+      "teaching_quality": {
+        "score": 3.6,
+        "sample_count": 68
+      },
+      "school_condition": {
+        "score": 3.6,
+        "sample_count": 79
+      },
+      "survey_year": 2025
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=4a6j8l8jfb01kbni",
+    "fetched_at": "2026-11-29T22:16:24+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "major_code": "130404",
+  "major_name": "摄影",
+  "year": 2024,
+  "matched_via_code": "130404",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.878,
+      "sample_count": 3394,
+      "school_with_data": 89
+    },
+    "occupation_directions": [
+      {
+        "name": "小学教师",
+        "ratio": "11.9"
+      },
+      {
+        "name": "初中教师",
+        "ratio": "9.7"
+      },
+      {
+        "name": "高中教师",
+        "ratio": "5.7"
+      },
+      {
+        "name": "绘画",
+        "ratio": "3.8"
+      },
+      {
+        "name": "教学/教务管理人员",
+        "ratio": "1.9"
+      },
+      {
+        "name": "摄影师/摄像师",
+        "ratio": "1.9"
+      },
+      {
+        "name": "行政专员/助理",
+        "ratio": "1.9"
+      },
+      {
+        "name": "大学教师",
+        "ratio": "1.6"
+      },
+      {
+        "name": "销售代表",
+        "ratio": "1.6"
+      },
+      {
+        "name": "多媒体/动画设计",
+        "ratio": "1.6"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "摄影师/摄像师",
+        "ratio": "24"
+      },
+      {
+        "name": "考研",
+        "ratio": "10"
+      },
+      {
+        "name": "后期制作",
+        "ratio": "5"
+      },
+      {
+        "name": "记者/采编",
+        "ratio": "5"
+      },
+      {
+        "name": "公务员",
+        "ratio": "4"
+      },
+      {
+        "name": "大学教师",
+        "ratio": "4"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "3"
+      },
+      {
+        "name": "出国",
+        "ratio": "2"
+      }
+    ],
+    "entrepreneurship_industries": [
+      "文化、体育和娱乐业",
+      "采矿业",
+      "农、林、牧、渔业"
+    ],
+    "postgraduate_majors": [
+      {
+        "code": "030500",
+        "name": "马克思主义理论"
+      },
+      {
+        "code": "055200",
+        "name": "新闻与传播"
+      },
+      {
+        "code": "125100",
+        "name": "工商管理"
+      },
+      {
+        "code": "125200",
+        "name": "公共管理"
+      }
+    ],
+    "direction_scope": "美术学类",
+    "school_count": 96,
+    "rating": {
+      "employment": {
+        "score": 3.9,
+        "sample_count": 3449
+      },
+      "overall": {
+        "score": 4.2,
+        "sample_count": 3673
+      },
+      "teaching_quality": {
+        "score": 4.1,
+        "sample_count": 3582
+      },
+      "school_condition": {
+        "score": 4.1,
+        "sample_count": 3982
+      },
+      "survey_year": 2025,
+      "salary_index_scope": "本专业"
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=v00qzvgevdt74nzb",
+    "fetched_at": "2026-11-29T22:18:05+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

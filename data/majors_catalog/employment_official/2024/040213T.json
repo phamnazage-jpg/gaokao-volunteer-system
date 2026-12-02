@@ -1,0 +1,91 @@
+{
+  "major_code": "040213T",
+  "major_name": "运动能力开发",
+  "year": 2024,
+  "matched_via_code": "040213",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": null,
+    "occupation_directions": [
+      {
+        "name": "小学教师",
+        "ratio": "24.0"
+      },
+      {
+        "name": "初中教师",
+        "ratio": "14.9"
+      },
+      {
+        "name": "高中教师",
+        "ratio": "9.4"
+      },
+      {
+        "name": "培训/招生/课程顾问",
+        "ratio": "2.8"
+      },
+      {
+        "name": "大学教师",
+        "ratio": "2.3"
+      },
+      {
+        "name": "康复治疗师",
+        "ratio": "2.0"
+      },
+      {
+        "name": "销售代表",
+        "ratio": "1.6"
+      },
+      {
+        "name": "职业技术教师",
+        "ratio": "1.4"
+      },
+      {
+        "name": "健身/美体/舞蹈教练",
+        "ratio": "1.4"
+      },
+      {
+        "name": "教学/教务管理人员",
+        "ratio": "1.4"
+      },
+      {
+        "name": "公务员",
+        "ratio": "1.2"
+      },
+      {
+        "name": "培训师/讲师",
+        "ratio": "0.9"
+      }
+    ],
+    "expected_directions": [],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "040303",
+        "name": "体育教育训练学"
+      },
+      {
+        "code": "045200",
+        "name": "体育"
+      },
+      {
+        "code": "045201",
+        "name": "体育教学"
+      }
+    ],
+    "direction_scope": "体育学类",
+    "school_count": 3,
+    "rating": {
+      "survey_year": 2025,
+      "salary_index_scope": "专业类"
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=w112dyxepzvm593p",
+    "fetched_at": "2026-11-29T22:14:17+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

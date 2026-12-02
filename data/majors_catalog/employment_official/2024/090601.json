@@ -1,0 +1,132 @@
+{
+  "major_code": "090601",
+  "major_name": "水产养殖学",
+  "year": 2024,
+  "matched_via_code": "090601",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.71,
+      "sample_count": 4048,
+      "school_with_data": 54
+    },
+    "occupation_directions": [
+      {
+        "name": "公务员",
+        "ratio": "16"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "11"
+      },
+      {
+        "name": "销售代表",
+        "ratio": "6"
+      },
+      {
+        "name": "水产养殖质量管理员（水产）",
+        "ratio": "5"
+      },
+      {
+        "name": "会计/会计师",
+        "ratio": "4"
+      },
+      {
+        "name": "考研",
+        "ratio": "4"
+      },
+      {
+        "name": "动物营养/饲料研发",
+        "ratio": "3"
+      },
+      {
+        "name": "饲料销售",
+        "ratio": "3"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "16"
+      },
+      {
+        "name": "水产养殖质量管理员（水产）",
+        "ratio": "6"
+      },
+      {
+        "name": "公务员",
+        "ratio": "6"
+      },
+      {
+        "name": "科研人员",
+        "ratio": "4"
+      },
+      {
+        "name": "出国",
+        "ratio": "4"
+      },
+      {
+        "name": "动物育种/养殖",
+        "ratio": "3"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "3"
+      },
+      {
+        "name": "动物营养/饲料研发",
+        "ratio": "3"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "070703",
+        "name": "海洋生物学"
+      },
+      {
+        "code": "071000",
+        "name": "生物学"
+      },
+      {
+        "code": "071004",
+        "name": "水生生物学"
+      },
+      {
+        "code": "071300",
+        "name": "生态学"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 56,
+    "rating": {
+      "employment": {
+        "score": 3.7,
+        "sample_count": 4046
+      },
+      "overall": {
+        "score": 4.0,
+        "sample_count": 4245
+      },
+      "teaching_quality": {
+        "score": 4.0,
+        "sample_count": 4116
+      },
+      "school_condition": {
+        "score": 4.0,
+        "sample_count": 4781
+      },
+      "survey_year": 2025,
+      "salary_index_scope": "本专业"
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=1ad875c168j1qiko",
+    "fetched_at": "2026-11-29T22:17:12+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

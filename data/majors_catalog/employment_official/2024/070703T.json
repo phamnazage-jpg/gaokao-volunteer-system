@@ -1,0 +1,78 @@
+{
+  "major_code": "070703T",
+  "major_name": "海洋资源与环境",
+  "year": 2024,
+  "matched_via_code": "070703",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 2.42,
+      "sample_count": 231,
+      "school_with_data": 10
+    },
+    "occupation_directions": [],
+    "expected_directions": [
+      {
+        "name": "环境监测工程师",
+        "ratio": "17"
+      },
+      {
+        "name": "考研",
+        "ratio": "17"
+      },
+      {
+        "name": "生态治理/规划",
+        "ratio": "17"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "070700",
+        "name": "海洋科学"
+      },
+      {
+        "code": "070703",
+        "name": "海洋生物学"
+      },
+      {
+        "code": "071000",
+        "name": "生物学"
+      },
+      {
+        "code": "071300",
+        "name": "生态学"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 19,
+    "rating": {
+      "employment": {
+        "score": 2.5,
+        "sample_count": 322
+      },
+      "overall": {
+        "score": 3.6,
+        "sample_count": 335
+      },
+      "teaching_quality": {
+        "score": 3.7,
+        "sample_count": 321
+      },
+      "school_condition": {
+        "score": 3.6,
+        "sample_count": 368
+      },
+      "survey_year": 2025
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=3uip9innjkeijgrl",
+    "fetched_at": "2026-11-29T22:15:15+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

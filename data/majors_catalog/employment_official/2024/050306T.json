@@ -1,0 +1,168 @@
+{
+  "major_code": "050306T",
+  "major_name": "网络与新媒体",
+  "year": 2024,
+  "matched_via_code": "050306",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.919,
+      "sample_count": 2934,
+      "school_with_data": 251
+    },
+    "occupation_directions": [
+      {
+        "name": "文案策划",
+        "ratio": "4.6"
+      },
+      {
+        "name": "公务员",
+        "ratio": "4.0"
+      },
+      {
+        "name": "助理/秘书/文员",
+        "ratio": "3.8"
+      },
+      {
+        "name": "记者/采编",
+        "ratio": "3.5"
+      },
+      {
+        "name": "行政专员/助理",
+        "ratio": "3.3"
+      },
+      {
+        "name": "编辑",
+        "ratio": "2.9"
+      },
+      {
+        "name": "文字编辑/组稿",
+        "ratio": "2.7"
+      },
+      {
+        "name": "新媒体运营专员/助理",
+        "ratio": "2.7"
+      },
+      {
+        "name": "广播电视编导",
+        "ratio": "2.5"
+      },
+      {
+        "name": "媒介专员/助理",
+        "ratio": "2.1"
+      },
+      {
+        "name": "人力资源专员/助理",
+        "ratio": "2.1"
+      },
+      {
+        "name": "销售代表",
+        "ratio": "1.9"
+      },
+      {
+        "name": "广告文案策划",
+        "ratio": "1.7"
+      },
+      {
+        "name": "后期制作",
+        "ratio": "1.3"
+      },
+      {
+        "name": "媒介策划/管理",
+        "ratio": "1.3"
+      },
+      {
+        "name": "市场专员/助理",
+        "ratio": "1.3"
+      },
+      {
+        "name": "初中教师",
+        "ratio": "1.3"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "网页设计/制作/美工",
+        "ratio": "7"
+      },
+      {
+        "name": "考研",
+        "ratio": "7"
+      },
+      {
+        "name": "软件工程师",
+        "ratio": "5"
+      },
+      {
+        "name": "广播电视编导",
+        "ratio": "5"
+      },
+      {
+        "name": "房地产项目策划专员/助理",
+        "ratio": "5"
+      },
+      {
+        "name": "后期制作",
+        "ratio": "5"
+      },
+      {
+        "name": "广告文案策划",
+        "ratio": "5"
+      },
+      {
+        "name": "播音主持人员",
+        "ratio": "5"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "030500",
+        "name": "马克思主义理论"
+      },
+      {
+        "code": "035101",
+        "name": "法律（非法学）"
+      },
+      {
+        "code": "035200",
+        "name": "社会工作"
+      },
+      {
+        "code": "050300",
+        "name": "新闻传播学"
+      }
+    ],
+    "direction_scope": "新闻传播学类",
+    "school_count": 415,
+    "rating": {
+      "employment": {
+        "score": 4.1,
+        "sample_count": 2389
+      },
+      "overall": {
+        "score": 4.2,
+        "sample_count": 2532
+      },
+      "teaching_quality": {
+        "score": 4.2,
+        "sample_count": 2465
+      },
+      "school_condition": {
+        "score": 4.2,
+        "sample_count": 3391
+      },
+      "survey_year": 2025,
+      "salary_index_scope": "专业类"
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=267d4xxfutnj9x72",
+    "fetched_at": "2026-11-29T22:15:01+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

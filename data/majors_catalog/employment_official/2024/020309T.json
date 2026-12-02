@@ -1,0 +1,135 @@
+{
+  "major_code": "020309T",
+  "major_name": "互联网金融",
+  "year": 2024,
+  "matched_via_code": "020309",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 4.38,
+      "sample_count": 174,
+      "school_with_data": 31
+    },
+    "occupation_directions": [
+      {
+        "name": "财务助理",
+        "ratio": "5.7"
+      },
+      {
+        "name": "会计/会计师",
+        "ratio": "4.0"
+      },
+      {
+        "name": "银行会计/柜员",
+        "ratio": "4.0"
+      },
+      {
+        "name": "公务员",
+        "ratio": "3.0"
+      },
+      {
+        "name": "销售代表",
+        "ratio": "3.0"
+      },
+      {
+        "name": "证券/期货/外汇经纪人",
+        "ratio": "3.0"
+      },
+      {
+        "name": "银行客户服务",
+        "ratio": "2.8"
+      },
+      {
+        "name": "投资/理财服务",
+        "ratio": "2.8"
+      },
+      {
+        "name": "行政专员/助理",
+        "ratio": "2.7"
+      },
+      {
+        "name": "客户代表",
+        "ratio": "1.8"
+      },
+      {
+        "name": "人力资源专员/助理",
+        "ratio": "1.7"
+      },
+      {
+        "name": "出纳员",
+        "ratio": "1.7"
+      },
+      {
+        "name": "会计助理/文员",
+        "ratio": "1.7"
+      },
+      {
+        "name": "审计专员/助理",
+        "ratio": "1.7"
+      },
+      {
+        "name": "综合业务专员/助理",
+        "ratio": "1.7"
+      },
+      {
+        "name": "保险内勤",
+        "ratio": "1.3"
+      },
+      {
+        "name": "公司业务",
+        "ratio": "1.3"
+      }
+    ],
+    "expected_directions": [],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "020200",
+        "name": "应用经济学"
+      },
+      {
+        "code": "020204",
+        "name": "金融学"
+      },
+      {
+        "code": "025100",
+        "name": "金融"
+      },
+      {
+        "code": "025200",
+        "name": "应用统计"
+      }
+    ],
+    "direction_scope": "金融学类",
+    "school_count": 63,
+    "rating": {
+      "employment": {
+        "score": 4.8,
+        "sample_count": 108
+      },
+      "overall": {
+        "score": 4.8,
+        "sample_count": 112
+      },
+      "teaching_quality": {
+        "score": 4.8,
+        "sample_count": 113
+      },
+      "school_condition": {
+        "score": 4.6,
+        "sample_count": 133
+      },
+      "survey_year": 2025,
+      "salary_index_scope": "专业类"
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=ulspf1hk9vicanov",
+    "fetched_at": "2026-11-29T22:13:51+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "major_code": "070504",
+  "major_name": "地理信息科学",
+  "year": 2024,
+  "matched_via_code": "070504",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.674,
+      "sample_count": 9730,
+      "school_with_data": 171
+    },
+    "occupation_directions": [
+      {
+        "name": "计算机软件工程师",
+        "ratio": "11"
+      },
+      {
+        "name": "建筑工程测绘/测量",
+        "ratio": "6"
+      },
+      {
+        "name": "地质勘探技术人员",
+        "ratio": "3"
+      },
+      {
+        "name": "公务员",
+        "ratio": "3"
+      },
+      {
+        "name": "网页(WEB)前端开发工程师",
+        "ratio": "2"
+      },
+      {
+        "name": "信息技术(IT)项目经理",
+        "ratio": "2"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "软件工程师",
+        "ratio": "11"
+      },
+      {
+        "name": "考研",
+        "ratio": "10"
+      },
+      {
+        "name": "公务员",
+        "ratio": "4"
+      },
+      {
+        "name": "游戏设计/开发",
+        "ratio": "4"
+      },
+      {
+        "name": "科研人员",
+        "ratio": "2"
+      },
+      {
+        "name": "土木/土建/结构工程师",
+        "ratio": "2"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "2"
+      },
+      {
+        "name": "网页设计/制作/美工",
+        "ratio": "2"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "070500",
+        "name": "地理学"
+      },
+      {
+        "code": "070501",
+        "name": "自然地理学"
+      },
+      {
+        "code": "070503",
+        "name": "地图学与地理信息系统"
+      },
+      {
+        "code": "070900",
+        "name": "地质学"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 197,
+    "rating": {
+      "employment": {
+        "score": 3.7,
+        "sample_count": 9690
+      },
+      "overall": {
+        "score": 4.0,
+        "sample_count": 10123
+      },
+      "teaching_quality": {
+        "score": 3.9,
+        "sample_count": 9890
+      },
+      "school_condition": {
+        "score": 3.9,
+        "sample_count": 10987
+      },
+      "survey_year": 2025,
+      "salary_index_scope": "本专业"
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=4go0zlwzbogimxp5",
+    "fetched_at": "2026-11-29T22:15:10+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

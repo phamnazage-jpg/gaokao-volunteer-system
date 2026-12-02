@@ -1,0 +1,164 @@
+{
+  "major_code": "130302",
+  "major_name": "戏剧学",
+  "year": 2024,
+  "matched_via_code": "130302",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.483,
+      "sample_count": 76,
+      "school_with_data": 5
+    },
+    "occupation_directions": [
+      {
+        "name": "广播电视编导",
+        "ratio": "4.5"
+      },
+      {
+        "name": "摄影师/摄像师",
+        "ratio": "3.7"
+      },
+      {
+        "name": "后期制作",
+        "ratio": "3.7"
+      },
+      {
+        "name": "小学教师",
+        "ratio": "3.1"
+      },
+      {
+        "name": "行政专员/助理",
+        "ratio": "3.0"
+      },
+      {
+        "name": "三维/3D设计/制作",
+        "ratio": "2.5"
+      },
+      {
+        "name": "多媒体/动画设计",
+        "ratio": "2.2"
+      },
+      {
+        "name": "助理/秘书/文员",
+        "ratio": "2.2"
+      },
+      {
+        "name": "绘画",
+        "ratio": "2.1"
+      },
+      {
+        "name": "大学教师",
+        "ratio": "1.9"
+      },
+      {
+        "name": "播音主持人员",
+        "ratio": "1.9"
+      },
+      {
+        "name": "公务员",
+        "ratio": "1.8"
+      },
+      {
+        "name": "销售代表",
+        "ratio": "1.6"
+      },
+      {
+        "name": "新媒体运营专员/助理",
+        "ratio": "1.5"
+      },
+      {
+        "name": "文案策划",
+        "ratio": "1.5"
+      },
+      {
+        "name": "初中教师",
+        "ratio": "1.5"
+      },
+      {
+        "name": "游戏设计/开发",
+        "ratio": "1.3"
+      },
+      {
+        "name": "职业技术教师",
+        "ratio": "1.2"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "作家/编剧/撰稿人",
+        "ratio": "17"
+      },
+      {
+        "name": "考研",
+        "ratio": "14"
+      },
+      {
+        "name": "大学教师",
+        "ratio": "10"
+      },
+      {
+        "name": "文字编辑/组稿",
+        "ratio": "7"
+      },
+      {
+        "name": "摄影师/摄像师",
+        "ratio": "3"
+      },
+      {
+        "name": "舞台监督",
+        "ratio": "3"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "050100",
+        "name": "中国语言文学"
+      },
+      {
+        "code": "055200",
+        "name": "新闻与传播"
+      },
+      {
+        "code": "055300",
+        "name": "出版"
+      },
+      {
+        "code": "060200",
+        "name": "中国史"
+      }
+    ],
+    "direction_scope": "戏剧与影视学类",
+    "school_count": 6,
+    "rating": {
+      "employment": {
+        "score": 3.9,
+        "sample_count": 48
+      },
+      "overall": {
+        "score": 4.7,
+        "sample_count": 47
+      },
+      "teaching_quality": {
+        "score": 4.5,
+        "sample_count": 50
+      },
+      "school_condition": {
+        "score": 4.4,
+        "sample_count": 63
+      },
+      "survey_year": 2025,
+      "salary_index_scope": "专业类"
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=qugdu1rmw0ghqzji",
+    "fetched_at": "2026-11-29T22:17:57+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

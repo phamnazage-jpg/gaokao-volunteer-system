@@ -1,0 +1,114 @@
+{
+  "major_code": "100207TK",
+  "major_name": "儿科学",
+  "year": 2024,
+  "matched_via_code": "name:100207",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.466,
+      "sample_count": 120,
+      "school_with_data": 27
+    },
+    "occupation_directions": [
+      {
+        "name": "内科医生",
+        "ratio": "18.9"
+      },
+      {
+        "name": "外科医生",
+        "ratio": "11.4"
+      },
+      {
+        "name": "综合门诊/全科医生",
+        "ratio": "8.7"
+      },
+      {
+        "name": "医学影像/放射科医师",
+        "ratio": "8.0"
+      },
+      {
+        "name": "全科医生",
+        "ratio": "6.8"
+      },
+      {
+        "name": "儿科医生",
+        "ratio": "4.5"
+      },
+      {
+        "name": "麻醉医生",
+        "ratio": "4.2"
+      },
+      {
+        "name": "妇产科医生",
+        "ratio": "3.0"
+      },
+      {
+        "name": "精神科医生",
+        "ratio": "2.7"
+      },
+      {
+        "name": "急诊科医生",
+        "ratio": "2.3"
+      },
+      {
+        "name": "眼科医生/验光师",
+        "ratio": "1.9"
+      },
+      {
+        "name": "公务员",
+        "ratio": "1.9"
+      }
+    ],
+    "expected_directions": [],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "100200",
+        "name": "临床医学"
+      },
+      {
+        "code": "100201",
+        "name": "内科学"
+      },
+      {
+        "code": "100202",
+        "name": "儿科学"
+      },
+      {
+        "code": "100210",
+        "name": "外科学"
+      }
+    ],
+    "direction_scope": "临床医学类",
+    "school_count": 46,
+    "rating": {
+      "employment": {
+        "score": 3.8,
+        "sample_count": 31
+      },
+      "overall": {
+        "score": 4.1,
+        "sample_count": 33
+      },
+      "teaching_quality": {
+        "score": 4.4,
+        "sample_count": 34
+      },
+      "school_condition": {
+        "score": 4.6,
+        "sample_count": 82
+      },
+      "survey_year": 2025
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=22fggpkt5bn77eph",
+    "fetched_at": "2026-11-29T22:19:08+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

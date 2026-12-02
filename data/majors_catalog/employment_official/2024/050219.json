@@ -1,0 +1,115 @@
+{
+  "major_code": "050219",
+  "major_name": "僧伽罗语",
+  "year": 2024,
+  "matched_via_code": "050219",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 1.875,
+      "sample_count": 8,
+      "school_with_data": 2
+    },
+    "occupation_directions": [
+      {
+        "name": "高中教师",
+        "ratio": "10.4"
+      },
+      {
+        "name": "初中教师",
+        "ratio": "9.2"
+      },
+      {
+        "name": "小学教师",
+        "ratio": "8.5"
+      },
+      {
+        "name": "销售代表",
+        "ratio": "4.6"
+      },
+      {
+        "name": "外贸/贸易专员/助理",
+        "ratio": "3.8"
+      },
+      {
+        "name": "助理/秘书/文员",
+        "ratio": "2.3"
+      },
+      {
+        "name": "行政专员/助理",
+        "ratio": "2.3"
+      },
+      {
+        "name": "人力资源专员/助理",
+        "ratio": "1.6"
+      },
+      {
+        "name": "英语翻译",
+        "ratio": "1.6"
+      },
+      {
+        "name": "市场专员/助理",
+        "ratio": "1.5"
+      },
+      {
+        "name": "公务员",
+        "ratio": "1.3"
+      },
+      {
+        "name": "教学/教务管理人员",
+        "ratio": "1.1"
+      },
+      {
+        "name": "项目专员/助理",
+        "ratio": "1.0"
+      },
+      {
+        "name": "采购专员/助理",
+        "ratio": "0.9"
+      },
+      {
+        "name": "互联网产品专员/助理",
+        "ratio": "0.9"
+      },
+      {
+        "name": "网络/在线销售",
+        "ratio": "0.8"
+      }
+    ],
+    "expected_directions": [],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "030200",
+        "name": "政治学"
+      },
+      {
+        "code": "030207",
+        "name": "国际关系"
+      },
+      {
+        "code": "030503",
+        "name": "马克思主义中国化研究"
+      },
+      {
+        "code": "030505",
+        "name": "思想政治教育"
+      }
+    ],
+    "direction_scope": "外国语言文学类",
+    "school_count": 4,
+    "rating": {
+      "survey_year": 2025,
+      "salary_index_scope": "专业类"
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=7sdlrjqhr528otcn",
+    "fetched_at": "2026-11-29T22:14:28+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

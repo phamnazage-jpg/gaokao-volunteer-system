@@ -1,0 +1,90 @@
+{
+  "major_code": "082807T",
+  "major_name": "智慧建筑与建造",
+  "year": 2024,
+  "matched_via_code": "082807",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 2.645,
+      "sample_count": 11,
+      "school_with_data": 3
+    },
+    "occupation_directions": [
+      {
+        "name": "建筑设计师",
+        "ratio": "28.7"
+      },
+      {
+        "name": "建筑工程师",
+        "ratio": "9.8"
+      },
+      {
+        "name": "城市规划与设计",
+        "ratio": "8.9"
+      },
+      {
+        "name": "园林/景观设计",
+        "ratio": "4.7"
+      },
+      {
+        "name": "公务员",
+        "ratio": "2.6"
+      },
+      {
+        "name": "建筑制图",
+        "ratio": "2.3"
+      },
+      {
+        "name": "CAD设计/制图",
+        "ratio": "2.1"
+      },
+      {
+        "name": "施工员",
+        "ratio": "1.6"
+      },
+      {
+        "name": "项目专员/助理",
+        "ratio": "1.4"
+      },
+      {
+        "name": "行政专员/助理",
+        "ratio": "1.2"
+      }
+    ],
+    "expected_directions": [],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "080100",
+        "name": "力学"
+      },
+      {
+        "code": "081300",
+        "name": "建筑学"
+      },
+      {
+        "code": "085100",
+        "name": "建筑"
+      },
+      {
+        "code": "085400",
+        "name": "电子信息"
+      }
+    ],
+    "direction_scope": "建筑类",
+    "school_count": 8,
+    "rating": {
+      "survey_year": 2025
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=4orvbkwwqpbillnx",
+    "fetched_at": "2026-11-29T22:16:47+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "major_code": "060102",
+  "major_name": "世界史",
+  "year": 2024,
+  "matched_via_code": "060102",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.229,
+      "sample_count": 371,
+      "school_with_data": 15
+    },
+    "occupation_directions": [
+      {
+        "name": "事业单位人员",
+        "ratio": "18"
+      },
+      {
+        "name": "中学教师",
+        "ratio": "16"
+      },
+      {
+        "name": "小学教师",
+        "ratio": "5"
+      },
+      {
+        "name": "教学/教务管理人员",
+        "ratio": "5"
+      },
+      {
+        "name": "公务员",
+        "ratio": "5"
+      },
+      {
+        "name": "培训/招生/课程顾问",
+        "ratio": "3"
+      },
+      {
+        "name": "助理/秘书/文员",
+        "ratio": "3"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "大学教师",
+        "ratio": "17"
+      },
+      {
+        "name": "高中教师",
+        "ratio": "17"
+      },
+      {
+        "name": "科研人员",
+        "ratio": "17"
+      },
+      {
+        "name": "作家/编剧/撰稿人",
+        "ratio": "17"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "030500",
+        "name": "马克思主义理论"
+      },
+      {
+        "code": "035101",
+        "name": "法律（非法学）"
+      },
+      {
+        "code": "045109",
+        "name": "学科教学（历史）"
+      },
+      {
+        "code": "060100",
+        "name": "考古学"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 18,
+    "rating": {
+      "employment": {
+        "score": 3.2,
+        "sample_count": 356
+      },
+      "overall": {
+        "score": 4.2,
+        "sample_count": 373
+      },
+      "teaching_quality": {
+        "score": 4.2,
+        "sample_count": 364
+      },
+      "school_condition": {
+        "score": 4.1,
+        "sample_count": 398
+      },
+      "survey_year": 2025,
+      "salary_index_scope": "本专业"
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=gvxbzvzirhw22mep",
+    "fetched_at": "2026-11-29T22:14:57+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

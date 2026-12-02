@@ -1,0 +1,128 @@
+{
+  "major_code": "090105",
+  "major_name": "种子科学与工程",
+  "year": 2024,
+  "matched_via_code": "090105",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.608,
+      "sample_count": 2048,
+      "school_with_data": 41
+    },
+    "occupation_directions": [
+      {
+        "name": "公务员",
+        "ratio": "24"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "16"
+      },
+      {
+        "name": "考研",
+        "ratio": "11"
+      },
+      {
+        "name": "农艺师",
+        "ratio": "6"
+      },
+      {
+        "name": "会计/会计师",
+        "ratio": "6"
+      },
+      {
+        "name": "销售代表",
+        "ratio": "6"
+      },
+      {
+        "name": "施工员",
+        "ratio": "3"
+      },
+      {
+        "name": "银行会计/柜员",
+        "ratio": "3"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "15"
+      },
+      {
+        "name": "农艺师",
+        "ratio": "7"
+      },
+      {
+        "name": "公务员",
+        "ratio": "6"
+      },
+      {
+        "name": "科研人员",
+        "ratio": "5"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "3"
+      },
+      {
+        "name": "出国",
+        "ratio": "3"
+      },
+      {
+        "name": "大学教师",
+        "ratio": "3"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "071000",
+        "name": "生物学"
+      },
+      {
+        "code": "086000",
+        "name": "生物与医药"
+      },
+      {
+        "code": "090100",
+        "name": "作物学"
+      },
+      {
+        "code": "090101",
+        "name": "作物栽培学与耕作学"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 49,
+    "rating": {
+      "employment": {
+        "score": 3.6,
+        "sample_count": 2018
+      },
+      "overall": {
+        "score": 4.0,
+        "sample_count": 2124
+      },
+      "teaching_quality": {
+        "score": 4.1,
+        "sample_count": 2063
+      },
+      "school_condition": {
+        "score": 4.0,
+        "sample_count": 2396
+      },
+      "survey_year": 2025,
+      "salary_index_scope": "本专业"
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=pnco543r0uup6mwv",
+    "fetched_at": "2026-11-29T22:16:53+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

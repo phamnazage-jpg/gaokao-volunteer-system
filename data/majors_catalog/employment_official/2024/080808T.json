@@ -102,15 +102,34 @@
       }
     ],
     "direction_scope": "交通运输类",
-    "school_count": 12
+    "school_count": 12,
+    "rating": {
+      "employment": {
+        "score": 4.2,
+        "sample_count": 681
+      },
+      "overall": {
+        "score": 4.2,
+        "sample_count": 731
+      },
+      "teaching_quality": {
+        "score": 4.1,
+        "sample_count": 700
+      },
+      "school_condition": {
+        "score": 4.1,
+        "sample_count": 872
+      },
+      "survey_year": 2025
+    }
   },
   "provenance": {
     "evidence_level": "official_release",
     "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
     "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=01li3lko3h29af7h",
     "fetched_at": "2026-10-16T10:57:41+0800",
-    "verified_by": null,
-    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
     "declared_source": "学职平台职业调查"
   }
 }

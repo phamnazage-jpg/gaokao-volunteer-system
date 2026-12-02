@@ -1,0 +1,132 @@
+{
+  "major_code": "083102K",
+  "major_name": "消防工程",
+  "year": 2024,
+  "matched_via_code": "083102",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.958,
+      "sample_count": 936,
+      "school_with_data": 19
+    },
+    "occupation_directions": [
+      {
+        "name": "给排水/暖通/空调工程",
+        "ratio": "14"
+      },
+      {
+        "name": "消防员",
+        "ratio": "11"
+      },
+      {
+        "name": "安全消防",
+        "ratio": "7"
+      },
+      {
+        "name": "地质勘查/选矿/采矿",
+        "ratio": "5"
+      },
+      {
+        "name": "建筑制图",
+        "ratio": "5"
+      },
+      {
+        "name": "参军",
+        "ratio": "5"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "5"
+      },
+      {
+        "name": "考研",
+        "ratio": "5"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "14"
+      },
+      {
+        "name": "安全消防",
+        "ratio": "7"
+      },
+      {
+        "name": "建筑工程安全管理",
+        "ratio": "4"
+      },
+      {
+        "name": "消防员",
+        "ratio": "4"
+      },
+      {
+        "name": "给排水/暖通/空调工程",
+        "ratio": "3"
+      },
+      {
+        "name": "公务员",
+        "ratio": "3"
+      },
+      {
+        "name": "参军",
+        "ratio": "3"
+      },
+      {
+        "name": "安全管理",
+        "ratio": "3"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "080700",
+        "name": "动力工程及工程热物理"
+      },
+      {
+        "code": "081400",
+        "name": "土木工程"
+      },
+      {
+        "code": "083700",
+        "name": "安全科学与工程"
+      },
+      {
+        "code": "085700",
+        "name": "资源与环境"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 24,
+    "rating": {
+      "employment": {
+        "score": 4.0,
+        "sample_count": 907
+      },
+      "overall": {
+        "score": 4.2,
+        "sample_count": 962
+      },
+      "teaching_quality": {
+        "score": 4.1,
+        "sample_count": 926
+      },
+      "school_condition": {
+        "score": 4.1,
+        "sample_count": 1052
+      },
+      "survey_year": 2025,
+      "salary_index_scope": "本专业"
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=zp2p6apmshrlanz2",
+    "fetched_at": "2026-11-29T22:16:50+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

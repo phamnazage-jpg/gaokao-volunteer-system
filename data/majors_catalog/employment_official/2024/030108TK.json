@@ -1,0 +1,94 @@
+{
+  "major_code": "030108TK",
+  "major_name": "纪检监察",
+  "year": 2024,
+  "matched_via_code": "name:030108",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 4.5,
+      "sample_count": 16,
+      "school_with_data": 4
+    },
+    "occupation_directions": [
+      {
+        "name": "法务专员/助理",
+        "ratio": "19.6"
+      },
+      {
+        "name": "律师",
+        "ratio": "14.7"
+      },
+      {
+        "name": "律师助理",
+        "ratio": "7.9"
+      },
+      {
+        "name": "公务员",
+        "ratio": "7.9"
+      },
+      {
+        "name": "行政专员/助理",
+        "ratio": "2.9"
+      },
+      {
+        "name": "书记员",
+        "ratio": "2.1"
+      },
+      {
+        "name": "助理/秘书/文员",
+        "ratio": "1.7"
+      },
+      {
+        "name": "人力资源专员/助理",
+        "ratio": "1.7"
+      },
+      {
+        "name": "合同管理",
+        "ratio": "1.6"
+      },
+      {
+        "name": "检察官",
+        "ratio": "1.2"
+      },
+      {
+        "name": "法官",
+        "ratio": "1.0"
+      }
+    ],
+    "expected_directions": [],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [],
+    "direction_scope": "法学类",
+    "school_count": 11,
+    "rating": {
+      "employment": {
+        "score": 5.0,
+        "sample_count": 12
+      },
+      "overall": {
+        "score": 5.0,
+        "sample_count": 14
+      },
+      "teaching_quality": {
+        "score": 4.9,
+        "sample_count": 16
+      },
+      "school_condition": {
+        "score": 5.0,
+        "sample_count": 24
+      },
+      "survey_year": 2025,
+      "salary_index_scope": "专业类"
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=72lsnxa9rr8urp5t",
+    "fetched_at": "2026-11-29T22:18:17+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

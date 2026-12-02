@@ -1,0 +1,108 @@
+{
+  "major_code": "101007",
+  "major_name": "卫生检验与检疫",
+  "year": 2024,
+  "matched_via_code": "101007",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.26,
+      "sample_count": 1570,
+      "school_with_data": 46
+    },
+    "occupation_directions": [
+      {
+        "name": "事业单位人员",
+        "ratio": "45"
+      },
+      {
+        "name": "临床检验技师",
+        "ratio": "15"
+      },
+      {
+        "name": "卫生防疫、妇幼保健员",
+        "ratio": "5"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "化验/检验科医师",
+        "ratio": "8"
+      },
+      {
+        "name": "卫生防疫、妇幼保健员",
+        "ratio": "8"
+      },
+      {
+        "name": "考研",
+        "ratio": "8"
+      },
+      {
+        "name": "行政执法人员",
+        "ratio": "8"
+      },
+      {
+        "name": "公务员",
+        "ratio": "8"
+      },
+      {
+        "name": "医疗器械生产/质量管理",
+        "ratio": "4"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "4"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "100103",
+        "name": "病原生物学"
+      },
+      {
+        "code": "100208",
+        "name": "临床检验诊断学"
+      },
+      {
+        "code": "100400",
+        "name": "公共卫生与预防医学"
+      },
+      {
+        "code": "100401",
+        "name": "流行病与卫生统计学"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 64,
+    "rating": {
+      "employment": {
+        "score": 3.4,
+        "sample_count": 1397
+      },
+      "overall": {
+        "score": 3.8,
+        "sample_count": 1470
+      },
+      "teaching_quality": {
+        "score": 3.9,
+        "sample_count": 1407
+      },
+      "school_condition": {
+        "score": 3.8,
+        "sample_count": 1593
+      },
+      "survey_year": 2025,
+      "salary_index_scope": "本专业"
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=mqy7keoiocjsur4g",
+    "fetched_at": "2026-11-29T22:17:27+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

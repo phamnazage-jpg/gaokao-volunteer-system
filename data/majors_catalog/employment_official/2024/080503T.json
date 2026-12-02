@@ -1,0 +1,124 @@
+{
+  "major_code": "080503T",
+  "major_name": "新能源科学与工程",
+  "year": 2024,
+  "matched_via_code": "080503",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.732,
+      "sample_count": 1652,
+      "school_with_data": 107
+    },
+    "occupation_directions": [
+      {
+        "name": "计算机软件工程师",
+        "ratio": "2"
+      },
+      {
+        "name": "电力工程技术人员",
+        "ratio": "2"
+      },
+      {
+        "name": "IT技术支持/维护工程师",
+        "ratio": "1"
+      },
+      {
+        "name": "工艺/制程工程师",
+        "ratio": "1"
+      },
+      {
+        "name": "电气工程技术人员",
+        "ratio": "1"
+      },
+      {
+        "name": "核力/火力工程师",
+        "ratio": "1"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "17"
+      },
+      {
+        "name": "空调/热能工程师",
+        "ratio": "9"
+      },
+      {
+        "name": "电力工程师/技术员",
+        "ratio": "8"
+      },
+      {
+        "name": "核力/火力工程师",
+        "ratio": "6"
+      },
+      {
+        "name": "科研人员",
+        "ratio": "5"
+      },
+      {
+        "name": "出国",
+        "ratio": "4"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "3"
+      },
+      {
+        "name": "公务员",
+        "ratio": "3"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "080500",
+        "name": "材料科学与工程"
+      },
+      {
+        "code": "080700",
+        "name": "动力工程及工程热物理"
+      },
+      {
+        "code": "080800",
+        "name": "电气工程"
+      },
+      {
+        "code": "085600",
+        "name": "材料与化工"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 190,
+    "rating": {
+      "employment": {
+        "score": 3.7,
+        "sample_count": 1495
+      },
+      "overall": {
+        "score": 4.0,
+        "sample_count": 1622
+      },
+      "teaching_quality": {
+        "score": 4.0,
+        "sample_count": 1550
+      },
+      "school_condition": {
+        "score": 4.0,
+        "sample_count": 2095
+      },
+      "survey_year": 2025,
+      "salary_index_scope": "本专业"
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=nhupz61qxs7kejrf",
+    "fetched_at": "2026-11-29T22:15:45+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

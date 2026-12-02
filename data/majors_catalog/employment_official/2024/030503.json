@@ -1,0 +1,128 @@
+{
+  "major_code": "030503",
+  "major_name": "思想政治教育",
+  "year": 2024,
+  "matched_via_code": "030503",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.754,
+      "sample_count": 19826,
+      "school_with_data": 275
+    },
+    "occupation_directions": [
+      {
+        "name": "事业单位人员",
+        "ratio": "26"
+      },
+      {
+        "name": "公务员",
+        "ratio": "13"
+      },
+      {
+        "name": "初中教师",
+        "ratio": "12"
+      },
+      {
+        "name": "高中教师",
+        "ratio": "12"
+      },
+      {
+        "name": "大学教师",
+        "ratio": "5"
+      },
+      {
+        "name": "考研",
+        "ratio": "3"
+      },
+      {
+        "name": "小学教师",
+        "ratio": "3"
+      },
+      {
+        "name": "助理/秘书/文员",
+        "ratio": "2"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "13"
+      },
+      {
+        "name": "公务员",
+        "ratio": "11"
+      },
+      {
+        "name": "大学教师",
+        "ratio": "9"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "8"
+      },
+      {
+        "name": "高中教师",
+        "ratio": "7"
+      },
+      {
+        "name": "初中教师",
+        "ratio": "5"
+      },
+      {
+        "name": "律师",
+        "ratio": "2"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "010100",
+        "name": "哲学"
+      },
+      {
+        "code": "030200",
+        "name": "政治学"
+      },
+      {
+        "code": "030500",
+        "name": "马克思主义理论"
+      },
+      {
+        "code": "030501",
+        "name": "马克思主义基本原理"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 328,
+    "rating": {
+      "employment": {
+        "score": 3.8,
+        "sample_count": 19823
+      },
+      "overall": {
+        "score": 4.2,
+        "sample_count": 21182
+      },
+      "teaching_quality": {
+        "score": 4.1,
+        "sample_count": 20486
+      },
+      "school_condition": {
+        "score": 4.1,
+        "sample_count": 23612
+      },
+      "survey_year": 2025,
+      "salary_index_scope": "本专业"
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=pao1qr5qb6u4i2s8",
+    "fetched_at": "2026-11-29T22:14:02+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

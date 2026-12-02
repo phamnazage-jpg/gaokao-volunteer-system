@@ -1,0 +1,107 @@
+{
+  "major_code": "083104TK",
+  "major_name": "安全防范工程",
+  "year": 2024,
+  "matched_via_code": "name:083104",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.656,
+      "sample_count": 131,
+      "school_with_data": 4
+    },
+    "occupation_directions": [
+      {
+        "name": "警察",
+        "ratio": "64"
+      },
+      {
+        "name": "公务员",
+        "ratio": "26"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "14"
+      },
+      {
+        "name": "警察",
+        "ratio": "14"
+      },
+      {
+        "name": "公务员",
+        "ratio": "12"
+      },
+      {
+        "name": "软件工程师",
+        "ratio": "4"
+      },
+      {
+        "name": "检察官",
+        "ratio": "4"
+      },
+      {
+        "name": "通信技术工程师",
+        "ratio": "4"
+      },
+      {
+        "name": "土木/土建/结构工程师",
+        "ratio": "4"
+      },
+      {
+        "name": "律师",
+        "ratio": "4"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "030600",
+        "name": "公安学"
+      },
+      {
+        "code": "035101",
+        "name": "法律（非法学）"
+      },
+      {
+        "code": "035300",
+        "name": "警务"
+      },
+      {
+        "code": "083800",
+        "name": "公安技术"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 6,
+    "rating": {
+      "employment": {
+        "score": 3.6,
+        "sample_count": 127
+      },
+      "overall": {
+        "score": 3.9,
+        "sample_count": 138
+      },
+      "teaching_quality": {
+        "score": 4.0,
+        "sample_count": 132
+      },
+      "school_condition": {
+        "score": 4.0,
+        "sample_count": 168
+      },
+      "survey_year": 2025
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=7duhuhn07tjhhwfd",
+    "fetched_at": "2026-11-29T22:18:58+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

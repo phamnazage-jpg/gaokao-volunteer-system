@@ -1,0 +1,114 @@
+{
+  "major_code": "080416T",
+  "major_name": "复合材料成型工程",
+  "year": 2024,
+  "matched_via_code": "080416",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.0,
+      "sample_count": 1,
+      "school_with_data": 1
+    },
+    "occupation_directions": [
+      {
+        "name": "化工工程师",
+        "ratio": "4.8"
+      },
+      {
+        "name": "工艺/制程工程师",
+        "ratio": "4.6"
+      },
+      {
+        "name": "半导体技术",
+        "ratio": "2.4"
+      },
+      {
+        "name": "科研人员",
+        "ratio": "2.4"
+      },
+      {
+        "name": "材料工程师",
+        "ratio": "2.2"
+      },
+      {
+        "name": "化学实验室技术员/研究员",
+        "ratio": "2.2"
+      },
+      {
+        "name": "油漆/化工涂料研发",
+        "ratio": "1.7"
+      },
+      {
+        "name": "质量管理/测试工程师",
+        "ratio": "1.7"
+      },
+      {
+        "name": "建筑工程师",
+        "ratio": "1.7"
+      },
+      {
+        "name": "生产经理/车间主任",
+        "ratio": "1.5"
+      },
+      {
+        "name": "高中教师",
+        "ratio": "1.5"
+      },
+      {
+        "name": "生产运营管理",
+        "ratio": "1.2"
+      },
+      {
+        "name": "塑料工程师",
+        "ratio": "1.2"
+      },
+      {
+        "name": "化学分析",
+        "ratio": "1.2"
+      },
+      {
+        "name": "质量检验员/测试员",
+        "ratio": "1.2"
+      },
+      {
+        "name": "施工员",
+        "ratio": "1.2"
+      }
+    ],
+    "expected_directions": [],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "080500",
+        "name": "材料科学与工程"
+      },
+      {
+        "code": "080502",
+        "name": "材料学"
+      },
+      {
+        "code": "081100",
+        "name": "控制科学与工程"
+      },
+      {
+        "code": "085600",
+        "name": "材料与化工"
+      }
+    ],
+    "direction_scope": "材料类",
+    "school_count": 2,
+    "rating": {
+      "survey_year": 2025
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=1o2enn7s4yy04c0s",
+    "fetched_at": "2026-11-29T22:15:45+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

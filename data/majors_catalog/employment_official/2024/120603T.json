@@ -1,0 +1,103 @@
+{
+  "major_code": "120603T",
+  "major_name": "采购管理",
+  "year": 2024,
+  "matched_via_code": "120603",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.7,
+      "sample_count": 17,
+      "school_with_data": 3
+    },
+    "occupation_directions": [
+      {
+        "name": "物流专员/助理",
+        "ratio": "10.0"
+      },
+      {
+        "name": "采购专员/助理",
+        "ratio": "8.6"
+      },
+      {
+        "name": "物流/仓储调度",
+        "ratio": "3.3"
+      },
+      {
+        "name": "公务员",
+        "ratio": "3.0"
+      },
+      {
+        "name": "货运代理",
+        "ratio": "3.0"
+      },
+      {
+        "name": "仓库/物料管理员",
+        "ratio": "3.0"
+      },
+      {
+        "name": "人力资源专员/助理",
+        "ratio": "2.6"
+      },
+      {
+        "name": "项目专员/助理",
+        "ratio": "1.9"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "供应链管理",
+        "ratio": "22"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "030500",
+        "name": "马克思主义理论"
+      },
+      {
+        "code": "045115",
+        "name": "小学教育"
+      },
+      {
+        "code": "045200",
+        "name": "体育"
+      },
+      {
+        "code": "085505",
+        "name": "船舶工程"
+      }
+    ],
+    "direction_scope": "物流管理与工程类",
+    "school_count": 3,
+    "rating": {
+      "employment": {
+        "score": 4.0,
+        "sample_count": 13
+      },
+      "overall": {
+        "score": 3.9,
+        "sample_count": 16
+      },
+      "teaching_quality": {
+        "score": 4.1,
+        "sample_count": 14
+      },
+      "school_condition": {
+        "score": 4.1,
+        "sample_count": 17
+      },
+      "survey_year": 2025
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=z2gmb68svl60kv65",
+    "fetched_at": "2026-11-29T22:17:47+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

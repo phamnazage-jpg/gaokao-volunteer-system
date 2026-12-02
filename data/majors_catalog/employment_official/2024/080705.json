@@ -1,0 +1,180 @@
+{
+  "major_code": "080705",
+  "major_name": "光电信息科学与工程",
+  "year": 2024,
+  "matched_via_code": "080705",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.708,
+      "sample_count": 4332,
+      "school_with_data": 223
+    },
+    "occupation_directions": [
+      {
+        "name": "硬件工程师",
+        "ratio": "10.9"
+      },
+      {
+        "name": "软件工程师",
+        "ratio": "9.6"
+      },
+      {
+        "name": "通信技术工程师",
+        "ratio": "4.5"
+      },
+      {
+        "name": "IT技术支持/维护工程师",
+        "ratio": "2.2"
+      },
+      {
+        "name": "项目专员/助理",
+        "ratio": "2.0"
+      },
+      {
+        "name": "软件测试",
+        "ratio": "1.6"
+      },
+      {
+        "name": "WEB前端开发",
+        "ratio": "1.4"
+      },
+      {
+        "name": "硬件测试",
+        "ratio": "1.3"
+      },
+      {
+        "name": "售前/售后技术支持工程师",
+        "ratio": "1.2"
+      },
+      {
+        "name": "电子技术研发工程师",
+        "ratio": "1.1"
+      },
+      {
+        "name": "公务员",
+        "ratio": "1.0"
+      },
+      {
+        "name": "算法工程师",
+        "ratio": "1.0"
+      },
+      {
+        "name": "助理/秘书/文员",
+        "ratio": "0.9"
+      },
+      {
+        "name": "电子/电器工艺/制程工程师",
+        "ratio": "0.9"
+      },
+      {
+        "name": "网络工程师",
+        "ratio": "0.9"
+      },
+      {
+        "name": "半导体技术",
+        "ratio": "0.9"
+      },
+      {
+        "name": "人力资源专员/助理",
+        "ratio": "0.9"
+      },
+      {
+        "name": "电子/电器工程师",
+        "ratio": "0.8"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "14"
+      },
+      {
+        "name": "软件工程师",
+        "ratio": "6"
+      },
+      {
+        "name": "硬件工程师",
+        "ratio": "5"
+      },
+      {
+        "name": "通信技术工程师",
+        "ratio": "4"
+      },
+      {
+        "name": "科研人员",
+        "ratio": "4"
+      },
+      {
+        "name": "通信研发工程师",
+        "ratio": "3"
+      },
+      {
+        "name": "公务员",
+        "ratio": "2"
+      },
+      {
+        "name": "出国",
+        "ratio": "2"
+      }
+    ],
+    "entrepreneurship_industries": [
+      "教育",
+      "信息传输、软件和信息技术服务业",
+      "批发和零售业",
+      "电力、热力、燃气及水生产和供应",
+      "居民服务、修理和其他服务业",
+      "文化、体育和娱乐业",
+      "金融业"
+    ],
+    "postgraduate_majors": [
+      {
+        "code": "070200",
+        "name": "物理学"
+      },
+      {
+        "code": "070207",
+        "name": "光学"
+      },
+      {
+        "code": "080300",
+        "name": "光学工程"
+      },
+      {
+        "code": "080900",
+        "name": "电子科学与技术"
+      }
+    ],
+    "direction_scope": "电子信息类",
+    "school_count": 263,
+    "rating": {
+      "employment": {
+        "score": 3.7,
+        "sample_count": 3889
+      },
+      "overall": {
+        "score": 4.1,
+        "sample_count": 4216
+      },
+      "teaching_quality": {
+        "score": 4.1,
+        "sample_count": 3976
+      },
+      "school_condition": {
+        "score": 4.1,
+        "sample_count": 5314
+      },
+      "survey_year": 2025,
+      "salary_index_scope": "专业类"
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=2zntbgw7sgcqy156",
+    "fetched_at": "2026-11-29T22:15:49+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

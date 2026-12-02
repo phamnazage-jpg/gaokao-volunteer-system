@@ -1,0 +1,168 @@
+{
+  "major_code": "120101",
+  "major_name": "管理科学",
+  "year": 2024,
+  "matched_via_code": "120101",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.52,
+      "sample_count": 2115,
+      "school_with_data": 39
+    },
+    "occupation_directions": [
+      {
+        "name": "工程造价/预结算",
+        "ratio": "29.9"
+      },
+      {
+        "name": "建筑工程师",
+        "ratio": "6.8"
+      },
+      {
+        "name": "施工员",
+        "ratio": "3.5"
+      },
+      {
+        "name": "项目专员/助理",
+        "ratio": "3.3"
+      },
+      {
+        "name": "软件工程师",
+        "ratio": "2.7"
+      },
+      {
+        "name": "土木/土建/结构工程师",
+        "ratio": "2.4"
+      },
+      {
+        "name": "工程资料管理",
+        "ratio": "2.1"
+      },
+      {
+        "name": "工程监理/质量管理",
+        "ratio": "1.7"
+      },
+      {
+        "name": "建筑施工现场管理",
+        "ratio": "1.7"
+      },
+      {
+        "name": "公务员",
+        "ratio": "1.4"
+      },
+      {
+        "name": "道路/桥梁/隧道工程技术",
+        "ratio": "1.1"
+      },
+      {
+        "name": "助理/秘书/文员",
+        "ratio": "0.8"
+      },
+      {
+        "name": "IT项目经理/主管",
+        "ratio": "0.8"
+      },
+      {
+        "name": "销售代表",
+        "ratio": "0.7"
+      },
+      {
+        "name": "给排水/暖通/空调工程",
+        "ratio": "0.7"
+      },
+      {
+        "name": "市政工程师",
+        "ratio": "0.7"
+      },
+      {
+        "name": "行政专员/助理",
+        "ratio": "0.7"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "7"
+      },
+      {
+        "name": "公务员",
+        "ratio": "4"
+      },
+      {
+        "name": "项目专员/助理",
+        "ratio": "4"
+      },
+      {
+        "name": "会计/会计师",
+        "ratio": "4"
+      },
+      {
+        "name": "人力资源专员/助理",
+        "ratio": "4"
+      },
+      {
+        "name": "信贷管理/资信评估/分析",
+        "ratio": "3"
+      },
+      {
+        "name": "证券分析/金融研究",
+        "ratio": "3"
+      },
+      {
+        "name": "证券/期货/外汇经纪人",
+        "ratio": "3"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "025100",
+        "name": "金融"
+      },
+      {
+        "code": "035101",
+        "name": "法律（非法学）"
+      },
+      {
+        "code": "085702",
+        "name": "安全工程"
+      },
+      {
+        "code": "120100",
+        "name": "管理科学与工程"
+      }
+    ],
+    "direction_scope": "管理科学与工程类",
+    "school_count": 44,
+    "rating": {
+      "employment": {
+        "score": 3.5,
+        "sample_count": 2114
+      },
+      "overall": {
+        "score": 4.0,
+        "sample_count": 2186
+      },
+      "teaching_quality": {
+        "score": 3.9,
+        "sample_count": 2128
+      },
+      "school_condition": {
+        "score": 3.9,
+        "sample_count": 2242
+      },
+      "survey_year": 2025,
+      "salary_index_scope": "专业类"
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=etmfnh0yif646a3g",
+    "fetched_at": "2026-11-29T22:17:30+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "major_code": "082711T",
+  "major_name": "食用菌科学与工程",
+  "year": 2024,
+  "matched_via_code": "082711",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 4.35,
+      "sample_count": 8,
+      "school_with_data": 2
+    },
+    "occupation_directions": [
+      {
+        "name": "食品/饮料研发",
+        "ratio": "4.0"
+      },
+      {
+        "name": "生物工程/生物制药",
+        "ratio": "2.8"
+      },
+      {
+        "name": "化学实验室技术员/研究员",
+        "ratio": "2.4"
+      },
+      {
+        "name": "产品管理",
+        "ratio": "2.4"
+      },
+      {
+        "name": "公务员",
+        "ratio": "2.4"
+      },
+      {
+        "name": "质量管理/测试工程师",
+        "ratio": "2.4"
+      },
+      {
+        "name": "化验/检验",
+        "ratio": "2.4"
+      },
+      {
+        "name": "食品/饮料检验",
+        "ratio": "2.0"
+      },
+      {
+        "name": "采购专员/助理",
+        "ratio": "2.0"
+      }
+    ],
+    "expected_directions": [],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "071000",
+        "name": "生物学"
+      },
+      {
+        "code": "077700",
+        "name": "生物医学工程"
+      },
+      {
+        "code": "081700",
+        "name": "化学工程与技术"
+      },
+      {
+        "code": "083200",
+        "name": "食品科学与工程"
+      }
+    ],
+    "direction_scope": "食品科学与工程类",
+    "school_count": 3,
+    "rating": {
+      "survey_year": 2025
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=1fdc6n6y75zdtdi8",
+    "fetched_at": "2026-11-29T22:16:44+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

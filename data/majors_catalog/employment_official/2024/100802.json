@@ -1,0 +1,132 @@
+{
+  "major_code": "100802",
+  "major_name": "中药资源与开发",
+  "year": 2024,
+  "matched_via_code": "100802",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.341,
+      "sample_count": 1291,
+      "school_with_data": 31
+    },
+    "occupation_directions": [
+      {
+        "name": "事业单位人员",
+        "ratio": "14"
+      },
+      {
+        "name": "药房管理/药剂师",
+        "ratio": "13"
+      },
+      {
+        "name": "药品生产/质量管理",
+        "ratio": "11"
+      },
+      {
+        "name": "销售代表",
+        "ratio": "10"
+      },
+      {
+        "name": "公务员",
+        "ratio": "8"
+      },
+      {
+        "name": "医药代表",
+        "ratio": "5"
+      },
+      {
+        "name": "考研",
+        "ratio": "5"
+      },
+      {
+        "name": "药品研发",
+        "ratio": "3"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "16"
+      },
+      {
+        "name": "药品研发",
+        "ratio": "8"
+      },
+      {
+        "name": "科研人员",
+        "ratio": "5"
+      },
+      {
+        "name": "药房管理/药剂师",
+        "ratio": "5"
+      },
+      {
+        "name": "公务员",
+        "ratio": "4"
+      },
+      {
+        "name": "医药化学分析",
+        "ratio": "3"
+      },
+      {
+        "name": "药品生产/质量管理",
+        "ratio": "3"
+      },
+      {
+        "name": "出国",
+        "ratio": "3"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "071000",
+        "name": "生物学"
+      },
+      {
+        "code": "086000",
+        "name": "生物与医药"
+      },
+      {
+        "code": "095131",
+        "name": "农艺与种业"
+      },
+      {
+        "code": "100700",
+        "name": "药学"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 38,
+    "rating": {
+      "employment": {
+        "score": 3.4,
+        "sample_count": 1273
+      },
+      "overall": {
+        "score": 3.8,
+        "sample_count": 1370
+      },
+      "teaching_quality": {
+        "score": 3.9,
+        "sample_count": 1324
+      },
+      "school_condition": {
+        "score": 3.9,
+        "sample_count": 1499
+      },
+      "survey_year": 2025,
+      "salary_index_scope": "本专业"
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=on2u7q4whu542a8w",
+    "fetched_at": "2026-11-29T22:17:21+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

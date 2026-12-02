@@ -1,0 +1,132 @@
+{
+  "major_code": "081103",
+  "major_name": "港口航道与海岸工程",
+  "year": 2024,
+  "matched_via_code": "081103",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 4.045,
+      "sample_count": 2393,
+      "school_with_data": 30
+    },
+    "occupation_directions": [
+      {
+        "name": "水利/港口工程技术",
+        "ratio": "24"
+      },
+      {
+        "name": "施工员",
+        "ratio": "10"
+      },
+      {
+        "name": "土木/土建/结构工程师",
+        "ratio": "8"
+      },
+      {
+        "name": "建筑工程师",
+        "ratio": "7"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "7"
+      },
+      {
+        "name": "工程造价/预结算",
+        "ratio": "6"
+      },
+      {
+        "name": "公务员",
+        "ratio": "5"
+      },
+      {
+        "name": "考研",
+        "ratio": "4"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "16"
+      },
+      {
+        "name": "水利/港口工程技术",
+        "ratio": "14"
+      },
+      {
+        "name": "土木/土建/结构工程师",
+        "ratio": "5"
+      },
+      {
+        "name": "建筑工程师",
+        "ratio": "5"
+      },
+      {
+        "name": "公务员",
+        "ratio": "4"
+      },
+      {
+        "name": "建筑项目经理",
+        "ratio": "3"
+      },
+      {
+        "name": "建筑设计师",
+        "ratio": "2"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "2"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "081400",
+        "name": "土木工程"
+      },
+      {
+        "code": "081500",
+        "name": "水利工程"
+      },
+      {
+        "code": "081505",
+        "name": "港口、海岸及近海工程"
+      },
+      {
+        "code": "085900",
+        "name": "土木水利"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 32,
+    "rating": {
+      "employment": {
+        "score": 4.0,
+        "sample_count": 2393
+      },
+      "overall": {
+        "score": 4.2,
+        "sample_count": 2524
+      },
+      "teaching_quality": {
+        "score": 4.2,
+        "sample_count": 2431
+      },
+      "school_condition": {
+        "score": 4.1,
+        "sample_count": 2686
+      },
+      "survey_year": 2025,
+      "salary_index_scope": "本专业"
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=imcfd1g47693ntva",
+    "fetched_at": "2026-11-29T22:16:06+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

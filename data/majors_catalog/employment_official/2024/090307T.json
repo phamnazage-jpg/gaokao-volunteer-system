@@ -1,0 +1,49 @@
+{
+  "major_code": "090307T",
+  "major_name": "智慧牧业科学与工程",
+  "year": 2024,
+  "matched_via_code": "090307",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 4.6,
+      "sample_count": 12,
+      "school_with_data": 6
+    },
+    "occupation_directions": [],
+    "expected_directions": [],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "050105",
+        "name": "中国古代文学"
+      },
+      {
+        "code": "071000",
+        "name": "生物学"
+      },
+      {
+        "code": "085400",
+        "name": "电子信息"
+      },
+      {
+        "code": "085404",
+        "name": "计算机技术"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 15,
+    "rating": {
+      "survey_year": 2025
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=sdwmqyhhvmt43g0p",
+    "fetched_at": "2026-11-29T22:17:07+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "major_code": "040202K",
+  "major_name": "运动训练",
+  "year": 2024,
+  "matched_via_code": "040202",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 4.312,
+      "sample_count": 12715,
+      "school_with_data": 101
+    },
+    "occupation_directions": [
+      {
+        "name": "小学教师",
+        "ratio": "24.0"
+      },
+      {
+        "name": "初中教师",
+        "ratio": "14.9"
+      },
+      {
+        "name": "高中教师",
+        "ratio": "9.4"
+      },
+      {
+        "name": "培训/招生/课程顾问",
+        "ratio": "2.8"
+      },
+      {
+        "name": "大学教师",
+        "ratio": "2.3"
+      },
+      {
+        "name": "康复治疗师",
+        "ratio": "2.0"
+      },
+      {
+        "name": "销售代表",
+        "ratio": "1.6"
+      },
+      {
+        "name": "职业技术教师",
+        "ratio": "1.4"
+      },
+      {
+        "name": "健身/美体/舞蹈教练",
+        "ratio": "1.4"
+      },
+      {
+        "name": "教学/教务管理人员",
+        "ratio": "1.4"
+      },
+      {
+        "name": "公务员",
+        "ratio": "1.2"
+      },
+      {
+        "name": "培训师/讲师",
+        "ratio": "0.9"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "14"
+      },
+      {
+        "name": "大学教师",
+        "ratio": "11"
+      },
+      {
+        "name": "公务员",
+        "ratio": "9"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "6"
+      },
+      {
+        "name": "高中教师",
+        "ratio": "6"
+      },
+      {
+        "name": "初中教师",
+        "ratio": "4"
+      },
+      {
+        "name": "健身/美体/舞蹈教练",
+        "ratio": "4"
+      },
+      {
+        "name": "参军",
+        "ratio": "3"
+      }
+    ],
+    "entrepreneurship_industries": [
+      "教育",
+      "文化、体育和娱乐业",
+      "建筑业",
+      "住宿和餐饮业",
+      "信息传输、软件和信息技术服务业",
+      "农、林、牧、渔业",
+      "租赁和商务服务业"
+    ],
+    "postgraduate_majors": [
+      {
+        "code": "040100",
+        "name": "教育学"
+      },
+      {
+        "code": "040300",
+        "name": "体育学"
+      },
+      {
+        "code": "040301",
+        "name": "体育人文社会学"
+      },
+      {
+        "code": "040302",
+        "name": "运动人体科学"
+      }
+    ],
+    "direction_scope": "体育学类",
+    "school_count": 157,
+    "rating": {
+      "employment": {
+        "score": 4.3,
+        "sample_count": 12677
+      },
+      "overall": {
+        "score": 4.6,
+        "sample_count": 13625
+      },
+      "teaching_quality": {
+        "score": 4.6,
+        "sample_count": 13261
+      },
+      "school_condition": {
+        "score": 4.6,
+        "sample_count": 14972
+      },
+      "survey_year": 2025,
+      "salary_index_scope": "专业类"
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=pa1a4trene9ikqos",
+    "fetched_at": "2026-11-29T22:14:10+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

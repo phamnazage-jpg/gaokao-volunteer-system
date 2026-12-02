@@ -1,0 +1,61 @@
+{
+  "major_code": "081309T",
+  "major_name": "智能分子工程",
+  "year": 2024,
+  "matched_via_code": "081309",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": null,
+    "occupation_directions": [
+      {
+        "name": "化工工程师",
+        "ratio": "15.3"
+      },
+      {
+        "name": "化学实验室技术员/研究员",
+        "ratio": "5.0"
+      },
+      {
+        "name": "化学操作",
+        "ratio": "5.0"
+      },
+      {
+        "name": "药品研发",
+        "ratio": "3.8"
+      },
+      {
+        "name": "生物工程/生物制药",
+        "ratio": "3.4"
+      },
+      {
+        "name": "公务员",
+        "ratio": "2.7"
+      },
+      {
+        "name": "药品生产/质量管理",
+        "ratio": "2.7"
+      },
+      {
+        "name": "销售代表",
+        "ratio": "1.9"
+      }
+    ],
+    "expected_directions": [],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [],
+    "direction_scope": "化工与制药类",
+    "school_count": 1,
+    "rating": {
+      "survey_year": 2025
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=u9iulws47el4e2w0",
+    "fetched_at": "2026-11-29T22:18:51+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

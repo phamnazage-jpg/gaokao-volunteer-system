@@ -1,0 +1,119 @@
+{
+  "major_code": "082101",
+  "major_name": "武器系统与工程",
+  "year": 2024,
+  "matched_via_code": "082101",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.88,
+      "sample_count": 126,
+      "school_with_data": 3
+    },
+    "occupation_directions": [
+      {
+        "name": "机械工程师",
+        "ratio": "11"
+      },
+      {
+        "name": "科研人员",
+        "ratio": "11"
+      },
+      {
+        "name": "工艺/制程工程师",
+        "ratio": "7"
+      },
+      {
+        "name": "汽车动力系统工程师",
+        "ratio": "4"
+      },
+      {
+        "name": "事业单位人员",
+        "ratio": "4"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "16"
+      },
+      {
+        "name": "机械设计师",
+        "ratio": "8"
+      },
+      {
+        "name": "机械研发工程师",
+        "ratio": "6"
+      },
+      {
+        "name": "机械设备工程师",
+        "ratio": "6"
+      },
+      {
+        "name": "参军",
+        "ratio": "6"
+      },
+      {
+        "name": "机械工程师",
+        "ratio": "5"
+      },
+      {
+        "name": "科研人员",
+        "ratio": "5"
+      },
+      {
+        "name": "软件工程师",
+        "ratio": "4"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "082500",
+        "name": "航空宇航科学与技术"
+      },
+      {
+        "code": "082600",
+        "name": "兵器科学与技术"
+      },
+      {
+        "code": "082601",
+        "name": "武器系统与运用工程"
+      },
+      {
+        "code": "082602",
+        "name": "兵器发射理论与技术"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 5,
+    "rating": {
+      "employment": {
+        "score": 3.9,
+        "sample_count": 119
+      },
+      "overall": {
+        "score": 4.2,
+        "sample_count": 133
+      },
+      "teaching_quality": {
+        "score": 4.3,
+        "sample_count": 120
+      },
+      "school_condition": {
+        "score": 4.2,
+        "sample_count": 151
+      },
+      "survey_year": 2025
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=t7gg2cckcmixg34q",
+    "fetched_at": "2026-11-29T22:16:28+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

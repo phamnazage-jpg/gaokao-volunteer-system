@@ -1,0 +1,112 @@
+{
+  "major_code": "100804T",
+  "major_name": "蒙药学",
+  "year": 2024,
+  "matched_via_code": "100804",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 4.251,
+      "sample_count": 41,
+      "school_with_data": 2
+    },
+    "occupation_directions": [
+      {
+        "name": "药房管理/药剂师",
+        "ratio": "33"
+      },
+      {
+        "name": "药品生产/质量管理",
+        "ratio": "13"
+      },
+      {
+        "name": "医疗管理人员",
+        "ratio": "7"
+      },
+      {
+        "name": "商务专员/助理",
+        "ratio": "7"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "15"
+      },
+      {
+        "name": "药房管理/药剂师",
+        "ratio": "15"
+      },
+      {
+        "name": "药品研发",
+        "ratio": "9"
+      },
+      {
+        "name": "科研人员",
+        "ratio": "9"
+      },
+      {
+        "name": "化验/检验科医师",
+        "ratio": "6"
+      },
+      {
+        "name": "公务员",
+        "ratio": "6"
+      },
+      {
+        "name": "医疗销售代表",
+        "ratio": "6"
+      },
+      {
+        "name": "医药招商",
+        "ratio": "6"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "100800",
+        "name": "中药学"
+      },
+      {
+        "code": "105500",
+        "name": "药学"
+      },
+      {
+        "code": "105600",
+        "name": "中药"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 2,
+    "rating": {
+      "employment": {
+        "score": 4.3,
+        "sample_count": 41
+      },
+      "overall": {
+        "score": 4.4,
+        "sample_count": 52
+      },
+      "teaching_quality": {
+        "score": 4.5,
+        "sample_count": 48
+      },
+      "school_condition": {
+        "score": 4.4,
+        "sample_count": 56
+      },
+      "survey_year": 2025,
+      "salary_index_scope": "本专业"
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=ft4dji8qq64tkm1t",
+    "fetched_at": "2026-11-29T22:17:22+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "major_code": "071202",
+  "major_name": "应用统计学",
+  "year": 2024,
+  "matched_via_code": "071202",
+  "source": "学职平台（教育部学生服务与素质发展中心/学信网）毕业生跟踪调查与职业调查",
+  "official": {
+    "employment_satisfaction": {
+      "weighted_avg": 3.905,
+      "sample_count": 1653,
+      "school_with_data": 150
+    },
+    "occupation_directions": [
+      {
+        "name": "银行柜员",
+        "ratio": "7"
+      },
+      {
+        "name": "中学教师",
+        "ratio": "5"
+      },
+      {
+        "name": "计算机软件工程师",
+        "ratio": "4"
+      },
+      {
+        "name": "数据分析师",
+        "ratio": "2"
+      },
+      {
+        "name": "网络运营专员/助理",
+        "ratio": "2"
+      }
+    ],
+    "expected_directions": [
+      {
+        "name": "考研",
+        "ratio": "13"
+      },
+      {
+        "name": "证券分析/金融研究",
+        "ratio": "7"
+      },
+      {
+        "name": "统计员",
+        "ratio": "6"
+      },
+      {
+        "name": "会计/会计师",
+        "ratio": "5"
+      },
+      {
+        "name": "软件工程师",
+        "ratio": "4"
+      },
+      {
+        "name": "银行会计/柜员",
+        "ratio": "4"
+      },
+      {
+        "name": "保险精算师",
+        "ratio": "4"
+      },
+      {
+        "name": "风险控制",
+        "ratio": "4"
+      }
+    ],
+    "entrepreneurship_industries": [],
+    "postgraduate_majors": [
+      {
+        "code": "025200",
+        "name": "应用统计"
+      },
+      {
+        "code": "027000",
+        "name": "统计学"
+      },
+      {
+        "code": "045104",
+        "name": "学科教学（数学）"
+      },
+      {
+        "code": "070100",
+        "name": "数学"
+      }
+    ],
+    "direction_scope": "",
+    "school_count": 205,
+    "rating": {
+      "employment": {
+        "score": 4.0,
+        "sample_count": 1422
+      },
+      "overall": {
+        "score": 4.3,
+        "sample_count": 1555
+      },
+      "teaching_quality": {
+        "score": 4.2,
+        "sample_count": 1469
+      },
+      "school_condition": {
+        "score": 4.2,
+        "sample_count": 1938
+      },
+      "survey_year": 2025,
+      "salary_index_scope": "本专业"
+    }
+  },
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "教育部学生服务与素质发展中心（学信网·学职平台）",
+    "source_url": "https://xz.chsi.com.cn/speciality/detail.action?specId=2j3a7b3lgw4hgf8e",
+    "fetched_at": "2026-11-29T22:15:21+0800",
+    "verified_by": "agent:fetch_xz_speciality.py",
+    "note": "来源：教育部学生服务与素质发展中心（学信网·学职平台）毕业生跟踪调查与职业调查。就业满意度为开设院校按样本量加权的平均评分（1-5 分制）；从业/期望方向为占比(%)，按人数占比降序；direction_scope 为空表示本专业数据，非空表示因样本量少回退到该专业类。注：薪酬指数/升学指数/就业省份在该平台仅为图表图片（imgId 无结构化数值），故未采集；官方不公布专业级直接就业率与薪资绝对值，因此本科目不含这两项。学生评价维度（employment/overall/teaching_quality/school_condition）为平台发布的用户评价分与评价人数，非就业率或薪资。",
+    "declared_source": "学职平台职业调查"
+  }
+}
