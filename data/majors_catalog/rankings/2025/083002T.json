@@ -1,0 +1,122 @@
+{
+  "major_code": "083002T",
+  "major_name": "生物制药",
+  "year": 2025,
+  "ranking_system": "软科中国最好学科排名（BCSR）",
+  "discipline_code": "0836",
+  "rankings": [
+    {
+      "rank": 1,
+      "prev_rank": 1,
+      "tier": "前2名",
+      "school": "华东理工大学",
+      "score": 1077.0
+    },
+    {
+      "rank": 2,
+      "prev_rank": 2,
+      "tier": "前2名",
+      "school": "北京化工大学",
+      "score": 885.0
+    },
+    {
+      "rank": 3,
+      "prev_rank": 3,
+      "tier": "前3名",
+      "school": "华中农业大学",
+      "score": 496.0
+    },
+    {
+      "rank": 4,
+      "prev_rank": 4,
+      "tier": "前4名",
+      "school": "大连理工大学",
+      "score": 451.0
+    },
+    {
+      "rank": 4,
+      "prev_rank": null,
+      "tier": "前4名",
+      "school": "江南大学",
+      "score": 451.0
+    },
+    {
+      "rank": 6,
+      "prev_rank": 5,
+      "tier": "前20%",
+      "school": "上海交通大学",
+      "score": 363.0
+    },
+    {
+      "rank": 7,
+      "prev_rank": 7,
+      "tier": "前30%",
+      "school": "天津科技大学",
+      "score": 271.0
+    },
+    {
+      "rank": 8,
+      "prev_rank": 6,
+      "tier": "前30%",
+      "school": "浙江工业大学",
+      "score": 250.0
+    },
+    {
+      "rank": 9,
+      "prev_rank": 11,
+      "tier": "前30%",
+      "school": "大连民族大学",
+      "score": 229.0
+    },
+    {
+      "rank": 10,
+      "prev_rank": 8,
+      "tier": "前40%",
+      "school": "南京工业大学",
+      "score": 153.0
+    },
+    {
+      "rank": 11,
+      "prev_rank": 10,
+      "tier": "前40%",
+      "school": "西北民族大学",
+      "score": 117.0
+    },
+    {
+      "rank": 12,
+      "prev_rank": null,
+      "tier": "前40%",
+      "school": "聊城大学",
+      "score": 115.0
+    },
+    {
+      "rank": 13,
+      "prev_rank": 9,
+      "tier": "前50%",
+      "school": "吉林大学",
+      "score": 114.0
+    },
+    {
+      "rank": 14,
+      "prev_rank": 12,
+      "tier": "前50%",
+      "school": "福州大学",
+      "score": 104.0
+    },
+    {
+      "rank": 15,
+      "prev_rank": 13,
+      "tier": "前50%",
+      "school": "湖北工业大学",
+      "score": 103.0
+    }
+  ],
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "上海软科教育信息咨询有限公司（软科中国最好学科排名）",
+    "source_url": "https://www.shanghairanking.cn/rankings/bcsr/2025/0836",
+    "fetched_at": "2026-11-27",
+    "verified_by": "agent:fetch_bcsr_rankings.py",
+    "note": "官方榜单数据；本科专业按 mappings/undergrad_to_bcsr.json 映射至软科一级学科口径（多对一），榜单学校为该学科研究生培养单位排名"
+  }
+}

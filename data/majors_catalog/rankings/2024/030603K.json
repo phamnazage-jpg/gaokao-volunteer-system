@@ -1,0 +1,62 @@
+{
+  "major_code": "030603K",
+  "major_name": "边防管理",
+  "year": 2024,
+  "ranking_system": "校友会中国大学专业排名（研究型 / 应用型）",
+  "discipline_code": null,
+  "rankings": [
+    {
+      "rank": 1,
+      "prev_rank": null,
+      "tier": "A++",
+      "school": "中国人民警察大学",
+      "score": null,
+      "star": "5★",
+      "track": "研究型"
+    },
+    {
+      "rank": 2,
+      "prev_rank": null,
+      "tier": "A+",
+      "school": "甘肃政法大学",
+      "score": null,
+      "star": "5★",
+      "track": "研究型"
+    },
+    {
+      "rank": 3,
+      "prev_rank": null,
+      "tier": "A+",
+      "school": "中南财经政法大学",
+      "score": null,
+      "star": "4★",
+      "track": "研究型"
+    },
+    {
+      "rank": 4,
+      "prev_rank": null,
+      "tier": "A",
+      "school": "华东政法大学",
+      "score": null,
+      "star": "3★",
+      "track": "研究型"
+    },
+    {
+      "rank": 1,
+      "prev_rank": null,
+      "tier": "A++",
+      "school": "云南警官学院",
+      "score": null,
+      "star": "6★",
+      "track": "应用型"
+    }
+  ],
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "艾瑞深校友会网（Cuaa.net）",
+    "source_url": "http://www.cuaa.net/2022index/news/information.jsp?information_id=11873",
+    "fetched_at": "2026-11-27",
+    "verified_by": "agent:fill_unmapped_rankings.py",
+    "note": "校友会公开发布的本科专业排名，研究型/应用型分榜，track 字段区分榜单类型；软科中国最好学科排名无公安学/公安技术一级学科榜单，故按本科专业口径补充。发布方只公布档次与星级，不公布分数，score 一律为 null；仅供填报参考，不作为录取依据。"
+  }
+}

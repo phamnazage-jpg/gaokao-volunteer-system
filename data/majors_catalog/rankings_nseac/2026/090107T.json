@@ -1,0 +1,58 @@
+{
+  "major_code": "090107T",
+  "major_name": "茶学",
+  "year": 2026,
+  "ranking_system": "金平果中国大学分专业竞争力排行榜",
+  "rankings": [
+    {
+      "rank": 2,
+      "school": "安徽农业大学",
+      "tier": "5★-",
+      "score": null
+    },
+    {
+      "rank": 4,
+      "school": "福建农林大学",
+      "tier": "4★",
+      "score": null
+    },
+    {
+      "rank": 6,
+      "school": "华中农业大学",
+      "tier": "4★",
+      "score": null
+    },
+    {
+      "rank": 8,
+      "school": "河南农业大学",
+      "tier": "3★",
+      "score": null
+    },
+    {
+      "rank": 10,
+      "school": "西南大学",
+      "tier": "3★",
+      "score": null
+    },
+    {
+      "rank": 12,
+      "school": "江西农业大学",
+      "tier": "3★",
+      "score": null
+    },
+    {
+      "rank": 14,
+      "school": "华南农业大学",
+      "tier": "3★",
+      "score": null
+    }
+  ],
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "中国科教评价网（金平果/中评榜）",
+    "source_url": "http://www.nseac.com/html/261/694858.html",
+    "fetched_at": "2026-11-29T22:21:02+0800",
+    "verified_by": "agent:fetch_nseac_rankings.py",
+    "note": "金平果（中评榜）年度分专业竞争力榜单，本科专业口径；榜单仅公布等级（5★+/5★/5★-/4★/3★），不公布数值分数，故 score=null；名次并列跳号按发布页原样保留，未重排。"
+  }
+}

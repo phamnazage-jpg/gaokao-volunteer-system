@@ -1,0 +1,59 @@
+{
+  "major_code": "082404T",
+  "major_name": "家具设计与工程",
+  "year": 2026,
+  "ranking_system": "软科中国最好学科排名（BCSR）",
+  "discipline_code": "0829",
+  "rankings": [
+    {
+      "rank": 1,
+      "prev_rank": 1,
+      "tier": "前2名",
+      "school": "南京林业大学",
+      "score": 1174.0
+    },
+    {
+      "rank": 2,
+      "prev_rank": 2,
+      "tier": "前2名",
+      "school": "东北林业大学",
+      "score": 974.0
+    },
+    {
+      "rank": 3,
+      "prev_rank": 3,
+      "tier": "前3名",
+      "school": "北京林业大学",
+      "score": 847.0
+    },
+    {
+      "rank": 4,
+      "prev_rank": 4,
+      "tier": "前4名",
+      "school": "中南林业科技大学",
+      "score": 835.0
+    },
+    {
+      "rank": 5,
+      "prev_rank": 5,
+      "tier": "前50%",
+      "school": "西南林业大学",
+      "score": 373.0
+    },
+    {
+      "rank": 6,
+      "prev_rank": null,
+      "tier": "前50%",
+      "school": "浙江农林大学",
+      "score": 347.0
+    }
+  ],
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "上海软科教育信息咨询有限公司（软科中国最好学科排名）",
+    "source_url": "https://www.shanghairanking.cn/rankings/bcsr/2026/0829",
+    "fetched_at": "2026-11-27",
+    "verified_by": "agent:fetch_bcsr_rankings.py",
+    "note": "官方榜单数据；本科专业按 mappings/undergrad_to_bcsr.json 映射至软科一级学科口径（多对一），榜单学校为该学科研究生培养单位排名"
+  }
+}

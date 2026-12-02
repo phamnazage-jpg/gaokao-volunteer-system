@@ -1,0 +1,122 @@
+{
+  "major_code": "081503",
+  "major_name": "矿物加工工程",
+  "year": 2025,
+  "ranking_system": "软科中国最好学科排名（BCSR）",
+  "discipline_code": "0819",
+  "rankings": [
+    {
+      "rank": 1,
+      "prev_rank": 1,
+      "tier": "前2名",
+      "school": "中南大学",
+      "score": 1465.0
+    },
+    {
+      "rank": 2,
+      "prev_rank": 2,
+      "tier": "前2名",
+      "school": "中国矿业大学",
+      "score": 1368.0
+    },
+    {
+      "rank": 3,
+      "prev_rank": 3,
+      "tier": "前3名",
+      "school": "中国矿业大学（北京）",
+      "score": 1026.0
+    },
+    {
+      "rank": 4,
+      "prev_rank": 4,
+      "tier": "前4名",
+      "school": "东北大学",
+      "score": 995.0
+    },
+    {
+      "rank": 5,
+      "prev_rank": 6,
+      "tier": "前20%",
+      "school": "北京科技大学",
+      "score": 611.0
+    },
+    {
+      "rank": 6,
+      "prev_rank": 5,
+      "tier": "前20%",
+      "school": "太原理工大学",
+      "score": 533.0
+    },
+    {
+      "rank": 7,
+      "prev_rank": 7,
+      "tier": "前30%",
+      "school": "重庆大学",
+      "score": 376.0
+    },
+    {
+      "rank": 8,
+      "prev_rank": 8,
+      "tier": "前30%",
+      "school": "山东科技大学",
+      "score": 350.0
+    },
+    {
+      "rank": 9,
+      "prev_rank": 12,
+      "tier": "前30%",
+      "school": "西安科技大学",
+      "score": 300.0
+    },
+    {
+      "rank": 10,
+      "prev_rank": 9,
+      "tier": "前40%",
+      "school": "昆明理工大学",
+      "score": 282.0
+    },
+    {
+      "rank": 11,
+      "prev_rank": 10,
+      "tier": "前40%",
+      "school": "武汉科技大学",
+      "score": 252.0
+    },
+    {
+      "rank": 12,
+      "prev_rank": 11,
+      "tier": "前40%",
+      "school": "河南理工大学",
+      "score": 231.0
+    },
+    {
+      "rank": 13,
+      "prev_rank": 13,
+      "tier": "前50%",
+      "school": "安徽理工大学",
+      "score": 219.0
+    },
+    {
+      "rank": 14,
+      "prev_rank": 14,
+      "tier": "前50%",
+      "school": "江西理工大学",
+      "score": 167.0
+    },
+    {
+      "rank": 15,
+      "prev_rank": 15,
+      "tier": "前50%",
+      "school": "武汉理工大学",
+      "score": 151.0
+    }
+  ],
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "上海软科教育信息咨询有限公司（软科中国最好学科排名）",
+    "source_url": "https://www.shanghairanking.cn/rankings/bcsr/2025/0819",
+    "fetched_at": "2026-11-27",
+    "verified_by": "agent:fetch_bcsr_rankings.py",
+    "note": "官方榜单数据；本科专业按 mappings/undergrad_to_bcsr.json 映射至软科一级学科口径（多对一），榜单学校为该学科研究生培养单位排名"
+  }
+}

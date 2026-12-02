@@ -1,0 +1,122 @@
+{
+  "major_code": "081903T",
+  "major_name": "海洋资源开发技术",
+  "year": 2026,
+  "ranking_system": "软科中国最好学科排名（BCSR）",
+  "discipline_code": "0824",
+  "rankings": [
+    {
+      "rank": 1,
+      "prev_rank": 1,
+      "tier": "前2名",
+      "school": "哈尔滨工程大学",
+      "score": 1487.0
+    },
+    {
+      "rank": 2,
+      "prev_rank": 2,
+      "tier": "前2名",
+      "school": "上海交通大学",
+      "score": 1074.0
+    },
+    {
+      "rank": 3,
+      "prev_rank": 3,
+      "tier": "前3名",
+      "school": "大连海事大学",
+      "score": 891.0
+    },
+    {
+      "rank": 4,
+      "prev_rank": 4,
+      "tier": "前4名",
+      "school": "西北工业大学",
+      "score": 606.0
+    },
+    {
+      "rank": 5,
+      "prev_rank": 7,
+      "tier": "前20%",
+      "school": "中国海洋大学",
+      "score": 478.0
+    },
+    {
+      "rank": 6,
+      "prev_rank": 6,
+      "tier": "前20%",
+      "school": "武汉理工大学",
+      "score": 440.0
+    },
+    {
+      "rank": 7,
+      "prev_rank": 5,
+      "tier": "前30%",
+      "school": "大连理工大学",
+      "score": 421.0
+    },
+    {
+      "rank": 8,
+      "prev_rank": 8,
+      "tier": "前30%",
+      "school": "江苏科技大学",
+      "score": 278.0
+    },
+    {
+      "rank": 9,
+      "prev_rank": 9,
+      "tier": "前30%",
+      "school": "天津大学",
+      "score": 249.0
+    },
+    {
+      "rank": 10,
+      "prev_rank": 10,
+      "tier": "前40%",
+      "school": "中国人民解放军海军工程大学",
+      "score": 197.0
+    },
+    {
+      "rank": 11,
+      "prev_rank": 11,
+      "tier": "前40%",
+      "school": "华中科技大学",
+      "score": 159.0
+    },
+    {
+      "rank": 12,
+      "prev_rank": 13,
+      "tier": "前40%",
+      "school": "中山大学",
+      "score": 158.0
+    },
+    {
+      "rank": 13,
+      "prev_rank": 12,
+      "tier": "前50%",
+      "school": "上海海事大学",
+      "score": 154.0
+    },
+    {
+      "rank": 14,
+      "prev_rank": 13,
+      "tier": "前50%",
+      "school": "哈尔滨工业大学",
+      "score": 139.0
+    },
+    {
+      "rank": 15,
+      "prev_rank": null,
+      "tier": "前50%",
+      "school": "中国人民解放军海军潜艇学院",
+      "score": 130.0
+    }
+  ],
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "上海软科教育信息咨询有限公司（软科中国最好学科排名）",
+    "source_url": "https://www.shanghairanking.cn/rankings/bcsr/2026/0824",
+    "fetched_at": "2026-11-27",
+    "verified_by": "agent:fetch_bcsr_rankings.py",
+    "note": "官方榜单数据；本科专业按 mappings/undergrad_to_bcsr.json 映射至软科一级学科口径（多对一），榜单学校为该学科研究生培养单位排名"
+  }
+}

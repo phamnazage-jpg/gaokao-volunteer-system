@@ -1,0 +1,101 @@
+{
+  "major_code": "082201",
+  "major_name": "核工程与核技术",
+  "year": 2025,
+  "ranking_system": "软科中国最好学科排名（BCSR）",
+  "discipline_code": "0827",
+  "rankings": [
+    {
+      "rank": 1,
+      "prev_rank": 1,
+      "tier": "前2名",
+      "school": "西安交通大学",
+      "score": 1354.0
+    },
+    {
+      "rank": 2,
+      "prev_rank": 2,
+      "tier": "前2名",
+      "school": "清华大学",
+      "score": 1125.0
+    },
+    {
+      "rank": 3,
+      "prev_rank": 3,
+      "tier": "前3名",
+      "school": "中国科学技术大学",
+      "score": 795.0
+    },
+    {
+      "rank": 4,
+      "prev_rank": 5,
+      "tier": "前4名",
+      "school": "哈尔滨工程大学",
+      "score": 642.0
+    },
+    {
+      "rank": 5,
+      "prev_rank": 4,
+      "tier": "前20%",
+      "school": "兰州大学",
+      "score": 564.0
+    },
+    {
+      "rank": 6,
+      "prev_rank": 8,
+      "tier": "前30%",
+      "school": "南华大学",
+      "score": 403.0
+    },
+    {
+      "rank": 7,
+      "prev_rank": 6,
+      "tier": "前30%",
+      "school": "上海交通大学",
+      "score": 381.0
+    },
+    {
+      "rank": 8,
+      "prev_rank": 7,
+      "tier": "前40%",
+      "school": "东华理工大学",
+      "score": 356.0
+    },
+    {
+      "rank": 9,
+      "prev_rank": 9,
+      "tier": "前40%",
+      "school": "北京大学",
+      "score": 276.0
+    },
+    {
+      "rank": 10,
+      "prev_rank": 11,
+      "tier": "前40%",
+      "school": "华北电力大学",
+      "score": 176.0
+    },
+    {
+      "rank": 11,
+      "prev_rank": 10,
+      "tier": "前50%",
+      "school": "四川大学",
+      "score": 168.0
+    },
+    {
+      "rank": 12,
+      "prev_rank": null,
+      "tier": "前50%",
+      "school": "中山大学",
+      "score": 158.0
+    }
+  ],
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "上海软科教育信息咨询有限公司（软科中国最好学科排名）",
+    "source_url": "https://www.shanghairanking.cn/rankings/bcsr/2025/0827",
+    "fetched_at": "2026-11-27",
+    "verified_by": "agent:fetch_bcsr_rankings.py",
+    "note": "官方榜单数据；本科专业按 mappings/undergrad_to_bcsr.json 映射至软科一级学科口径（多对一），榜单学校为该学科研究生培养单位排名"
+  }
+}

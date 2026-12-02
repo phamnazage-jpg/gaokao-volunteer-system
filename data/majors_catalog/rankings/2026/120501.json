@@ -1,0 +1,178 @@
+{
+  "major_code": "120501",
+  "major_name": "图书馆学",
+  "year": 2026,
+  "ranking_system": "软科中国最好学科排名（BCSR）",
+  "discipline_code": "1205",
+  "rankings": [
+    {
+      "rank": 1,
+      "prev_rank": 1,
+      "tier": "前2名",
+      "school": "武汉大学",
+      "score": 1532.0
+    },
+    {
+      "rank": 2,
+      "prev_rank": 2,
+      "tier": "前2名",
+      "school": "南京大学",
+      "score": 904.0
+    },
+    {
+      "rank": 3,
+      "prev_rank": 3,
+      "tier": "前7%",
+      "school": "中国人民大学",
+      "score": 666.0
+    },
+    {
+      "rank": 4,
+      "prev_rank": 4,
+      "tier": "前12%",
+      "school": "北京大学",
+      "score": 577.0
+    },
+    {
+      "rank": 5,
+      "prev_rank": 6,
+      "tier": "前12%",
+      "school": "华中师范大学",
+      "score": 556.0
+    },
+    {
+      "rank": 6,
+      "prev_rank": 5,
+      "tier": "前20%",
+      "school": "上海大学",
+      "score": 410.0
+    },
+    {
+      "rank": 7,
+      "prev_rank": 7,
+      "tier": "前20%",
+      "school": "中山大学",
+      "score": 340.0
+    },
+    {
+      "rank": 8,
+      "prev_rank": 11,
+      "tier": "前20%",
+      "school": "郑州大学",
+      "score": 313.0
+    },
+    {
+      "rank": 9,
+      "prev_rank": 10,
+      "tier": "前20%",
+      "school": "南京农业大学",
+      "score": 310.0
+    },
+    {
+      "rank": 10,
+      "prev_rank": 8,
+      "tier": "前30%",
+      "school": "吉林大学",
+      "score": 292.0
+    },
+    {
+      "rank": 11,
+      "prev_rank": 15,
+      "tier": "前30%",
+      "school": "湘潭大学",
+      "score": 256.0
+    },
+    {
+      "rank": 12,
+      "prev_rank": 9,
+      "tier": "前30%",
+      "school": "南开大学",
+      "score": 245.0
+    },
+    {
+      "rank": 13,
+      "prev_rank": 13,
+      "tier": "前30%",
+      "school": "四川大学",
+      "score": 234.0
+    },
+    {
+      "rank": 14,
+      "prev_rank": 24,
+      "tier": "前30%",
+      "school": "黑龙江大学",
+      "score": 220.0
+    },
+    {
+      "rank": 15,
+      "prev_rank": 18,
+      "tier": "前40%",
+      "school": "河北大学",
+      "score": 210.0
+    },
+    {
+      "rank": 16,
+      "prev_rank": 20,
+      "tier": "前40%",
+      "school": "安徽大学",
+      "score": 187.0
+    },
+    {
+      "rank": 17,
+      "prev_rank": 17,
+      "tier": "前40%",
+      "school": "郑州航空工业管理学院",
+      "score": 181.0
+    },
+    {
+      "rank": 18,
+      "prev_rank": 19,
+      "tier": "前40%",
+      "school": "南京工业大学",
+      "score": 178.0
+    },
+    {
+      "rank": 19,
+      "prev_rank": 20,
+      "tier": "前50%",
+      "school": "山东理工大学",
+      "score": 163.0
+    },
+    {
+      "rank": 20,
+      "prev_rank": 12,
+      "tier": "前50%",
+      "school": "华东师范大学",
+      "score": 160.0
+    },
+    {
+      "rank": 21,
+      "prev_rank": 16,
+      "tier": "前50%",
+      "school": "苏州大学",
+      "score": 146.0
+    },
+    {
+      "rank": 22,
+      "prev_rank": 23,
+      "tier": "前50%",
+      "school": "天津师范大学",
+      "score": 144.0
+    },
+    {
+      "rank": 23,
+      "prev_rank": 22,
+      "tier": "前50%",
+      "school": "北京师范大学",
+      "score": 123.0
+    }
+  ],
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "上海软科教育信息咨询有限公司（软科中国最好学科排名）",
+    "source_url": "https://www.shanghairanking.cn/rankings/bcsr/2026/1205",
+    "fetched_at": "2026-11-27",
+    "verified_by": "agent:fetch_bcsr_rankings.py",
+    "note": "官方榜单数据；本科专业按 mappings/undergrad_to_bcsr.json 映射至软科一级学科口径（多对一），榜单学校为该学科研究生培养单位排名"
+  }
+}

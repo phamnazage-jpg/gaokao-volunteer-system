@@ -1,0 +1,122 @@
+{
+  "major_code": "070703T",
+  "major_name": "海洋资源与环境",
+  "year": 2025,
+  "ranking_system": "软科中国最好学科排名（BCSR）",
+  "discipline_code": "0707",
+  "rankings": [
+    {
+      "rank": 1,
+      "prev_rank": 1,
+      "tier": "前2名",
+      "school": "中国海洋大学",
+      "score": 1611.0
+    },
+    {
+      "rank": 2,
+      "prev_rank": 2,
+      "tier": "前2名",
+      "school": "厦门大学",
+      "score": 1058.0
+    },
+    {
+      "rank": 3,
+      "prev_rank": 3,
+      "tier": "前3名",
+      "school": "同济大学",
+      "score": 562.0
+    },
+    {
+      "rank": 4,
+      "prev_rank": 4,
+      "tier": "前4名",
+      "school": "上海交通大学",
+      "score": 359.0
+    },
+    {
+      "rank": 5,
+      "prev_rank": 5,
+      "tier": "前20%",
+      "school": "中山大学",
+      "score": 351.0
+    },
+    {
+      "rank": 6,
+      "prev_rank": 6,
+      "tier": "前20%",
+      "school": "山东大学",
+      "score": 271.0
+    },
+    {
+      "rank": 7,
+      "prev_rank": 7,
+      "tier": "前30%",
+      "school": "天津大学",
+      "score": 269.0
+    },
+    {
+      "rank": 8,
+      "prev_rank": 8,
+      "tier": "前30%",
+      "school": "哈尔滨工程大学",
+      "score": 242.0
+    },
+    {
+      "rank": 9,
+      "prev_rank": 9,
+      "tier": "前30%",
+      "school": "华东师范大学",
+      "score": 226.0
+    },
+    {
+      "rank": 10,
+      "prev_rank": 10,
+      "tier": "前40%",
+      "school": "河海大学",
+      "score": 185.0
+    },
+    {
+      "rank": 11,
+      "prev_rank": 11,
+      "tier": "前40%",
+      "school": "上海海洋大学",
+      "score": 159.0
+    },
+    {
+      "rank": 12,
+      "prev_rank": 13,
+      "tier": "前40%",
+      "school": "中国地质大学（武汉）",
+      "score": 136.0
+    },
+    {
+      "rank": 13,
+      "prev_rank": 16,
+      "tier": "前50%",
+      "school": "浙江海洋大学",
+      "score": 133.0
+    },
+    {
+      "rank": 14,
+      "prev_rank": 12,
+      "tier": "前50%",
+      "school": "海南大学",
+      "score": 101.0
+    },
+    {
+      "rank": 15,
+      "prev_rank": null,
+      "tier": "前50%",
+      "school": "哈尔滨工业大学",
+      "score": 100.0
+    }
+  ],
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "上海软科教育信息咨询有限公司（软科中国最好学科排名）",
+    "source_url": "https://www.shanghairanking.cn/rankings/bcsr/2025/0707",
+    "fetched_at": "2026-11-27",
+    "verified_by": "agent:fetch_bcsr_rankings.py",
+    "note": "官方榜单数据；本科专业按 mappings/undergrad_to_bcsr.json 映射至软科一级学科口径（多对一），榜单学校为该学科研究生培养单位排名"
+  }
+}

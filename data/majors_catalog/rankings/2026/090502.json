@@ -1,0 +1,143 @@
+{
+  "major_code": "090502",
+  "major_name": "园林",
+  "year": 2026,
+  "ranking_system": "软科中国最好学科排名（BCSR）",
+  "discipline_code": "0907",
+  "rankings": [
+    {
+      "rank": 1,
+      "prev_rank": 1,
+      "tier": "前2名",
+      "school": "北京林业大学",
+      "score": 1252.0
+    },
+    {
+      "rank": 2,
+      "prev_rank": 2,
+      "tier": "前2名",
+      "school": "南京林业大学",
+      "score": 888.0
+    },
+    {
+      "rank": 3,
+      "prev_rank": 3,
+      "tier": "前3名",
+      "school": "浙江农林大学",
+      "score": 692.0
+    },
+    {
+      "rank": 4,
+      "prev_rank": 4,
+      "tier": "前12%",
+      "school": "东北林业大学",
+      "score": 640.0
+    },
+    {
+      "rank": 5,
+      "prev_rank": 5,
+      "tier": "前20%",
+      "school": "西北农林科技大学",
+      "score": 511.0
+    },
+    {
+      "rank": 6,
+      "prev_rank": 7,
+      "tier": "前20%",
+      "school": "河南农业大学",
+      "score": 285.0
+    },
+    {
+      "rank": 7,
+      "prev_rank": 6,
+      "tier": "前20%",
+      "school": "福建农林大学",
+      "score": 247.0
+    },
+    {
+      "rank": 8,
+      "prev_rank": 8,
+      "tier": "前30%",
+      "school": "中南林业科技大学",
+      "score": 197.0
+    },
+    {
+      "rank": 9,
+      "prev_rank": 9,
+      "tier": "前30%",
+      "school": "河北农业大学",
+      "score": 179.0
+    },
+    {
+      "rank": 10,
+      "prev_rank": 9,
+      "tier": "前30%",
+      "school": "西南林业大学",
+      "score": 174.0
+    },
+    {
+      "rank": 11,
+      "prev_rank": 11,
+      "tier": "前40%",
+      "school": "江西农业大学",
+      "score": 141.0
+    },
+    {
+      "rank": 12,
+      "prev_rank": 14,
+      "tier": "前40%",
+      "school": "贵州大学",
+      "score": 118.0
+    },
+    {
+      "rank": 12,
+      "prev_rank": 15,
+      "tier": "前40%",
+      "school": "四川农业大学",
+      "score": 118.0
+    },
+    {
+      "rank": 14,
+      "prev_rank": 13,
+      "tier": "前40%",
+      "school": "沈阳农业大学",
+      "score": 112.0
+    },
+    {
+      "rank": 15,
+      "prev_rank": null,
+      "tier": "前50%",
+      "school": "山东农业大学",
+      "score": 102.0
+    },
+    {
+      "rank": 16,
+      "prev_rank": 16,
+      "tier": "前50%",
+      "school": "广西大学",
+      "score": 90.0
+    },
+    {
+      "rank": 17,
+      "prev_rank": 18,
+      "tier": "前50%",
+      "school": "安徽农业大学",
+      "score": 86.0
+    },
+    {
+      "rank": 18,
+      "prev_rank": null,
+      "tier": "前50%",
+      "school": "北华大学",
+      "score": 77.0
+    }
+  ],
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "上海软科教育信息咨询有限公司（软科中国最好学科排名）",
+    "source_url": "https://www.shanghairanking.cn/rankings/bcsr/2026/0907",
+    "fetched_at": "2026-11-27",
+    "verified_by": "agent:fetch_bcsr_rankings.py",
+    "note": "官方榜单数据；本科专业按 mappings/undergrad_to_bcsr.json 映射至软科一级学科口径（多对一），榜单学校为该学科研究生培养单位排名"
+  }
+}

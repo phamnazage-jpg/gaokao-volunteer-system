@@ -1,0 +1,150 @@
+{
+  "major_code": "100502K",
+  "major_name": "针灸推拿学",
+  "year": 2026,
+  "ranking_system": "软科中国最好学科排名（BCSR）",
+  "discipline_code": "1005",
+  "rankings": [
+    {
+      "rank": 1,
+      "prev_rank": 1,
+      "tier": "前2名",
+      "school": "北京中医药大学",
+      "score": 1238.0
+    },
+    {
+      "rank": 2,
+      "prev_rank": 2,
+      "tier": "前2名",
+      "school": "上海中医药大学",
+      "score": 1065.0
+    },
+    {
+      "rank": 3,
+      "prev_rank": 3,
+      "tier": "前3名",
+      "school": "广州中医药大学",
+      "score": 799.0
+    },
+    {
+      "rank": 4,
+      "prev_rank": 6,
+      "tier": "前12%",
+      "school": "南京中医药大学",
+      "score": 697.0
+    },
+    {
+      "rank": 5,
+      "prev_rank": 4,
+      "tier": "前20%",
+      "school": "成都中医药大学",
+      "score": 688.0
+    },
+    {
+      "rank": 6,
+      "prev_rank": 5,
+      "tier": "前20%",
+      "school": "浙江中医药大学",
+      "score": 627.0
+    },
+    {
+      "rank": 7,
+      "prev_rank": 7,
+      "tier": "前20%",
+      "school": "天津中医药大学",
+      "score": 565.0
+    },
+    {
+      "rank": 8,
+      "prev_rank": 9,
+      "tier": "前30%",
+      "school": "河南中医药大学",
+      "score": 508.0
+    },
+    {
+      "rank": 9,
+      "prev_rank": 8,
+      "tier": "前30%",
+      "school": "山东中医药大学",
+      "score": 457.0
+    },
+    {
+      "rank": 10,
+      "prev_rank": 10,
+      "tier": "前30%",
+      "school": "湖南中医药大学",
+      "score": 348.0
+    },
+    {
+      "rank": 11,
+      "prev_rank": 12,
+      "tier": "前30%",
+      "school": "长春中医药大学",
+      "score": 312.0
+    },
+    {
+      "rank": 12,
+      "prev_rank": 11,
+      "tier": "前40%",
+      "school": "黑龙江中医药大学",
+      "score": 311.0
+    },
+    {
+      "rank": 13,
+      "prev_rank": 13,
+      "tier": "前40%",
+      "school": "湖北中医药大学",
+      "score": 305.0
+    },
+    {
+      "rank": 14,
+      "prev_rank": 14,
+      "tier": "前40%",
+      "school": "福建中医药大学",
+      "score": 255.0
+    },
+    {
+      "rank": 15,
+      "prev_rank": 15,
+      "tier": "前40%",
+      "school": "首都医科大学",
+      "score": 186.0
+    },
+    {
+      "rank": 16,
+      "prev_rank": 18,
+      "tier": "前50%",
+      "school": "广西中医药大学",
+      "score": 181.0
+    },
+    {
+      "rank": 17,
+      "prev_rank": 16,
+      "tier": "前50%",
+      "school": "安徽中医药大学",
+      "score": 169.0
+    },
+    {
+      "rank": 18,
+      "prev_rank": 17,
+      "tier": "前50%",
+      "school": "江西中医药大学",
+      "score": 164.0
+    },
+    {
+      "rank": 19,
+      "prev_rank": null,
+      "tier": "前50%",
+      "school": "甘肃中医药大学",
+      "score": 120.0
+    }
+  ],
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "上海软科教育信息咨询有限公司（软科中国最好学科排名）",
+    "source_url": "https://www.shanghairanking.cn/rankings/bcsr/2026/1005",
+    "fetched_at": "2026-11-27",
+    "verified_by": "agent:fetch_bcsr_rankings.py",
+    "note": "官方榜单数据；本科专业按 mappings/undergrad_to_bcsr.json 映射至软科一级学科口径（多对一），榜单学校为该学科研究生培养单位排名"
+  }
+}

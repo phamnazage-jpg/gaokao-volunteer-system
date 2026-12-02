@@ -1,48 +1,134 @@
 {
+  "major_code": "083102K",
   "major_name": "消防工程",
   "year": 2024,
-  "source": "软科中国最好学科排名",
+  "ranking_system": "校友会中国大学专业排名（研究型 / 应用型）",
+  "discipline_code": null,
   "rankings": [
     {
-      "school": "中国消防救援学院",
       "rank": 1,
-      "tier": "A+",
-      "score": 93.5,
-      "is_key_discipline": false,
-      "is_double_first_class": false
+      "prev_rank": null,
+      "tier": "A++",
+      "school": "中国人民警察大学",
+      "score": null,
+      "star": "6★",
+      "track": "研究型"
     },
     {
-      "school": "中南大学",
       "rank": 2,
-      "tier": "A",
-      "score": 91.2,
-      "is_key_discipline": true,
-      "is_double_first_class": true
-    },
-    {
-      "school": "中国矿业大学",
-      "rank": 3,
-      "tier": "A",
-      "score": 89.8,
-      "is_key_discipline": true,
-      "is_double_first_class": true
-    },
-    {
+      "prev_rank": null,
+      "tier": "A+",
       "school": "西安科技大学",
+      "score": null,
+      "star": "5★",
+      "track": "研究型"
+    },
+    {
+      "rank": 2,
+      "prev_rank": null,
+      "tier": "A+",
+      "school": "中国矿业大学",
+      "score": null,
+      "star": "5★",
+      "track": "研究型"
+    },
+    {
+      "rank": 2,
+      "prev_rank": null,
+      "tier": "A+",
+      "school": "中南大学",
+      "score": null,
+      "star": "5★",
+      "track": "研究型"
+    },
+    {
+      "rank": 5,
+      "prev_rank": null,
+      "tier": "A",
+      "school": "河南理工大学",
+      "score": null,
+      "star": "4★",
+      "track": "研究型"
+    },
+    {
+      "rank": 5,
+      "prev_rank": null,
+      "tier": "A",
+      "school": "西南交通大学",
+      "score": null,
+      "star": "4★",
+      "track": "研究型"
+    },
+    {
+      "rank": 5,
+      "prev_rank": null,
+      "tier": "A",
+      "school": "中国矿业大学(北京)",
+      "score": null,
+      "star": "4★",
+      "track": "研究型"
+    },
+    {
+      "rank": 1,
+      "prev_rank": null,
+      "tier": "A++",
+      "school": "南京警察学院",
+      "score": null,
+      "star": "6★",
+      "track": "应用型"
+    },
+    {
+      "rank": 2,
+      "prev_rank": null,
+      "tier": "A+",
+      "school": "中国消防救援学院",
+      "score": null,
+      "star": "5★",
+      "track": "应用型"
+    },
+    {
+      "rank": 2,
+      "prev_rank": null,
+      "tier": "A+",
+      "school": "重庆科技大学",
+      "score": null,
+      "star": "5★",
+      "track": "应用型"
+    },
+    {
       "rank": 4,
-      "tier": "A-",
-      "score": 88.5,
-      "is_key_discipline": false,
-      "is_double_first_class": false
+      "prev_rank": null,
+      "tier": "A",
+      "school": "湖北警官学院",
+      "score": null,
+      "star": "4★",
+      "track": "应用型"
+    },
+    {
+      "rank": 4,
+      "prev_rank": null,
+      "tier": "A",
+      "school": "中国矿业大学徐海学院",
+      "score": null,
+      "star": "4★",
+      "track": "应用型"
+    },
+    {
+      "rank": 4,
+      "prev_rank": null,
+      "tier": "A",
+      "school": "中国民用航空飞行学院",
+      "score": null,
+      "star": "4★",
+      "track": "应用型"
     }
   ],
   "provenance": {
-    "evidence_level": "seed_estimated",
-    "publisher": null,
-    "source_url": null,
-    "fetched_at": null,
-    "verified_by": null,
-    "note": "整理/样例数据，非官方榜单。软科中国最好学科排名无「公安技术」学科榜单（公安院校特设专业类，见 mappings/undergrad_to_bcsr.json confidence=none），无法从官方渠道核验；仅供参考，不作为录取依据。",
-    "declared_source": "软科中国最好学科排名"
+    "evidence_level": "official_release",
+    "publisher": "艾瑞深校友会网（Cuaa.net）",
+    "source_url": "http://www.cuaa.net/2022index/news/news.jsp?information_id=13254",
+    "fetched_at": "2026-11-27",
+    "verified_by": "agent:fill_unmapped_rankings.py",
+    "note": "校友会公开发布的本科专业排名，研究型/应用型分榜，track 字段区分榜单类型；软科中国最好学科排名无公安学/公安技术一级学科榜单，故按本科专业口径补充。发布方只公布档次与星级，不公布分数，score 一律为 null；仅供填报参考，不作为录取依据。"
   }
 }

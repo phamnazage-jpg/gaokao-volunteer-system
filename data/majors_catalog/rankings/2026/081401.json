@@ -1,0 +1,171 @@
+{
+  "major_code": "081401",
+  "major_name": "地质工程",
+  "year": 2026,
+  "ranking_system": "软科中国最好学科排名（BCSR）",
+  "discipline_code": "0818",
+  "rankings": [
+    {
+      "rank": 1,
+      "prev_rank": 1,
+      "tier": "前2名",
+      "school": "中国地质大学（武汉）",
+      "score": 1362.0
+    },
+    {
+      "rank": 2,
+      "prev_rank": 2,
+      "tier": "前2名",
+      "school": "中国石油大学（华东）",
+      "score": 890.0
+    },
+    {
+      "rank": 3,
+      "prev_rank": 5,
+      "tier": "前7%",
+      "school": "中国石油大学（北京）",
+      "score": 804.0
+    },
+    {
+      "rank": 4,
+      "prev_rank": 4,
+      "tier": "前12%",
+      "school": "中国地质大学（北京）",
+      "score": 785.0
+    },
+    {
+      "rank": 5,
+      "prev_rank": 3,
+      "tier": "前12%",
+      "school": "成都理工大学",
+      "score": 723.0
+    },
+    {
+      "rank": 6,
+      "prev_rank": 8,
+      "tier": "前20%",
+      "school": "中国矿业大学",
+      "score": 512.0
+    },
+    {
+      "rank": 7,
+      "prev_rank": 6,
+      "tier": "前20%",
+      "school": "吉林大学",
+      "score": 509.0
+    },
+    {
+      "rank": 8,
+      "prev_rank": 9,
+      "tier": "前20%",
+      "school": "同济大学",
+      "score": 420.0
+    },
+    {
+      "rank": 9,
+      "prev_rank": 7,
+      "tier": "前20%",
+      "school": "中国矿业大学（北京）",
+      "score": 370.0
+    },
+    {
+      "rank": 10,
+      "prev_rank": 11,
+      "tier": "前30%",
+      "school": "长安大学",
+      "score": 349.0
+    },
+    {
+      "rank": 11,
+      "prev_rank": 10,
+      "tier": "前30%",
+      "school": "中南大学",
+      "score": 348.0
+    },
+    {
+      "rank": 12,
+      "prev_rank": 12,
+      "tier": "前30%",
+      "school": "南京大学",
+      "score": 314.0
+    },
+    {
+      "rank": 13,
+      "prev_rank": 21,
+      "tier": "前30%",
+      "school": "西南石油大学",
+      "score": 281.0
+    },
+    {
+      "rank": 14,
+      "prev_rank": 19,
+      "tier": "前40%",
+      "school": "西安科技大学",
+      "score": 258.0
+    },
+    {
+      "rank": 15,
+      "prev_rank": 18,
+      "tier": "前40%",
+      "school": "东华理工大学",
+      "score": 242.0
+    },
+    {
+      "rank": 16,
+      "prev_rank": 14,
+      "tier": "前40%",
+      "school": "河海大学",
+      "score": 232.0
+    },
+    {
+      "rank": 17,
+      "prev_rank": 17,
+      "tier": "前40%",
+      "school": "桂林理工大学",
+      "score": 203.0
+    },
+    {
+      "rank": 18,
+      "prev_rank": 20,
+      "tier": "前40%",
+      "school": "贵州大学",
+      "score": 151.0
+    },
+    {
+      "rank": 19,
+      "prev_rank": null,
+      "tier": "前50%",
+      "school": "山东科技大学",
+      "score": 150.0
+    },
+    {
+      "rank": 20,
+      "prev_rank": 15,
+      "tier": "前50%",
+      "school": "河南理工大学",
+      "score": 149.0
+    },
+    {
+      "rank": 21,
+      "prev_rank": 22,
+      "tier": "前50%",
+      "school": "西安石油大学",
+      "score": 119.0
+    },
+    {
+      "rank": 22,
+      "prev_rank": null,
+      "tier": "前50%",
+      "school": "西南交通大学",
+      "score": 116.0
+    }
+  ],
+  "provenance": {
+    "evidence_level": "official_release",
+    "publisher": "上海软科教育信息咨询有限公司（软科中国最好学科排名）",
+    "source_url": "https://www.shanghairanking.cn/rankings/bcsr/2026/0818",
+    "fetched_at": "2026-11-27",
+    "verified_by": "agent:fetch_bcsr_rankings.py",
+    "note": "官方榜单数据；本科专业按 mappings/undergrad_to_bcsr.json 映射至软科一级学科口径（多对一），榜单学校为该学科研究生培养单位排名"
+  }
+}
