@@ -3,7 +3,7 @@
 最后更新: 2026-12-02
 当前 HEAD: 以 `git rev-parse HEAD` 为准（2026-12-02 修复基线 `271be481`；此前复核基线 `f239125` 起；majors 证据化 P1/P2/P3 + employment 官方维度见 `84a388d`）
 
-状态词（2026-12-02 实测，以 CI 最后一次运行为准）: `pytest 1504 passed / admin/tests 250 passed / vitest 357 passed (88 files) / tsc 0 error / pnpm lint 0 error / ruff 0 errors / mypy 0 errors (350 files) / pnpm build exit 0（入口 chunk 113.15 KB < 150 KB）/ 生产依赖 audit 0 critical+high（zod 一处按 GHSA 豁免，见已知风险）/ docs gate GREEN / 明文凭据门禁 GREEN / majors evidence gate PASS / 路由鉴权契约测试 PASS。Playwright E2E 与线上 acceptance 待执行。`
+状态词（2026-12-02 实测，以 CI 最后一次运行为准）: `pytest 1504 passed / admin/tests 250 passed / vitest 357 passed (88 files) / tsc 0 error / pnpm lint 0 error / ruff 0 errors / mypy 0 errors (350 files) / pnpm build exit 0（入口 chunk 113.15 KB < 150 KB）/ 生产依赖 audit 0 critical+high（zod 一处按 GHSA 豁免，见已知风险）/ docs gate GREEN / 明文凭据门禁 GREEN / majors evidence gate PASS / 路由鉴权契约测试 PASS / Playwright E2E 4 浏览器 120 passed + 4 skipped。线上真实 acceptance 待执行。`
 
 验证命令（可复跑）:
 ```bash
