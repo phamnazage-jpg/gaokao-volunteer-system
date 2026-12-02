@@ -3,7 +3,32 @@
 最后更新: 2026-12-02
 当前 HEAD: 以 `git rev-parse HEAD` 为准（2026-12-02 修复基线 `271be481`；此前复核基线 `f239125` 起；majors 证据化 P1/P2/P3 + employment 官方维度见 `84a388d`）
 
-状态词: `后端本地门禁通过（pytest 1467 passed / docs gate GREEN）/ 前端门禁全绿（vitest 355 passed，tsc 0 error，vite build exit=0）/ H5 pnpm audit 88→12（critical 6→0）/ majors 证据分级真实浏览器视觉验收通过 / employment 官方维度接入完成（双证据分离，194/194）/ 100-case e2e 全绿（全量 review_start 100/100，fullchain 87/87，full_plan 87/87，cwb 87/87，contract_boundary 13/13）/ GOV-1 残留清零 / T0-2 方案 A 实施完成（写端点 per-IP 限流，pytest 无回归）/ GOV-2 官方核验续期完成（149 份真实官方内容验证通过续期，overdue 297→148，剩余 148 触及"官方具体规则页 URL 缺失"边界需人工补源）/ 线上真实 acceptance 待执行`
+状态词（2026-12-02 实测，以 CI 最后一次运行为准）: `pytest 1504 passed / admin/tests 250 passed / vitest 357 passed (88 files) / tsc 0 error / pnpm lint 0 error / ruff 0 errors / mypy 0 errors (350 files) / pnpm build exit 0（入口 chunk 113.15 KB < 150 KB）/ 生产依赖 audit 0 critical+high（zod 一处按 GHSA 豁免，见已知风险）/ docs gate GREEN / 明文凭据门禁 GREEN / majors evidence gate PASS / 路由鉴权契约测试 PASS。Playwright E2E 与线上 acceptance 待执行。`
+
+验证命令（可复跑）:
+```bash
+.venv/bin/python -m pytest -q
+pnpm --filter @gaokao/web typecheck && pnpm --filter @gaokao/web lint && pnpm --filter @gaokao/web test
+pnpm --filter @gaokao/web build
+.venv/bin/python -m ruff check . --exclude .venv,.worktrees,tools/diag
+.venv/bin/python -m mypy . --explicit-package-bases --exclude tools/diag
+pnpm audit --prod --audit-level=high --ignore GHSA-mrhx-c7xc-m3w5
+```
+
+## 已知风险与边界（2026-12-02）
+
+- **限流是进程内字典**：登录 5 次/300s（用户名+IP）+ 20 次/IP，重启清零，多 worker/多实例时配额翻倍。当前 Docker 单进程配置可接受；扩多实例前必须改共享存储（Redis）。
+- **CSP 仍允许 `unsafe-inline`**：旧服务端后台的内联脚本依赖它，Swagger 也需要。管理员 token 已不再写 localStorage/URL（见下方安全项），但 CSP 收紧需先给旧页面加 nonce，列入后续迭代。
+- **zod 3.x 一处高危豁免**：GHSA-mrhx-c7xc-m3w5（超大集合校验内存耗尽），修复需升 zod 4.x。但 `@zodios/core@10.9.6` peer 仅支持 zod 3.x，升级需重构 `api-client.ts`（26 处调用），列入后续迭代。生产门禁已显式豁免并记录。
+- **dev 工具链漏洞**：`@lhci/cli>lighthouse>extract-zip/body-parser`、`vite`、`@lhci/cli>ws` 等共 5 high，均在 devDependencies，不影响生产产物；审计门禁只卡 dev critical。
+- **双后台 UI 待产品决策**：`/admin/login`、`/dashboard`、`/admin/orders/new` 仍由 FastAPI 服务端 HTML 页占用，React 后台在相同路径不可达；README 当前声明保留旧后台，两套 token 存储并存。收敛前需明确保留哪套，不要静默删除有完整测试覆盖的旧页面。
+- **Portal token**：jti 吊销表与验证时检查已实现（迁移 4 `add_portal_token_revocations`）；TTL 仍为 30 天，token 出现在 URL path 但已在日志层脱敏（`sanitize_path`）。缩短 TTL 会影响已发出 token，需产品决策。
+
+## 本轮安全改进（2026-12-02）
+
+- 管理员 token 不再写入 localStorage，也不再通过 URL query 传递（`admin/routes/ui.py`）。
+- portal token 在 access log / business error log / rate limit log 中统一脱敏（`admin/logging_utils.sanitize_path`），附回归测试。
+
 
 2026-12-01 就业评价维度与薪资分位（当前真相）:
 

@@ -23,6 +23,11 @@ jobs:
   ci:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        # P3-1: 本地 Node 26 与 CI 20 漂移；矩阵覆盖最低支持版与中间版。
+        node-version: ['20', '22']
     steps:
       - uses: actions/checkout@v4
 
@@ -34,7 +39,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: ${{ matrix.node-version }}
           cache: 'pnpm'
 
       - name: Install dependencies
