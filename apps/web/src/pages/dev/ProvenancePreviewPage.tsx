@@ -11,7 +11,7 @@ import { ProvenanceBadge } from '@/components/shared/ProvenanceBadge';
 import { formatRatePercent } from '@/lib/format';
 
 interface DataProvenance {
-  evidence_level: 'official_release' | 'official_derived' | 'seed_estimated' | string;
+  evidence_level: string;
   publisher?: string | null;
   source_url?: string | null;
   fetched_at?: string | null;
@@ -75,9 +75,9 @@ export function ProvenancePreviewPage() {
     let cancelled = false;
     fetch('/api/data-query/majors/080901/rankings?year=2024')
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
-      .then((d) => {
+      .then((d: { provenance?: DataProvenance | null }) => {
         if (!cancelled) {
-          setLive((d.provenance as DataProvenance) ?? null);
+          setLive(d.provenance ?? null);
           setLiveState('ok');
         }
       })
@@ -87,7 +87,7 @@ export function ProvenancePreviewPage() {
     fetch('/api/data-query/majors/080901/employment?year=2024')
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
       .then((d) => {
-        if (!cancelled) setEmp(d);
+        if (!cancelled) setEmp(d as Parameters<typeof setEmp>[0]);
       })
       .catch(() => {
         if (!cancelled) setEmp(null);

@@ -53,8 +53,12 @@ if (typeof window !== 'undefined') {
  */
 import { transferableAbortController } from 'node:util';
 
-const NativeAbortController = Object.getPrototypeOf(transferableAbortController()).constructor as typeof AbortController;
-const NativeAbortSignal = Object.getPrototypeOf(new NativeAbortController().signal).constructor as typeof AbortSignal;
+const controllerInstance = transferableAbortController();
+const controllerProto = Object.getPrototypeOf(controllerInstance) as { constructor: typeof AbortController };
+const NativeAbortController = controllerProto.constructor;
+const signalInstance = controllerInstance.signal;
+const signalProto = Object.getPrototypeOf(signalInstance) as { constructor: typeof AbortSignal };
+const NativeAbortSignal = signalProto.constructor;
 
 for (const target of [globalThis, typeof window !== 'undefined' ? window : undefined]) {
   if (!target) continue;
