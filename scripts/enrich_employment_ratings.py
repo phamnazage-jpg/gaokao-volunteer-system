@@ -35,7 +35,7 @@ from urllib.parse import parse_qs, urlparse
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
-from fetch_xz_speciality import BASE, _extract_brace_json, _get  # noqa: E402
+from fetch_xz_speciality import BASE, _extract_brace_json, _get  # type: ignore[import-not-found]  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DEFAULT_DIR = ROOT / "data" / "majors_catalog" / "employment_official" / "2024"
@@ -52,7 +52,8 @@ def _spec_id_from_provenance(doc: dict) -> str | None:
     if not url:
         return None
     qs = parse_qs(urlparse(url).query)
-    return (qs.get("specId") or [None])[0]
+    spec_ids = qs.get("specId")
+    return spec_ids[0] if spec_ids else None
 
 
 def _rating_item(raw: object) -> dict | None:
@@ -73,7 +74,7 @@ def fetch_ratings(spec_id: str) -> dict:
         f"{BASE}/speciality/index.action",
     )
     basic = _extract_brace_json(html, "basicVo") or {}
-    ratings = {}
+    ratings: dict[str, object] = {}
     for src_key, out_key in RATING_KEYS.items():
         item = _rating_item(basic.get(src_key))
         if item is not None:

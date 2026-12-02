@@ -1078,6 +1078,7 @@ def get_major_rankings(major_code: str, year: int = 2024) -> MajorRankingRespons
 
     # 仅旁路数据时：主榜留空，名称/来源/证据取自旁路榜单
     if data is None:
+        assert nd is not None  # 上方已排除 data 与 nd 同时为 None
         return MajorRankingResponse(
             major_name=nd.get("major_name", ""),
             year=nd.get("year", year),
@@ -1148,6 +1149,7 @@ def get_major_employment(major_code: str, year: int = 2024) -> MajorEmploymentRe
     # 仅官方数据时：估算指标区全部留空（不编造），顶层 provenance 亦为空；
     # 官方证据保留在 official.provenance，与估算区严格分离，避免误读。
     if data is None:
+        assert official_doc is not None  # 上方已排除 data 与 official_doc 同时为 None
         return MajorEmploymentResponse(
             major_name=official_doc.get("major_name", ""),
             year=official_doc.get("year", year),

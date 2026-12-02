@@ -20,7 +20,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 GATE = PROJECT_ROOT / "scripts" / "check_majors_evidence.py"
 
 sys.path.insert(0, str(PROJECT_ROOT / "scripts"))
-import check_majors_evidence as gate  # noqa: E402
+import check_majors_evidence as gate  # type: ignore[import-not-found]  # noqa: E402
 
 
 def _write(kind: str, tmp_path: Path, payload: dict) -> None:

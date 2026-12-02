@@ -111,7 +111,7 @@ run_checks() {
   python -m ruff check . --exclude .venv,.worktrees,tools/diag
 
   log "running mypy"
-  python -m mypy .
+  python -m mypy . --explicit-package-bases --exclude tools/diag
 
   log "crowd_db quality summary (防漂移监控)"
   python -m data.crowd_db.quality_summary --human

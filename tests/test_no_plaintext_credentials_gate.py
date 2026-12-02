@@ -18,7 +18,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = PROJECT_ROOT / "scripts" / "check_no_plaintext_credentials.py"
 
 sys.path.insert(0, str(PROJECT_ROOT / "scripts"))
-import check_no_plaintext_credentials as cred_gate  # noqa: E402
+import check_no_plaintext_credentials as cred_gate  # type: ignore[import-not-found]  # noqa: E402
 
 
 def test_gate_passes_on_current_repo() -> None:

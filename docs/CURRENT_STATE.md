@@ -1,11 +1,91 @@
 # CURRENT_STATE
 
-最后更新: 2026-10-20
-当前 HEAD: 以 `git rev-parse HEAD` 为准（本次复核基线 `f239125` 起；majors 证据化 P1/P2/P3 + employment 官方维度见 `84a388d`；本轮 2026-10-19 review 全量验证与缺口收口见 git log）
+最后更新: 2026-12-02
+当前 HEAD: 以 `git rev-parse HEAD` 为准（2026-12-02 修复基线 `271be481`；此前复核基线 `f239125` 起；majors 证据化 P1/P2/P3 + employment 官方维度见 `84a388d`）
 
 状态词: `后端本地门禁通过（pytest 1467 passed / docs gate GREEN）/ 前端门禁全绿（vitest 355 passed，tsc 0 error，vite build exit=0）/ H5 pnpm audit 88→12（critical 6→0）/ majors 证据分级真实浏览器视觉验收通过 / employment 官方维度接入完成（双证据分离，194/194）/ 100-case e2e 全绿（全量 review_start 100/100，fullchain 87/87，full_plan 87/87，cwb 87/87，contract_boundary 13/13）/ GOV-1 残留清零 / T0-2 方案 A 实施完成（写端点 per-IP 限流，pytest 无回归）/ GOV-2 官方核验续期完成（149 份真实官方内容验证通过续期，overdue 297→148，剩余 148 触及"官方具体规则页 URL 缺失"边界需人工补源）/ 线上真实 acceptance 待执行`
 
-2026-10-19 Review 全量验证与缺口收口（当前真相）:
+2026-12-01 就业评价维度与薪资分位（当前真相）:
+
+- **薪酬复核结论**：穷举学职平台详情页内嵌 JSON 键，确认 `byfzVo.salaryImgVo` 仍只有
+  `imgId` / `statsByXk` / `showColorDesc`，无结构化薪酬数值；维持"不 OCR、不伪造"结论。
+  仅记录 `salary_index_scope`（本专业 203 / 专业类 310）作为口径标记。
+- **新增官方评价维度**：`scripts/enrich_employment_ratings.py` 从 `basicVo` 抽取
+  `official.rating`（就业 / 综合 / 教学质量 / 办学条件，各含 1-5 分与样本量），
+  770 份带字段、515 份有有效样本；前端明确标注"学生评价，非就业率"。
+- **薪资分位展示**：估算区显示 P25/P50/P75/P90（来自既有 194 份 `seed_estimated`），
+  与估算警示同时出现，不与官方区混排。
+- **历史错挂修正**：`employment/2024/080807T.json`（实为智慧海洋技术）更正为
+  `081905T.json`，与国家目录一致；`080807T` 保留昨日补入的工业智能官方数据。
+- **验证**：专业数据 45 项、就业契约 13 项、前端 6 项测试全绿；tsc 0 error；
+  证据门禁 PASS；报告 `reports/EMPLOYMENT_SALARY_REFINEMENT_2026-12-01.md`。
+
+2026-11-30 就业信息完善（历史）:
+
+- **补 1 份真实官方数据**：对 117 个无官方就业数据的专业逐一复核，其中 28 个在学职平台
+  目录有条目，重试后仅 `080807T` 工业智能有实质数据（满意度 6 样本、14 条从业方向，
+  `direction_scope=自动化类` 表示从业方向为专业类兜底），写入后官方就业文件 **770 份**
+  （覆盖 2026 目录 767/883，86.9%）。其余 116 个专业平台确实无数据，保持留空不编造。
+- **低样本置信度提示**：前端详情面板对 `sample_count < 30` 的官方满意度显示醒目提示
+  （中英双语），大样本不显示；数据层测试强制满意度记录必须携带可核验的样本量。
+- **可复现性**：学职平台目录抓取结果版本化为
+  `data/majors_catalog/cache/xz_catalog_2026-10-15.json`（1,778 条），不再依赖被
+  .gitignore 忽略的原始缓存。
+- **验证**：专业数据 44 项测试全绿、证据门禁 PASS（official_release 2,846）、
+  前端 5 项测试全绿、tsc 0 error。详见 `reports/EMPLOYMENT_REFINEMENT_2026-11-30.md`。
+
+2026-11-29 专业排名与就业信息扩展（历史）:
+
+- **就业官方维度大幅扩展**：`scripts/fetch_xz_speciality.py` 增加 `--names-from`，
+  从学职平台（教育部学生服务与素质发展中心/学信网）批量抓取，`employment_official/2024/`
+  由 194 份扩展到 **769 份 `official_release`**（覆盖 2026 目录 766/883，86.8%）；
+  706 份有就业满意度、624 份有从业方向、669 份有升学专业。
+- **证据工程闭环**：新增 `scripts/normalize_employment_official.py` 统一补 `verified_by`
+  （640 份）并移除 28 份无实质数据的空文件；`check_majors_evidence.py` 与
+  `test_evidence_provenance` 的 KINDS 纳入 `employment_official`。
+- **API/前端修复“仅官方数据”分支**：此前就业端点以 `employment/` 估算文件存在为前提，
+  只扩官方会 404；现改为估算区全空、顶层 provenance 为空、证据仅在 `official.provenance`；
+  同时补齐 `salary_p90/unemployment_rate/top_cities` 等既有契约丢字段。
+- **新增金平果本科专业排名旁路**：`scripts/fetch_nseac_rankings.py` 抓取中国科教评价网
+  2026 版分专业竞争力榜单 423 份，写入 `rankings_nseac/2026/`。本科专业口径，与软科
+  BCSR 学科口径不同，**独立存放、不混排**；只公布等级不公布分数（`score=null`）。
+  API 通过 `alternate_rankings/alternate_source` 透出，前端详情页分块展示。
+- **软科 BCMR 未采用（诚实边界）**：页面 Payload 仅含报告元数据，排名本体走需授权的
+  `/api/v2010/*`（实测 401），无法无授权批量抓取，故未写入任何数据。
+- 新增门禁：`test_employment_coverage.py`（5 项）、`test_nseac_rankings.py`（5 项）、
+  `test_rankings/employment` 仅官方分支契约；相关 65 项测试全绿。
+
+2026-11-28 国家级专业目录更新到 2026 版（历史）:
+
+- **目录升级**：`national/latest.json` 与新增的 `national/2026.json` 由教育部官方 PDF
+  （2026 年 4 月发布）重建，**883 专业 / 13 门类 / 92 专业类**；2024 版 692 专业快照保留。
+- **可复现脚本**：`scripts/update_national_catalog.py` 下载 2024/2025/2026 官方 PDF、
+  pdftotext 解析、继承旧增强字段，`--apply` 才写盘（默认 dry-run）。
+- **年度增量**：2025 目录 845（较 2024 官方 816 增 29 种），2026 目录 883（净增 38 种），
+  与教育部公布数字一致。2026 新增「交叉学科」门类，15 种专业中 11 种由原工学/医学迁入
+  （代码 `083xxx`/`1010xx` → `1400xx`，`notes` 保留 `原专业代码`）。
+- **数据质量修复**：旧 latest 有 25 条 `name` 为空（学位注释行解析错误），已按官方 PDF 修复；
+  `year_added` 从 2024 官方 PDF「增设年度」列提取 309 条真实年份，不再统一为 1998。
+- **缺口（诚实）**：2026 新增 38 专业无 scores/rankings/employment 衍生数据，留空不编造；
+  排名覆盖测试仍以 2024 快照 692 为基准。`data/majors_catalog/tests/test_national_catalog.py`
+  新增 10 项门禁防回退。
+
+2026-11-27 专业排名数据补齐（历史）:
+
+- **新增 2025/2026 软科 BCSR 官方榜单**：`fetch_bcsr_rankings.py` 支持 `--year`，
+  两年各抓取 81 个学科、写盘 687 份/年，失败 0；`source_url` 指向对应年度学科页。
+- **补齐 5 个公安类专业排名**：公安学/公安技术类在软科映射表为 `confidence=none`，
+  原 3 专业无文件、2 专业为编造分数的 `seed_estimated` 占位；现用校友会公开发布的
+  2024/2025/2026 专业排名（研究型/应用型分榜，`track` 标记，`score=null`）替换，
+  共 15 份，`evidence_level=official_release` + 发布页 URL。
+- **覆盖度**：2024/2025/2026 主文件均 692/692 专业全覆盖；2024 另有 82 份 `_moe`
+  第五轮存档（`seed_estimated`）。证据门禁 PASS；专业数据测试 41 passed。
+- **契约修复**：`rankings` API 不再丢弃 `ranking_system / discipline_code /
+  prev_rank / track / star`，`source` 对官方 BCSR 不再退化为空串；前端 Zod 与
+  详情页同步透出榜单类型。
+- 新增 `data/majors_catalog/tests/test_rankings_coverage.py` 防复制旧年份、防编造分数。
+
+2026-10-19 Review 全量验证与缺口收口（历史）:
 
 - **100-case smoke e2e 404 根因查明并修复**：根因是 100-case 脚本断言的是**已废弃的 legacy 后端渲染 HTML 流**（`3c6d17a` 已迁移为 React SPA + JSON API）。实测证实：`GET /review/start` 现返回 SPA index.html 壳（`content-type:text/html` + `accept-ranges:bytes`，中文内容由 JS 异步渲染，HTML grep 取不到）；`GET /portal/{token}/status|info|payment/success` 全是 SPA fallback（1730 bytes index.html），非真实后端路由（仅 `web_public/portal.py` 有 POST `/info`、`/attachments`、`/deletion-request`）。React `PortalPage` 实际只调用 `GET /api/portal/{token}/full-plan` + `/cwb`（真实 JSON 路由，401 token 校验非 fallback）。已将脚本后段断言同步为当前 JSON 契约（实测确认 `/api/portal/{token}/full-plan`、`/cwb` 为真实 JSON），并消除 `st==200` 虚假阳性断言。**修复后 smoke 全绿：`review_start_pass=12/12`（原 0/12）、`fullchain_pass=9/9`（原 0/9）、`full_plan_pass=9/9`（原 0/9）、`cwb_pass=9/9`（原 0/9）、`contract_boundary_pass=3/3`、EXIT=0**。
 - **T0-5 `.nvmrc` 已建**：CI 固定 node 20（`web-ci.yml:23 node-version: '20'`），本地 v26 不一致；已建 `.nvmrc=20` 对齐。
@@ -19,14 +99,14 @@
 - **P2 employment 路径 C**：194 份保持 `seed_estimated` + 统一估算警示；多源交叉验证量化偏差（计算机类 +11.6pp），判定不得作为精确值展示。
 - **employment 官方维度接入（2026-10-15 决策 A）**：用户暂不采购麦可思，改用官方免费源学职平台「专业洞察」（教育部学生服务与素质发展中心/学信网）引入可结构化维度。新增 `scripts/fetch_xz_speciality.py` + `data/majors_catalog/employment_official/2024/`（**194/194** 专业，全部 `official_release`）。**专业身份按名称匹配**（代码漂移修正：学职目录存在年际代码漂移，原按代码匹配曾致 35 份数据错挂，已改名称优先并加门禁 `test_official_files_are_identity_consistent`）。**双证据严格分离**：估算 `metrics` 仍 `seed_estimated` + 强警示，官方维度走独立 `official` 字段与独立区块/徽标，未改动任何 evidence_level 凑绿。官方口径诚实边界：满意度为 1-5 分制评分（非就业率）；薪酬指数/升学指数/就业省份为服务端 PNG 无结构化数值，未采集（OCR 方案已评估否决，见 `docs/majors/EMPLOYMENT_CHART_OCR_ASSESSMENT.md`）；官方不公布专业级直接就业率与薪资绝对值，故官方区不含这两项。
 - **P3 前端来源徽标**：`ProvenanceBadge.tsx` 三级视觉分级（emerald/blue/amber + `data-evidence-level`），`MajorsPage` 详情接线；真实浏览器视觉验收通过（dev-only `/__preview/provenance` 隔离预览，chrome 实测三级徽标可见 + 颜色分级 + live 真实后端数据；生产构建 DCE 不泄漏 dev 路由）。
-- **证据分布（实测）**：`scores` 2450 = official_derived；`rankings` 687 = official_release / 82 = seed_estimated；`employment` 194 = seed_estimated；`employment_official` 194 = official_release。
+- **证据分布（2026-10-15 实测，已被 2026-11-27 补齐更新）**：`scores` 2450 = official_derived；`rankings` 687 = official_release / 82 = seed_estimated；`employment` 194 = seed_estimated；`employment_official` 194 = official_release。当前值见本节顶部 2026-11-27 条目。
 - 前端测试环境根因修复：Node ≥22 内置 `localStorage` 遮蔽 jsdom → 新增 `apps/web/src/test/polyfills.ts`；另修 jsdom/undici AbortSignal 跨 realm 不匹配（vitest#8374）。
 - 计划完成判定回填：`docs/plans/2026-10-15-majors-evidence-upgrade-plan.md` §6 全 [x]。
 
 2026-10-15 数据现状（当前真相）:
 
-- 全国专业目录 692/692（增强信息全覆盖）；院校专业映射 3,440 所；官方投档数据 18 省 / 161,297 条；专业分数 2,450；专业排行 771（687 官方 + 84 seed_estimated）；专业就业 194（seed_estimated）+ 194 官方维度（official_release）。
-- **证据化分层（已可量化，2026-10-16 实测）**：`scores` 2,450 份全部 `official_derived`（源自 `data/enrollment/` 官方投档）；`rankings` 687 `official_release` / 84 `seed_estimated`；`employment` 194 `seed_estimated`（麦可思估算，带统一警示）；`employment_official` 194 `official_release`（学职平台）。下一步（需商务决策）：employment 估算升级为官方/商业数据源。
+- 全国专业目录 692/692（增强信息全覆盖）；院校专业映射 3,440 所；官方投档数据 18 省 / 161,297 条；专业分数 2,450；专业排行 2024：774 份（687 软科 + 82 第五轮 + 5 校友会）/ 2025、2026：各 692 份（687 软科 + 5 校友会）；专业就业 194（seed_estimated）+ 194 官方维度（official_release）。
+- **证据化分层（2026-11-27 实测）**：`scores` 2,450 份全部 `official_derived`（源自 `data/enrollment/` 官方投档）；`rankings` 三年主文件 692/692 全覆盖，`official_release` 692 份/年（687 软科 + 5 校友会），2024 另有 82 份 `seed_estimated` 第五轮存档；`employment` 194 `seed_estimated`（麦可思估算，带统一警示）；`employment_official` 194 `official_release`（学职平台）。下一步（需商务决策）：employment 估算升级为官方/商业数据源。
 - Review 收口剩余未闭环（不得计入完成）：T0-2 业务 `/api/*` 鉴权口径（待产品拍板 A/B）、T0-5 Node 24 兼容（`.nvmrc` 未建）、H5 前端 `pnpm audit`（实测 6 critical / 51 high，web-ci 该步上线即红）、GOV-1 残留（`short_links.db-shm/-wal`）、EXT B1–B11 线上验收。
 - 规则证据数据债（GOV-2 硬失败下的真实状态）：`gaokao-cli rules verify` → `ok=False`，`overdue_evidence_rule_count=297`。续期必须逐份真实核验官方来源后更新，不得批量改日期凑绿。
 

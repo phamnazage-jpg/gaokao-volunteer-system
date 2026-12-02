@@ -4,6 +4,16 @@
 
 ---
 
+## v2.1.22 (2026-12-02) — 恢复 CI 门禁：审计拆分、lint/类型修复、入口拆包
+
+### 🔧 工程门禁
+- `package.json`：移除全局 `brace-expansion=5.0.12`（导致 minimatch@3 崩溃），改为按父包作用域 `minimatch@3>brace-expansion=1.1.22`；`cross-spawn` 升至 7.1.0，`ws` 升至 8.23.1，`react-router` 升至 7.18.5，`follow-redirects` 升至 1.16.3。
+- `web-ci.yml`：依赖审计拆成生产（无 critical/high）与 dev 工具链（只卡 critical）两道门禁；zod 4.x 因 `@zodios/core` peer 约束暂豁免 GHSA-mrhx-c7xc-m3w5 并记录为已知风险。
+- ESLint：`ProvenancePreviewPage.tsx` 的类型断言、`polyfills.ts` 的 AbortController 原型访问改为类型安全写法，`pnpm lint` 从崩溃恢复到 0 error。
+- ruff/mypy：移走诊断脚本、删除 `gov2_renew.py` 死代码；mypy 统一 `--explicit-package-bases --exclude tools/diag`，修复全部类型错。
+- 构建：管理页面改为 React.lazy，入口 chunk 151.24 KB → 113.15 KB，`pnpm build` 恢复预算内。
+- 工作区：2622 个未提交文件按主题收敛为 7 个提交，缓存目录加入 `.gitignore`。
+
 ## v2.1.21 (2026-12-01) — 就业评价维度与薪资分位展示（薪酬仍不伪造）
 
 ### 📊 数据

@@ -18,17 +18,7 @@ import { ConsultationsPage } from './pages/ConsultationsPage';
 import { AboutPage } from './pages/AboutPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 import { PortalPage } from './pages/PortalPage';
-import { AdminLoginPage } from './pages/admin/LoginPage';
 import { ForbiddenPage } from './pages/admin/ForbiddenPage';
-import { AdminOrdersPage } from './pages/admin/OrdersPage';
-import { AdminOrderDetailPage } from './pages/admin/OrderDetailPage';
-import { AdminCasesPage } from './pages/admin/CasesPage';
-import { AdminCaseDetailPage } from './pages/admin/CaseDetailPage';
-import { AdminShareLinksPage } from './pages/admin/ShareLinksPage';
-import { AdminPostersPage } from './pages/admin/PostersPage';
-import { AdminMajorsPage } from './pages/admin/MajorsPage';
-import { AdminSchoolsPage } from './pages/admin/SchoolsPage';
-import { AdminErrorPage } from './pages/admin/ErrorPage';
 import { AppLayout } from './layouts/AppLayout';
 import { AdminLayout } from './layouts/AdminLayout';
 import { RequireAuth } from './components/admin/RequireAuth';
@@ -43,6 +33,16 @@ const AdminDashboardPage = lazy(() => import('./pages/admin/DashboardPage').then
 const AdminShareLinkDetailPage = lazy(() => import('./pages/admin/ShareLinkDetailPage').then((m) => ({ default: m.AdminShareLinkDetailPage })));
 const AdminScoreLinesPage = lazy(() => import('./pages/admin/ScoreLinesPage').then((m) => ({ default: m.AdminScoreLinesPage })));
 const AdminRankEstimatorPage = lazy(() => import('./pages/admin/RankEstimatorPage').then((m) => ({ default: m.AdminRankEstimatorPage })));
+const AdminLoginPage = lazy(() => import('./pages/admin/LoginPage').then((m) => ({ default: m.AdminLoginPage })));
+const AdminOrdersPage = lazy(() => import('./pages/admin/OrdersPage').then((m) => ({ default: m.AdminOrdersPage })));
+const AdminOrderDetailPage = lazy(() => import('./pages/admin/OrderDetailPage').then((m) => ({ default: m.AdminOrderDetailPage })));
+const AdminCasesPage = lazy(() => import('./pages/admin/CasesPage').then((m) => ({ default: m.AdminCasesPage })));
+const AdminCaseDetailPage = lazy(() => import('./pages/admin/CaseDetailPage').then((m) => ({ default: m.AdminCaseDetailPage })));
+const AdminShareLinksPage = lazy(() => import('./pages/admin/ShareLinksPage').then((m) => ({ default: m.AdminShareLinksPage })));
+const AdminPostersPage = lazy(() => import('./pages/admin/PostersPage').then((m) => ({ default: m.AdminPostersPage })));
+const AdminMajorsPage = lazy(() => import('./pages/admin/MajorsPage').then((m) => ({ default: m.AdminMajorsPage })));
+const AdminSchoolsPage = lazy(() => import('./pages/admin/SchoolsPage').then((m) => ({ default: m.AdminSchoolsPage })));
+const AdminErrorPage = lazy(() => import('./pages/admin/ErrorPage').then((m) => ({ default: m.AdminErrorPage })));
 
 const routes: RouteObject[] = [
   {

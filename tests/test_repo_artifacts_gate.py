@@ -5,7 +5,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
-import check_repo_artifacts as gate  # noqa: E402
+import check_repo_artifacts as gate  # type: ignore[import-not-found]  # noqa: E402
 
 
 def test_live_db_sidecar_is_allowed():

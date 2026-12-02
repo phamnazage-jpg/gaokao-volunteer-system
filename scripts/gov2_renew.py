@@ -59,7 +59,6 @@ async def reverify(client: httpx.AsyncClient, ev: dict) -> dict:
     """重新抓取验证：摘录是否仍在可达官方页面。"""
     text = (ROOT / ev["file"]).read_text(encoding="utf-8")
     quotes = QUOTE_RE.findall(text)[:3]
-    values = [m.strip() for m in re.findall(r"value:\s*\n\s+\w+:\s*([^#\n]+)", text)]
     urls = [u.rstrip(".,，。") for u in URL_RE.findall(text)]
     seen: set[str] = set()
     uniq: list[str] = []
@@ -85,10 +84,7 @@ async def reverify(client: httpx.AsyncClient, ev: dict) -> dict:
         except Exception as e:  # noqa: BLE001
             err = type(e).__name__
 
-    # 判定：摘录至少 1 条命中，且（无真实规则值 或 值已命中）
-    n_values_ok = sum(
-        1 for v in values if len(v) >= 2 and v.lower() not in PLACEHOLDERS
-    )
+    # 判定：摘录至少 1 条命中
     quote_ok = best_quotes >= 1
     if not quotes:
         return {

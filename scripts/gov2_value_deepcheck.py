@@ -92,7 +92,7 @@ async def check_value(client, ev):
                 re.sub(
                     r"<script[^>]*>.*?</script>|<style[^>]*>.*?</style>",
                     " ",
-                    html if False else r.text,
+                    r.text,
                     flags=re.S | re.I,
                 ),
             )
