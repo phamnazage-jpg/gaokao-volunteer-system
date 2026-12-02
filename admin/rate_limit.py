@@ -9,6 +9,8 @@
 
 from __future__ import annotations
 
+from admin.logging_utils import sanitize_path
+
 import threading
 import time
 from collections import deque
@@ -106,7 +108,7 @@ def request_api_write_limit(
             limit,
             window_seconds,
             retry_after_seconds=retry_after,
-            path=request.url.path,
+            path=sanitize_path(request.url.path),
         )
 
     return _dep

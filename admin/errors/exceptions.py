@@ -21,7 +21,7 @@ from fastapi.responses import JSONResponse
 
 from admin.errors.codes import ErrorCode, FALLBACK_CODE
 from admin.errors.registry import Message, get_message
-from admin.logging_utils import log_event, log_event_exc
+from admin.logging_utils import log_event, log_event_exc, sanitize_path
 
 
 logger = logging.getLogger("admin.errors")
@@ -221,7 +221,7 @@ def register_exception_handler(app: FastAPI) -> None:
             "business_error",
             msg=f"BusinessError code={code_str} status={http_status}",
             code=code_str,
-            path=request.url.path,
+            path=sanitize_path(request.url.path),
             method=request.method,
             status=http_status,
         )
@@ -253,7 +253,7 @@ def register_exception_handler(app: FastAPI) -> None:
             logging.WARNING,
             "http_exception_fallback",
             msg=f"HTTPException status={exc.status_code} mapped to BusinessError",
-            path=request.url.path,
+            path=sanitize_path(request.url.path),
             method=request.method,
             status=exc.status_code,
         )
@@ -284,7 +284,7 @@ def register_exception_handler(app: FastAPI) -> None:
             logging.INFO,
             "validation_error",
             msg=f"ValidationError fields={len(field_errors)}",
-            path=request.url.path,
+            path=sanitize_path(request.url.path),
             method=request.method,
             code_count=len(field_errors),
         )
@@ -309,7 +309,7 @@ def register_exception_handler(app: FastAPI) -> None:
             "unhandled_exception",
             exc_info=sys.exc_info(),
             msg="Unhandled exception (mapped to SYS_INTERNAL_ERROR)",
-            path=request.url.path,
+            path=sanitize_path(request.url.path),
             method=request.method,
         )
         # M13: 发送告警（异步，不阻塞响应）

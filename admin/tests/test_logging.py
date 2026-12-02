@@ -32,7 +32,16 @@ from admin.logging_utils import (
     log_event,
     log_event_exc,
     reset_logging_for_tests,
+    sanitize_path,
 )
+
+
+def test_sanitize_path_masks_portal_token():
+    """portal token 出现在 URL path，不能进 access log。"""
+    token = "eyJvcmRlcl9pZCI6IjEyMyJ9.abc123"
+    assert sanitize_path(f"/api/portal/{token}/full-plan") == "/api/portal/<token>/full-plan"
+    assert sanitize_path(f"/api/portal/{token}") == "/api/portal/<token>"
+    assert sanitize_path("/api/orders") == "/api/orders"
 
 
 class TestJsonLogFormatter:

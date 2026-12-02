@@ -38,6 +38,7 @@ from admin.logging_utils import (
     bind_request_context,
     clear_request_context,
     configure_logging,
+    sanitize_path,
 )
 from admin.routes import (
     admin_cases_router,
@@ -130,7 +131,7 @@ async def request_context_middleware(request: Request, call_next):
     """
     token = bind_request_context(
         request_id=f"req_{secrets.token_hex(8)}",
-        path=request.url.path,
+        path=sanitize_path(request.url.path),
         method=request.method,
     )
     try:

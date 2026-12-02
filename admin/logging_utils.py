@@ -28,6 +28,7 @@ from __future__ import annotations
 import json
 import logging
 import os
+import re
 import sys
 import threading
 from contextvars import ContextVar, Token
@@ -35,6 +36,19 @@ from datetime import datetime, timezone
 from typing import Any, Dict, Optional
 
 # ---------------- per-request 上下文 (ContextVar) ----------------
+
+# portal token 出现在 URL path（/api/portal/{token}/...），不能进 access log。
+# 只替换该前缀后的第一段，保留路径其余部分用于排障。
+_PORTAL_TOKEN_PATH_RE = re.compile(r"^(/api/portal/)([^/]+)(/.*)?$")
+
+
+def sanitize_path(path: str) -> str:
+    """脱敏 URL path 中的 portal token；其余路径原样返回。"""
+    m = _PORTAL_TOKEN_PATH_RE.match(path)
+    if m is None:
+        return path
+    return f"{m.group(1)}<token>{m.group(3) or ''}"
+
 #
 # 异步安全: contextvars 在 asyncio 任务切换时自动跟随, 不同请求之间不会污染.
 # 同步代码同样工作 (Python 3.7+).
