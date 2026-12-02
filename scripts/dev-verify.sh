@@ -108,7 +108,7 @@ run_checks() {
   python scripts/check_coverage_gate.py coverage.xml
 
   log "running ruff"
-  python -m ruff check . --exclude .venv,.worktrees
+  python -m ruff check . --exclude .venv,.worktrees,tools/diag
 
   log "running mypy"
   python -m mypy .

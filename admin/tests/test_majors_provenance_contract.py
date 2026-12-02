@@ -48,6 +48,22 @@ def test_rankings_endpoint_exposes_real_provenance(client):
     assert prov["evidence_level"] in LEVELS
 
 
+def test_rankings_endpoint_keeps_bcsr_fields(client):
+    """软科官方文件不得在 API 层丢掉 ranking_system / discipline_code / prev_rank。
+
+    回归背景：官方文件用 ranking_system 而非 source，旧实现导致 source 恒为空串，
+    且 prev_rank（名次变化）被静默丢弃。
+    """
+    resp = client.get("/api/data-query/majors/100601K/rankings?year=2024")
+    assert resp.status_code == 200, resp.text
+    body = resp.json()
+    assert body["source"], "官方榜单来源不得退化为空串"
+    assert body["ranking_system"], "必须透出榜单体系名称"
+    assert body["discipline_code"] == "1006"
+    first = body["rankings"][0]
+    assert "prev_rank" in first, "必须透出上年名次（含 null）"
+
+
 def test_employment_endpoint_exposes_real_provenance(client):
     resp = client.get(f"/api/data-query/majors/{EMPLOYMENT_SAMPLE}/employment")
     assert resp.status_code == 200, resp.text
@@ -215,3 +231,23 @@ def test_official_files_are_identity_consistent():
         "官方维度文件与专业代码身份不一致（代码漂移错挂）: "
         + "; ".join(mismatches[:10])
     )
+
+
+# ---- 仅官方数据分支：2026-11 批量扩展后多数专业无估算指标 ----
+
+OFFICIAL_ONLY_SAMPLE = "010101"  # 哲学：学职平台有官方数据，无麦可思估算文件
+
+
+def test_employment_official_only_returns_200_with_empty_estimated_metrics(client):
+    """只有官方维度时接口须返回 200，估算指标全部留空，不得编造。"""
+    ofpath = CATALOG_ROOT / "employment_official" / "2024" / f"{OFFICIAL_ONLY_SAMPLE}.json"
+    estpath = CATALOG_ROOT / "employment" / "2024" / f"{OFFICIAL_ONLY_SAMPLE}.json"
+    if not ofpath.exists() or estpath.exists():
+        pytest.skip("该样本不满足仅官方数据条件")
+    body = _fetch_employment(client, OFFICIAL_ONLY_SAMPLE)
+    assert body["official"] is not None
+    assert body["official"]["provenance"]["evidence_level"] == "official_release"
+    # 估算区必须为空，顶层证据亦为空；官方证据只在 official.provenance
+    assert all(v is None for v in body["metrics"].values()), body["metrics"]
+    assert body.get("provenance") is None
+    assert body["top_industries"] == [] and body["top_employers"] == []

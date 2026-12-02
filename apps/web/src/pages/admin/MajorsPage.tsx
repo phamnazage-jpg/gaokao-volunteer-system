@@ -68,12 +68,29 @@ function MajorDetailPanel({ major }: { major: MajorRow }) {
         {rankingsQuery.data && rankingsQuery.data.rankings.length > 0 && (
           <ol className="space-y-1 text-xs text-slate-600 dark:text-slate-300">
             {rankingsQuery.data.rankings.slice(0, 5).map((item) => (
-              <li key={`${item.school}-${item.rank}`} className="flex justify-between gap-2">
+              <li key={`${item.school}-${item.rank}-${item.track}`} className="flex justify-between gap-2">
                 <span>{item.rank}. {item.school}</span>
-                {item.tier && <span className="text-slate-400">{item.tier}</span>}
+                <span className="text-slate-400">
+                  {item.tier}{item.track ? ` · ${item.track}` : ''}
+                </span>
               </li>
             ))}
           </ol>
+        )}
+        {rankingsQuery.data && rankingsQuery.data.alternate_rankings.length > 0 && (
+          <div className="mt-3 border-t border-slate-100 pt-3 dark:border-slate-800">
+            <p className="mb-1 text-xs font-medium text-slate-700 dark:text-slate-200">
+              {rankingsQuery.data.alternate_source}
+            </p>
+            <ol className="space-y-1 text-xs text-slate-600 dark:text-slate-300">
+              {rankingsQuery.data.alternate_rankings.slice(0, 5).map((item) => (
+                <li key={`alt-${item.school}-${item.rank}`} className="flex justify-between gap-2">
+                  <span>{item.rank}. {item.school}</span>
+                  <span className="text-slate-400">{item.tier}</span>
+                </li>
+              ))}
+            </ol>
+          </div>
         )}
       </section>
 
@@ -86,13 +103,30 @@ function MajorDetailPanel({ major }: { major: MajorRow }) {
         </div>
         {employmentQuery.isLoading && <p className="text-xs text-slate-500">{intl.formatMessage({ id: 'admin.majors.detail.loading' })}</p>}
         {employmentQuery.isError && <p className="text-xs text-slate-500">{intl.formatMessage({ id: 'admin.majors.detail.unavailable' })}</p>}
-        {employmentQuery.data && (
+        {(employmentQuery.data?.metrics.employment_rate != null ||
+          employmentQuery.data?.metrics.avg_salary != null) && (
           <p className="text-xs text-slate-600 dark:text-slate-300">
             {intl.formatMessage(
               { id: 'admin.majors.detail.employmentSummary' },
               {
                 rate: formatRatePercent(employmentQuery.data.metrics.employment_rate),
                 salary: employmentQuery.data.metrics.avg_salary ?? '-',
+              },
+            )}
+          </p>
+        )}
+        {(employmentQuery.data?.metrics.salary_p25 != null ||
+          employmentQuery.data?.metrics.salary_p50 != null ||
+          employmentQuery.data?.metrics.salary_p75 != null ||
+          employmentQuery.data?.metrics.salary_p90 != null) && (
+          <p data-testid="major-detail-salary-range" className="mt-1 text-xs text-slate-500 dark:text-slate-400">
+            {intl.formatMessage(
+              { id: 'admin.majors.detail.salaryRange' },
+              {
+                p25: employmentQuery.data.metrics.salary_p25 ?? '-',
+                p50: employmentQuery.data.metrics.salary_p50 ?? '-',
+                p75: employmentQuery.data.metrics.salary_p75 ?? '-',
+                p90: employmentQuery.data.metrics.salary_p90 ?? '-',
               },
             )}
           </p>
@@ -124,23 +158,49 @@ function MajorDetailPanel({ major }: { major: MajorRow }) {
           )}
 
           {employmentQuery.data.official.employment_satisfaction?.weighted_avg != null && (
-            <p className="text-xs text-slate-600 dark:text-slate-300">
-              <span className="font-medium text-slate-700 dark:text-slate-200">
-                {intl.formatMessage({ id: 'admin.majors.detail.officialEmpSatisfaction' })}：
-              </span>
+            <>
+              <p className="text-xs text-slate-600 dark:text-slate-300">
+                <span className="font-medium text-slate-700 dark:text-slate-200">
+                  {intl.formatMessage({ id: 'admin.majors.detail.officialEmpSatisfaction' })}：
+                </span>
+                {intl.formatMessage(
+                  { id: 'admin.majors.detail.officialEmpSatisfactionValue' },
+                  {
+                    score: employmentQuery.data.official.employment_satisfaction.weighted_avg,
+                    count: employmentQuery.data.official.employment_satisfaction.sample_count ?? '-',
+                  },
+                )}
+                <span className="ml-2 text-slate-400">
+                  {intl.formatMessage(
+                    { id: 'admin.majors.detail.officialSchoolCount' },
+                    { n: employmentQuery.data.official.school_count },
+                  )}
+                </span>
+              </p>
+              {(employmentQuery.data.official.employment_satisfaction.sample_count ?? 0) > 0 &&
+                (employmentQuery.data.official.employment_satisfaction.sample_count ?? 0) < 30 && (
+                  <p
+                    data-testid="major-detail-employment-low-sample"
+                    className="mt-1 text-xs leading-5 text-amber-600 dark:text-amber-300"
+                  >
+                    {intl.formatMessage(
+                      { id: 'admin.majors.detail.officialLowSampleNote' },
+                      { count: employmentQuery.data.official.employment_satisfaction.sample_count },
+                    )}
+                  </p>
+                )}
+            </>
+          )}
+
+          {employmentQuery.data.official.rating?.employment?.score != null && (
+            <p data-testid="major-detail-employment-rating" className="mt-2 text-xs text-slate-600 dark:text-slate-300">
               {intl.formatMessage(
-                { id: 'admin.majors.detail.officialEmpSatisfactionValue' },
+                { id: 'admin.majors.detail.officialEmploymentRating' },
                 {
-                  score: employmentQuery.data.official.employment_satisfaction.weighted_avg,
-                  count: employmentQuery.data.official.employment_satisfaction.sample_count ?? '-',
+                  score: employmentQuery.data.official.rating.employment.score,
+                  count: employmentQuery.data.official.rating.employment.sample_count ?? '-',
                 },
               )}
-              <span className="ml-2 text-slate-400">
-                {intl.formatMessage(
-                  { id: 'admin.majors.detail.officialSchoolCount' },
-                  { n: employmentQuery.data.official.school_count },
-                )}
-              </span>
             </p>
           )}
 

@@ -171,8 +171,12 @@ class MajorScoreResponse(BaseModel):
 class MajorRankingItem(BaseModel):
     school: str
     rank: int
+    prev_rank: int | None = None
     tier: str = ""
     score: float | None = None
+    # 校友会分榜字段（软科条目为空）
+    track: str = ""
+    star: str = ""
     is_key_discipline: bool = False
     is_double_first_class: bool = False
 
@@ -181,8 +185,13 @@ class MajorRankingResponse(BaseModel):
     major_name: str
     year: int
     source: str
+    ranking_system: str = ""
+    discipline_code: str | None = None
     rankings: list[MajorRankingItem]
     provenance: DataProvenance | None = None
+    # 旁路口径：金平果本科专业排名（与主榜软科 BCSR 学科口径不同，不混排）
+    alternate_rankings: list[MajorRankingItem] = []
+    alternate_source: str = ""
 
 
 class MajorEmploymentMetrics(BaseModel):
@@ -191,6 +200,8 @@ class MajorEmploymentMetrics(BaseModel):
     salary_p25: int | None = None
     salary_p50: int | None = None
     salary_p75: int | None = None
+    salary_p90: int | None = None
+    unemployment_rate: float | None = None
     job_match_rate: float | None = None
     satisfaction: float | None = None
     further_study_rate: float | None = None
@@ -218,6 +229,8 @@ class OfficialEmploymentMetrics(BaseModel):
     postgraduate_majors: list[PostgraduateMajor] = []
     direction_scope: str = ""  # 空=本专业；非空=回退的专业类名
     school_count: int = 0
+    # basicVo 学生评价维度（平台发布的结构化评分+样本量，非就业率/薪资）
+    rating: dict | None = None
     source: str = ""
     provenance: DataProvenance | None = None
 
@@ -229,6 +242,7 @@ class MajorEmploymentResponse(BaseModel):
     metrics: MajorEmploymentMetrics
     top_industries: list[dict] = []
     top_employers: list[str] = []
+    top_cities: list[dict] = []
     career_paths: list[dict] = []
     provenance: DataProvenance | None = None
     official: OfficialEmploymentMetrics | None = (
@@ -1041,16 +1055,51 @@ def get_major_scores(major_code: str, year: int = 2026) -> MajorScoreResponse:
 def get_major_rankings(major_code: str, year: int = 2024) -> MajorRankingResponse:
     """专业排行数据——学科评估/软科排名。"""
     fpath = _CATALOG_ROOT / "rankings" / str(year) / f"{major_code}.json"
-    if not fpath.exists():
+    data = json.loads(fpath.read_text(encoding="utf-8")) if fpath.exists() else None
+    rankings = [MajorRankingItem(**r) for r in (data or {}).get("rankings", [])]
+    # 官方 BCSR 文件用 ranking_system 而非 source；此处归一化，
+    # 避免 687+ 份官方数据的来源在 API 层退化为空串。
+    source = (data or {}).get("source") or (data or {}).get("ranking_system") or ""
+
+    # 旁路：金平果本科专业排名（独立目录，保留原始口径，不覆盖 BCSR 主榜）
+    alternate: list[MajorRankingItem] = []
+    alternate_system = ""
+    npath = (
+        _CATALOG_ROOT / "rankings_nseac" / str(year) / f"{major_code}.json"
+    )
+    nd: dict | None = None
+    if npath.exists():
+        nd = json.loads(npath.read_text(encoding="utf-8"))
+        alternate = [MajorRankingItem(**r) for r in nd.get("rankings", [])]
+        alternate_system = nd.get("ranking_system", "")
+
+    if data is None and nd is None:
         raise HTTPException(status_code=404, detail="ranking data not found")
-    data = json.loads(fpath.read_text(encoding="utf-8"))
-    rankings = [MajorRankingItem(**r) for r in data.get("rankings", [])]
+
+    # 仅旁路数据时：主榜留空，名称/来源/证据取自旁路榜单
+    if data is None:
+        return MajorRankingResponse(
+            major_name=nd.get("major_name", ""),
+            year=nd.get("year", year),
+            source=alternate_system,
+            ranking_system=alternate_system,
+            discipline_code=None,
+            rankings=[],
+            provenance=DataProvenance(**(nd.get("provenance") or {})) or None,
+            alternate_rankings=alternate,
+            alternate_source=alternate_system,
+        )
+
     return MajorRankingResponse(
         major_name=data.get("major_name", ""),
         year=data.get("year", year),
-        source=data.get("source", ""),
+        source=source,
+        ranking_system=data.get("ranking_system", ""),
+        discipline_code=data.get("discipline_code"),
         rankings=rankings,
         provenance=DataProvenance(**(data.get("provenance") or {})) or None,
+        alternate_rankings=alternate,
+        alternate_source=alternate_system,
     )
 
 
@@ -1064,17 +1113,16 @@ def get_major_employment(major_code: str, year: int = 2024) -> MajorEmploymentRe
     教育部/学信网学职平台官方「毕业发展」数据（official_release）。
     """
     fpath = _CATALOG_ROOT / "employment" / str(year) / f"{major_code}.json"
-    if not fpath.exists():
-        raise HTTPException(status_code=404, detail="employment data not found")
-    data = json.loads(fpath.read_text(encoding="utf-8"))
-    metrics = MajorEmploymentMetrics(**(data.get("metrics") or {}))
+    data = json.loads(fpath.read_text(encoding="utf-8")) if fpath.exists() else None
 
-    # 官方维度（可选存在）
+    # 官方维度（可独立存在：2026-11 批量扩展后多数专业只有官方数据，无估算指标）
     official: OfficialEmploymentMetrics | None = None
+    official_doc: dict | None = None
     ofpath = _CATALOG_ROOT / "employment_official" / str(year) / f"{major_code}.json"
     if ofpath.exists():
         od = json.loads(ofpath.read_text(encoding="utf-8"))
         og = od.get("official") or {}
+        official_doc = od
         official = OfficialEmploymentMetrics(
             employment_satisfaction=og.get("employment_satisfaction"),
             occupation_directions=[
@@ -1089,10 +1137,27 @@ def get_major_employment(major_code: str, year: int = 2024) -> MajorEmploymentRe
             ],
             direction_scope=og.get("direction_scope", ""),
             school_count=og.get("school_count", 0),
+            rating=og.get("rating"),
             source=od.get("source", ""),
             provenance=DataProvenance(**(od.get("provenance") or {})) or None,
         )
 
+    if data is None and official_doc is None:
+        raise HTTPException(status_code=404, detail="employment data not found")
+
+    # 仅官方数据时：估算指标区全部留空（不编造），顶层 provenance 亦为空；
+    # 官方证据保留在 official.provenance，与估算区严格分离，避免误读。
+    if data is None:
+        return MajorEmploymentResponse(
+            major_name=official_doc.get("major_name", ""),
+            year=official_doc.get("year", year),
+            source=official_doc.get("source", ""),
+            metrics=MajorEmploymentMetrics(),
+            provenance=None,
+            official=official,
+        )
+
+    metrics = MajorEmploymentMetrics(**(data.get("metrics") or {}))
     return MajorEmploymentResponse(
         major_name=data.get("major_name", ""),
         year=data.get("year", year),
@@ -1100,6 +1165,7 @@ def get_major_employment(major_code: str, year: int = 2024) -> MajorEmploymentRe
         metrics=metrics,
         top_industries=data.get("top_industries", []),
         top_employers=data.get("top_employers", []),
+        top_cities=data.get("top_cities", []),
         career_paths=data.get("career_paths", []),
         provenance=DataProvenance(**(data.get("provenance") or {})) or None,
         official=official,

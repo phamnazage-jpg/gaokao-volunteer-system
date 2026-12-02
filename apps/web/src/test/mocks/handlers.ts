@@ -147,12 +147,20 @@ export const handlers = [
   }),
 
   // D3-P3 · 专业就业数据（seed_estimated 证据级，必须展示警示）
-  http.get(`${API}/data-query/majors/:code/employment`, () => {
+  http.get(`${API}/data-query/majors/:code/employment`, ({ params }) => {
+    const lowSample = String(params.code ?? '') === 'major-clinical';
     return HttpResponse.json({
       major_name: '计算机科学与技术',
       year: 2024,
       source: '麦可思中国大学生就业报告',
-      metrics: { employment_rate: 93.5, avg_salary: 12000 },
+      metrics: {
+        employment_rate: 93.5,
+        avg_salary: 12000,
+        salary_p25: 8500,
+        salary_p50: 11500,
+        salary_p75: 17000,
+        salary_p90: 25000,
+      },
       top_industries: [],
       top_employers: [],
       career_paths: [],
@@ -165,7 +173,9 @@ export const handlers = [
         note: '整理/样例数据，用于 schema 与产品链路打通；待官方来源核验。',
       },
       official: {
-        employment_satisfaction: { weighted_avg: 3.95, sample_count: 136349, school_with_data: 954 },
+        employment_satisfaction: lowSample
+          ? { weighted_avg: 2.8, sample_count: 12, school_with_data: 4 }
+          : { weighted_avg: 3.95, sample_count: 136349, school_with_data: 954 },
         occupation_directions: [
           { name: '软件工程师', ratio: '26.55' },
           { name: 'WEB前端开发', ratio: '5.29' },
@@ -175,6 +185,14 @@ export const handlers = [
         postgraduate_majors: [{ code: '081200', name: '计算机科学与技术' }],
         direction_scope: '',
         school_count: 991,
+        rating: lowSample
+          ? { employment: { score: 2.8, sample_count: 12 }, survey_year: 2025, salary_index_scope: '专业类' }
+          : {
+              employment: { score: 4, sample_count: 137056 },
+              overall: { score: 4.1, sample_count: 145246 },
+              survey_year: 2025,
+              salary_index_scope: '本专业',
+            },
         source: '学职平台（教育部学生服务与素质发展中心/学信网）',
         provenance: {
           evidence_level: 'official_release',

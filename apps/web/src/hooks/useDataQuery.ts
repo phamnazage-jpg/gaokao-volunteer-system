@@ -55,17 +55,38 @@ export const MajorRankingResponseSchema = z.object({
   major_name: z.string(),
   year: z.number().int(),
   source: z.string(),
+  ranking_system: z.string().default(''),
+  discipline_code: z.string().nullish(),
   rankings: z.array(
     z.object({
       school: z.string(),
       rank: z.number().int(),
+      prev_rank: z.number().int().nullish(),
       tier: z.string().default(''),
       score: z.number().nullish(),
+      track: z.string().default(''),
+      star: z.string().default(''),
       is_key_discipline: z.boolean().default(false),
       is_double_first_class: z.boolean().default(false),
     }),
   ),
   provenance: DataProvenanceSchema.nullish(),
+  alternate_rankings: z
+    .array(
+      z.object({
+        school: z.string(),
+        rank: z.number().int(),
+        prev_rank: z.number().int().nullish(),
+        tier: z.string().default(''),
+        score: z.number().nullish(),
+        is_key_discipline: z.boolean().default(false),
+        is_double_first_class: z.boolean().default(false),
+        track: z.string().default(''),
+        star: z.string().default(''),
+      }),
+    )
+    .default([]),
+  alternate_source: z.string().default(''),
 });
 
 export const MajorEmploymentResponseSchema = z.object({
@@ -78,12 +99,15 @@ export const MajorEmploymentResponseSchema = z.object({
     salary_p25: z.number().int().nullish(),
     salary_p50: z.number().int().nullish(),
     salary_p75: z.number().int().nullish(),
+    salary_p90: z.number().int().nullish(),
+    unemployment_rate: z.number().nullish(),
     job_match_rate: z.number().nullish(),
     satisfaction: z.number().nullish(),
     further_study_rate: z.number().nullish(),
   }),
   top_industries: z.array(z.record(z.unknown())).default([]),
   top_employers: z.array(z.string()).default([]),
+  top_cities: z.array(z.record(z.unknown())).default([]),
   career_paths: z.array(z.record(z.unknown())).default([]),
   provenance: DataProvenanceSchema.nullish(),
   official: z
@@ -107,6 +131,36 @@ export const MajorEmploymentResponseSchema = z.object({
         .default([]),
       direction_scope: z.string().default(''),
       school_count: z.number().int().default(0),
+      rating: z
+        .object({
+          employment: z
+            .object({
+              score: z.number().nullish(),
+              sample_count: z.number().int().nullish(),
+            })
+            .nullish(),
+          overall: z
+            .object({
+              score: z.number().nullish(),
+              sample_count: z.number().int().nullish(),
+            })
+            .nullish(),
+          teaching_quality: z
+            .object({
+              score: z.number().nullish(),
+              sample_count: z.number().int().nullish(),
+            })
+            .nullish(),
+          school_condition: z
+            .object({
+              score: z.number().nullish(),
+              sample_count: z.number().int().nullish(),
+            })
+            .nullish(),
+          survey_year: z.number().int().nullish(),
+          salary_index_scope: z.string().nullish(),
+        })
+        .nullish(),
       source: z.string().default(''),
       provenance: DataProvenanceSchema.nullish(),
     })
