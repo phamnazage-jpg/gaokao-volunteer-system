@@ -123,7 +123,7 @@ jobs:
       # - 不设 token: public repo 可匿名上传；徽章正常渲染
       - name: Upload coverage to Codecov
         if: always() && matrix.python-version == '3.11' && hashFiles('coverage.xml') != ''
-        uses: codecov/codecov-action@v4
+        uses: codecov/codecov-action@v7
         with:
           file: coverage.xml
           flags: python-3.11
