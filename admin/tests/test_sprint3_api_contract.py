@@ -8,8 +8,6 @@ from data.orders.dao import OrdersDAO
 from data.orders.intake_store import IntakeStore
 
 
-
-
 def test_openapi_exposes_react_sprint3_json_contracts(app):
     paths = app.openapi()["paths"]
 
@@ -25,6 +23,8 @@ def test_openapi_exposes_react_sprint3_json_contracts(app):
         "/api/data-query/rank-estimator",
         "/api/data-query/majors",
         "/api/data-query/schools",
+        "/api/data-query/disciplines",
+        "/api/data-query/disciplines/{discipline}/evaluation",
         "/api/review/start",
         "/api/review/{review_id}/status",
         "/api/review/action",
@@ -86,7 +86,13 @@ def test_react_sprint3_json_contracts_return_frontend_shapes(client, auth_header
 
     poster_status = client.get(f"/api/poster/{poster_body['jobId']}/status")
     assert poster_status.status_code == 200, poster_status.text
-    assert poster_status.json().keys() >= {"jobId", "status", "progress", "posterUrl", "updatedAt"}
+    assert poster_status.json().keys() >= {
+        "jobId",
+        "status",
+        "progress",
+        "posterUrl",
+        "updatedAt",
+    }
     assert poster_status.json()["status"] == "completed"
 
     llm_config = client.get("/api/llm/config")
@@ -95,7 +101,13 @@ def test_react_sprint3_json_contracts_return_frontend_shapes(client, auth_header
 
     llm_status = client.get("/api/llm/enhance/plan-001/status")
     assert llm_status.status_code == 200, llm_status.text
-    assert llm_status.json().keys() >= {"planId", "status", "progress", "currentStep", "updatedAt"}
+    assert llm_status.json().keys() >= {
+        "planId",
+        "status",
+        "progress",
+        "currentStep",
+        "updatedAt",
+    }
     assert llm_status.json()["progress"] == 100
 
 
@@ -126,7 +138,9 @@ def _assert_admin_share_link_shape(item: dict[str, object]) -> None:
     assert item.keys() >= {"code"}
     assert isinstance(item["code"], str)
     assert item["code"]
-    assert item.get("result_type") in {"review_result", "report", None} or item.get("resultType") in {"review_result", "report"}
+    assert item.get("result_type") in {"review_result", "report", None} or item.get(
+        "resultType"
+    ) in {"review_result", "report"}
     for numeric_key in ["access_count", "views", "unique_visitors", "uniqueVisitors"]:
         if numeric_key in item and item[numeric_key] is not None:
             value: object = item[numeric_key]
@@ -134,7 +148,9 @@ def _assert_admin_share_link_shape(item: dict[str, object]) -> None:
             assert value >= 0
 
 
-def _assert_admin_share_link_page(body: dict[str, object], *, limit: int, offset: int) -> None:
+def _assert_admin_share_link_page(
+    body: dict[str, object], *, limit: int, offset: int
+) -> None:
     assert body.keys() >= {"total", "limit", "offset", "items"}
     assert body["limit"] == limit
     assert body["offset"] == offset
@@ -158,7 +174,9 @@ def _assert_admin_poster_shape(item: dict[str, object]) -> None:
         assert item["template"] in {"classic", "modern", "minimal"}
 
 
-def _assert_admin_poster_page(body: dict[str, object], *, limit: int, offset: int) -> None:
+def _assert_admin_poster_page(
+    body: dict[str, object], *, limit: int, offset: int
+) -> None:
     assert body.keys() >= {"total", "limit", "offset", "items"}
     assert body["limit"] == limit
     assert body["offset"] == offset
@@ -188,7 +206,9 @@ def _assert_portal_token(settings, order_id: str = "GKO-20260706-PORTAL") -> str
     return issue_portal_token(order.id, settings.portal_token_secret)
 
 
-def _create_report_share_link(client, auth_headers, settings, order_id: str = "GKO-20260706-SHARE") -> str:
+def _create_report_share_link(
+    client, auth_headers, settings, order_id: str = "GKO-20260706-SHARE"
+) -> str:
     order = _seed_order(settings.orders_db_path, order_id=order_id)
     _mark_paid(settings, order)
     report_root = Path(settings.share_report_dir)
@@ -205,13 +225,20 @@ def _create_report_share_link(client, auth_headers, settings, order_id: str = "G
             reason="contract_seed_report",
         )
         dao.transition_status(order.id, "serving", actor="test", reason="processing")
-        dao.transition_status(order.id, "delivered", actor="test", reason="report_ready")
+        dao.transition_status(
+            order.id, "delivered", actor="test", reason="report_ready"
+        )
     token = issue_portal_token(order.id, settings.portal_token_secret)
 
     created = client.post(
         "/api/share-link",
         headers=auth_headers,
-        json={"result_type": "report", "target_token": token, "permission": "read", "ttl_days": 7},
+        json={
+            "result_type": "report",
+            "target_token": token,
+            "permission": "read",
+            "ttl_days": 7,
+        },
     )
     assert created.status_code == 201, created.text
     return created.json()["share_url"].rsplit("/", 1)[1]
@@ -230,7 +257,11 @@ def _chat_stream_content(response) -> str:
 
     chunks: list[str] = []
     for block in raw.split("\n\n"):
-        data_lines = [line.removeprefix("data:").strip() for line in block.splitlines() if line.startswith("data:")]
+        data_lines = [
+            line.removeprefix("data:").strip()
+            for line in block.splitlines()
+            if line.startswith("data:")
+        ]
         if not data_lines:
             continue
         data = "\n".join(data_lines)
@@ -260,7 +291,13 @@ def test_consultations_list_returns_frontend_shape(client):
 
     if body["consultations"]:
         consultation = body["consultations"][0]
-        assert consultation.keys() >= {"id", "title", "messageCount", "createdAt", "updatedAt"}
+        assert consultation.keys() >= {
+            "id",
+            "title",
+            "messageCount",
+            "createdAt",
+            "updatedAt",
+        }
 
 
 def test_plans_list_returns_frontend_shape(client):
@@ -291,9 +328,9 @@ def test_chat_stream_returns_content_bearing_json_or_sse(client):
     assert _chat_stream_content(response)
 
 
-
-
-def test_admin_share_links_list_and_detail_return_frontend_shapes(client, auth_headers, settings):
+def test_admin_share_links_list_and_detail_return_frontend_shapes(
+    client, auth_headers, settings
+):
     code = _create_report_share_link(client, auth_headers, settings)
 
     list_response = client.get(
@@ -341,7 +378,11 @@ def test_admin_posters_list_returns_frontend_shape(client, auth_headers):
     assert response.status_code == 200, response.text
     body = response.json()
     _assert_admin_poster_page(body, limit=20, offset=0)
-    assert any((item.get("jobId") or item.get("job_id") or item.get("id")) == created.json()["jobId"] for item in body["items"])
+    assert any(
+        (item.get("jobId") or item.get("job_id") or item.get("id"))
+        == created.json()["jobId"]
+        for item in body["items"]
+    )
 
 
 def test_plan_create_update_delete_contract(client):
@@ -373,9 +414,19 @@ def test_plan_create_update_delete_contract(client):
     created_body = created.json()
     _assert_plan_shape(created_body)
     assert created_body["name"] == plan_payload["name"]
-    assert created_body["rush"][0].keys() >= {"university", "major", "estScore", "probability", "risk", "riskType", "reason"}
+    assert created_body["rush"][0].keys() >= {
+        "university",
+        "major",
+        "estScore",
+        "probability",
+        "risk",
+        "riskType",
+        "reason",
+    }
 
-    updated = client.put(f"/api/plans/{created_body['id']}", json={"name": "已更新契约方案"})
+    updated = client.put(
+        f"/api/plans/{created_body['id']}", json={"name": "已更新契约方案"}
+    )
     assert updated.status_code == 200, updated.text
     updated_body = updated.json()
     _assert_plan_shape(updated_body)
@@ -403,8 +454,18 @@ def test_consultation_create_update_delete_and_chat_history_contract(client):
         json={
             "title": "已更新咨询",
             "messages": [
-                {"id": "msg-user", "role": "user", "content": "请看我的方案", "timestamp": "2026-07-06T00:00:00Z"},
-                {"id": "msg-assistant", "role": "assistant", "content": "可以。", "timestamp": "2026-07-06T00:00:01Z"},
+                {
+                    "id": "msg-user",
+                    "role": "user",
+                    "content": "请看我的方案",
+                    "timestamp": "2026-07-06T00:00:00Z",
+                },
+                {
+                    "id": "msg-assistant",
+                    "role": "assistant",
+                    "content": "可以。",
+                    "timestamp": "2026-07-06T00:00:01Z",
+                },
             ],
         },
     )
@@ -425,7 +486,9 @@ def test_consultation_create_update_delete_and_chat_history_contract(client):
     assert deleted.status_code == 200, deleted.text
     assert deleted.json() == {"success": True}
 
-    missing_history = client.get("/api/chat/history", params={"sessionId": created_body["id"]})
+    missing_history = client.get(
+        "/api/chat/history", params={"sessionId": created_body["id"]}
+    )
     assert missing_history.status_code == 404, missing_history.text
 
 
@@ -441,7 +504,11 @@ def test_assessment_and_audit_contracts_return_frontend_shapes(client):
     )
     assert assessment.status_code == 200, assessment.text
     assessment_body = assessment.json()
-    assert assessment_body.keys() >= {"assessmentId", "estimatedRank", "recommendedPlans"}
+    assert assessment_body.keys() >= {
+        "assessmentId",
+        "estimatedRank",
+        "recommendedPlans",
+    }
     assert isinstance(assessment_body["assessmentId"], str)
     assert isinstance(assessment_body["estimatedRank"], int)
     assert isinstance(assessment_body["recommendedPlans"], list)
@@ -450,7 +517,10 @@ def test_assessment_and_audit_contracts_return_frontend_shapes(client):
 
     audit = client.post(
         "/api/audit/submit",
-        json={"planId": "plan-001", "planContent": "冲刺：中南大学；稳妥：湖南大学；保底：长沙理工大学。"},
+        json={
+            "planId": "plan-001",
+            "planContent": "冲刺：中南大学；稳妥：湖南大学；保底：长沙理工大学。",
+        },
     )
     assert audit.status_code == 200, audit.text
     audit_body = audit.json()
@@ -479,7 +549,15 @@ def test_portal_cwb_and_full_plan_return_frontend_json_shapes(client, settings):
     assert cwb.status_code == 200, cwb.text
     assert cwb.headers["content-type"].startswith("application/json")
     cwb_body = cwb.json()
-    assert cwb_body.keys() >= {"token", "province", "year", "scoreType", "score", "rank", "equivalentScore"}
+    assert cwb_body.keys() >= {
+        "token",
+        "province",
+        "year",
+        "scoreType",
+        "score",
+        "rank",
+        "equivalentScore",
+    }
     assert cwb_body["token"] == token
     assert cwb_body["province"] == "湖南"
     assert isinstance(cwb_body["year"], int)
@@ -488,7 +566,9 @@ def test_portal_cwb_and_full_plan_return_frontend_json_shapes(client, settings):
     assert isinstance(cwb_body["rank"], int)
     assert isinstance(cwb_body["equivalentScore"], (int, float))
 
-    full_plan = client.get(f"/api/portal/{token}/full-plan", headers={"accept": "application/json"})
+    full_plan = client.get(
+        f"/api/portal/{token}/full-plan", headers={"accept": "application/json"}
+    )
     assert full_plan.status_code == 200, full_plan.text
     assert full_plan.headers["content-type"].startswith("application/json")
     full_plan_body = full_plan.json()

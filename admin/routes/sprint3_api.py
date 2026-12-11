@@ -194,6 +194,29 @@ class MajorRankingResponse(BaseModel):
     alternate_source: str = ""
 
 
+class DisciplineEvalItem(BaseModel):
+    """学科评估维度：某学科下某高校的评估等级（第五轮官宣汇总）。"""
+
+    school: str
+    grade_raw: str = ""  # 原话（可能模糊，如"取得突破"）
+    grade_inferred: str = ""  # 推测等级 或 第四轮等级（参考）
+    time: str = ""
+    source: str = ""
+    channel: str = ""
+    url: str = ""
+    archive: str = ""
+    note: str = ""
+
+
+class DisciplineEvalResponse(BaseModel):
+    """第五轮学科评估·单学科查询响应。"""
+
+    discipline: str
+    count: int
+    schools: list[DisciplineEvalItem]
+    provenance: DataProvenance | None = None
+
+
 class MajorEmploymentMetrics(BaseModel):
     employment_rate: float | None = None
     avg_salary: int | None = None
@@ -1064,9 +1087,7 @@ def get_major_rankings(major_code: str, year: int = 2024) -> MajorRankingRespons
     # 旁路：金平果本科专业排名（独立目录，保留原始口径，不覆盖 BCSR 主榜）
     alternate: list[MajorRankingItem] = []
     alternate_system = ""
-    npath = (
-        _CATALOG_ROOT / "rankings_nseac" / str(year) / f"{major_code}.json"
-    )
+    npath = _CATALOG_ROOT / "rankings_nseac" / str(year) / f"{major_code}.json"
     nd: dict | None = None
     if npath.exists():
         nd = json.loads(npath.read_text(encoding="utf-8"))
@@ -1101,6 +1122,58 @@ def get_major_rankings(major_code: str, year: int = 2024) -> MajorRankingRespons
         provenance=DataProvenance(**(data.get("provenance") or {})) or None,
         alternate_rankings=alternate,
         alternate_source=alternate_system,
+    )
+
+
+# ========== 第五轮学科评估（学科×高校×等级，官宣汇总维度） ==========
+_DISCIPLINE_EVAL_ROOT = _CATALOG_ROOT / "discipline_eval_5th"
+
+
+@router.get("/data-query/disciplines", response_model=list[str])
+def list_disciplines() -> list[str]:
+    """列出所有收录了第五轮学科评估的学科名（供前端下拉）。数据为各校官宣汇总，非官方完整榜单。"""
+    fpath = _DISCIPLINE_EVAL_ROOT / "discipline_index.json"
+    if not fpath.exists():
+        return []
+    data = json.loads(fpath.read_text(encoding="utf-8"))
+    return sorted((data.get("disciplines") or {}).keys())
+
+
+@router.get(
+    "/data-query/disciplines/{discipline}/evaluation",
+    response_model=DisciplineEvalResponse,
+)
+def get_discipline_evaluation(discipline: str) -> DisciplineEvalResponse:
+    """查询某学科下各高校的第五轮学科评估等级（官宣汇总，带逐条出处）。
+
+    数据性质：教育部官方不公开第五轮结果，本数据为各校官方渠道自宣汇总，
+    evidence_level=seed_estimated，仅供参考，不作为录取依据。
+    """
+    fpath = _DISCIPLINE_EVAL_ROOT / "discipline_index.json"
+    if not fpath.exists():
+        raise HTTPException(status_code=404, detail="discipline_eval data not found")
+    data = json.loads(fpath.read_text(encoding="utf-8"))
+    entry = (data.get("disciplines") or {}).get(discipline)
+    if not entry:
+        raise HTTPException(
+            status_code=404, detail=f"discipline '{discipline}' not found"
+        )
+    items = [DisciplineEvalItem(**s) for s in entry.get("schools", [])]
+    prov_raw = (data.get("meta") or {}).get("provenance") or {}
+    # DataProvenance 只接受固定字段，过滤掉扩展键(source_repo/declared_source等)
+    prov = DataProvenance(
+        evidence_level=prov_raw.get("evidence_level", ""),
+        publisher=prov_raw.get("publisher"),
+        source_url=prov_raw.get("source_url") or prov_raw.get("source_repo"),
+        fetched_at=prov_raw.get("fetched_at"),
+        verified_by=prov_raw.get("verified_by"),
+        note=prov_raw.get("note", ""),
+    )
+    return DisciplineEvalResponse(
+        discipline=discipline,
+        count=entry.get("count", len(items)),
+        schools=items,
+        provenance=prov,
     )
 
 

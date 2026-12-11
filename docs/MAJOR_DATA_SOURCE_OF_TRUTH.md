@@ -75,8 +75,21 @@
   公安学类/公安技术类 5 个专业（030601K/030602K/030603K/083101K/083102K）；
   `scripts/fill_unmapped_rankings.py --apply` 逐年生成。`track` 区分研究型/应用型，
   发布方不公布分数，故 `score=null`（禁止编造）。
-- **存档源：教育部第五轮学科评估网络整理版**（`*_moe.json`，82 份，2024），
+- **存档源：教育部第五轮学科评估网络整理版**（`rankings/<year>/*_moe.json`，82 份，2024），
   `evidence_level=seed_estimated` + 强免责声明，**不作为录取依据**。
+- **【2026-12-11 新增】第五轮学科评估·官宣汇总（学科×高校维度，可溯源）**：
+  `data/majors_catalog/discipline_eval_5th/`（`discipline_index.json` 按学科 /
+  `by_school.json` 按学校 / `raw_records.json` 全 685 条）。数据源
+  [zjsxply/China-Discipline-Evaluation](https://github.com/zjsxply/China-Discipline-Evaluation)
+  收录的各校官方渠道自宣（195 校 / 139 学科，每条带等级原话+推测等级+出处 URL+存档）。
+  `evidence_level=seed_estimated`，导入脚本 `scripts/import_discipline_eval_5th.py`。
+  **与 `*_moe.json` 的区别**：`*_moe` 是"本科专业维度"(按 major_code, 与软科同 code 并列)，
+  本目录是"一级学科×高校×等级"维度(带逐条出处)，两者口径不同、独立存放。
+  因教育部官方不公开第五轮结果，全部为自宣盘点，仅供参考，不作为录取依据。
+  **API 已接入**（2026-12-11）：`GET /api/data-query/disciplines`（学科列表）、
+  `GET /api/data-query/disciplines/{discipline}/evaluation`（单学科各校等级，响应含
+  DisciplineEvalItem：school/grade_raw/grade_inferred/时间/来源/URL/存档）。
+  端点见 `admin/routes/sprint3_api.py`，契约测试 `test_sprint3_api_contract.py` 已纳入。
 - 覆盖度：2024/2025/2026 三个年度主文件均 **692/692** 专业全覆盖；
   API `GET /api/data-query/majors/{code}/rankings?year=<year>` 已透出
   `source / ranking_system / discipline_code / prev_rank / track / star`。
