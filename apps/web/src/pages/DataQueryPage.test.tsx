@@ -2,19 +2,23 @@ import { describe, expect, it, vi } from 'vitest';
 import { screen, within } from '@testing-library/react';
 import { DataQueryPage } from './DataQueryPage';
 import { renderWithProviders } from '@/test/renderWithProviders';
-import { useMajorsQuery, useRankEstimatorQuery, useSchoolsQuery, useScoreLineQuery } from '@/hooks/useDataQuery';
+import { useMajorsQuery, useRankEstimatorQuery, useSchoolsQuery, useScoreLineQuery, useDisciplinesQuery, useDisciplineEvalQuery } from '@/hooks/useDataQuery';
 
 vi.mock('@/hooks/useDataQuery', () => ({
   useScoreLineQuery: vi.fn(),
   useRankEstimatorQuery: vi.fn(),
   useMajorsQuery: vi.fn(),
   useSchoolsQuery: vi.fn(),
+  useDisciplinesQuery: vi.fn(),
+  useDisciplineEvalQuery: vi.fn(),
 }));
 
 const mockedUseScoreLineQuery = vi.mocked(useScoreLineQuery);
 const mockedUseRankEstimatorQuery = vi.mocked(useRankEstimatorQuery);
 const mockedUseMajorsQuery = vi.mocked(useMajorsQuery);
 const mockedUseSchoolsQuery = vi.mocked(useSchoolsQuery);
+const mockedUseDisciplinesQuery = vi.mocked(useDisciplinesQuery);
+const mockedUseDisciplineEvalQuery = vi.mocked(useDisciplineEvalQuery);
 
 describe('DataQueryPage', () => {
   it('keeps all filters before the result overview', () => {
@@ -22,6 +26,8 @@ describe('DataQueryPage', () => {
     mockedUseRankEstimatorQuery.mockReturnValue({ data: undefined, isLoading: false, isError: false } as ReturnType<typeof useRankEstimatorQuery>);
     mockedUseMajorsQuery.mockReturnValue({ data: { majors: [], total: 0 }, isLoading: false, isError: false } as unknown as ReturnType<typeof useMajorsQuery>);
     mockedUseSchoolsQuery.mockReturnValue({ data: { schools: [], total: 0 }, isLoading: false, isError: false } as unknown as ReturnType<typeof useSchoolsQuery>);
+    mockedUseDisciplinesQuery.mockReturnValue({ data: [], isLoading: false, isError: false } as unknown as ReturnType<typeof useDisciplinesQuery>);
+    mockedUseDisciplineEvalQuery.mockReturnValue({ data: undefined, isLoading: false, isError: false } as unknown as ReturnType<typeof useDisciplineEvalQuery>);
 
     renderWithProviders(<DataQueryPage />);
 
@@ -36,6 +42,8 @@ describe('DataQueryPage', () => {
     mockedUseRankEstimatorQuery.mockReturnValue({ data: undefined, isLoading: false, isError: true } as ReturnType<typeof useRankEstimatorQuery>);
     mockedUseMajorsQuery.mockReturnValue({ data: undefined, isLoading: false, isError: false } as unknown as ReturnType<typeof useMajorsQuery>);
     mockedUseSchoolsQuery.mockReturnValue({ data: undefined, isLoading: true, isError: false } as unknown as ReturnType<typeof useSchoolsQuery>);
+    mockedUseDisciplinesQuery.mockReturnValue({ data: [], isLoading: false, isError: false } as unknown as ReturnType<typeof useDisciplinesQuery>);
+    mockedUseDisciplineEvalQuery.mockReturnValue({ data: undefined, isLoading: false, isError: false } as unknown as ReturnType<typeof useDisciplineEvalQuery>);
 
     renderWithProviders(<DataQueryPage />);
 
@@ -50,6 +58,8 @@ describe('DataQueryPage', () => {
     mockedUseRankEstimatorQuery.mockReturnValue({ data: undefined } as ReturnType<typeof useRankEstimatorQuery>);
     mockedUseMajorsQuery.mockReturnValue({ data: { majors: [] } } as unknown as ReturnType<typeof useMajorsQuery>);
     mockedUseSchoolsQuery.mockReturnValue({ data: { schools: [] } } as unknown as ReturnType<typeof useSchoolsQuery>);
+    mockedUseDisciplinesQuery.mockReturnValue({ data: [], isLoading: false, isError: false } as unknown as ReturnType<typeof useDisciplinesQuery>);
+    mockedUseDisciplineEvalQuery.mockReturnValue({ data: undefined, isLoading: false, isError: false } as unknown as ReturnType<typeof useDisciplineEvalQuery>);
 
     renderWithProviders(<DataQueryPage />);
     const scoreLineForm = screen.getByRole('region', { name: '分数线查询' });
@@ -73,6 +83,8 @@ describe('DataQueryPage', () => {
     mockedUseRankEstimatorQuery.mockReturnValue({ data: undefined } as ReturnType<typeof useRankEstimatorQuery>);
     mockedUseMajorsQuery.mockReturnValue({ data: { majors: [] } } as unknown as ReturnType<typeof useMajorsQuery>);
     mockedUseSchoolsQuery.mockReturnValue({ data: { schools: [] } } as unknown as ReturnType<typeof useSchoolsQuery>);
+    mockedUseDisciplinesQuery.mockReturnValue({ data: [], isLoading: false, isError: false } as unknown as ReturnType<typeof useDisciplinesQuery>);
+    mockedUseDisciplineEvalQuery.mockReturnValue({ data: undefined, isLoading: false, isError: false } as unknown as ReturnType<typeof useDisciplineEvalQuery>);
 
     renderWithProviders(<DataQueryPage />);
 
@@ -85,6 +97,8 @@ describe('DataQueryPage', () => {
     mockedUseRankEstimatorQuery.mockReturnValue({ data: undefined } as ReturnType<typeof useRankEstimatorQuery>);
     mockedUseMajorsQuery.mockReturnValue({ data: { majors: [] } } as unknown as ReturnType<typeof useMajorsQuery>);
     mockedUseSchoolsQuery.mockReturnValue({ data: { schools: [] } } as unknown as ReturnType<typeof useSchoolsQuery>);
+    mockedUseDisciplinesQuery.mockReturnValue({ data: [], isLoading: false, isError: false } as unknown as ReturnType<typeof useDisciplinesQuery>);
+    mockedUseDisciplineEvalQuery.mockReturnValue({ data: undefined, isLoading: false, isError: false } as unknown as ReturnType<typeof useDisciplineEvalQuery>);
 
     const { user } = renderWithProviders(<DataQueryPage />);
 
@@ -98,6 +112,8 @@ describe('DataQueryPage', () => {
     mockedUseRankEstimatorQuery.mockReturnValue({ data: undefined } as ReturnType<typeof useRankEstimatorQuery>);
     mockedUseMajorsQuery.mockReturnValue({ data: { majors: [] } } as unknown as ReturnType<typeof useMajorsQuery>);
     mockedUseSchoolsQuery.mockReturnValue({ data: { schools: [] } } as unknown as ReturnType<typeof useSchoolsQuery>);
+    mockedUseDisciplinesQuery.mockReturnValue({ data: [], isLoading: false, isError: false } as unknown as ReturnType<typeof useDisciplinesQuery>);
+    mockedUseDisciplineEvalQuery.mockReturnValue({ data: undefined, isLoading: false, isError: false } as unknown as ReturnType<typeof useDisciplineEvalQuery>);
 
     const { user } = renderWithProviders(<DataQueryPage />, { locale: 'en-US' });
     const scoreLineForm = screen.getByRole('region', { name: 'Score-line query' });
@@ -115,6 +131,8 @@ describe('DataQueryPage', () => {
     mockedUseRankEstimatorQuery.mockReturnValue({ data: undefined } as ReturnType<typeof useRankEstimatorQuery>);
     mockedUseMajorsQuery.mockReturnValue({ data: { majors: [] } } as unknown as ReturnType<typeof useMajorsQuery>);
     mockedUseSchoolsQuery.mockReturnValue({ data: { schools: [] } } as unknown as ReturnType<typeof useSchoolsQuery>);
+    mockedUseDisciplinesQuery.mockReturnValue({ data: [], isLoading: false, isError: false } as unknown as ReturnType<typeof useDisciplinesQuery>);
+    mockedUseDisciplineEvalQuery.mockReturnValue({ data: undefined, isLoading: false, isError: false } as unknown as ReturnType<typeof useDisciplineEvalQuery>);
 
     const { user } = renderWithProviders(<DataQueryPage />);
     const scoreLineForm = screen.getByRole('region', { name: '分数线查询' });
@@ -129,6 +147,8 @@ describe('DataQueryPage', () => {
     mockedUseRankEstimatorQuery.mockReturnValue({ data: undefined } as ReturnType<typeof useRankEstimatorQuery>);
     mockedUseMajorsQuery.mockReturnValue({ data: { majors: [] } } as unknown as ReturnType<typeof useMajorsQuery>);
     mockedUseSchoolsQuery.mockReturnValue({ data: { schools: [] } } as unknown as ReturnType<typeof useSchoolsQuery>);
+    mockedUseDisciplinesQuery.mockReturnValue({ data: [], isLoading: false, isError: false } as unknown as ReturnType<typeof useDisciplinesQuery>);
+    mockedUseDisciplineEvalQuery.mockReturnValue({ data: undefined, isLoading: false, isError: false } as unknown as ReturnType<typeof useDisciplineEvalQuery>);
 
     const { user } = renderWithProviders(<DataQueryPage />, { locale: 'en-US' });
 

@@ -89,6 +89,26 @@ export const MajorRankingResponseSchema = z.object({
   alternate_source: z.string().default(''),
 });
 
+/** 第五轮学科评估·单学科查询响应（对应后端 DisciplineEvalResponse）。 */
+export const DisciplineEvalResponseSchema = z.object({
+  discipline: z.string(),
+  count: z.number().int(),
+  schools: z.array(
+    z.object({
+      school: z.string(),
+      grade_raw: z.string().default(''),
+      grade_inferred: z.string().default(''),
+      time: z.string().default(''),
+      source: z.string().default(''),
+      channel: z.string().default(''),
+      url: z.string().default(''),
+      archive: z.string().default(''),
+      note: z.string().default(''),
+    }),
+  ),
+  provenance: DataProvenanceSchema.nullish(),
+});
+
 export const MajorEmploymentResponseSchema = z.object({
   major_name: z.string(),
   year: z.number().int(),
@@ -188,6 +208,7 @@ export type ScoreLineResponse = z.infer<typeof ScoreLineResponseSchema>;
 export type RankEstimatorResponse = z.infer<typeof RankEstimatorResponseSchema>;
 export type MajorsResponse = z.infer<typeof MajorsResponseSchema>;
 export type SchoolsResponse = z.infer<typeof SchoolsResponseSchema>;
+export type DisciplineEvalResponse = z.infer<typeof DisciplineEvalResponseSchema>;
 
 export const dataQueryKeys = {
   all: ['data-query'] as const,
@@ -199,6 +220,8 @@ export const dataQueryKeys = {
   schools: (keyword?: string) => [...dataQueryKeys.all, 'schools', keyword ?? ''] as const,
   majorRankings: (code: string) => [...dataQueryKeys.all, 'major-rankings', code] as const,
   majorEmployment: (code: string) => [...dataQueryKeys.all, 'major-employment', code] as const,
+  disciplines: () => [...dataQueryKeys.all, 'disciplines'] as const,
+  disciplineEval: (discipline: string) => [...dataQueryKeys.all, 'discipline-eval', discipline] as const,
 };
 
 export function useScoreLineQuery(params: { province: string; year: number; scoreType: 'physics' | 'history' } | null) {
@@ -278,6 +301,29 @@ export function useMajorEmploymentQuery(majorCode: string | null) {
         MajorEmploymentResponseSchema,
       ),
     enabled: Boolean(majorCode),
+    staleTime: 30 * 60 * 1000,
+  });
+}
+
+/** 第五轮学科评估 · 学科列表（供下拉）。数据为各校官宣汇总，非官方完整榜单。 */
+export function useDisciplinesQuery() {
+  return useQuery<string[]>({
+    queryKey: dataQueryKeys.disciplines(),
+    queryFn: () => apiClient.get<string[]>('/data-query/disciplines', z.array(z.string())),
+    staleTime: 60 * 60 * 1000,
+  });
+}
+
+/** 第五轮学科评估 · 单学科各校等级（官宣汇总，带逐条出处）。 */
+export function useDisciplineEvalQuery(discipline: string | null) {
+  return useQuery<DisciplineEvalResponse>({
+    queryKey: discipline ? dataQueryKeys.disciplineEval(discipline) : ['data-query', 'discipline-eval', 'noop'],
+    queryFn: () =>
+      apiClient.get<DisciplineEvalResponse>(
+        `/data-query/disciplines/${encodeURIComponent(discipline!)}/evaluation`,
+        DisciplineEvalResponseSchema,
+      ),
+    enabled: Boolean(discipline),
     staleTime: 30 * 60 * 1000,
   });
 }

@@ -781,5 +781,19 @@
   "admin.dashboard.orderStatus.serving": "In service",
   "admin.dashboard.orderStatus.delivered": "Delivered",
   "admin.dashboard.orderStatus.completed": "Completed",
-  "admin.dashboard.orderStatus.refunded": "Refunded"
+  "admin.dashboard.orderStatus.refunded": "Refunded",
+  "disciplineEval.title": "5th Round Discipline Evaluation",
+  "disciplineEval.description": "Look up a discipline's evaluation grades across universities (aggregated from schools' official self-disclosures, with sources).",
+  "disciplineEval.disclaimer": "⚠️ The MOE does not publicly release 5th-round results. This data aggregates schools' official self-disclosures (with source links) for reference only, not for admission decisions.",
+  "disciplineEval.selectLabel": "Select discipline",
+  "disciplineEval.placeholder": "— choose a discipline —",
+  "disciplineEval.loading": "Loading…",
+  "disciplineEval.hint": "Select a discipline to view university grades.",
+  "disciplineEval.resultCount": "\"{discipline}\": {count} universities recorded",
+  "disciplineEval.sourceLink": "see link",
+  "disciplineEval.col.school": "University",
+  "disciplineEval.col.grade": "Grade (inferred)",
+  "disciplineEval.col.gradeRaw": "Original wording",
+  "disciplineEval.col.time": "Date",
+  "disciplineEval.col.source": "Source"
 }

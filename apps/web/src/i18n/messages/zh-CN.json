@@ -781,5 +781,19 @@
   "admin.dashboard.orderStatus.serving": "服务中",
   "admin.dashboard.orderStatus.delivered": "已交付",
   "admin.dashboard.orderStatus.completed": "已完成",
-  "admin.dashboard.orderStatus.refunded": "已退款"
+  "admin.dashboard.orderStatus.refunded": "已退款",
+  "disciplineEval.title": "第五轮学科评估",
+  "disciplineEval.description": "查询某一级学科下各高校的学科评估等级（各校官方渠道自宣汇总，带原始出处）。",
+  "disciplineEval.disclaimer": "⚠️ 教育部官方不公开第五轮学科评估结果。本数据为各校官网/公众号/贺词等官方渠道自行披露的汇总，每条附原始出处，仅供参考，不作为录取依据。",
+  "disciplineEval.selectLabel": "选择学科",
+  "disciplineEval.placeholder": "— 请选择一级学科 —",
+  "disciplineEval.loading": "加载中…",
+  "disciplineEval.hint": "请选择一个学科查看各高校评估等级。",
+  "disciplineEval.resultCount": "「{discipline}」共收录 {count} 所高校",
+  "disciplineEval.sourceLink": "见原链接",
+  "disciplineEval.col.school": "高校",
+  "disciplineEval.col.grade": "等级(推测)",
+  "disciplineEval.col.gradeRaw": "原话",
+  "disciplineEval.col.time": "时间",
+  "disciplineEval.col.source": "来源"
 }

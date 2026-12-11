@@ -6,6 +6,7 @@ import { Modal } from '@/components/shared/Modal';
 import { toast } from '@/components/shared/Toast';
 import { DataQueryForm, type DataQueryFormValues, type ScoreType } from '@/components/DataQueryForm';
 import { DataQueryResult } from '@/components/DataQueryResult';
+import { DisciplineEvalPanel } from '@/components/DisciplineEvalPanel';
 
 export function DataQueryPage() {
   const intl = useIntl();
@@ -118,6 +119,10 @@ export function DataQueryPage() {
           schools: schools.isError,
         }}
       />
+
+      <div className="mt-6">
+        <DisciplineEvalPanel />
+      </div>
     </div>
   );
 }
