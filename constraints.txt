@@ -19,7 +19,7 @@ httpx==0.28.1
 locust==2.44.3
 ruff==0.15.17
 mypy==2.1.0
-types-PyYAML==6.0.12.20260518
+types-PyYAML==6.0.12.20261206
 # 传递依赖安全锁定（pip-audit 清零）
 pillow==12.3.0
 anyio==4.15.1
