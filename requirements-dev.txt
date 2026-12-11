@@ -13,7 +13,7 @@ httpx>=0.28,<1.0
 locust>=2.42,<3.0
 
 # 静态检查
-ruff>=0.8
+ruff>=0.17.6
 mypy>=1.11
 types-PyYAML>=6.0.12
 types-Markdown
