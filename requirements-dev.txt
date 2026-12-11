@@ -2,7 +2,7 @@
 # 运行时依赖见 requirements-admin.txt
 
 # 测试框架
-pytest>=7.0
+pytest>=9.2.0
 pytest-benchmark>=4.0
 pytest-cov>=4.0
 pytest-timeout>=2.1
