@@ -4,6 +4,39 @@
 
 ---
 
+## v2.1.24 (2026-12-14) — 排名覆盖补齐 91 专业 + 修正「全覆盖」表述 + 修脚本硬编码
+
+### 📊 数据
+- `rankings/2026/` 692 → **783 份**：新增 91 个老专业的排名（2024 及更早设立、此前无文件）。
+  补齐方式为复用同 `discipline_code` 的既有官方文件 —— 软科 BCSR 按研究生一级学科排名，
+  同一专业类下多个本科专业共用同一榜单，这是口径特性而非数据冗余。
+  补出文件带 `backfilled_from` + `mapping_confidence`，榜单与 provenance 完整继承原官方文件。
+- **拒绝补齐 2025/2026 新增专业**（67 个）：官方软科榜单尚未发布，补了即为造假。
+
+### 🐛 修复
+- `scripts/fetch_bcsr_rankings.py` 的 `NATIONAL_FILE` 原**硬编码指向 `national/2024.json`**，
+  导致下一轮刷新永远按 692 老口径生成、覆盖不到 2026 新增专业。改为 `--national` 参数
+  （默认 `latest.json`，当前真相源），保留传 `2024.json` 复现历史口径的能力。
+
+### 📝 文档
+- **推翻「692/692 专业全覆盖」表述**：该说法仅指 2024 版 692 专业基准集。
+  真实口径：软科 80 个一级学科有榜，同专业类下多专业共享同一榜单
+  （如 0202 应用经济学 → 13 个专业），783 份 ≠ 783 个独立专业排名。
+  2026 仍缺 100 个 = 67 新增（未发榜）+ 22 公安学类 + 11 公安技术类 + 12 交叉学科类。
+  已在 `METADATA.md` / `SCHEMA.md` / `MAJOR_DATA_SOURCE_OF_TRUTH.md` /
+  `CURRENT_STATE.md`（含历史条目降级标注）统一修正。
+
+### 🧪 测试
+- 新增 `scripts/backfill_rankings_by_discipline.py`（幂等、dry-run 默认、只补有模板的老专业）。
+- 新增 `tests/test_backfill_rankings.py`（6 项）：拒绝补新增专业、跳过无映射专业类、
+  保留官方 provenance、不覆盖已存在文件、dry-run 无副作用、缺目录返回错误。
+- `test_rankings_coverage.py` 新增 2 项门禁：补齐文件必须带可追溯字段、
+  2025/2026 新增专业不得有排名文件。
+- 合计：majors_catalog 59 passed / backfill 6 passed / evidence gate PASS
+  （official_release 2846 → 2937）。
+
+---
+
 ## v2.1.23 (2026-12-14) — 专业数据一致性整改：代码变更映射、孤儿 rankings、文档勘误
 
 ### 📊 数据

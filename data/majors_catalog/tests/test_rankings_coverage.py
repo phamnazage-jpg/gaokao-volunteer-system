@@ -146,6 +146,44 @@ def test_renamed_majors_keep_legacy_code_marker():
     assert not bad, bad
 
 
+def test_backfilled_files_carry_traceability_fields():
+    """同学科补齐的文件必须带 backfilled_from 与 mapping_confidence，可追溯。"""
+    bad: list[str] = []
+    for f in sorted((ROOT / "rankings" / "2026").glob("*.json")):
+        if f.stem.endswith("_moe"):
+            continue
+        data = _load(f)
+        if "backfilled_from" not in data:
+            continue
+        if not data.get("backfilled_from"):
+            bad.append(f"{f.name}: backfilled_from 为空")
+        if data.get("mapping_confidence") not in {"exact", "partial"}:
+            bad.append(
+                f"{f.name}: mapping_confidence={data.get('mapping_confidence')!r}"
+            )
+        prov = data.get("provenance") or {}
+        if prov.get("evidence_level") != "official_release":
+            bad.append(f"{f.name}: 补齐后证据等级必须仍为 official_release")
+        if "复用" not in str(prov.get("note") or ""):
+            bad.append(f"{f.name}: 补齐说明缺失")
+    assert not bad, bad[:10]
+
+
+def test_new_majors_never_have_rankings():
+    """2025/2026 新增专业不得有排名文件 —— 官方榜单未发布，有则说明造假。"""
+    catalog = _load(ROOT / "national" / "2026.json")
+    new_codes = {
+        m["code"] for m in catalog["majors"] if m.get("year_added") in (2025, 2026)
+    }
+    existing = {
+        f.stem
+        for f in (ROOT / "rankings" / "2026").glob("*.json")
+        if not f.stem.endswith("_moe")
+    }
+    offenders = sorted(new_codes & existing)
+    assert not offenders, f"这些 2025/2026 新增专业不该有排名文件: {offenders}"
+
+
 def test_alumni_entries_never_fabricate_score():
     """校友会只公布档次/星级，不公布分数；条目必须带 track 且 score=null。"""
     bad: list[str] = []

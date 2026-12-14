@@ -12,12 +12,17 @@
   python scripts/fetch_bcsr_rankings.py --all --year 2025 --apply        # 整年写盘
   python scripts/fetch_bcsr_rankings.py --all --year 2026 --apply
   python scripts/fetch_bcsr_rankings.py --all                            # 默认 2024 dry-run
+  python scripts/fetch_bcsr_rankings.py --all --year 2027 --national 2026.json --apply
 
 注意：
 - 软科按研究生一级学科口径排名，本科专业经映射表关联（多对一）；
-- 不覆盖映射表 confidence=none 的专业类；
+  同一学科下的多个本科专业会写入**内容相同**的 rankings 数组，这是设计而非重复数据。
+- 不覆盖映射表 confidence=none 的专业类（公安学类 / 公安技术类，由
+  fill_unmapped_rankings.py 用校友会口径补齐）。
 - 逐份抓取并逐份写 provenance，禁止批量伪造标签；
 - 每年写独立目录，不覆盖历史年份。
+- 目录版本：`--national` 默认指向 `national/latest.json`（当前真相源）。
+  想看历史口径可显式传 `--national 2024.json`。
 """
 
 from __future__ import annotations
@@ -32,7 +37,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 MAPPING_FILE = ROOT / "data" / "majors_catalog" / "mappings" / "undergrad_to_bcsr.json"
-NATIONAL_FILE = ROOT / "data" / "majors_catalog" / "national" / "2024.json"
+NATIONAL_DIR = ROOT / "data" / "majors_catalog" / "national"
+DEFAULT_NATIONAL = "latest.json"
 RANKINGS_ROOT = ROOT / "data" / "majors_catalog" / "rankings"
 DEFAULT_YEAR = 2024
 
@@ -81,13 +87,17 @@ def parse_ranking_table(html: str) -> list[dict]:
     return entries
 
 
-def load_mapping() -> tuple[list[dict], dict[str, list[dict]]]:
-    """返回 (全部映射条目, 专业代码→映射条目列表)。"""
+def load_mapping(
+    national_path: Path,
+) -> tuple[list[dict], dict[str, list[dict]], dict[str, str]]:
+    """返回 (全部映射条目, 专业代码→映射条目列表, 专业代码→专业名)。"""
     mapping = json.loads(MAPPING_FILE.read_text(encoding="utf-8"))
-    national = json.loads(NATIONAL_FILE.read_text(encoding="utf-8"))
+    national = json.loads(national_path.read_text(encoding="utf-8"))
     cat_to_code: dict[str, list[dict]] = {}
+    names: dict[str, str] = {}
     for m in national["majors"]:
         cat_to_code.setdefault(m["category"], []).append(m)
+        names[m["code"]] = m["name"]
 
     major_links: dict[str, list[dict]] = {}
     for entry in mapping["mappings"]:
@@ -95,7 +105,7 @@ def load_mapping() -> tuple[list[dict], dict[str, list[dict]]]:
             continue
         for major in cat_to_code.get(entry["undergrad_category"], []):
             major_links.setdefault(major["code"], []).append(entry)
-    return mapping["mappings"], major_links
+    return mapping["mappings"], major_links, names
 
 
 def build_record(
@@ -138,13 +148,25 @@ def main(argv: list[str] | None = None) -> int:
         help=f"榜单年份（默认 {DEFAULT_YEAR}，写入 rankings/<year>/）",
     )
     parser.add_argument("--apply", action="store_true", help="写盘（默认 dry-run）")
+    parser.add_argument(
+        "--national",
+        default=DEFAULT_NATIONAL,
+        help=(
+            "使用哪份 national 目录快照做专业映射（默认 latest.json，即当前真相源）。"
+            "传 2024.json 可复现历史 692 口径。"
+        ),
+    )
     args = parser.parse_args(argv)
     if args.year < 2017:
         parser.error("--year 必须 >= 2017（软科 BCSR 首发年份）")
         return 2
+    national_path = NATIONAL_DIR / args.national
+    if not national_path.exists():
+        parser.error(f"--national 指向的文件不存在: {national_path}")
+        return 2
     output_dir = RANKINGS_ROOT / str(args.year)
 
-    all_maps, major_links = load_mapping()
+    all_maps, major_links, names = load_mapping(national_path)
     if args.discipline:
         disciplines: list[str] = [args.discipline]
     elif args.all:
@@ -154,8 +176,8 @@ def main(argv: list[str] | None = None) -> int:
         return 2
 
     print(
-        f"[fetch_bcsr] year={args.year} disciplines={len(disciplines)} "
-        f"majors={len(major_links)} output={output_dir}"
+        f"[fetch_bcsr] year={args.year} national={args.national} "
+        f"disciplines={len(disciplines)} majors={len(major_links)} output={output_dir}"
     )
     written = 0
     failed: list[str] = []
@@ -178,11 +200,12 @@ def main(argv: list[str] | None = None) -> int:
         for major_code, links in major_links.items():
             if not any(m["bcsr_code"] == code for m in links):
                 continue
-            major_name = major_links_name(major_code, links)
+            major_name = names.get(major_code, major_code)
             record = build_record(major_code, major_name, code, entries, args.year)
             out = output_dir / f"{major_code}.json"
             out.write_text(
-                json.dumps(record, ensure_ascii=False, indent=2), encoding="utf-8"
+                json.dumps(record, ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8",
             )
             written += 1
 
@@ -192,15 +215,6 @@ def main(argv: list[str] | None = None) -> int:
             print(f"[fetch_bcsr] FAILED disciplines: {failed}")
             return 1
     return 0
-
-
-def major_links_name(major_code: str, links: list[dict]) -> str:
-    """从 national 目录回查专业名（links 本身不含名称）。"""
-    national = json.loads(NATIONAL_FILE.read_text(encoding="utf-8"))
-    for m in national["majors"]:
-        if m["code"] == major_code:
-            return m["name"]
-    return major_code
 
 
 if __name__ == "__main__":

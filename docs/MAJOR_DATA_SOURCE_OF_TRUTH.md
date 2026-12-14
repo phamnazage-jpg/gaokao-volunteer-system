@@ -91,9 +91,18 @@
   `GET /api/data-query/disciplines/{discipline}/evaluation`（单学科各校等级，响应含
   DisciplineEvalItem：school/grade_raw/grade_inferred/时间/来源/URL/存档）。
   端点见 `admin/routes/sprint3_api.py`，契约测试 `test_sprint3_api_contract.py` 已纳入。
-- 覆盖度：2024/2025/2026 三个年度主文件均 **692/692** 专业全覆盖；
+- 覆盖度（2026-12-14 实测，**不再表述为 692/692 全覆盖**）：
+  `rankings/2026/` 783 份 / 883 专业 = 687 软科原始抓取 + 91 同学科口径补齐 + 5 校友会。
+  仍缺 100 个且全部有据：67 个 2025/2026 新增（软科未发榜）、22 公安学类、11 公安技术类、
+  12 交叉学科类（后三类无对应软科学科）。2024/2025 仍为 692 份口径（当年目录基准）。
+  补齐脚本 `scripts/backfill_rankings_by_discipline.py`，补齐文件带 `backfilled_from`
+  + `mapping_confidence`；2025/2026 新增专业被硬性拒绝补齐（门禁
+  `test_new_majors_never_have_rankings` 保护）。
   API `GET /api/data-query/majors/{code}/rankings?year=<year>` 已透出
   `source / ranking_system / discipline_code / prev_rank / track / star`。
+- **口径提示（勿误读）**：软科 BCSR 按研究生一级学科排名，80 个学科有榜；
+  同一学科下多个本科专业共享同一份榜单（如 0202 应用经济学 → 13 个专业）。
+  783 份 ≠ 783 个独立专业排名，真实独立榜单数 = 学科数 80 + 校友会 5。
 - 年份真实性由 `data/majors_catalog/tests/test_rankings_coverage.py` 门禁保护：
   缺专业、复制旧年数据、伪造分数、丢 track 均会失败。
 - **旁路源：金平果（中评榜）中国大学分专业竞争力排行榜**（2026-11-29 新增），

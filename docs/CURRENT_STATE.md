@@ -22,8 +22,28 @@
 - **文档勘误**：「13 门类 / 92 专业类」→ **93 专业类**（实际统计 93，
   见 METADATA / SCHEMA / 真相源文档 / changes 台账 / CHANGELOG v2.1.18）。
 - **仍存缺口（诚实）**：2026 新增 38 专业无 rankings/employment 数据；
-  `rankings` 覆盖 692（以 2024 基准专业集计），不是 883 全覆盖；
+  `rankings` 2026 覆盖 783/883（692 官方抓取 + 91 同学科补齐），缺 100 个均有据；
   2026 新增 38 专业中仅 7 个有投档分。
+
+2026-12-14 排名覆盖整改（当前真相）:
+
+- **补齐 91 个老专业**：`rankings/2026/` 692 → 783 份。补齐方式为复用同 discipline_code
+  的既有官方文件（软科 BCSR 按一级学科排名，同专业类下多专业共用同一榜单），
+  脚本 `scripts/backfill_rankings_by_discipline.py`；补出的文件带 `backfilled_from`
+  + `mapping_confidence`，榜单内容与 provenance 完全继承原官方文件，未新增或改动任何排名数据。
+- **硬性拒绝造假**：`backfill_rankings_by_discipline.py` 拒绝补齐 2025/2026 新增专业
+  （官方榜单未发布），门禁 `test_new_majors_never_have_rankings` 与
+  `test_backfill_rankings.py`（6 项）双重保护。
+- **修正"692/692 全覆盖"表述**：该说法仅指 2024 版 692 专业基准集，不是 2026 目录
+  883 全覆盖。真实口径：软科 BCSR 研究生一级学科 80 个学科有榜，同一学科下多个本科专业
+  共享同一份榜单（如 0202 应用经济学 → 13 个专业），783 份 ≠ 783 个独立专业排名。
+  2026 仍缺 100 个 = 67 新增（未发榜）+ 22 公安学类 + 11 公安技术类 + 12 交叉学科类。
+- **修复 `fetch_bcsr_rankings.py` 硬编码**：`NATIONAL_FILE` 原固定指向 `national/2024.json`，
+  下一轮刷新会继续按 692 老口径生成、永远覆盖不到 2026 新增专业。现改为
+  `--national` 参数，默认 `latest.json`（当前真相源），可显式传 `2024.json` 复现历史口径。
+- **验证**：majors_catalog 59 passed（+2 新门禁）/ `test_backfill_rankings.py` 6 passed /
+  evidence gate PASS（official_release 2937，较整改前 +91）/ 真实 HTTP 抽查补齐专业 200、
+  新增专业 404。
 
 2026-12-11 第五轮学科评估接入（历史）:
 
@@ -133,7 +153,9 @@ pnpm audit --prod --audit-level=high --ignore GHSA-mrhx-c7xc-m3w5
   原 3 专业无文件、2 专业为编造分数的 `seed_estimated` 占位；现用校友会公开发布的
   2024/2025/2026 专业排名（研究型/应用型分榜，`track` 标记，`score=null`）替换，
   共 15 份，`evidence_level=official_release` + 发布页 URL。
-- **覆盖度**：2024/2025/2026 主文件均 692/692 专业全覆盖；2024 另有 82 份 `_moe`
+- **覆盖度（2026-11-27 历史快照，已被 2026-12-14 取代）**：2024/2025/2026 主文件均 692/692 专业全覆盖
+  〔**注：该「全覆盖」仅指 2024 版 692 专业基准集，并非 2026 目录 883 全覆盖；
+  2026-12-14 已补至 783/883，缺口 100 个均有据，详见文档顶部〕；2024 另有 82 份 `_moe`
   第五轮存档（`seed_estimated`）。证据门禁 PASS；专业数据测试 41 passed。
 - **契约修复**：`rankings` API 不再丢弃 `ranking_system / discipline_code /
   prev_rank / track / star`，`source` 对官方 BCSR 不再退化为空串；前端 Zod 与
@@ -158,10 +180,10 @@ pnpm audit --prod --audit-level=high --ignore GHSA-mrhx-c7xc-m3w5
 - 前端测试环境根因修复：Node ≥22 内置 `localStorage` 遮蔽 jsdom → 新增 `apps/web/src/test/polyfills.ts`；另修 jsdom/undici AbortSignal 跨 realm 不匹配（vitest#8374）。
 - 计划完成判定回填：`docs/plans/2026-10-15-majors-evidence-upgrade-plan.md` §6 全 [x]。
 
-2026-10-15 数据现状（当前真相）:
+2026-10-15 数据现状（历史，**已被 2026-12-14 覆盖度整改取代**，见文档顶部）:
 
-- 全国专业目录 692/692（增强信息全覆盖）；院校专业映射 3,440 所；官方投档数据 18 省 / 161,297 条；专业分数 2,450；专业排行 2024：774 份（687 软科 + 82 第五轮 + 5 校友会）/ 2025、2026：各 692 份（687 软科 + 5 校友会）；专业就业 194（seed_estimated）+ 194 官方维度（official_release）。
-- **证据化分层（2026-11-27 实测）**：`scores` 2,450 份全部 `official_derived`（源自 `data/enrollment/` 官方投档）；`rankings` 三年主文件 692/692 全覆盖，`official_release` 692 份/年（687 软科 + 5 校友会），2024 另有 82 份 `seed_estimated` 第五轮存档；`employment` 194 `seed_estimated`（麦可思估算，带统一警示）；`employment_official` 194 `official_release`（学职平台）。下一步（需商务决策）：employment 估算升级为官方/商业数据源。
+- 全国专业目录 692/692（增强信息全覆盖）〔按 2024 版口径；2026 版已 883 专业〕；院校专业映射 3,440 所；官方投档数据 18 省 / 161,297 条；专业分数 2,450；专业排行 2024：774 份（687 软科 + 82 第五轮 + 5 校友会）/ 2025、2026：各 692 份（687 软科 + 5 校友会）〔**2026 已补至 783 份，见顶部**〕；专业就业 194（seed_estimated）+ 194 官方维度（official_release）。
+- **证据化分层（2026-11-27 实测，历史）**：`scores` 2,450 份全部 `official_derived`（源自 `data/enrollment/` 官方投档）；`rankings` 三年主文件 692/692 全覆盖〔**该「全覆盖」表述已被推翻：软科为一级学科口径，80 学科有榜，同专业类下多专业共享同一榜单；2026 补至 783/883，缺口 100 个均有据**〕，`official_release` 692 份/年（687 软科 + 5 校友会），2024 另有 82 份 `seed_estimated` 第五轮存档；`employment` 194 `seed_estimated`（麦可思估算，带统一警示）；`employment_official` 194 `official_release`（学职平台）。下一步（需商务决策）：employment 估算升级为官方/商业数据源。
 - Review 收口剩余未闭环（不得计入完成）：T0-2 业务 `/api/*` 鉴权口径（待产品拍板 A/B）、T0-5 Node 24 兼容（`.nvmrc` 未建）、H5 前端 `pnpm audit`（实测 6 critical / 51 high，web-ci 该步上线即红）、GOV-1 残留（`short_links.db-shm/-wal`）、EXT B1–B11 线上验收。
 - 规则证据数据债（GOV-2 硬失败下的真实状态）：`gaokao-cli rules verify` → `ok=False`，`overdue_evidence_rule_count=297`。续期必须逐份真实核验官方来源后更新，不得批量改日期凑绿。
 
