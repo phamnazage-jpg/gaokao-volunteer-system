@@ -1072,13 +1072,32 @@ def get_major_scores(major_code: str, year: int = 2026) -> MajorScoreResponse:
     )
 
 
+def _resolve_catalog_file(kind: str, year: int, major_code: str) -> Path | None:
+    """在 <kind>/<year>/ 下按专业码取文件，支持旧码/新码双向回退。
+
+    衍生数据按年归档：旧年份文件沿用当年目录代码，新年份用当前代码。
+    因此两种查询都要能命中：
+      - 新码查旧年（2026 目录 140007T 查 2024 数据）
+      - 旧码查新年（外部仍用 101011T 查 2026 数据）
+    """
+    base_dir = _CATALOG_ROOT / kind / str(year)
+    if not base_dir.is_dir():
+        return None
+    loader = _catalog_loader()
+    for candidate in loader.code_candidates(major_code):
+        fpath = base_dir / f"{candidate}.json"
+        if fpath.exists():
+            return fpath
+    return None
+
+
 @router.get(
     "/data-query/majors/{major_code}/rankings", response_model=MajorRankingResponse
 )
 def get_major_rankings(major_code: str, year: int = 2024) -> MajorRankingResponse:
     """专业排行数据——学科评估/软科排名。"""
-    fpath = _CATALOG_ROOT / "rankings" / str(year) / f"{major_code}.json"
-    data = json.loads(fpath.read_text(encoding="utf-8")) if fpath.exists() else None
+    fpath = _resolve_catalog_file("rankings", year, major_code)
+    data = json.loads(fpath.read_text(encoding="utf-8")) if fpath else None
     rankings = [MajorRankingItem(**r) for r in (data or {}).get("rankings", [])]
     # 官方 BCSR 文件用 ranking_system 而非 source；此处归一化，
     # 避免 687+ 份官方数据的来源在 API 层退化为空串。
@@ -1087,9 +1106,9 @@ def get_major_rankings(major_code: str, year: int = 2024) -> MajorRankingRespons
     # 旁路：金平果本科专业排名（独立目录，保留原始口径，不覆盖 BCSR 主榜）
     alternate: list[MajorRankingItem] = []
     alternate_system = ""
-    npath = _CATALOG_ROOT / "rankings_nseac" / str(year) / f"{major_code}.json"
+    npath = _resolve_catalog_file("rankings_nseac", year, major_code)
     nd: dict | None = None
-    if npath.exists():
+    if npath is not None:
         nd = json.loads(npath.read_text(encoding="utf-8"))
         alternate = [MajorRankingItem(**r) for r in nd.get("rankings", [])]
         alternate_system = nd.get("ranking_system", "")
@@ -1186,14 +1205,14 @@ def get_major_employment(major_code: str, year: int = 2024) -> MajorEmploymentRe
     两者严格分离：metrics 为估算（seed_estimated + 强警示），official 为
     教育部/学信网学职平台官方「毕业发展」数据（official_release）。
     """
-    fpath = _CATALOG_ROOT / "employment" / str(year) / f"{major_code}.json"
-    data = json.loads(fpath.read_text(encoding="utf-8")) if fpath.exists() else None
+    fpath = _resolve_catalog_file("employment", year, major_code)
+    data = json.loads(fpath.read_text(encoding="utf-8")) if fpath else None
 
     # 官方维度（可独立存在：2026-11 批量扩展后多数专业只有官方数据，无估算指标）
     official: OfficialEmploymentMetrics | None = None
     official_doc: dict | None = None
-    ofpath = _CATALOG_ROOT / "employment_official" / str(year) / f"{major_code}.json"
-    if ofpath.exists():
+    ofpath = _resolve_catalog_file("employment_official", year, major_code)
+    if ofpath is not None:
         od = json.loads(ofpath.read_text(encoding="utf-8"))
         og = od.get("official") or {}
         official_doc = od

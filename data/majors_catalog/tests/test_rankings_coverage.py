@@ -4,7 +4,13 @@
 补齐软科无对应学科的 5 个公安类本科专业。本测试防止：
 - 新增年份出现专业缺口；
 - 复制旧年份数据冒充新榜单；
-- 校友会条目编造分数或丢失研究型/应用型分榜标记。
+- 校友会条目编造分数或丢失研究型/应用型分榜标记；
+- 衍生数据挂到当期目录已不存在的专业代码（2026 版目录改码后曾出现 6 个孤儿）。
+
+关于年份与代码口径（2026-12-14 起）：
+- 衍生数据按年归档，文件名用**当年**目录代码。
+- 2024/2025 沿用 2024 版目录代码（旧码）；2026 起使用 2026 版目录代码（新码）。
+- 旧码→新码的变更登记在 `mappings/legacy_major_codes.json`。
 """
 
 from __future__ import annotations
@@ -17,21 +23,67 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 YEARS = (2024, 2025, 2026)
 ALUMNI_CODES = {"030601K", "030602K", "030603K", "083101K", "083102K"}
+# 2025 版目录未单独归档，沿用 2024 版代码口径
+CATALOG_YEAR_BY_DATA_YEAR = {2024: "2024", 2025: "2024", 2026: "2026"}
 
 
 def _load(path: Path) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def _catalog_codes() -> list[str]:
+def _legacy_aliases() -> dict[str, str]:
+    path = ROOT / "mappings" / "legacy_major_codes.json"
+    if not path.exists():
+        return {}
+    doc = _load(path)
+    return {
+        str(m["old_code"]): str(m["new_code"])
+        for m in doc.get("mappings", [])
+        if m.get("old_code") and m.get("new_code")
+    }
+
+
+def _catalog_codes(year: int) -> set[str]:
+    """该数据年度对应的目录代码集合。"""
+    name = CATALOG_YEAR_BY_DATA_YEAR[year]
+    national = _load(ROOT / "national" / f"{name}.json")
+    return {m["code"] for m in national["majors"]}
+
+
+def _baseline_codes_for_year(year: int) -> list[str]:
+    """基准覆盖集（2024 版 692 专业），折算成该年度的代码写法。
+
+    2026 起目录把 6 个专业改了代码，因此基准集里的旧码需换成新码，
+    否则会把"已改码"误判成"缺文件"。
+    """
     national = _load(ROOT / "national" / "2024.json")
-    return [m["code"] for m in national["majors"]]
+    codes = [m["code"] for m in national["majors"]]
+    if CATALOG_YEAR_BY_DATA_YEAR[year] == "2024":
+        return codes
+    aliases = _legacy_aliases()
+    return [aliases.get(c, c) for c in codes]
 
 
 @pytest.mark.parametrize("year", YEARS)
-def test_every_major_has_ranking_file(year: int):
-    missing = [c for c in _catalog_codes() if not (ROOT / "rankings" / str(year) / f"{c}.json").exists()]
+def test_every_baseline_major_has_ranking_file(year: int):
+    missing = [
+        c
+        for c in _baseline_codes_for_year(year)
+        if not (ROOT / "rankings" / str(year) / f"{c}.json").exists()
+    ]
     assert not missing, f"{year} 年缺失 {len(missing)} 个专业排名文件: {missing[:10]}"
+
+
+@pytest.mark.parametrize("year", YEARS)
+def test_ranking_files_are_within_catalog(year: int):
+    """衍生数据不得挂在当期目录已不存在的代码上（防改码后残留孤儿）。"""
+    catalog = _catalog_codes(year)
+    orphans = sorted(
+        f.stem
+        for f in (ROOT / "rankings" / str(year)).glob("*.json")
+        if not f.stem.endswith("_moe") and f.stem not in catalog
+    )
+    assert not orphans, f"{year} 年 rankings 存在目录外代码: {orphans}"
 
 
 @pytest.mark.parametrize("year", YEARS)
@@ -57,7 +109,11 @@ def test_official_source_url_matches_year(year: int):
         if prov.get("evidence_level") != "official_release":
             continue
         url = str(prov.get("source_url") or "")
-        if f"/{year}/" not in url and "cuaa.net" not in url and "chinaxy.com" not in url:
+        if (
+            f"/{year}/" not in url
+            and "cuaa.net" not in url
+            and "chinaxy.com" not in url
+        ):
             bad.append(f"{f.name}: {url}")
     assert not bad, bad[:10]
 
@@ -69,7 +125,25 @@ def test_new_year_data_is_not_copied_from_2024(year: int):
     for code in samples:
         old = _load(ROOT / "rankings" / "2024" / f"{code}.json")
         new = _load(ROOT / "rankings" / str(year) / f"{code}.json")
-        assert old["rankings"] != new["rankings"], f"{code}: {year} 年榜单与 2024 完全相同"
+        assert old["rankings"] != new["rankings"], (
+            f"{code}: {year} 年榜单与 2024 完全相同"
+        )
+
+
+def test_renamed_majors_keep_legacy_code_marker():
+    """2026 年改码的专业，文件必须带 legacy_major_code，便于追溯与回退查询。"""
+    aliases = _legacy_aliases()
+    bad: list[str] = []
+    for old, new in aliases.items():
+        fpath = ROOT / "rankings" / "2026" / f"{new}.json"
+        if not fpath.exists():
+            continue  # 该专业本就没有 2026 榜单（衍生数据缺口，不算错）
+        data = _load(fpath)
+        if data.get("legacy_major_code") != old:
+            bad.append(
+                f"{new}.json: legacy_major_code={data.get('legacy_major_code')!r} 期望 {old!r}"
+            )
+    assert not bad, bad
 
 
 def test_alumni_entries_never_fabricate_score():

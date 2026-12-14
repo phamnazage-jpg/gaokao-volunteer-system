@@ -1,9 +1,39 @@
 # CURRENT_STATE
 
-最后更新: 2026-12-02
-当前 HEAD: 以 `git rev-parse HEAD` 为准（2026-12-02 修复基线 `271be481`；此前复核基线 `f239125` 起；majors 证据化 P1/P2/P3 + employment 官方维度见 `84a388d`）
+最后更新: 2026-12-14
+当前 HEAD: 以 `git rev-parse HEAD` 为准（2026-12-14 专业数据一致性整改基线；此前 2026-12-11 第五轮学科评估接入 `a57103a1` + 前端面板 `53b7e495`；2026-12-02 修复基线 `271be481`）
 
-状态词（2026-12-02 实测，以 CI 最后一次运行为准）: `pytest 1504 passed / admin/tests 250 passed / vitest 357 passed (88 files) / tsc 0 error / pnpm lint 0 error / ruff 0 errors / mypy 0 errors (350 files) / pnpm build exit 0（入口 chunk 113.15 KB < 150 KB）/ 生产依赖 audit 0 critical+high（zod 一处按 GHSA 豁免，见已知风险）/ docs gate GREEN / 明文凭据门禁 GREEN / majors evidence gate PASS / 路由鉴权契约测试 PASS / Playwright E2E 4 浏览器 120 passed + 4 skipped。线上真实 acceptance 待执行。`
+状态词（2026-12-14 专业数据域实测；全量门禁以 CI 最后一次运行为准）: `majors_catalog 测试 57 passed / sprint3 API 契约 13 passed / majors evidence gate PASS / docs gate GREEN`。全仓状态词仍见 2026-12-02 条目（`pytest 1504 passed / admin/tests 250 passed / vitest 357 passed / tsc 0 error / ruff 0 / mypy 0 / build exit 0 / Playwright E2E 4 浏览器 120 passed + 4 skipped`）。线上真实 acceptance 待执行。
+
+2026-12-14 专业数据一致性整改（当前真相）:
+
+- **代码变更映射落地**：新增 `data/majors_catalog/mappings/legacy_major_codes.json`，
+  登记 2026 版目录的 14 项代码变更（6 项 K/T 标注 + 8 项迁入交叉学科），作为旧码↔新码
+  查询的唯一真相源，与 `changes/2024-2026.md` §6/§7 逐条对齐。
+- **孤儿 rankings 修复**：`rankings/2026/` 6 个文件原挂 2026 目录已不存在的旧码
+  （`081403`/`101101`/`101102T`/`101011T`/`101012T`/`101013T`），已迁到新码并补
+  `legacy_major_code`；2026 年 rankings 目录外代码归零。2024/2025 保留旧码（当年口径）。
+- **loader/API 双向回退**：`MajorsCatalogLoader.lookup()` 支持旧码解析；
+  `sprint3_api._resolve_catalog_file()` 让 rankings / rankings_nseac / employment /
+  employment_official 四端点支持「新码查旧年」与「旧码查新年」，此前均 404。
+- **门禁补强**：`test_rankings_coverage.py` 改为按数据年度对应目录口径校验，新增
+  「无目录外代码」「改码专业必须带 legacy_major_code」两项；新增
+  `test_legacy_code_aliases.py`（8 项）；API 契约补 rankings 双向回退用例。
+- **文档勘误**：「13 门类 / 92 专业类」→ **93 专业类**（实际统计 93，
+  见 METADATA / SCHEMA / 真相源文档 / changes 台账 / CHANGELOG v2.1.18）。
+- **仍存缺口（诚实）**：2026 新增 38 专业无 rankings/employment 数据；
+  `rankings` 覆盖 692（以 2024 基准专业集计），不是 883 全覆盖；
+  2026 新增 38 专业中仅 7 个有投档分。
+
+2026-12-11 第五轮学科评估接入（历史）:
+
+- `data/majors_catalog/discipline_eval_5th/`：685 条（101 学科 / 160 校），
+  每条带等级原话 + 推测等级 + 出处 URL，`evidence_level=seed_estimated`
+  （教育部官方不公开第五轮，全部为各校官方渠道自宣汇总），仅供参考不作录取依据。
+- API：`GET /api/data-query/disciplines`、`GET /api/data-query/disciplines/{discipline}/evaluation`。
+- 与 `rankings/*_moe.json`（本科专业维度 82 份）口径不同，**独立存放不混排**。
+- 前端 `DisciplineEvalPanel` 已挂到数据查询页，含"官方不公开"强免责警示。
+
 
 验证命令（可复跑）:
 ```bash
@@ -83,7 +113,7 @@ pnpm audit --prod --audit-level=high --ignore GHSA-mrhx-c7xc-m3w5
 2026-11-28 国家级专业目录更新到 2026 版（历史）:
 
 - **目录升级**：`national/latest.json` 与新增的 `national/2026.json` 由教育部官方 PDF
-  （2026 年 4 月发布）重建，**883 专业 / 13 门类 / 92 专业类**；2024 版 692 专业快照保留。
+  （2026 年 4 月发布）重建，**883 专业 / 13 门类 / 93 专业类**；2024 版 692 专业快照保留。
 - **可复现脚本**：`scripts/update_national_catalog.py` 下载 2024/2025/2026 官方 PDF、
   pdftotext 解析、继承旧增强字段，`--apply` 才写盘（默认 dry-run）。
 - **年度增量**：2025 目录 845（较 2024 官方 816 增 29 种），2026 目录 883（净增 38 种），

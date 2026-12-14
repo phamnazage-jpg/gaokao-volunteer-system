@@ -63,7 +63,7 @@ data/majors_catalog/
 |---|---|---|---|
 | 2024（历史快照） | 692 | 12 / 92 | 本仓库旧版快照，作为衍生数据覆盖测试基准 |
 | 2025 | 845 | 12 / 93 | 官方目录，增列 29 种新专业 |
-| 2026（当前） | 883 | 13 / 92 | 官方目录，净增 38 种，新增「交叉学科」门类 |
+| 2026（当前） | 883 | 13 / 93 | 官方目录，净增 38 种，新增「交叉学科」门类 |
 
 - 2026 版交叉学科门类纳入 15 种专业，其中 11 种由原工学/医学门类迁入（代码由 `083xxx`/`1010xx` 改为 `1400xx`），`notes` 保留 `原专业代码` 注记。
 - `scripts/update_national_catalog.py` 从教育部官方 PDF 重建快照；`--apply` 才写盘。
@@ -140,6 +140,28 @@ data/majors_catalog/
 
 另：`rankings/2024/<code>_moe.json`（82 份）是教育部第五轮学科评估网络整理版，
 `evidence_level=seed_estimated`，note 含强免责，**不得作为录取依据**。
+
+## 代码变更映射 mappings/legacy_major_codes.json（2026-12-14）
+
+教育部 2026 版目录调整了 14 个专业的代码，衍生数据按年归档时必须能双向查到：
+
+```json
+{
+  "mappings": [
+    {"old_code": "101101", "new_code": "101101K", "major_name": "护理学",
+     "change_type": "code_annotation", "bcsr_discipline_code": "1011"},
+    {"old_code": "101011T", "new_code": "140007T", "major_name": "智能医学工程",
+     "change_type": "cross_discipline_migration", "bcsr_discipline_code": "1002"}
+  ]
+}
+```
+
+- `change_type`：`code_annotation`（仅 K/T 标注变更，6 项）/ `cross_discipline_migration`（迁入交叉学科门类，8 项）。
+- **年份口径**：`rankings/`/`employment*/` 文件名用**当年**目录代码 —— 2024/2025 沿用旧码，
+  2026 起用新码。因此同一专业在两个年份可能有两个不同文件名，这是正确状态。
+- 2026 年起迁移过的文件带 `legacy_major_code` 字段，记录其历史代码。
+- loader 的 `lookup()` 与 API 的 `_resolve_catalog_file()` 通过本表做双向回退，
+  支持「旧码查 2026」「新码查 2024」。
 
 ## employment/{year}/{major_code}.json（规划）
 

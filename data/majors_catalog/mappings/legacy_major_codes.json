@@ -1,0 +1,113 @@
+{
+  "_meta": {
+    "title": "本科专业代码历史变更映射（旧码 → 当前码）",
+    "created_at": "2026-12-14",
+    "purpose": "教育部 2026 版目录调整了部分专业代码（K/T 标注与门类迁入）。衍生数据按年归档，旧年份沿用当年代码；查询时通过本表把旧码解析到当前码，避免同一专业出现两份数据或查不到数据。",
+    "authority": "data/majors_catalog/changes/2024-2026.md §6 §7（依据教育部 2026 版官方 PDF 与 2024 版官方 PDF 比对）",
+    "rule": "只登记官方目录层面的代码变更；同一专业在不同年份的衍生数据仍保留原文件名，仅新增年份迁移到新码。",
+    "scope": {
+      "year_2024_2025": "保留旧码文件名，不改动（当年目录即旧码）",
+      "year_2026_and_later": "使用新码文件名"
+    }
+  },
+  "mappings": [
+    {
+      "old_code": "081403",
+      "new_code": "081403K",
+      "major_name": "资源勘查工程",
+      "change_type": "code_annotation",
+      "bcsr_discipline_code": "0818"
+    },
+    {
+      "old_code": "101101",
+      "new_code": "101101K",
+      "major_name": "护理学",
+      "change_type": "code_annotation",
+      "bcsr_discipline_code": "1011"
+    },
+    {
+      "old_code": "101102T",
+      "new_code": "101102TK",
+      "major_name": "助产学",
+      "change_type": "code_annotation",
+      "bcsr_discipline_code": "1011"
+    },
+    {
+      "old_code": "101011T",
+      "new_code": "140007T",
+      "major_name": "智能医学工程",
+      "change_type": "cross_discipline_migration",
+      "bcsr_discipline_code": "1002"
+    },
+    {
+      "old_code": "101012T",
+      "new_code": "140008T",
+      "major_name": "生物医药数据科学",
+      "change_type": "cross_discipline_migration",
+      "bcsr_discipline_code": "1002"
+    },
+    {
+      "old_code": "101013T",
+      "new_code": "140009T",
+      "major_name": "智能影像工程",
+      "change_type": "cross_discipline_migration",
+      "bcsr_discipline_code": "1002"
+    },
+    {
+      "old_code": "083201TK",
+      "new_code": "140001TK",
+      "major_name": "未来机器人",
+      "change_type": "cross_discipline_migration",
+      "bcsr_discipline_code": null
+    },
+    {
+      "old_code": "083202TK",
+      "new_code": "140002TK",
+      "major_name": "交叉工程",
+      "change_type": "cross_discipline_migration",
+      "bcsr_discipline_code": null
+    },
+    {
+      "old_code": "083203TK",
+      "new_code": "140003TK",
+      "major_name": "低空技术与工程",
+      "change_type": "cross_discipline_migration",
+      "bcsr_discipline_code": null
+    },
+    {
+      "old_code": "083204TK",
+      "new_code": "140004TK",
+      "major_name": "集成电路科学与工程",
+      "change_type": "cross_discipline_migration",
+      "bcsr_discipline_code": null
+    },
+    {
+      "old_code": "083205T",
+      "new_code": "140005T",
+      "major_name": "碳中和科学与工程",
+      "change_type": "cross_discipline_migration",
+      "bcsr_discipline_code": null
+    },
+    {
+      "old_code": "083206T",
+      "new_code": "140006T",
+      "major_name": "智慧城市与空间规划",
+      "change_type": "cross_discipline_migration",
+      "bcsr_discipline_code": null
+    },
+    {
+      "old_code": "101014TK",
+      "new_code": "140010TK",
+      "major_name": "医工学",
+      "change_type": "cross_discipline_migration",
+      "bcsr_discipline_code": null
+    },
+    {
+      "old_code": "101015TK",
+      "new_code": "140011TK",
+      "major_name": "医疗器械与装备工程",
+      "change_type": "cross_discipline_migration",
+      "bcsr_discipline_code": null
+    }
+  ]
+}

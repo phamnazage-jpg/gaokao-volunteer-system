@@ -585,3 +585,36 @@ def test_portal_cwb_and_full_plan_return_frontend_json_shapes(client, settings):
         assert isinstance(school["majors"], list)
         assert school["admissionProbability"] in {"冲", "稳", "保"}
     _assert_timestamp(full_plan_body["createdAt"])
+
+
+def test_rankings_endpoint_resolves_legacy_major_code(client):
+    """旧码/新码双向回退：2026 目录改码后，两种写法都必须命中同一份榜单。
+
+    回归背景：2026 版目录把 6 个专业改了代码（如 101101 → 101101K），
+    衍生数据迁移到新码后，用旧码查询 2026 年榜单曾直接 404。
+    """
+    # 新码查新年份
+    new_code = client.get("/api/data-query/majors/101101K/rankings", params={"year": 2026})
+    assert new_code.status_code == 200, new_code.text
+    body = new_code.json()
+    assert body["rankings"], "新码 2026 榜单不得为空"
+    assert body["major_name"] == "护理学"
+    assert body["ranking_system"]
+
+    # 旧码查同一年份 → 同一份数据
+    old_code = client.get("/api/data-query/majors/101101/rankings", params={"year": 2026})
+    assert old_code.status_code == 200, old_code.text
+    old_body = old_code.json()
+    assert old_body["major_name"] == body["major_name"]
+    assert old_body["rankings"] == body["rankings"]
+
+    # 新码查旧年份（2024 文件沿用旧码命名）
+    new_query_old_year = client.get(
+        "/api/data-query/majors/140007T/rankings", params={"year": 2024}
+    )
+    assert new_query_old_year.status_code == 200, new_query_old_year.text
+    assert new_query_old_year.json()["major_name"] == "智能医学工程"
+
+    # 不存在的专业码仍然 404，不能被回退逻辑掩盖
+    missing = client.get("/api/data-query/majors/999999/rankings", params={"year": 2026})
+    assert missing.status_code == 404

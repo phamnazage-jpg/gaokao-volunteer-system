@@ -4,6 +4,38 @@
 
 ---
 
+## v2.1.23 (2026-12-14) — 专业数据一致性整改：代码变更映射、孤儿 rankings、文档勘误
+
+### 📊 数据
+- 新增 `data/majors_catalog/mappings/legacy_major_codes.json`：登记教育部 2026 版目录的
+  14 项代码变更（6 项 K/T 标注变更 + 8 项迁入交叉学科门类），作为旧码/新码查询的唯一真相源。
+- 修复 `rankings/2026/` 的 6 个孤儿文件（挂 2026 目录已不存在的旧码）：
+  `081403→081403K`、`101101→101101K`、`101102T→101102TK`、
+  `101011T→140007T`、`101012T→140008T`、`101013T→140009T`。
+  迁移后文件带 `legacy_major_code` 追溯字段，2026 年 rankings 目录外代码归零。
+  2024/2025 文件保留旧码不动（当年目录即旧码）。
+
+### 🔧 工程
+- `MajorsCatalogLoader` 新增 `resolve_code_alias()` / `code_candidates()` / `code_aliases()`，
+  `lookup()` 支持旧码解析到当前专业；映射表缺失时自动降级为空表，不崩溃。
+- `sprint3_api.py` 新增 `_resolve_catalog_file()`，rankings / rankings_nseac / employment /
+  employment_official 四个端点统一支持旧码↔新码双向回退。
+  修复：用 2026 新码查 2024 数据、用旧码查 2026 数据此前直接 404。
+
+### 🧪 测试
+- `test_rankings_coverage.py` 重构：按数据年度对应目录口径校验（2026 用 2026 目录）；
+  新增「不得存在目录外代码」与「改码专业必须带 legacy_major_code」两项门禁。
+- 新增 `test_legacy_code_aliases.py`（8 项）：映射表与目录/台账三方一致性、loader 双向解析、缺表降级。
+- `test_sprint3_api_contract.py` 新增 rankings 端点双向回退契约测试（含 404 不被掩盖）。
+- 专业数据测试 57 项 + API 契约 13 项全绿。
+
+### 📝 文档
+- 勘误「13 门类 / 92 专业类」→ **93 专业类**（`METADATA.md` / `SCHEMA.md` /
+  `MAJOR_DATA_SOURCE_OF_TRUTH.md` / `changes/2024-2026.md` / `CURRENT_STATE.md` / v2.1.18 条目）。
+- 补记 2026-12-11 两次未入册提交（第五轮学科评估接入 + 前端查询面板）。
+
+---
+
 ## v2.1.22 (2026-12-02) — 恢复 CI 门禁：审计拆分、lint/类型修复、入口拆包
 
 ### 🔧 工程门禁
@@ -110,8 +142,9 @@
 ### 📊 数据
 - 新增 `scripts/update_national_catalog.py`：从教育部官方 PDF（2024/2025/2026）
   用 pdftotext 解析重建 `national/<year>.json` 与 `latest.json`，默认 dry-run，`--apply` 写盘。
-- `national/latest.json` 与新增 `national/2026.json` 升级到 **2026 版 883 专业 / 13 门类 / 92 专业类**；
+- `national/latest.json` 与新增 `national/2026.json` 升级到 **2026 版 883 专业 / 13 门类 / 93 专业类**；
   2024 版 692 专业历史快照保留，继续作为衍生数据覆盖测试基准。
+  （勘误：本条原写「92 专业类」，实为 93，2026-12-14 依 2026 目录实际统计修正。）
 - 年度增量与官方公布一致：2025 版 845（增 29 种）、2026 版 883（净增 38 种）。
 - 2026 新增「交叉学科」门类：15 种专业，其中 11 种由原工学/医学迁入（代码改为 `1400xx`，
   `notes` 保留原专业代码），另 4 种为全新专业（具身智能、脑机科学与技术、工程互联网、深地科学与工程）。

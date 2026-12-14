@@ -1,6 +1,6 @@
 {
-  "major_code": "101013T",
-  "major_name": "智能影像工程",
+  "major_code": "140008T",
+  "major_name": "生物医药数据科学",
   "year": 2026,
   "ranking_system": "软科中国最好学科排名（BCSR）",
   "discipline_code": "1002",
@@ -223,5 +223,6 @@
     "fetched_at": "2026-11-27",
     "verified_by": "agent:fetch_bcsr_rankings.py",
     "note": "官方榜单数据；本科专业按 mappings/undergrad_to_bcsr.json 映射至软科一级学科口径（多对一），榜单学校为该学科研究生培养单位排名"
-  }
+  },
+  "legacy_major_code": "101012T"
 }

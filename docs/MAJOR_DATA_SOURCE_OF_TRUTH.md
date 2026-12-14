@@ -29,13 +29,14 @@
 | 已撤销/新设清单 | `data/majors_catalog/changes/2024-2026.md`              | Markdown | 人工维护                  |
 | 专业排名(软科)  | `data/majors_catalog/rankings/<year>/<major_code>.json` | JSON     | `scripts/fetch_bcsr_rankings.py --year <year> --apply` |
 | 专业排名(补齐)  | 同上（公安学/公安技术 5 专业）                          | JSON     | `scripts/fill_unmapped_rankings.py --apply` |
+| 专业代码变更映射 | `data/majors_catalog/mappings/legacy_major_codes.json`  | JSON     | 人工维护（依官方目录变更） |
 | 专业分数        | `data/majors_catalog/scores/<year>/<md5(name)[:8]>.json` | JSON    | 官方投档反推，`official_derived` |
 | 专业就业        | `employment/` + `employment_official/`                  | JSON     | 估算/官方双证据严格分离    |
 
 ### 2.0 国家级目录版本现状（2026-11-28）
 
 - `national/2024.json`：2024 版 692 专业历史快照，**作为 rankings/scores 覆盖测试基准，勿改**。
-- `national/2026.json` + `national/latest.json`：教育部 2026 版官方目录，**883 专业 / 13 门类 / 92 专业类**，当前 loader 真相源。
+- `national/2026.json` + `national/latest.json`：教育部 2026 版官方目录，**883 专业 / 13 门类 / 93 专业类**，当前 loader 真相源。
 - 官方来源（教育部 PDF）：2024 `s4930/.../W020240319305498791768.pdf`、2025 `s4930/.../W020250422312780837078.pdf`、2026 `s3882/.../W020260427440749576927.pdf`。
 - 年度增量与交叉学科迁入清单见 `data/majors_catalog/changes/2024-2026.md`。
 - 2026 新增 38 专业暂无衍生数据（scores/rankings/employment），留空不编造。
