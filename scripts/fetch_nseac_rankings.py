@@ -49,22 +49,54 @@ def _get(url: str, retries: int = 3) -> str:
     raise last  # type: ignore[misc]
 
 
-def collect_index(year: int, max_pages: int = 30) -> list[dict]:
-    """遍历索引页，筛出指定年份的榜单链接。"""
+def collect_index(year: int, max_pages: int = 0) -> list[dict]:
+    """遍历索引页，筛出指定年份的榜单链接。
+
+    参数 `max_pages=0` 表示自动探测到索引末页（连续 3 页无链接即视为结束）。
+    背景（2026-12-14）：本函数原先默认只扫 30 页，而索引实际有 120+ 页
+    （5000+ 条链接），导致 2026 榜单只抓到 423 个就停了 —— 不是金平果只有
+    这么多专业有榜，是采集范围被默认值卡住了。现改为自动探测末页。
+    """
     found: dict[str, dict] = {}
-    for page in range(1, max_pages + 1):
+    pages_with_data = 0
+    empty_streak = 0
+    page = 1
+    while True:
+        if max_pages and page > max_pages:
+            break
         url = INDEX if page == 1 else f"{INDEX}list_261_{page}.html"
         try:
             text = _get(url)
         except Exception as exc:
             print(f"[index] page {page} failed: {exc}", file=sys.stderr)
+            empty_streak += 1
+            if empty_streak >= 3:
+                print(
+                    f"[index] 连续 {empty_streak} 页失败，停止于 page={page}",
+                    file=sys.stderr,
+                )
+                break
+            page += 1
             continue
-        for m in re.finditer(
+        hits = re.findall(
             r"href=['\"](http://www\.nseac\.com/html/261/\d+\.html)['\"][^>]*>([^<]{2,60}?)专业排名",
             text,
-        ):
-            u, name = m.group(1), m.group(2).replace("——", "").strip()
-            found.setdefault(u, {"url": u, "name": name})
+        )
+        if not hits:
+            empty_streak += 1
+            if empty_streak >= 3:
+                break
+            page += 1
+            continue
+        empty_streak = 0
+        pages_with_data += 1
+        for u, name in hits:
+            found.setdefault(u, {"url": u, "name": name.replace("——", "").strip()})
+        page += 1
+    print(
+        f"[index] 扫描 {pages_with_data} 个有效索引页，累计 {len(found)} 条唯一链接",
+        file=sys.stderr,
+    )
     # 逐页标题确认年份（索引标题混有历年）
     out: list[dict] = []
 
@@ -135,7 +167,12 @@ def main() -> int:
     ap.add_argument("--year", type=int, default=2026)
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--limit", type=int, default=0)
-    ap.add_argument("--pages", type=int, default=30)
+    ap.add_argument(
+        "--pages",
+        type=int,
+        default=0,
+        help="索引页扫描上限；0=自动探测到末页（推荐）。旧默认 30 会漏掉大量榜单。",
+    )
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument(
         "--items-file",

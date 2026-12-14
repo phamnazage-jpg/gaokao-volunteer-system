@@ -52,7 +52,8 @@ def test_nseac_provenance_and_identity() -> None:
     for code, doc in _docs():
         p = doc.get("provenance") or {}
         missing = [
-            k for k in ("evidence_level", "publisher", "source_url", "verified_by")
+            k
+            for k in ("evidence_level", "publisher", "source_url", "verified_by")
             if not p.get(k)
         ]
         if p.get("evidence_level") != "official_release":
@@ -70,3 +71,40 @@ def test_nseac_is_official_release_with_url() -> None:
     for code, doc in _docs():
         url = (doc.get("provenance") or {}).get("source_url", "")
         assert "nseac.com" in url, f"{code}: source_url 非金平果官方站: {url}"
+
+
+def test_nseac_every_file_declares_2026() -> None:
+    """文件 year 必须是 2026 —— 防把 2024 榜单改个名冒充 2026。
+
+    背景（2026-12-14）：核实覆盖时发现公安类小众专业（禁毒学/公安情报学等）
+    金平果只更新到 2024 年，2025/2026 停更。补齐覆盖率时绝不允许把 2024
+    榜单复制成 2026。
+    """
+    bad = [(code, d.get("year")) for code, d in _docs() if d.get("year") != 2026]
+    assert bad == [], f"年份不符的文件: {bad[:10]}"
+
+
+def test_nseac_stale_police_majors_have_no_2026_file() -> None:
+    """金平果对这批公安类小众专业 2026 停更（最新 2024），不得存在 2026 文件。
+
+    这批专业在软科也无对应一级学科，因此客观上没有 2026 榜单；
+    出现文件即说明有人跨年复制伪造年份。
+    """
+    never_updated = {
+        "030604TK": "禁毒学",
+        "030605TK": "警犬技术",
+        "030607TK": "边防指挥",
+        "030609TK": "警卫学",
+        "030611TK": "犯罪学",
+        "030614TK": "国内安全保卫",
+        "083104TK": "安全防范工程",
+        "083106TK": "抢险救援指挥与技术",
+    }
+    offenders = [
+        f"{code}({name})"
+        for code, name in never_updated.items()
+        if (NSEAC_DIR / f"{code}.json").exists()
+    ]
+    assert offenders == [], (
+        f"这些专业金平果 2026 无榜（最新 2024），不应有 2026 文件: {offenders}"
+    )

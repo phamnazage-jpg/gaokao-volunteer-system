@@ -184,6 +184,36 @@ def test_new_majors_never_have_rankings():
     assert not offenders, f"这些 2025/2026 新增专业不该有排名文件: {offenders}"
 
 
+def test_nseac_files_are_within_catalog():
+    """金平果文件不得挂在目录外代码上。"""
+    catalog = {m["code"] for m in _load(ROOT / "national" / "2026.json")["majors"]}
+    orphans = sorted(
+        f.stem
+        for f in (ROOT / "rankings_nseac" / "2026").glob("*.json")
+        if f.stem not in catalog
+    )
+    assert not orphans, f"金平果存在目录外代码: {orphans}"
+
+
+def test_nseac_only_majors_are_exposed_by_api():
+    """仅金平果有榜的专业（软科无）必须能被 API 查到 —— 这是金平果的存在价值。
+
+    若哪天有人"清理"rankings_nseac 或改 API 只读主榜，这 5 个专业会静默失数据。
+    """
+    bcsr = {
+        f.stem
+        for f in (ROOT / "rankings" / "2026").glob("*.json")
+        if not f.stem.endswith("_moe")
+    }
+    nseac = {f.stem for f in (ROOT / "rankings_nseac" / "2026").glob("*.json")}
+    only_nseac = sorted(nseac - bcsr)
+    assert only_nseac, "预期存在仅金平果有榜的专业；若为空说明数据或路径变了"
+    for code in only_nseac:
+        doc = _load(ROOT / "rankings_nseac" / "2026" / f"{code}.json")
+        assert doc.get("rankings"), f"{code} 金平果榜单为空"
+        assert (doc.get("provenance") or {}).get("evidence_level") == "official_release"
+
+
 def test_alumni_entries_never_fabricate_score():
     """校友会只公布档次/星级，不公布分数；条目必须带 track 且 score=null。"""
     bad: list[str] = []
