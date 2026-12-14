@@ -55,6 +55,24 @@
 4. 为新进入目录的专业补齐 scores/rankings/employment（必须带 provenance，禁止估算冒充官方）
 5. 校级目录按招生章程逐条核验，提升 `mapping_status` 可信度
 
+## 周度自动巡检（2026-12-14 起）
+
+**所有源的发布节奏都是年度**（教育部 4 月 / 软科 10 月 / 校友会 4 月 / 金平果年度 /
+学职平台每校每年 5 月前），因此「每周全量重抓」是无意义的重复劳动，还会因源站
+改版把好数据写坏。周度真正有价值的是**探测新版本 + 跑门禁 + 报覆盖漂移**。
+
+```bash
+python scripts/weekly_data_refresh.py            # 探测 + 覆盖统计 + 门禁（默认不写盘）
+python scripts/weekly_data_refresh.py --no-gates # 只探测与统计（快）
+python scripts/weekly_data_refresh.py --apply    # 探测到确有新版才抓取写盘
+python scripts/weekly_data_refresh.py --json     # 机器可读，供 cron 消费
+```
+
+退出码：`0`=正常 / `1`=有异常（门禁失败或数据漂移）/ `2`=无法完成巡检（源站全不可达）。
+
+**定时**：Hermes cronjob `gaokao-weekly-data-refresh`，每周一 09:00 执行，
+结果推送到本会话。脚本是唯一真相源，cron 只负责按节奏调用并生成简报。
+
 ## 版本化更新策略
 
 - 国家目录按 `national/<year>.json` 归档，`national/latest.json` 指向当前默认快照。
